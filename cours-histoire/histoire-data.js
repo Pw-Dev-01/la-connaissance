@@ -9643,6 +9643,960 @@ sortYear: -3200,
   ]
 },
 
+{
+  id: 'rome',
+  sortYear: -753,
+  title: 'Rome : d’une cité du Latium à l’Empire méditerranéen',
+  note: 'Six chapitres retracent les origines de Rome, la royauté, la République, les conquêtes méditerranéennes, la naissance du Principat, l’Empire et les transformations de l’Antiquité tardive. La date de 753 av. J.-C. est la date traditionnelle de fondation, non une date archéologique certaine. Les bornes chronologiques sont des repères conventionnels et les évolutions diffèrent selon les régions.',
+  chapters: [
+    {
+      id: 'origines-et-royaute-romaine',
+      title: 'Les origines de Rome et la période royale',
+      field: 'Histoire romaine · VIIIe–VIe siècles av. J.-C.',
+      summary: 'Étudier la formation progressive de la cité dans le Latium, les traditions de fondation et les institutions attribuées à la royauté.',
+      lesson: {
+        sections: [
+          'La tradition romaine situe la fondation de Rome en 753 av. J.-C. et l’associe à Romulus et Rémus. Ce récit appartient à la mémoire légendaire de la cité : il ne constitue pas une preuve historique de l’existence de ces personnages. L’archéologie indique plutôt une occupation progressive des collines de Rome, notamment du Palatin, au cours de l’âge du Fer. Des habitats et des espaces funéraires précèdent la formation d’un centre urbain plus structuré. Il faut donc distinguer la date symbolique retenue par les Romains et le processus matériel, plus long, de formation de la ville.',
+          'La situation géographique de Rome contribue à son développement. La cité se trouve dans le Latium, au bord du Tibre, à proximité d’un point de franchissement du fleuve et de voies reliant l’intérieur de l’Italie à la côte. Les collines offrent des positions d’habitat et de défense, tandis que les terres environnantes permettent des activités agricoles et pastorales. Les populations latines, sabines et étrusques participent, à des degrés différents, à l’environnement culturel de la première Rome. Les pratiques religieuses, les formes urbaines et certains usages politiques témoignent d’échanges avec les peuples voisins, en particulier les Étrusques et les Grecs établis en Italie méridionale.',
+          'Les auteurs romains présentent la première période comme une succession de sept rois, de Romulus à Tarquin le Superbe. Cette liste, transmise par des récits rédigés bien après les événements supposés, ne peut pas être traitée comme une chronologie entièrement vérifiable. La royauté romaine n’est pas nécessairement une monarchie héréditaire au sens moderne : les traditions évoquent une désignation du roi et l’intervention du Sénat. Le roi exerce des fonctions militaires, judiciaires et religieuses. Le Sénat est présenté comme un conseil de notables, tandis que les assemblées civiques participent à certaines décisions. Ces institutions anciennes sont connues principalement par des sources postérieures et doivent être étudiées avec prudence.',
+          'La tradition date de 509 av. J.-C. le renversement du dernier roi et l’établissement de la République. Le récit de Lucrèce, victime de Sextus Tarquin, sert dans les textes antiques à expliquer moralement l’expulsion des Tarquins et le rejet de la royauté. Les historiens modernes ne considèrent pas ce récit comme un compte rendu factuel assuré. La fin de la royauté s’inscrit plus largement dans les transformations politiques de plusieurs cités d’Italie centrale à la fin du VIe siècle av. J.-C. La République ne naît donc pas nécessairement d’un événement unique, mais d’une réorganisation du pouvoir dont les détails demeurent discutés.'
+        ],
+        example: {
+          statement: 'La tradition romaine donne 753 av. J.-C. comme date de fondation et 509 av. J.-C. comme date de fin de la royauté. Quel repère est le plus ancien ?',
+          calculation: 'Pour des dates avant notre ère, le nombre le plus élevé correspond à la date la plus ancienne : 753 est supérieur à 509.',
+          answer: '753 av. J.-C. est le repère le plus ancien. Il s’agit d’une date traditionnelle de fondation, tandis que l’occupation des collines et la formation urbaine se sont développées progressivement.'
+        },
+        exercise: {
+          question: 'Pourquoi faut-il distinguer le récit de Romulus et Rémus des données archéologiques sur les origines de Rome ?',
+          answer: 'Le récit de Romulus et Rémus est une tradition légendaire élaborée et transmise par les Romains. L’archéologie étudie des vestiges matériels qui montrent une occupation progressive des collines, sans confirmer l’existence des jumeaux ni une fondation ponctuelle en 753 av. J.-C.'
+        },
+        exercises: [
+          {
+            question: 'Dans quelle région de l’Italie se développe la première Rome ?',
+            answer: 'Dans le Latium, en Italie centrale, au bord du Tibre.'
+          },
+          {
+            question: 'Que représente la date de 753 av. J.-C. ?',
+            answer: 'La date traditionnelle de fondation de Rome, et non une date archéologique certaine.'
+          },
+          {
+            question: 'Quelles fonctions la tradition attribue-t-elle au roi ?',
+            answer: 'Des fonctions militaires, judiciaires et religieuses.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Cambridge University Press — The Breakdown of the Roman Republic, extrait : Historical Background',
+            url: 'https://assets.cambridge.org/97805215/18192/excerpt/9780521518192_excerpt.pdf'
+          },
+          {
+            title: 'Oxford University Press — Themes in Roman Society and Culture, chapitre 2 : A Summary of Roman History',
+            url: 'https://learninglink.oup.com/protected/files/content/file/1598117441169-TRSC2eIM_CH02.pdf'
+          },
+          {
+            title: 'World History Encyclopedia — Ten Ancient Rome Facts You Need to Know',
+            url: 'https://www.worldhistory.org/article/1507/ten-ancient-rome-facts-you-need-to-know/'
+          },
+          {
+            title: 'Encyclopaedia Britannica — Ancient Rome',
+            url: 'https://www.britannica.com/place/ancient-Rome'
+          }
+        ]
+      }
+    },
+    {
+      id: 'republique-institutions-et-conflits',
+      title: 'La République romaine : institutions, citoyenneté et conflits sociaux',
+      field: 'Histoire romaine · 509–264 av. J.-C. environ',
+      summary: 'Comprendre le fonctionnement des magistratures, du Sénat et des assemblées, ainsi que les luttes politiques entre patriciens et plébéiens.',
+      lesson: {
+        sections: [
+          'La République romaine, traditionnellement datée de 509 à 27 av. J.-C., repose sur un ensemble d’institutions qui se partagent les responsabilités politiques. Les deux consuls, élus pour un an, exercent notamment le commandement militaire et la direction de l’État. D’autres magistrats assurent des fonctions spécialisées : les préteurs interviennent dans la justice, les questeurs dans les finances, les édiles dans l’administration urbaine et les censeurs dans le recensement et la surveillance des mœurs civiques. La brièveté des mandats et la collégialité sont conçues pour limiter la concentration durable du pouvoir, mais l’accès aux magistratures reste longtemps dominé par les familles les plus influentes.',
+          'Le Sénat joue un rôle central dans la continuité politique. Il conseille les magistrats, intervient dans les finances, la diplomatie et l’organisation des territoires contrôlés par Rome. Les assemblées de citoyens élisent des magistrats et votent certaines décisions, mais leur fonctionnement n’équivaut pas à une démocratie représentative moderne. Le vote est organisé selon des unités civiques et censitaires qui donnent un poids politique inégal aux citoyens. Les femmes, les esclaves et les personnes dépourvues de citoyenneté ne participent pas à ces institutions. La République est donc un régime civique réservé aux citoyens masculins, marqué par une forte influence aristocratique.',
+          'Les premiers siècles républicains sont traversés par les conflits entre patriciens et plébéiens. Les patriciens forment un groupe de familles aristocratiques qui revendiquent des privilèges politiques et religieux. Les plébéiens regroupent des citoyens libres aux situations économiques très diverses. Les mobilisations plébéiennes conduisent progressivement à la reconnaissance de représentants propres, les tribuns de la plèbe, capables de défendre les intérêts plébéiens et d’opposer leur veto à certaines décisions. La publication des Douze Tables, traditionnellement située vers 451–450 av. J.-C., constitue un jalon important : le droit devient plus visible et moins exclusivement dépendant de l’interprétation des élites, même si les inégalités sociales et politiques persistent.',
+          'La citoyenneté romaine est un statut juridique et politique qui évolue avec l’expansion de Rome. Elle donne accès à des droits civils et, pour les hommes citoyens, à des droits politiques et à des obligations militaires. Les habitants des territoires alliés ou soumis ne bénéficient pas tous du même statut : certains sont citoyens romains, d’autres possèdent des droits latins ou restent des communautés alliées dotées d’une autonomie limitée. Cette diversité des statuts permet à Rome d’intégrer progressivement des populations, mais elle provoque aussi des tensions. La guerre sociale de 91–88 av. J.-C. conduira à une extension majeure de la citoyenneté aux communautés italiennes libres qui s’étaient soulevées.'
+        ],
+        example: {
+          statement: 'Un consul entre en fonction pour une année et partage sa magistrature avec un autre consul. Quel principe institutionnel cette organisation illustre-t-elle ?',
+          calculation: 'Le mandat annuel limite la durée d’exercice ; la présence de deux titulaires introduit une collégialité. Ces deux règles encadrent l’exercice du pouvoir consulaire.',
+          answer: 'Cette organisation illustre la collégialité et la limitation annuelle du mandat. Elle vise à éviter qu’un seul magistrat conserve durablement le pouvoir, sans supprimer pour autant la domination politique des élites.'
+        },
+        exercise: {
+          question: 'Pourquoi la République romaine ne doit-elle pas être assimilée à une démocratie moderne ?',
+          answer: 'Le pouvoir est réparti entre des magistrats, le Sénat et des assemblées, mais la participation politique est réservée aux citoyens masculins et le système de vote favorise les groupes les plus aisés. Les femmes, les esclaves et les non-citoyens en sont exclus.'
+        },
+        exercises: [
+          {
+            question: 'Combien de consuls sont normalement élus chaque année ?',
+            answer: 'Deux consuls.'
+          },
+          {
+            question: 'Quel est le rôle politique essentiel des tribuns de la plèbe ?',
+            answer: 'Défendre les intérêts de la plèbe et pouvoir opposer leur veto à certaines décisions.'
+          },
+          {
+            question: 'Pourquoi les Douze Tables sont-elles importantes ?',
+            answer: 'Elles rendent publiques des règles juridiques fondamentales et constituent un jalon de l’histoire du droit romain.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Oxford University Press — Themes in Roman Society and Culture, chapitre 2',
+            url: 'https://learninglink.oup.com/protected/files/content/file/1598117441169-TRSC2eIM_CH02.pdf'
+          },
+          {
+            title: 'Encyclopaedia Britannica — Ancient Rome',
+            url: 'https://www.britannica.com/place/ancient-Rome'
+          },
+          {
+            title: 'World History Encyclopedia — Roman Republic',
+            url: 'https://www.worldhistory.org/Roman_Republic/'
+          },
+          {
+            title: 'World History Encyclopedia — Twelve Tables',
+            url: 'https://www.worldhistory.org/Twelve_Tables/'
+          }
+        ]
+      }
+    },
+    {
+      id: 'conquetes-crise-republique',
+      title: 'Les conquêtes méditerranéennes et la crise de la République',
+      field: 'Histoire romaine · IIIe–Ier siècles av. J.-C.',
+      summary: 'Analyser l’expansion romaine, les guerres puniques, les transformations sociales et militaires, puis les guerres civiles qui mettent fin au régime républicain.',
+      lesson: {
+        sections: [
+          'À partir du IIIe siècle av. J.-C., Rome étend progressivement son contrôle au-delà de l’Italie. Les guerres puniques l’opposent à Carthage, puissance majeure de la Méditerranée occidentale. La première guerre punique (264–241 av. J.-C.) se déroule principalement autour de la Sicile et s’achève par la victoire romaine. La deuxième (218–201 av. J.-C.) est marquée par l’expédition d’Hannibal en Italie, mais Rome finit par l’emporter après la campagne de Scipion en Afrique. La troisième guerre (149–146 av. J.-C.) aboutit à la destruction de Carthage. Ces conflits renforcent la présence romaine en Méditerranée, mais ils ne constituent pas à eux seuls une explication suffisante de toutes les transformations ultérieures.',
+          'Les conquêtes apportent à Rome des territoires, des revenus, des ressources et un afflux d’esclaves issus des guerres. Elles favorisent l’enrichissement de certains groupes et transforment les circuits commerciaux. Les butins et les contrats publics peuvent renforcer les fortunes aristocratiques, tandis que des exploitations agricoles de grande taille se développent dans certaines régions. Les conséquences sont cependant variables : les petits paysans ne disparaissent pas partout et les économies locales ne suivent pas toutes le même modèle. L’expansion accroît aussi les besoins administratifs et militaires d’un État qui doit gouverner des provinces éloignées, lever des impôts et maintenir des alliances.',
+          'Au IIe et au Ier siècle av. J.-C., les tensions politiques s’aggravent autour de la répartition des terres, de la citoyenneté, du recrutement militaire et du contrôle des provinces. Les réformes agraires proposées par les tribuns Tiberius et Caius Gracchus, en 133 puis en 123–122 av. J.-C., provoquent de violents affrontements politiques. La guerre sociale (91–88 av. J.-C.) oppose Rome à plusieurs alliés italiens qui réclament la citoyenneté ; son issue accélère l’extension de ce statut. Les rivalités entre chefs militaires et factions aristocratiques deviennent de plus en plus dangereuses, notamment avec les conflits entre Marius et Sylla. Les armées et les fidélités personnelles prennent une place croissante dans la compétition politique.',
+          'Jules César joue un rôle décisif dans la dernière phase de la République. Après ses campagnes en Gaule, il franchit le Rubicon en 49 av. J.-C., déclenchant une guerre civile contre les forces de Pompée et du Sénat. Vainqueur, il concentre des pouvoirs exceptionnels et est nommé dictateur à vie en 44 av. J.-C. Son assassinat, le 15 mars 44 av. J.-C., ne rétablit pas les institutions républicaines. Une nouvelle série de conflits oppose notamment Octavien, Marc Antoine et leurs adversaires. La victoire d’Octavien à Actium en 31 av. J.-C., puis la prise de l’Égypte en 30 av. J.-C., lui permettent de devenir le principal détenteur du pouvoir. La République cesse alors progressivement de fonctionner comme un régime concurrentiel, même si ses institutions et son vocabulaire sont conservés.'
+        ],
+        example: {
+          statement: 'Classez les trois repères suivants dans l’ordre chronologique : première guerre punique (264–241 av. J.-C.), assassinat de César (44 av. J.-C.), bataille d’Actium (31 av. J.-C.).',
+          calculation: 'Pour les dates av. J.-C., on va du nombre le plus élevé au nombre le plus faible : 264–241, puis 44, puis 31.',
+          answer: 'La première guerre punique est la plus ancienne, suivie de l’assassinat de César en 44 av. J.-C., puis de la bataille d’Actium en 31 av. J.-C.'
+        },
+        exercise: {
+          question: 'Pourquoi les conquêtes romaines ont-elles contribué à fragiliser les équilibres politiques de la République ?',
+          answer: 'Elles ont accru les richesses et les inégalités, étendu les responsabilités de l’État, intensifié les conflits autour des terres et des statuts civiques, et renforcé le poids de chefs militaires disposant de troupes et de clientèles personnelles. Ces facteurs se combinent à des rivalités institutionnelles et sociales.'
+        },
+        exercises: [
+          {
+            question: 'Quelle puissance Rome affronte-t-elle lors des guerres puniques ?',
+            answer: 'Carthage.'
+          },
+          {
+            question: 'En quelle année Jules César est-il assassiné ?',
+            answer: 'En 44 av. J.-C.'
+          },
+          {
+            question: 'Quel événement militaire de 31 av. J.-C. assure la prééminence d’Octavien ?',
+            answer: 'La bataille d’Actium, remportée contre les forces de Marc Antoine et de Cléopâtre.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Cambridge University Press — The Breakdown of the Roman Republic: From Oligarchy to Empire',
+            url: 'https://assets.cambridge.org/97805215/18192/excerpt/9780521518192_excerpt.pdf'
+          },
+          {
+            title: 'Oxford University Press — Themes in Roman Society and Culture, chapitre 2',
+            url: 'https://learninglink.oup.com/protected/files/content/file/1598117441169-TRSC2eIM_CH02.pdf'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — Italian Peninsula, 1000 B.C.–1 A.D.',
+            url: 'https://www.metmuseum.org/toah/ht/04/eust.html'
+          },
+          {
+            title: 'World History Encyclopedia — Punic Wars',
+            url: 'https://www.worldhistory.org/Punic_Wars/'
+          }
+        ]
+      }
+    },
+    {
+      id: 'auguste-et-principat',
+      title: 'Auguste et la mise en place du Principat',
+      field: 'Histoire romaine · 31 av. J.-C.–14 apr. J.-C.',
+      summary: 'Étudier la réorganisation du pouvoir par Auguste, la continuité affichée des institutions républicaines et la construction d’un nouvel ordre impérial.',
+      lesson: {
+        sections: [
+          'Après sa victoire à Actium en 31 av. J.-C. et l’annexion de l’Égypte en 30 av. J.-C., Octavien devient le maître incontesté du monde romain. En 27 av. J.-C., le Sénat lui attribue le titre d’Auguste. Cette date est souvent retenue comme le début de l’Empire, mais le changement est progressif : Auguste conserve les magistratures et les institutions républicaines tout en concentrant durablement les pouvoirs essentiels. Le régime est appelé Principat, d’après le titre de princeps, le « premier » des citoyens. Les Romains continuent officiellement à parler de République, alors que l’équilibre réel du pouvoir repose désormais sur un seul homme.',
+          'Le pouvoir d’Auguste repose sur une combinaison de compétences institutionnelles, de prestige personnel, de contrôle militaire et de ressources financières. Il détient notamment l’imperium dans les provinces où stationnent les principales forces armées et exerce une autorité majeure sur la vie politique. Les magistratures et le Sénat continuent de fonctionner, mais leur autonomie est limitée par la prééminence du prince. Cette organisation permet d’éviter l’affichage d’une royauté rejetée par la mémoire politique romaine. Le Principat est donc un compromis institutionnel : il préserve les formes républicaines tout en installant une monarchie de fait, dont les contours évoluent au fil des règnes.',
+          'Auguste entreprend une réorganisation administrative, financière et militaire. Il stabilise les effectifs et la rémunération des soldats, organise des unités permanentes et développe des mécanismes de financement de l’armée. Les provinces sont réparties entre celles administrées directement par le prince et celles confiées au Sénat, même si cette distinction ne signifie pas une égalité de pouvoir. Des travaux publics transforment Rome : temples, forums, autels et monuments donnent une forme visible au nouvel ordre politique. L’Ara Pacis, consacrée à la paix augustéenne, associe références religieuses, représentation de la famille impériale et célébration de la prospérité. L’art et la littérature participent ainsi à la légitimation du régime.',
+          'La paix romaine, ou Pax Romana, désigne une longue phase de stabilité relative dans de nombreuses régions de l’Empire, non une absence totale de guerres ou de violences. Sous Auguste, les frontières sont consolidées et plusieurs territoires sont organisés en provinces. La politique extérieure combine campagnes militaires, diplomatie et accords avec les puissances voisines, notamment les Parthes. À la mort d’Auguste en 14 apr. J.-C., la succession revient à Tibère. Le passage du pouvoir à un successeur montre que le Principat a acquis une certaine continuité, mais la question de la transmission impériale demeure une source récurrente de tensions dans l’histoire romaine.'
+        ],
+        example: {
+          statement: 'Pourquoi l’année 27 av. J.-C. est-elle souvent utilisée comme date de début de l’Empire romain ?',
+          calculation: 'En 27 av. J.-C., Octavien reçoit le titre d’Auguste et formalise un nouvel équilibre institutionnel. La transformation politique avait commencé avant cette date, notamment avec la victoire d’Actium en 31 av. J.-C.',
+          answer: '27 av. J.-C. est un repère conventionnel commode pour le début du Principat. Il ne signifie pas que toutes les institutions républicaines disparaissent alors : elles subsistent, mais sous la prééminence d’Auguste.'
+        },
+        exercise: {
+          question: 'Comment Auguste peut-il concentrer le pouvoir tout en affirmant restaurer la République ?',
+          answer: 'Il conserve les magistratures, le Sénat et le vocabulaire républicain, mais détient les pouvoirs militaires et politiques déterminants. Le Principat associe donc la continuité formelle des institutions à une concentration réelle de l’autorité.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année le Sénat attribue-t-il à Octavien le titre d’Auguste ?',
+            answer: 'En 27 av. J.-C.'
+          },
+          {
+            question: 'Que signifie le terme Principat ?',
+            answer: 'Un régime organisé autour du princeps, le premier des citoyens, qui détient la prééminence politique.'
+          },
+          {
+            question: 'Quel monument construit sous Auguste illustre le programme politique et religieux du régime ?',
+            answer: 'L’Ara Pacis Augustae, édifiée entre 13 et 9 av. J.-C.'
+          }
+        ],
+        sources: [
+          {
+            title: 'The Metropolitan Museum of Art — Augustan Rule (27 B.C.–14 A.D.)',
+            url: 'https://www.metmuseum.org/essays/augustan-rule-27-b-c-14-a-d'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — Italian Peninsula, 1000 B.C.–1 A.D.',
+            url: 'https://www.metmuseum.org/toah/ht/04/eust.html'
+          },
+          {
+            title: 'Oxford University Press — Themes in Roman Society and Culture, chapitre 2',
+            url: 'https://learninglink.oup.com/protected/files/content/file/1598117441169-TRSC2eIM_CH02.pdf'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — The Roman Empire (27 B.C.–393 A.D.)',
+            url: 'https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d'
+          }
+        ]
+      }
+    },
+    {
+      id: 'haut-empire-societe-et-provinces',
+      title: 'Le Haut-Empire : pouvoir impérial, provinces et société romaine',
+      field: 'Histoire romaine · Ier–IIIe siècles apr. J.-C.',
+      summary: 'Examiner le fonctionnement de l’Empire, l’intégration des provinces, les échanges économiques, les hiérarchies sociales et les expressions de la culture romaine.',
+      lesson: {
+        sections: [
+          'Au cours des Ier et IIe siècles apr. J.-C., le pouvoir impérial se consolide sous plusieurs dynasties, notamment les Julio-Claudiens, les Flaviens et les Antonins. Les empereurs gouvernent avec l’appui de l’armée, de l’administration et des élites sénatoriales et équestres. Le Sénat conserve un prestige important, mais l’empereur intervient dans les nominations, la justice, les finances et les décisions militaires. La succession n’obéit pas à une règle unique : elle peut dépendre de l’hérédité, de l’adoption, de l’accord politique et du soutien des troupes. Les crises de succession rappellent que le régime impérial ne dispose pas d’un mécanisme constitutionnel stable et universellement accepté.',
+          'L’Empire est organisé en provinces, dont l’administration varie selon leur statut et leur histoire. Des gouverneurs représentent le pouvoir romain, tandis que les cités locales conservent souvent des institutions propres et prennent en charge une partie de la vie civique. Les élites provinciales peuvent accéder à la citoyenneté, aux charges municipales et, dans certains cas, aux plus hauts niveaux du pouvoir impérial. La romanisation ne doit pas être comprise comme une uniformisation complète imposée partout : les langues, les cultes, les coutumes et les identités locales persistent et interagissent avec les pratiques romaines. L’Empire fonctionne ainsi comme un ensemble politique et culturel diversifié, relié par des institutions communes, l’armée, le droit et des réseaux de circulation.',
+          'Les échanges commerciaux s’appuient sur les routes terrestres, les voies fluviales et les liaisons maritimes. Les produits agricoles, les métaux, les céramiques, le verre, les textiles et les objets de luxe circulent entre les provinces. Les monnaies facilitent une partie des transactions, mais les économies romaines reposent aussi sur le crédit, les paiements en nature, les prélèvements fiscaux et les marchés locaux. Les villes jouent un rôle majeur : elles concentrent les administrations, les lieux de culte, les espaces de spectacle et les activités artisanales. Les infrastructures — routes, ponts, ports, aqueducs et bâtiments publics — contribuent à l’intégration territoriale, sans supprimer les fortes différences de richesse et de développement entre les régions.',
+          'La société romaine est profondément hiérarchisée. Elle distingue notamment les sénateurs, les chevaliers, les citoyens ordinaires, les affranchis et les esclaves, catégories qui ne résument pas toutes les situations locales. L’esclavage est une institution majeure de l’économie et de la vie domestique, mais les conditions de vie des personnes réduites en esclavage varient considérablement selon les lieux et les fonctions. Les affranchis, anciens esclaves libérés, peuvent exercer des activités économiques et jouer un rôle visible, tout en conservant des liens juridiques avec leur ancien maître. La famille, les relations de patronage et les appartenances civiques structurent les solidarités. La citoyenneté est progressivement élargie et l’édit de Caracalla de 212 apr. J.-C. accorde la citoyenneté romaine à la grande majorité des hommes libres de l’Empire, sous réserve d’exceptions dont l’interprétation est discutée.'
+        ],
+        example: {
+          statement: 'En 212 apr. J.-C., l’édit de Caracalla élargit fortement la citoyenneté romaine. Pourquoi cette mesure ne signifie-t-elle pas que tous les habitants de l’Empire deviennent citoyens ?',
+          calculation: 'La mesure concerne la grande majorité des hommes libres. Les personnes esclaves ne sont pas incluses comme citoyens par cette décision, et le texte comporte des exceptions dont la portée exacte est débattue.',
+          answer: 'L’édit de 212 élargit la citoyenneté à la plupart des hommes libres, mais ne transforme pas automatiquement tous les habitants en citoyens : les personnes esclaves restent exclues et des exceptions sont mentionnées dans les sources.'
+        },
+        exercise: {
+          question: 'Pourquoi est-il inexact de décrire la romanisation comme la disparition totale des cultures locales ?',
+          answer: 'Les pratiques romaines se diffusent par les institutions, les villes, l’armée et les échanges, mais les langues, les cultes et les traditions régionales continuent d’exister. Les sociétés provinciales combinent et adaptent des références diverses.'
+        },
+        exercises: [
+          {
+            question: 'Quelles sont les trois grandes dynasties qui se succèdent au cours du Haut-Empire avant les Sévères ?',
+            answer: 'Les Julio-Claudiens, les Flaviens et les Antonins.'
+          },
+          {
+            question: 'Quel rôle les cités provinciales jouent-elles dans l’administration de l’Empire ?',
+            answer: 'Elles organisent une grande partie de la vie civique locale et participent à la gestion des territoires sous l’autorité romaine.'
+          },
+          {
+            question: 'Quelle mesure importante est associée à Caracalla en 212 apr. J.-C. ?',
+            answer: 'L’extension de la citoyenneté romaine à la grande majorité des hommes libres de l’Empire.'
+          }
+        ],
+        sources: [
+          {
+            title: 'The Metropolitan Museum of Art — The Roman Empire (27 B.C.–393 A.D.)',
+            url: 'https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d'
+          },
+          {
+            title: 'Oxford University Press — Themes in Roman Society and Culture, chapitre 2',
+            url: 'https://learninglink.oup.com/protected/files/content/file/1598117441169-TRSC2eIM_CH02.pdf'
+          },
+          {
+            title: 'World History Encyclopedia — Roman Empire',
+            url: 'https://www.worldhistory.org/Roman_Empire/'
+          },
+          {
+            title: 'Encyclopaedia Britannica — Roman Empire',
+            url: 'https://www.britannica.com/place/Roman-Empire'
+          }
+        ]
+      }
+    },
+    {
+      id: 'antiquite-tardive-et-transformations',
+      title: 'L’Antiquité tardive : réformes, christianisation et fin de l’Empire d’Occident',
+      field: 'Histoire romaine · IIIe–Ve siècles apr. J.-C.',
+      summary: 'Comprendre la crise du IIIe siècle, les réformes impériales, la transformation religieuse et politique de l’Empire, ainsi que la disparition du pouvoir impérial en Occident.',
+      lesson: {
+        sections: [
+          'Le IIIe siècle apr. J.-C. est marqué par une période de fortes instabilités, souvent appelée crise du IIIe siècle (environ 235–284). Les empereurs se succèdent rapidement, plusieurs régions connaissent des usurpations et des sécessions, tandis que les frontières subissent des pressions militaires. Les difficultés monétaires, les épidémies et les conflits contribuent à fragiliser certaines régions, mais leurs effets ne sont ni identiques ni simultanés partout. Il est réducteur de présenter cette période comme un effondrement continu : l’État romain conserve des capacités de mobilisation et parvient à rétablir une autorité centrale. Les réformes de Dioclétien, à partir de 284, ouvrent une nouvelle phase de réorganisation.',
+          'Dioclétien transforme les structures de gouvernement en mettant en place la Tétrarchie, un système associant deux Augustes et deux Césars afin de faciliter la défense et la succession. Le système ne demeure pas durablement stable, mais il accompagne une réorganisation administrative, fiscale et militaire. Le nombre de provinces augmente et les structures territoriales sont regroupées en ensembles plus vastes. Constantin, vainqueur de ses rivaux, devient seul maître de l’Empire en 324. Il fonde Constantinople, inaugurée en 330, comme nouvelle capitale impériale. Ces transformations ne signifient pas l’abandon immédiat de Rome, qui conserve un prestige considérable, mais elles modifient durablement la géographie du pouvoir.',
+          'Le christianisme, d’abord minoritaire et parfois persécuté, bénéficie d’un changement majeur au début du IVe siècle. L’accord de Milan de 313, conclu sous Constantin et Licinius, établit une politique de tolérance religieuse et permet notamment la restitution de biens aux communautés chrétiennes. Constantin favorise ensuite l’Église, intervient dans certains débats et soutient la construction de lieux de culte. Le christianisme devient progressivement une force institutionnelle majeure. En 380, l’édit de Thessalonique de Théodose Ier fait du christianisme nicéen la norme religieuse impériale. Cette évolution est progressive : les pratiques traditionnelles ne disparaissent pas immédiatement et les transformations religieuses varient selon les régions et les groupes sociaux.',
+          'La division administrative entre les parties orientale et occidentale se stabilise progressivement, notamment après la mort de Théodose Ier en 395, lorsque ses fils gouvernent chacun une partie de l’Empire. Il ne s’agit pas d’une séparation instantanée de deux États entièrement indépendants : les deux cours partagent encore une référence impériale et des liens institutionnels, même si leurs intérêts divergent souvent. L’Empire d’Occident rencontre des difficultés politiques, fiscales et militaires croissantes. En 410, Rome est mise à sac par les Wisigoths d’Alaric ; en 455, elle subit un nouveau sac par les Vandales. En 476, Odoacre dépose Romulus Augustule, dernier empereur généralement retenu pour l’Occident. Cette date marque conventionnellement la fin de l’Empire romain d’Occident, mais l’Empire romain d’Orient, gouverné depuis Constantinople, se poursuit pendant près d’un millénaire, jusqu’en 1453.'
+        ],
+        example: {
+          statement: 'Quelle différence faut-il faire entre la date de 476 et celle de 1453 dans l’histoire romaine ?',
+          calculation: '476 correspond à la déposition de Romulus Augustule en Occident. 1453 correspond à la prise de Constantinople par les Ottomans et à la fin de l’Empire romain d’Orient.',
+          answer: '476 est le repère conventionnel de la fin de l’Empire romain d’Occident. Il ne marque pas la disparition de l’État romain dans son ensemble, puisque l’Empire d’Orient continue jusqu’en 1453.'
+        },
+        exercise: {
+          question: 'Pourquoi l’année 476 ne doit-elle pas être présentée comme la fin de toute l’histoire de l’Empire romain ?',
+          answer: 'Parce que 476 marque la disparition du pouvoir impérial en Occident avec la déposition de Romulus Augustule. L’Empire romain d’Orient, dont la capitale est Constantinople, continue d’exister jusqu’à la prise de la ville en 1453.'
+        },
+        exercises: [
+          {
+            question: 'Quel empereur met en place la Tétrarchie à partir de 284 ?',
+            answer: 'Dioclétien.'
+          },
+          {
+            question: 'Quel événement religieux et politique est associé à l’accord de Milan de 313 ?',
+            answer: 'L’établissement d’une politique de tolérance religieuse qui permet notamment aux chrétiens de pratiquer leur religion et de récupérer des biens.'
+          },
+          {
+            question: 'Que se passe-t-il en 476 ?',
+            answer: 'Odoacre dépose Romulus Augustule, événement conventionnellement retenu comme la fin de l’Empire romain d’Occident.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Oxford University Press — Themes in Roman Society and Culture, chapitre 2',
+            url: 'https://learninglink.oup.com/protected/files/content/file/1598117441169-TRSC2eIM_CH02.pdf'
+          },
+          {
+            title: 'World History Encyclopedia — Ten Ancient Rome Facts You Need to Know',
+            url: 'https://www.worldhistory.org/article/1507/ten-ancient-rome-facts-you-need-to-know/'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — The Roman Empire (27 B.C.–393 A.D.)',
+            url: 'https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d'
+          },
+          {
+            title: 'Encyclopaedia Britannica — Byzantine Empire',
+            url: 'https://www.britannica.com/place/Byzantine-Empire'
+          }
+        ]
+      }
+    }
+  ]
+},
+
+{
+  id: 'athenes',
+  sortYear: -3000,
+  title: 'Athènes : de la cité archaïque à la puissance intellectuelle du monde grec',
+  note: 'Six chapitres retracent la formation de la cité athénienne, les réformes politiques et la démocratie, les guerres médiques, la puissance maritime et la culture classique, la guerre du Péloponnèse, puis la domination macédonienne et les transformations hellénistiques. sortYear = -3000 est un repère approximatif correspondant aux premières occupations attestées de l’Acropole et de son environnement au IIIe millénaire av. J.-C. ; il ne s’agit ni d’une date de fondation de la cité ni d’une date exacte.',
+  chapters: [
+    {
+      id: 'athenes-des-origines-a-la-tyrannie',
+      title: 'Les origines d’Athènes, la société archaïque et la tyrannie',
+      field: 'Histoire grecque · Âge du Bronze au début du VIe siècle av. J.-C.',
+      summary: 'Étudier la formation de la communauté athénienne en Attique, les structures aristocratiques, les premières législations et les réformes de Solon dans un contexte de tensions sociales.',
+      lesson: {
+        sections: [
+          'Athènes se développe dans la région de l’Attique, en Grèce centrale, autour d’un territoire comprenant une plaine urbaine, des zones agricoles et plusieurs espaces côtiers. Le site de l’Acropole est occupé dès la préhistoire et devient un centre fortifié important à l’époque mycénienne, notamment au XIIIe siècle av. J.-C. Après la fin du monde palatial mycénien, l’occupation du territoire se poursuit sous des formes différentes. La cité archaïque ne naît donc pas d’un acte fondateur unique : elle résulte d’une longue évolution des communautés de l’Attique, de leurs sanctuaires, de leurs institutions et de leurs relations. La tradition attribue à Thésée le synœcisme, c’est-à-dire le rassemblement des communautés attiques autour d’Athènes, mais ce récit légendaire ne peut être pris comme le compte rendu vérifiable d’une décision historique ponctuelle.',
+          'À l’époque archaïque, la vie politique est dominée par des familles aristocratiques, dont l’autorité repose sur la richesse foncière, les réseaux de dépendance, le prestige religieux et l’accès aux magistratures. Les archontes exercent des responsabilités civiles, militaires et religieuses ; l’Aréopage, conseil composé d’anciens magistrats, conserve une influence importante. Les petits cultivateurs peuvent être fragilisés par l’endettement et la dépendance économique. Les tensions ne se réduisent toutefois pas à une opposition simple entre riches et pauvres : les groupes sociaux sont divers et les conflits portent aussi sur les règles juridiques, la participation politique et le contrôle des charges publiques.',
+          'La législation attribuée à Dracon, traditionnellement datée de 621/620 av. J.-C., constitue un jalon de la mise par écrit du droit athénien. Les sources antiques associent son nom à la sévérité de certaines peines, mais la documentation conservée est limitée et ne permet pas de reconstituer l’ensemble de son code. En 594/593 av. J.-C., Solon reçoit une mission de réforme. Il intervient notamment sur les dettes et la dépendance personnelle, mesure traditionnellement désignée par le terme seisachtheia. Il réorganise aussi la participation politique en fonction de catégories censitaires fondées sur les ressources. Ses réformes ne créent pas une démocratie complète : elles modifient les rapports entre les groupes sociaux et ouvrent davantage la vie civique à des citoyens qui n’appartiennent pas aux familles aristocratiques les plus puissantes.',
+          'Au milieu du VIe siècle av. J.-C., Pisistrate établit une tyrannie, interrompue par des périodes d’exil et de retour au pouvoir, puis maintenue par ses fils Hippias et Hipparque. Dans le vocabulaire grec archaïque, le tyran désigne un détenteur du pouvoir qui ne tient pas son autorité d’une magistrature ordinaire ; le mot ne signifie pas automatiquement que son gouvernement est marqué par une violence permanente. Les Pisistratides favorisent certains travaux, les cultes civiques et le rayonnement d’Athènes. Hipparque est assassiné en 514 av. J.-C. et Hippias est chassé en 510 av. J.-C., avec l’intervention spartiate. La chute de la tyrannie ouvre une lutte politique dont Clisthène sort victorieux en s’appuyant sur le peuple athénien.'
+        ],
+        example: {
+          statement: 'Quelle réforme est traditionnellement associée à Solon vers 594/593 av. J.-C. et pourquoi ne faut-il pas la confondre avec la démocratie de l’époque classique ?',
+          calculation: 'La réforme de Solon précède les réformes de Clisthène de 508/507 av. J.-C. : 594 est antérieur à 508 dans une chronologie avant notre ère.',
+          answer: 'Solon réforme notamment les dettes, les catégories censitaires et l’accès à certaines fonctions civiques. Il contribue à l’évolution politique d’Athènes, mais les institutions de la démocratie classique se mettent en place progressivement, notamment après les réformes de Clisthène et celles d’Éphialte.'
+        },
+        exercise: {
+          question: 'Pourquoi les réformes de Solon constituent-elles une étape importante sans représenter encore une démocratie pleinement développée ?',
+          answer: 'Elles limitent certaines formes de dépendance et élargissent la participation civique selon des critères de richesse, mais les magistratures et les organes politiques restent structurés par des distinctions sociales. L’extension des institutions démocratiques se poursuit au cours des VIe et Ve siècles av. J.-C.'
+        },
+        exercises: [
+          {
+            question: 'Dans quelle région grecque se trouve Athènes ?',
+            answer: 'En Attique, dans la région de la Grèce centrale.'
+          },
+          {
+            question: 'À quelle date la tradition situe-t-elle les réformes de Solon ?',
+            answer: 'Vers 594/593 av. J.-C.'
+          },
+          {
+            question: 'En quelle année Hippias est-il chassé d’Athènes ?',
+            answer: 'En 510 av. J.-C.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Acropolis Museum — Archaic period',
+            url: 'https://www.theacropolismuseum.gr/en/node/1174'
+          },
+          {
+            title: 'Oxford University Press — The Classical Athenian Democracy, From Solon to Ephialtes',
+            url: 'https://academic.oup.com/book/47190/chapter-abstract/422633958'
+          },
+          {
+            title: 'Oxford Bibliographies — The Acropolis of Athens',
+            url: 'https://academic.oup.com/reference/62365/reference-article-abstract/554621655'
+          },
+          {
+            title: 'UNESCO — Acropolis, Athens',
+            url: 'https://whc.unesco.org/en/list/404'
+          }
+        ]
+      }
+    },
+    {
+      id: 'democratie-athenienne',
+      title: 'La naissance et le fonctionnement de la démocratie athénienne',
+      field: 'Histoire grecque · 508/507–462/461 av. J.-C. et développement au Ve siècle av. J.-C.',
+      summary: 'Comprendre les réformes de Clisthène, les organes de décision, le rôle du tirage au sort, les limites de la citoyenneté et les transformations de la démocratie au Ve siècle.',
+      lesson: {
+        sections: [
+          'Après la chute de la tyrannie, Clisthène réorganise les structures civiques en 508/507 av. J.-C. Il répartit les citoyens en dix tribus nouvelles, composées de dèmes appartenant à différentes zones de l’Attique : la ville, l’intérieur et le littoral. Cette organisation réduit le poids exclusif des anciennes solidarités territoriales et familiales dans la vie politique. Elle permet également de constituer un Conseil de cinq cents membres, la Boulè, avec cinquante représentants de chaque tribu. Les réformes de Clisthène sont généralement considérées comme un moment fondateur de la démocratie athénienne, même si les historiens discutent la date exacte à laquelle le régime peut être qualifié de démocratie pleinement constituée.',
+          'L’Assemblée des citoyens, l’Ecclésia, constitue le lieu central de la délibération et du vote. Les citoyens présents peuvent débattre des décisions collectives, de la guerre, de la paix, des finances et des orientations politiques. La Boulè prépare les travaux de l’Assemblée et assure une partie du suivi administratif. Les tribunaux populaires, composés de citoyens-jurés, jouent un rôle essentiel dans la justice et le contrôle des responsables publics. Le tirage au sort est utilisé pour de nombreuses fonctions, car il est considéré comme un moyen de répartir les charges civiques entre les citoyens ; certaines fonctions, notamment le commandement militaire des stratèges, sont en revanche attribuées par élection en raison des compétences attendues.',
+          'La démocratie athénienne est une démocratie directe, mais elle ne correspond pas à une démocratie universelle ou libérale moderne. La participation politique est réservée aux citoyens masculins adultes reconnus comme tels selon les règles de filiation civique. Les femmes ne prennent pas part aux assemblées et aux magistratures, même si les citoyennes jouent un rôle indispensable dans les cultes et les cérémonies publiques. Les métèques, résidents étrangers libres, contribuent à l’économie et à la vie de la cité sans disposer des droits politiques des citoyens. Les personnes esclavisées sont exclues de la citoyenneté et constituent une composante importante de la société. L’égalité politique entre citoyens coexiste donc avec de fortes exclusions sociales et juridiques.',
+          'Au milieu du Ve siècle, les réformes d’Éphialte, traditionnellement datées de 462/461 av. J.-C., réduisent plusieurs prérogatives politiques de l’Aréopage et renforcent le rôle des institutions populaires. Le paiement de certaines fonctions publiques, développé au cours du Ve siècle, facilite la participation de citoyens qui ne peuvent pas se permettre de consacrer gratuitement leur temps aux affaires civiques. L’ostracisme permet à l’Assemblée, selon une procédure spécifique, d’éloigner temporairement un citoyen considéré comme une menace politique ; il ne s’agit pas d’une condamnation pénale ordinaire. La démocratie évolue ainsi par ajustements institutionnels et par conflits politiques, et non par l’application instantanée d’un modèle immuable.'
+        ],
+        example: {
+          statement: 'La Boulè créée dans le cadre des réformes de Clisthène compte cinq cents membres. Combien de membres chaque tribu fournit-elle lorsque les dix tribus sont représentées à parts égales ?',
+          calculation: '500 / 10 = 50 membres par tribu.',
+          answer: 'Chaque tribu fournit cinquante membres à la Boulè. Cette organisation associe les dix tribus et permet une participation institutionnelle répartie entre les différentes parties de l’Attique.'
+        },
+        exercise: {
+          question: 'Pourquoi la démocratie athénienne est-elle qualifiée de démocratie directe, tout en restant très limitée dans son accès ?',
+          answer: 'Les citoyens masculins participent eux-mêmes aux décisions de l’Assemblée et peuvent exercer des fonctions publiques, souvent attribuées par tirage au sort. Cependant, les femmes, les métèques et les personnes esclavisées sont exclus de la participation politique.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année les réformes de Clisthène sont-elles traditionnellement situées ?',
+            answer: 'En 508/507 av. J.-C.'
+          },
+          {
+            question: 'Quel est le rôle principal de la Boulè ?',
+            answer: 'Préparer les travaux de l’Assemblée et assurer une partie du suivi des affaires publiques.'
+          },
+          {
+            question: 'Les stratèges sont-ils normalement désignés par tirage au sort ?',
+            answer: 'Non. Ils sont élus, car le commandement militaire exige des compétences et une responsabilité particulières.'
+          }
+        ],
+        sources: [
+          {
+            title: 'OpenStax — World History, Ancient Greece: The Rise and Organization of Athens',
+            url: 'https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece'
+          },
+          {
+            title: 'Oxford University Press — The Classical Athenian Democracy',
+            url: 'https://academic.oup.com/book/47190'
+          },
+          {
+            title: 'Oxford Bibliographies — Cleisthenes',
+            url: 'https://academic.oup.com/reference/62365/reference-article-abstract/554636006'
+          },
+          {
+            title: 'Oxford University Press — Democratic Collapse and Recovery in Ancient Athens (413–403)',
+            url: 'https://academic.oup.com/book/56192/chapter/443479365'
+          }
+        ]
+      }
+    },
+    {
+      id: 'guerres-mediques-et-puissance-maritime',
+      title: 'Les guerres médiques et l’essor de la puissance maritime athénienne',
+      field: 'Histoire grecque · 499–478 av. J.-C. et conséquences au Ve siècle av. J.-C.',
+      summary: 'Étudier les affrontements avec l’Empire perse, les victoires de Marathon et de Salamine, puis la formation de la ligue de Délos et l’ascension navale d’Athènes.',
+      lesson: {
+        sections: [
+          'Les guerres médiques opposent au début du Ve siècle av. J.-C. l’Empire perse à plusieurs cités grecques. Athènes et Érétrie ont soutenu la révolte des cités ioniennes contre la domination perse à la fin du VIe siècle. En 490 av. J.-C., une expédition perse débarque dans la région de Marathon, en Attique. Les Athéniens, aidés par les Platéens, remportent une victoire importante. Dix ans plus tard, le roi Xerxès conduit une nouvelle invasion. Les Perses occupent Athènes et détruisent des sanctuaires de l’Acropole en 480 av. J.-C. ; les Athéniens ont évacué une grande partie de la population avant l’arrivée des troupes. La victoire navale grecque à Salamine, la même année, constitue un tournant majeur de la campagne.',
+          'La flotte athénienne joue un rôle décisif dans la bataille de Salamine en 480 av. J.-C. Le développement de cette flotte a été favorisé par la décision de consacrer les revenus des mines d’argent du Laurion à la construction de navires, décision associée à Thémistocle. Les trières, navires de guerre propulsés principalement par des rameurs et dotés d’un éperon, donnent à Athènes une capacité d’action maritime considérable. La victoire de Salamine ne met pas immédiatement fin à la guerre : les opérations se poursuivent, et les forces grecques remportent notamment la victoire de Platées en 479 av. J.-C. Ces succès contribuent à renforcer le prestige d’Athènes et sa position parmi les cités grecques.',
+          'En 478/477 av. J.-C., plusieurs cités égéennes fondent une alliance dont le centre religieux et le trésor se trouvent initialement à Délos. Cette ligue de Délos a pour objectif de poursuivre la lutte contre les Perses et de protéger les cités participantes. Les membres fournissent des navires ou un tribut financier, appelé phoros. Athènes prend progressivement une place dominante dans l’organisation militaire et financière de l’alliance. Le transfert du trésor de Délos à Athènes en 454 av. J.-C. symbolise une évolution importante du rapport de force. Plusieurs cités qui souhaitent quitter l’alliance sont contraintes de rester, ce qui transforme progressivement une coalition en un empire maritime dominé par Athènes.',
+          'La puissance athénienne repose sur la flotte, les contributions des alliés, les réseaux commerciaux et la maîtrise de positions stratégiques en mer Égée. Elle apporte à Athènes des ressources permettant de financer une partie de ses institutions, ses travaux publics et ses opérations militaires. Cette domination suscite toutefois des résistances et des révoltes, notamment à Naxos et à Thasos. Les alliés ne sont pas tous soumis de manière identique, mais la liberté initialement proclamée de l’alliance se réduit à mesure que la cité impose ses décisions. La puissance athénienne est donc à la fois un instrument de sécurité collective contre la Perse et un système de domination qui nourrit les tensions avec d’autres cités grecques.'
+        ],
+        example: {
+          statement: 'Classez les événements suivants : bataille de Marathon, bataille de Salamine, création de la ligue de Délos et transfert du trésor à Athènes.',
+          calculation: 'Les dates sont respectivement 490, 480, 478/477 et 454 av. J.-C. Pour les dates avant notre ère, on classe du nombre le plus élevé au plus faible.',
+          answer: 'L’ordre chronologique est : Marathon en 490, Salamine en 480, création de la ligue de Délos en 478/477, puis transfert du trésor à Athènes en 454 av. J.-C.'
+        },
+        exercise: {
+          question: 'Comment une alliance créée contre l’Empire perse devient-elle progressivement un instrument de domination athénienne ?',
+          answer: 'Athènes contrôle de plus en plus les décisions militaires et financières, reçoit les contributions des alliés, transfère le trésor à Athènes et empêche certaines cités de quitter l’alliance. La ligue conserve son origine commune contre la Perse, mais son fonctionnement devient impérial.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année les Athéniens remportent-ils la bataille de Marathon ?',
+            answer: 'En 490 av. J.-C.'
+          },
+          {
+            question: 'Quelle bataille navale de 480 av. J.-C. renforce la puissance maritime athénienne ?',
+            answer: 'La bataille de Salamine.'
+          },
+          {
+            question: 'Où se trouve initialement le trésor de la ligue de Délos ?',
+            answer: 'Sur l’île de Délos, avant son transfert à Athènes en 454 av. J.-C.'
+          }
+        ],
+        sources: [
+          {
+            title: 'UNESCO — Acropolis, Athens',
+            url: 'https://whc.unesco.org/en/list/404'
+          },
+          {
+            title: 'Cambridge University Press — The Athenian Empire, chronological table',
+            url: 'https://assets.cambridge.org/97811070/15371/frontmatter/9781107015371_frontmatter.pdf'
+          },
+          {
+            title: 'UNESCO — The Persian Wars, historical nomination document',
+            url: 'https://whc.unesco.org/uploads/nominations/1517.pdf'
+          },
+          {
+            title: 'Cambridge University Press — Ancient Greek Political Thought in Practice, chronology',
+            url: 'https://assets.cambridge.org/97805214/54551/frontmatter/9780521454551_frontmatter.pdf'
+          }
+        ]
+      }
+    },
+    {
+      id: 'athenes-pericles-culture-classique',
+      title: 'Athènes au temps de Périclès : institutions, société et rayonnement culturel',
+      field: 'Histoire grecque · Milieu et seconde moitié du Ve siècle av. J.-C.',
+      summary: 'Analyser la démocratie du Ve siècle, la politique de Périclès, les transformations monumentales de l’Acropole et le rayonnement intellectuel, artistique et théâtral de la cité.',
+      lesson: {
+        sections: [
+          'Au milieu du Ve siècle av. J.-C., Athènes atteint une position dominante dans le monde égéen. Périclès, plusieurs fois élu stratège, exerce une influence politique considérable, mais il n’est pas un monarque et ne détient pas seul le pouvoir institutionnel. Son autorité dépend de son élection, de sa capacité à convaincre l’Assemblée et de ses alliances politiques. La démocratie athénienne repose sur la participation des citoyens masculins à la délibération et au contrôle des magistrats. Le paiement de certaines fonctions publiques et la participation aux tribunaux facilitent l’exercice de la citoyenneté pour des hommes aux ressources modestes. Cette participation demeure cependant limitée à une partie de la population résidente.',
+          'Le programme monumental de l’Acropole est l’une des expressions les plus visibles de la puissance athénienne. La reconstruction de grands monuments intervient après les destructions perses de 480 av. J.-C. Le Parthénon est construit entre 447 et 432 av. J.-C., sous la direction artistique et politique du programme associé à Périclès ; les architectes Ictinos et Callicratès et le sculpteur Phidias y jouent un rôle essentiel. Les Propylées, le temple d’Athéna Nikè et l’Érechthéion complètent progressivement l’ensemble. Ces édifices sont à la fois des lieux religieux, des réalisations artistiques et des manifestations de la puissance civique. Leur financement est lié aux ressources de la cité, dans un contexte où l’utilisation des contributions des alliés fait l’objet de critiques et de controverses.',
+          'Athènes devient un centre majeur du théâtre grec. Les fêtes de Dionysos accueillent des concours dramatiques où sont représentées des tragédies et des comédies. Eschyle, Sophocle et Euripide développent des formes tragiques qui mettent en scène les conflits entre les individus, les dieux, la famille et la cité. Aristophane, dans la comédie, critique les responsables politiques, les pratiques sociales et les débats intellectuels de son temps. Le théâtre est un événement religieux et civique, soutenu par des institutions publiques et fréquenté par les citoyens. Il constitue aussi une source précieuse pour les historiens, à condition de tenir compte des conventions artistiques, de la satire et des représentations propres au genre.',
+          'La vie intellectuelle athénienne est marquée par la présence de sophistes, de philosophes, d’historiens et de savants. Hérodote et Thucydide contribuent au développement de l’enquête historique, même si leurs méthodes et leurs objectifs diffèrent. Socrate, connu principalement par les écrits de ses disciples et par des représentations comiques, interroge les notions de vertu, de justice et de connaissance. La sculpture, la céramique, l’architecture et la philosophie ne sont pas des domaines séparés de la vie civique : ils s’inscrivent dans des débats sur la religion, l’éducation, la guerre et l’identité collective. Il faut néanmoins éviter de réduire toute la culture grecque à Athènes : d’autres cités, notamment dans le monde ionien, le Péloponnèse et la Grande-Grèce, jouent également un rôle majeur.'
+        ],
+        example: {
+          statement: 'Le Parthénon est construit entre 447 et 432 av. J.-C. Combien d’années séparent conventionnellement le début et la fin de ce chantier ?',
+          calculation: '447 - 432 = 15 années.',
+          answer: 'Les deux dates sont séparées de quinze ans. Cette différence indique l’intervalle entre les repères chronologiques retenus pour le chantier, sans signifier que chaque étape de décoration et d’aménagement s’est achevée exactement à la même date.'
+        },
+        exercise: {
+          question: 'Pourquoi le programme monumental de l’Acropole possède-t-il une signification à la fois religieuse, artistique et politique ?',
+          answer: 'Les monuments honorent les divinités protectrices de la cité et accueillent des pratiques cultuelles. Leur architecture et leur sculpture témoignent d’un haut niveau artistique, tandis que leur ampleur et leur financement rendent visible la puissance et le prestige d’Athènes dans le monde grec.'
+        },
+        exercises: [
+          {
+            question: 'Entre quelles années le Parthénon est-il construit ?',
+            answer: 'Entre 447 et 432 av. J.-C.'
+          },
+          {
+            question: 'Quel sculpteur est étroitement associé au programme artistique de l’Acropole au Ve siècle ?',
+            answer: 'Phidias.'
+          },
+          {
+            question: 'Quels sont les deux grands genres dramatiques représentés lors des fêtes théâtrales athéniennes ?',
+            answer: 'La tragédie et la comédie.'
+          }
+        ],
+        sources: [
+          {
+            title: 'UNESCO — Acropolis, Athens',
+            url: 'https://whc.unesco.org/en/list/404'
+          },
+          {
+            title: 'Acropolis Museum — The buildings',
+            url: 'https://www.theacropolismuseum.gr/en/node/16476'
+          },
+          {
+            title: 'Cambridge University Press — Pericles, chronology',
+            url: 'https://assets.cambridge.org/97805211/16459/frontmatter/9780521116459_frontmatter.pdf'
+          },
+          {
+            title: 'Cambridge University Press — Democracy and War in Ancient Athens and Today',
+            url: 'https://www.cambridge.org/core/journals/greece-and-rome/article/democracy-and-war-in-ancient-athens-and-today/4798673E2F44960C82CB11B75C9CF344'
+          }
+        ]
+      }
+    },
+    {
+      id: 'guerre-du-peloponnese-et-crises',
+      title: 'La guerre du Péloponnèse et les crises de la démocratie athénienne',
+      field: 'Histoire grecque · 431–403 av. J.-C.',
+      summary: 'Comprendre le conflit entre Athènes et Sparte, les effets de l’épidémie, l’expédition de Sicile, la défaite de 404 et les renversements oligarchiques.',
+      lesson: {
+        sections: [
+          'La guerre du Péloponnèse, qui oppose de 431 à 404 av. J.-C. Athènes et ses alliés à Sparte et à la ligue du Péloponnèse, est un conflit majeur du monde grec classique. Les causes sont multiples : rivalité entre deux puissances, inquiétudes spartiates face à l’expansion athénienne, conflits entre cités alliées et tensions diplomatiques. Thucydide, lui-même acteur du conflit et exilé après l’échec d’une opération militaire, en propose un récit particulièrement important. Il distingue les causes immédiates et les causes plus profondes, et insiste sur la montée de la puissance athénienne et la crainte qu’elle inspire à Sparte. La guerre ne se réduit donc pas à un affrontement entre deux villes : elle implique de nombreuses cités et transforme les équilibres politiques de la Grèce.',
+          'Au début de la guerre, la stratégie associée à Périclès consiste à éviter une bataille terrestre décisive contre les forces spartiates, à protéger la population derrière les fortifications et à utiliser la flotte pour mener des opérations maritimes. Cette concentration de population contribue cependant à des conditions sanitaires difficiles. Une épidémie frappe Athènes à partir de 430 av. J.-C. et provoque une mortalité considérable ; son identification médicale exacte reste discutée. Périclès meurt en 429 av. J.-C. La cité perd ainsi un dirigeant majeur au moment où la guerre s’installe dans la durée. Les années suivantes sont marquées par des alternances de succès et d’échecs, ainsi que par des débats intenses sur la stratégie et la conduite de l’empire.',
+          'La paix de Nicias, conclue en 421 av. J.-C., ne met pas définitivement fin aux hostilités. En 415 av. J.-C., Athènes lance une grande expédition en Sicile, notamment contre Syracuse, dans un contexte de rivalités entre cités siciliennes. L’opération se termine par une catastrophe militaire et navale en 413 av. J.-C. La perte d’une grande partie des forces engagées affaiblit fortement Athènes. La guerre reprend dans l’Égée et les adversaires d’Athènes bénéficient progressivement de soutiens financiers perses. Les révoltes d’alliés, les difficultés financières et les divisions politiques aggravent la situation. La défaite finale de la flotte athénienne à Aigos Potamoi en 405 av. J.-C. précède la capitulation de 404.',
+          'Après la défaite, Athènes doit démanteler une partie de ses fortifications, livrer sa flotte et accepter une domination spartiate. Un régime oligarchique, celui des Trente, est imposé en 404/403 av. J.-C. Il exerce une répression violente et provoque l’exil de nombreux démocrates. La démocratie est restaurée en 403 av. J.-C. grâce à une mobilisation conduite notamment par Thrasybule. Cette restauration s’accompagne d’une politique de réconciliation et d’amnistie, dont l’application contribue à stabiliser la cité. La crise révèle la fragilité des institutions en temps de guerre, mais aussi la capacité des citoyens à reconstruire un régime démocratique après une défaite et une rupture politique.'
+        ],
+        example: {
+          statement: 'Combien d’années séparent le début de la guerre du Péloponnèse en 431 av. J.-C. de la capitulation d’Athènes en 404 av. J.-C. ?',
+          calculation: '431 - 404 = 27 années.',
+          answer: 'Vingt-sept années séparent les deux repères. La guerre est conventionnellement datée de 431 à 404 av. J.-C.'
+        },
+        exercise: {
+          question: 'Quels facteurs expliquent l’affaiblissement d’Athènes pendant la guerre du Péloponnèse ?',
+          answer: 'La guerre prolongée, l’épidémie, les pertes humaines et financières, la révolte de certains alliés, l’échec de l’expédition de Sicile et le soutien perse à Sparte contribuent ensemble à l’affaiblissement de la cité.'
+        },
+        exercises: [
+          {
+            question: 'Quelles sont les dates conventionnelles de la guerre du Péloponnèse ?',
+            answer: '431–404 av. J.-C.'
+          },
+          {
+            question: 'En quelle année l’expédition athénienne de Sicile échoue-t-elle définitivement ?',
+            answer: 'En 413 av. J.-C.'
+          },
+          {
+            question: 'En quelle année la démocratie est-elle restaurée après le régime des Trente ?',
+            answer: 'En 403 av. J.-C.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Oxford Classical Dictionary — Peloponnesian War, 431–404 BCE',
+            url: 'https://academic.oup.com/edited-volume/61673/chapter-abstract/549687938'
+          },
+          {
+            title: 'Oxford University Press — Democratic Collapse and Recovery in Ancient Athens (413–403)',
+            url: 'https://academic.oup.com/book/56192/chapter/443479365'
+          },
+          {
+            title: 'Cambridge University Press — Pericles, chronology',
+            url: 'https://assets.cambridge.org/97805211/16459/frontmatter/9780521116459_frontmatter.pdf'
+          },
+          {
+            title: 'MIT — Peloponnesian War, 431–404 BC',
+            url: 'https://stuff.mit.edu/afs/athena.mit.edu/course/21/21h.401/www/local/talbert_ach.Gr.2.pdf'
+          }
+        ]
+      }
+    },
+    {
+      id: 'athenes-macedonienne-et-hellenistique',
+      title: 'Athènes face à la Macédoine et dans le monde hellénistique',
+      field: 'Histoire grecque · 338–146 av. J.-C. et prolongements sous domination romaine',
+      summary: 'Étudier la perte de l’autonomie extérieure après Chéronée, les résistances athéniennes, les transformations de la cité à l’époque hellénistique et son intégration au monde romain.',
+      lesson: {
+        sections: [
+          'Au IVe siècle av. J.-C., Athènes retrouve une partie de son influence économique et culturelle après la restauration de la démocratie en 403 av. J.-C., mais elle ne retrouve pas la puissance impériale du Ve siècle. La Macédoine, dirigée par Philippe II, devient progressivement la principale puissance militaire du nord de la Grèce. En 338 av. J.-C., les forces macédoniennes remportent la bataille de Chéronée contre une coalition comprenant notamment Athènes et Thèbes. Cette défaite réduit fortement la liberté d’action des cités grecques. Athènes conserve ses institutions et une vie politique locale, mais sa politique extérieure est désormais limitée par la prépondérance macédonienne et par les arrangements imposés après la victoire.',
+          'Après la mort d’Alexandre le Grand en 323 av. J.-C., Athènes participe à la guerre lamiaque contre la domination macédonienne. La défaite grecque en 322 av. J.-C. entraîne une nouvelle réduction de l’autonomie politique athénienne et une modification du corps civique, notamment par des critères de fortune imposés pour la participation politique. La démocratie ne disparaît pas de manière définitive à cette date : son fonctionnement connaît des interruptions et des restaurations, dans un environnement où les garnisons et les autorités macédoniennes pèsent sur la cité. Les rapports entre les Athéniens et les souverains hellénistiques alternent entre coopération, rivalité et recherche de soutien extérieur.',
+          'À l’époque hellénistique, Athènes conserve un prestige intellectuel et religieux considérable. Ses écoles philosophiques attirent des étudiants venus de nombreuses régions du monde grec. L’Académie, associée à Platon, le Lycée d’Aristote, le Jardin d’Épicure et le Portique des stoïciens contribuent à faire de la cité un centre majeur de réflexion. Les formes de la vie politique évoluent, mais les institutions civiques, les fêtes religieuses et les traditions éducatives continuent de structurer la communauté. Les rois hellénistiques interviennent parfois dans la vie monumentale de la cité par des dons, des constructions ou des soutiens financiers, ce qui inscrit Athènes dans les réseaux de prestige et de patronage du monde hellénistique.',
+          'La présence romaine s’affirme progressivement dans les affaires grecques. Athènes conserve longtemps une réputation culturelle et bénéficie d’un statut particulier auprès de certains dirigeants romains, mais son autonomie est de plus en plus dépendante des rapports de force méditerranéens. En 146 av. J.-C., Rome impose sa domination sur la Grèce après la défaite de la ligue achéenne ; cette date constitue un repère important pour la mise sous contrôle romain du monde grec continental, sans signifier que toutes les cités connaissent immédiatement le même statut administratif. En 86 av. J.-C., le général romain Sylla prend Athènes après son soutien à Mithridate VI. La cité est durement touchée, mais elle demeure un centre culturel de premier plan sous la domination romaine. Son histoire ne s’achève donc pas avec la perte de son indépendance politique.'
+        ],
+        example: {
+          statement: 'Placez dans l’ordre chronologique la bataille de Chéronée, la défaite de la guerre lamiaque et la prise d’Athènes par Sylla.',
+          calculation: 'Les repères sont 338, 322 et 86 av. J.-C. Pour les dates avant notre ère, l’ordre chronologique va du nombre le plus élevé au plus faible.',
+          answer: 'La bataille de Chéronée a lieu en 338 av. J.-C., la défaite de la guerre lamiaque en 322 av. J.-C., puis la prise d’Athènes par Sylla en 86 av. J.-C.'
+        },
+        exercise: {
+          question: 'Pourquoi la défaite de Chéronée en 338 av. J.-C. constitue-t-elle un tournant sans provoquer la disparition immédiate de la cité athénienne ?',
+          answer: 'Elle réduit l’autonomie extérieure d’Athènes et place les cités grecques sous la prépondérance macédonienne. Cependant, Athènes conserve sa population, ses institutions locales, ses sanctuaires et son rôle culturel, même si son autonomie politique connaît ensuite de nouvelles restrictions.'
+        },
+        exercises: [
+          {
+            question: 'Quel roi macédonien remporte la victoire de Chéronée en 338 av. J.-C. ?',
+            answer: 'Philippe II de Macédoine.'
+          },
+          {
+            question: 'Quel événement de 322 av. J.-C. entraîne une nouvelle restriction de l’autonomie athénienne ?',
+            answer: 'La défaite de la guerre lamiaque contre les Macédoniens.'
+          },
+          {
+            question: 'En quelle année Sylla prend-il Athènes ?',
+            answer: 'En 86 av. J.-C.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Fordham University — Diodorus Siculus, The Battle of Chaeronea, 338 BCE',
+            url: 'https://sourcebooks.fordham.edu/ancient/338chaeronea.asp'
+          },
+          {
+            title: 'Oxford University Press — The polis and the alternatives, Cambridge Ancient History',
+            url: 'https://www.cambridge.org/core/books/abs/cambridge-ancient-history/polis-and-the-alternatives/1ACE16593D88AE2BBADE3C179B3E771B'
+          },
+          {
+            title: 'Princeton University Press — Democracy and Comedy in the Early Hellenistic Period',
+            url: 'https://assets.press.princeton.edu/chapters/s7679.pdf'
+          },
+          {
+            title: 'UNESCO — Acropolis, Athens',
+            url: 'https://whc.unesco.org/en/list/404'
+          }
+        ]
+      }
+    }
+  ]
+},
+
+{
+  id: 'constantinople',
+  sortYear: 330,
+  title: 'Constantinople : fondation, puissance impériale et chute (324–1453)',
+  note: 'Six chapitres retracent la transformation de Byzance en capitale impériale romaine, l’essor de Constantinople comme centre politique, religieux et commercial, les crises médiévales, la prise de 1204, la restauration de 1261 et la conquête ottomane de 1453. Les dates de fondation distinguent le lancement des travaux en 324 et l’inauguration officielle en 330. Les limites des périodes sont conventionnelles.',
+  chapters: [
+    {
+      id: 'fondation-constantinople',
+      title: 'De Byzance à Constantinople : la fondation d’une nouvelle capitale',
+      field: 'Histoire · Antiquité tardive · 324–395',
+      summary: 'Étudier le choix du site de Byzance par Constantin Ier, les objectifs politiques et stratégiques de la nouvelle capitale et son organisation comme « Nouvelle Rome ».',
+      lesson: {
+        sections: [
+          'Avant de devenir Constantinople, la ville est connue sous le nom de Byzance, établissement grec ancien situé sur la rive européenne du Bosphore. Sa position commande un passage maritime reliant la mer Noire à la mer de Marmara, puis à la Méditerranée par les détroits. La Corne d’Or forme un port naturel favorable aux échanges et à l’installation d’une flotte. Cette situation ne suffit pas à expliquer seule le choix de Constantin : elle s’ajoute à la valeur politique du site, à ses possibilités d’extension et à son rôle dans les communications entre les provinces orientales et occidentales de l’Empire romain.',
+          'Après sa victoire sur Licinius en 324, Constantin devient le maître incontesté de l’Empire romain et engage la transformation de Byzance en résidence impériale. Les travaux commencent en 324 ; la nouvelle capitale est officiellement inaugurée le 11 mai 330. Il faut donc distinguer la décision et le chantier de la cérémonie d’inauguration. La ville prend le nom de Constantinople, c’est-à-dire la ville de Constantin, tandis que l’empereur la présente également comme une « Nouvelle Rome ». Elle ne remplace pas instantanément toutes les fonctions de Rome, mais devient progressivement le principal centre de gouvernement de la partie orientale de l’Empire.',
+          'L’aménagement reprend des éléments caractéristiques d’une capitale romaine : palais, forum, rues monumentales, bains, bâtiments administratifs, espaces de rassemblement et hippodrome. Des monuments et œuvres sont transférés depuis différentes régions de l’Empire afin de donner à la nouvelle capitale une mémoire et un prestige impériaux. L’hippodrome, proche du palais, accueille les courses de chars et les cérémonies publiques. Ces spectacles sont aussi des moments où la population peut manifester son soutien ou son mécontentement envers le pouvoir.',
+          'Constantinople est une ville chrétienne en développement, mais sa fondation ne signifie pas l’effacement immédiat des traditions religieuses anciennes. Des monuments et références hérités du monde gréco-romain subsistent, tandis que des églises et institutions chrétiennes prennent une place croissante. La ville reflète ainsi la transformation progressive de l’Empire romain, où les institutions politiques romaines, la culture grecque et le christianisme coexistent et se recomposent.',
+          'La fondation de Constantinople répond donc à plusieurs objectifs : disposer d’une résidence impériale dans une zone stratégique, renforcer la présence du pouvoir au sein des provinces orientales et créer un centre monumental associé à la dynastie constantinienne. Son développement ultérieur ne doit pas être présenté comme un plan entièrement réalisé dès 330 : les infrastructures, les quartiers et les institutions se construisent et se transforment sur plusieurs générations.'
+        ],
+        example: {
+          statement: 'Les travaux de transformation de Byzance commencent en 324 et la nouvelle capitale est inaugurée en 330. Quelle date faut-il retenir pour l’inauguration officielle ?',
+          calculation: 'Il faut distinguer la date de lancement du chantier de celle de la cérémonie officielle : 330 − 324 = 6 années entre ces deux repères calendaires.',
+          answer: 'L’inauguration officielle a lieu en 330. L’année 324 correspond au début du projet et des travaux, et non à l’inauguration.'
+        },
+        exercise: {
+          question: 'Pourquoi la position géographique de Byzance constitue-t-elle un avantage pour une capitale impériale ?',
+          answer: 'Parce que le site se trouve au carrefour de routes maritimes et terrestres, contrôle les accès entre la mer Noire et la Méditerranée et possède un port naturel, la Corne d’Or.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Constantinople est-elle officiellement inaugurée ?',
+            answer: 'En 330, le 11 mai selon la date traditionnellement retenue.'
+          },
+          {
+            question: 'Quel était le nom de la ville avant sa transformation par Constantin ?',
+            answer: 'Byzance, ou Byzantion dans sa forme grecque.'
+          },
+          {
+            question: 'Pourquoi l’expression « Nouvelle Rome » est-elle utilisée ?',
+            answer: 'Elle souligne le statut impérial de la nouvelle capitale et sa volonté de reprendre des fonctions et des formes monumentales associées à Rome.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Byzantium (ca. 330–1453)', url: 'https://www.metmuseum.org/essays/byzantium-ca-330-1453' },
+          { title: 'World History Encyclopedia — Constantinople', url: 'https://www.worldhistory.org/Constantinople/' },
+          { title: 'Victoria and Albert Museum — Constantinople to Istanbul: One City, Two Empires', url: 'https://www.vam.ac.uk/info/constantinople-to-istanbul-one-city-two-empires-large-print-guide' },
+          { title: 'The Cambridge Companion to Constantinople — Introduction', url: 'https://api.pageplace.de/preview/DT0400.9781108641739_A45554931/preview-9781108641739_A45554931.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'capitale-romaine-chretienne',
+      title: 'Une capitale romaine et chrétienne : expansion, institutions et fortifications',
+      field: 'Histoire · Antiquité tardive · 395–527',
+      summary: 'Comprendre le rôle de Constantinople après la division durable de l’Empire romain, son développement urbain, ses défenses et la consolidation de son statut de capitale orientale.',
+      lesson: {
+        sections: [
+          'La mort de Théodose Ier en 395 est suivie du gouvernement séparé de ses fils, Arcadius en Orient et Honorius en Occident. Cette date constitue un repère conventionnel important dans l’histoire de la division de l’Empire romain, même si les deux parties continuent de partager une tradition politique et juridique romaine. Constantinople devient la résidence principale des empereurs d’Orient et le centre d’un appareil administratif qui gouverne des territoires étendus autour de la Méditerranée orientale.',
+          'La ville se développe grâce à la présence de la cour, des administrations, de l’armée, du clergé et d’une population nombreuse. Les distributions publiques de nourriture, notamment de céréales, participent à l’approvisionnement de la capitale. Les ports et les marchés relient Constantinople aux régions productrices de la mer Noire, de l’Égypte, de l’Anatolie et du bassin méditerranéen. L’approvisionnement dépend toutefois de réseaux complexes, de la sécurité des routes maritimes et de la capacité de l’État à organiser le transport et le stockage.',
+          'Les empereurs successifs renforcent les défenses de la ville. Les murailles théodosiennes, dont la construction est généralement associée au règne de Théodose II et aux années 412-413 pour leur grande enceinte terrestre, créent un système défensif en profondeur à l’ouest de la péninsule. Elles complètent les défenses maritimes et les protections naturelles offertes par les eaux. Leur efficacité contribue à la résistance de Constantinople lors de nombreux sièges, sans rendre la ville absolument invulnérable : les défenses nécessitent entretien, garnisons et approvisionnement.',
+          'Le christianisme acquiert une place institutionnelle majeure au cours du IVe et du Ve siècle. Constantinople devient le siège d’un patriarcat dont l’influence s’accroît, notamment à travers les débats sur la hiérarchie des grands sièges épiscopaux. Le concile de Chalcédoine de 451 attribue au siège de Constantinople des privilèges importants, en raison notamment de son statut de « Nouvelle Rome ». Les relations entre pouvoir impérial et autorité ecclésiastique sont étroites, mais elles ne sont pas exemptes de tensions doctrinales et politiques.',
+          'En 476, la déposition de Romulus Augustule en Italie marque conventionnellement la fin de l’Empire romain d’Occident. Cette date ne signifie pas la disparition de l’Empire romain : l’empereur installé à Constantinople continue de gouverner la partie orientale et ses sujets se considèrent comme des Romains. Le terme « byzantin » est une désignation historiographique moderne ; les habitants de l’Empire se nommaient eux-mêmes Romains. Cette continuité est essentielle pour comprendre pourquoi Constantinople demeure une capitale romaine, et non une ville fondée par un peuple entièrement distinct.'
+        ],
+        example: {
+          statement: 'On souhaite calculer le temps écoulé entre la division conventionnelle de 395 et la fin de l’Empire romain d’Occident en 476.',
+          calculation: '476 − 395 = 81 années.',
+          answer: '81 années séparent ces deux repères calendaires. Ce calcul ne signifie pas que l’Empire d’Orient a pris fin en 476 : il continue d’exister depuis Constantinople.'
+        },
+        exercise: {
+          question: 'Pourquoi les murailles théodosiennes sont-elles importantes dans l’histoire de Constantinople ?',
+          answer: 'Elles renforcent la défense terrestre de la capitale et contribuent à sa capacité de résister à de nombreux sièges pendant plusieurs siècles.'
+        },
+        exercises: [
+          {
+            question: 'Quel événement est associé à l’année 395 ?',
+            answer: 'La succession de Théodose Ier par ses fils Arcadius en Orient et Honorius en Occident, qui marque un partage durable du gouvernement impérial.'
+          },
+          {
+            question: 'Qui sont les habitants de l’Empire que l’historiographie moderne appelle byzantin ?',
+            answer: 'Ils se désignent généralement comme Romains, ou Rhomaioi en grec.'
+          },
+          {
+            question: 'Quel concile de 451 renforce le rang du siège de Constantinople ?',
+            answer: 'Le concile de Chalcédoine.'
+          }
+        ],
+        sources: [
+          { title: 'Victoria and Albert Museum — Constantinople to Istanbul: One City, Two Empires', url: 'https://www.vam.ac.uk/info/constantinople-to-istanbul-one-city-two-empires-large-print-guide' },
+          { title: 'World History Encyclopedia — Byzantine Empire', url: 'https://www.worldhistory.org/Byzantine_Empire/' },
+          { title: 'The Metropolitan Museum of Art — Byzantium (ca. 330–1453)', url: 'https://www.metmuseum.org/essays/byzantium-ca-330-1453' },
+          { title: 'Europeana — Constantinople: Heart of the Byzantine Empire', url: 'https://www.europeana.eu/en/exhibitions/the-silk-and-the-blood/constantinople' }
+        ]
+      }
+    },
+    {
+      id: 'justinien-et-sainte-sophie',
+      title: 'Justinien, la révolte de Nika et la reconstruction monumentale',
+      field: 'Histoire · Antiquité tardive · 527–565',
+      summary: 'Analyser le règne de Justinien Ier, la crise de 532, la reconstruction de Sainte-Sophie et l’affirmation de Constantinople comme centre du pouvoir impérial chrétien.',
+      lesson: {
+        sections: [
+          'Justinien Ier règne de 527 à 565. Son gouvernement cherche à renforcer l’autorité impériale, à réorganiser le droit romain et à reconquérir une partie des anciens territoires de l’Empire d’Occident. Constantinople est le centre de ces ambitions : la cour, les administrations et les cérémonies impériales y donnent une visibilité concrète à la puissance du souverain. Les grands programmes architecturaux contribuent à cette représentation du pouvoir, tout en répondant aux besoins religieux, urbains et politiques de la capitale.',
+          'En janvier 532, une grave émeute éclate à Constantinople et devient connue sous le nom de révolte de Nika, d’après le cri de ralliement des factions du cirque. Les factions associées aux courses de chars, notamment les Bleus et les Verts, jouent un rôle dans la mobilisation, mais la crise dépasse largement une rivalité sportive. Des mécontentements politiques, fiscaux et judiciaires s’agrègent et menacent le pouvoir de Justinien. La répression est extrêmement violente et met fin à l’insurrection. Les récits anciens donnent des estimations très élevées du nombre de victimes, qu’il convient de traiter avec prudence.',
+          'La destruction de plusieurs bâtiments durant les troubles ouvre une phase de reconstruction. Justinien fait rebâtir la grande église de Sainte-Sophie, dont les architectes traditionnellement identifiés sont Anthémios de Tralles et Isidore de Milet. Le nouvel édifice est inauguré en 537. Sa vaste coupole, ses espaces intérieurs et son décor de matériaux précieux manifestent la capacité technique et les ressources mobilisées par l’État. Sainte-Sophie devient un lieu central de la liturgie impériale et un symbole durable de la capitale.',
+          'Le règne de Justinien associe aussi la construction religieuse à une politique de prestige. L’église des Saints-Serge-et-Bacchus, Sainte-Irène reconstruite après les troubles, les citernes et différents travaux d’infrastructure témoignent de l’importance des équipements urbains. L’approvisionnement en eau est particulièrement essentiel pour une grande ville exposée aux sièges et aux variations des arrivages. Les citernes permettent de conserver des réserves, tandis que les aqueducs et conduites acheminent l’eau depuis l’arrière-pays.',
+          'La capitale reste toutefois vulnérable aux crises. La peste dite de Justinien atteint Constantinople en 542 et provoque une mortalité importante dans l’Empire. Les effets démographiques et économiques de la pandémie sont difficiles à quantifier avec précision et varient selon les régions et les périodes. Elle s’ajoute aux coûts des guerres, aux dépenses de construction et aux tensions fiscales. Le règne de Justinien représente donc à la fois un sommet de rayonnement culturel et politique et une période marquée par de lourdes contraintes.'
+        ],
+        example: {
+          statement: 'Sainte-Sophie est inaugurée en 537, après le début du règne de Justinien en 527. Combien d’années séparent ces deux dates ?',
+          calculation: '537 − 527 = 10 années.',
+          answer: '10 années séparent le début du règne de Justinien et l’inauguration de la nouvelle Sainte-Sophie. Cette durée est un calcul entre années calendaires.'
+        },
+        exercise: {
+          question: 'En quoi la reconstruction de Sainte-Sophie est-elle à la fois religieuse et politique ?',
+          answer: 'Elle fournit un lieu majeur au culte chrétien et met en scène les ressources, l’autorité et le prestige de l’empereur qui finance sa reconstruction.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année se déroule la révolte de Nika ?',
+            answer: 'En 532.'
+          },
+          {
+            question: 'En quelle année la nouvelle Sainte-Sophie est-elle inaugurée sous Justinien ?',
+            answer: 'En 537.'
+          },
+          {
+            question: 'Quels architectes sont traditionnellement associés à la construction de Sainte-Sophie sous Justinien ?',
+            answer: 'Anthémios de Tralles et Isidore de Milet.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Byzantium (ca. 330–1453)', url: 'https://www.metmuseum.org/essays/byzantium-ca-330-1453' },
+          { title: 'World History Encyclopedia — Byzantine Empire Timeline', url: 'https://www.worldhistory.org/timeline/Byzantine_Empire/' },
+          { title: 'World History Encyclopedia — Nika Riots Timeline', url: 'https://www.worldhistory.org/timeline/Nika_Riots/' },
+          { title: 'World History Encyclopedia — Justinian I Timeline', url: 'https://www.worldhistory.org/timeline/Justinian_I/' }
+        ]
+      }
+    },
+    {
+      id: 'crises-et-renouveau-byzantin',
+      title: 'Sièges, transformations religieuses et renouveau de la capitale',
+      field: 'Histoire · Moyen Âge byzantin · VIIe–XIe siècles',
+      summary: 'Suivre les crises militaires et économiques de l’Empire, les débats sur les images religieuses, puis la reprise politique, commerciale et culturelle de Constantinople.',
+      lesson: {
+        sections: [
+          'À partir du VIIe siècle, l’Empire romain d’Orient subit de profondes transformations. Les guerres contre les Perses sassanides, puis les conquêtes arabes, entraînent la perte de territoires importants, notamment la Syrie, l’Égypte et une partie du Proche-Orient. Ces régions avaient joué un rôle majeur dans les ressources fiscales et l’approvisionnement de l’Empire. Constantinople conserve une position centrale, mais gouverne désormais un territoire plus réduit et doit adapter ses structures militaires et administratives.',
+          'La capitale est directement menacée lors des sièges arabes de 674–678 et de 717–718. Les défenses terrestres, les protections maritimes, la mobilisation de la flotte et les difficultés logistiques rencontrées par les assiégeants contribuent à la survie de la ville. Les sources médiévales mentionnent l’usage du feu grégeois par la marine byzantine. Les détails techniques de cette arme et de sa composition exacte restent incertains ; il est donc préférable de ne pas présenter les descriptions tardives comme une recette parfaitement connue.',
+          'À partir du VIIIe siècle, l’Empire est traversé par la controverse iconoclaste, c’est-à-dire le débat sur la légitimité de l’usage et de la vénération des images religieuses. Des empereurs soutiennent à différentes périodes des politiques hostiles à certaines images, tandis que leurs adversaires défendent leur place dans la pratique chrétienne. Le concile de Nicée II, en 787, rétablit la vénération des icônes dans un cadre doctrinal précis. Une seconde période iconoclaste s’ouvre au début du IXe siècle et prend fin en 843, date célébrée comme le Triomphe de l’Orthodoxie.',
+          'Le rétablissement de la vénération des images ne met pas fin à toutes les tensions religieuses, mais il constitue un repère majeur dans l’histoire culturelle byzantine. Les icônes, mosaïques et peintures religieuses participent à la liturgie, à la dévotion et à la représentation du sacré. Les débats montrent aussi que les décisions impériales et les positions des autorités ecclésiastiques peuvent diverger. Il faut éviter de réduire la controverse à une opposition simple entre croyants et adversaires de l’art : les arguments portaient sur la théologie, le statut de l’image et les formes légitimes de vénération.',
+          'À partir du IXe siècle, l’Empire connaît une reprise qui se prolonge sous les dynasties macédonienne et comnène. Constantinople bénéficie de la relance de l’activité commerciale, de la restauration de monuments et du développement de la production artistique et intellectuelle. La capitale attire des marchands venus de différentes régions, tandis que ses ateliers produisent des objets de luxe, des manuscrits et des œuvres religieuses. Cette prospérité demeure inégale et dépend des équilibres militaires, fiscaux et diplomatiques de l’Empire.'
+        ],
+        example: {
+          statement: 'La seconde période iconoclaste prend fin en 843. Le concile de Nicée II s’était tenu en 787. Combien d’années séparent ces deux repères ?',
+          calculation: '843 − 787 = 56 années.',
+          answer: '56 années séparent le concile de Nicée II de la fin de la seconde période iconoclaste. Ces deux événements appartiennent à des phases distinctes du débat sur les images.'
+        },
+        exercise: {
+          question: 'Pourquoi les sièges de 674–678 et de 717–718 constituent-ils des épisodes importants ?',
+          answer: 'Ils montrent que Constantinople est un objectif stratégique majeur et que ses défenses, sa flotte et ses capacités d’approvisionnement jouent un rôle essentiel dans sa survie.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année le concile de Nicée II rétablit-il la vénération des icônes ?',
+            answer: 'En 787.'
+          },
+          {
+            question: 'À quelle date célèbre-t-on le Triomphe de l’Orthodoxie mettant fin à la seconde période iconoclaste ?',
+            answer: 'En 843.'
+          },
+          {
+            question: 'Quelles régions majeures l’Empire perd-il au profit des conquêtes arabes au VIIe siècle ?',
+            answer: 'Notamment la Syrie, l’Égypte et une partie du Proche-Orient.'
+          }
+        ],
+        sources: [
+          { title: 'Cambridge University Press — Marie-France Auzépy, State of Emergency (700–850)', url: 'https://www.cambridge.org/core/books/abs/cambridge-history-of-the-byzantine-empire-c5001492/state-of-emergency-700850/2899EDEAEEF35198FA335B8A7F7B3700' },
+          { title: 'World History Encyclopedia — Byzantine Empire', url: 'https://www.worldhistory.org/Byzantine_Empire/' },
+          { title: 'The Metropolitan Museum of Art — Byzantium (ca. 330–1453)', url: 'https://www.metmuseum.org/essays/byzantium-ca-330-1453' },
+          { title: 'Oxford University Press — The Oxford Dictionary of Byzantium', url: 'https://global.oup.com/academic/product/the-oxford-dictionary-of-byzantium-9780195046526' }
+        ]
+      }
+    },
+    {
+      id: 'constantinople-croisades-1204',
+      title: 'La puissance comnène et le choc de la quatrième croisade (1204)',
+      field: 'Histoire · Moyen Âge byzantin · XIe siècle–1261',
+      summary: 'Étudier l’importance politique et commerciale de Constantinople, les tensions avec les puissances occidentales et la conquête de la ville par les croisés en 1204.',
+      lesson: {
+        sections: [
+          'À partir de la fin du XIe siècle, les empereurs de la dynastie comnène cherchent à restaurer la puissance de l’État. Alexis Ier Comnène, au pouvoir à partir de 1081, s’appuie sur des alliances, des réformes et des opérations militaires pour stabiliser l’Empire. Constantinople reste une métropole majeure, dotée de palais, d’églises, de marchés et d’institutions administratives. Toutefois, les ressources impériales sont soumises à la pression des conflits en Anatolie et dans les Balkans, ainsi qu’aux rivalités entre grandes familles et groupes politiques.',
+          'Les relations avec les cités marchandes italiennes deviennent de plus en plus importantes. Venise, Gênes et d’autres acteurs obtiennent des privilèges commerciaux qui favorisent leurs activités dans les ports byzantins. Ces accords répondent à des besoins diplomatiques et navals, mais peuvent aussi réduire les recettes douanières de l’État et susciter des tensions au sein de la population de Constantinople. Les marchands étrangers ne remplacent pas immédiatement les réseaux locaux : ils s’insèrent dans un espace économique déjà très actif et contribuent à en modifier les équilibres.',
+          'La quatrième croisade, initialement organisée pour atteindre la Méditerranée orientale, est détournée vers Constantinople dans le contexte de querelles dynastiques et de promesses de soutien financier et militaire. En avril 1204, les croisés et leurs alliés prennent la ville et la mettent à sac. Des églises, palais, collections et quartiers sont pillés ; des œuvres et reliques sont emportées vers l’Occident. L’événement constitue une rupture profonde dans les relations entre chrétiens latins et grecs et affaiblit durablement les structures politiques et économiques de l’Empire byzantin.',
+          'Après la conquête, les vainqueurs établissent l’Empire latin de Constantinople, qui existe de 1204 à 1261. Les territoires byzantins se fragmentent en plusieurs États successeurs, parmi lesquels l’Empire de Nicée, l’Empire de Trébizonde et le despotat d’Épire. L’Empire de Nicée, installé en Asie Mineure, devient le principal centre de la reconquête byzantine. Cette fragmentation ne signifie pas que toutes les institutions et traditions byzantines disparaissent : elles se maintiennent dans les États successeurs et dans les communautés grecques.',
+          'La prise de 1204 doit être comprise comme un choc à long terme plutôt que comme une simple parenthèse militaire. La capitale perd une partie de ses richesses, de ses habitants et de ses capacités économiques. Les relations entre Constantinople et les régions de l’ancien Empire sont réorganisées autour de plusieurs centres politiques. Même après la reconquête de 1261, l’État restauré ne retrouve pas l’étendue territoriale ni les moyens de l’Empire antérieur à 1204.'
+        ],
+        example: {
+          statement: 'L’Empire latin de Constantinople est établi en 1204 et la ville est reprise par les Byzantins en 1261. Combien d’années séparent ces dates ?',
+          calculation: '1261 − 1204 = 57 années.',
+          answer: '57 années séparent la prise de Constantinople par les croisés et la reconquête byzantine de 1261.'
+        },
+        exercise: {
+          question: 'Pourquoi la prise de Constantinople en 1204 affaiblit-elle durablement l’Empire byzantin ?',
+          answer: 'Le sac de la ville entraîne des pertes humaines, matérielles et économiques, tandis que la fragmentation politique de l’Empire empêche le rétablissement rapide de son ancienne puissance.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année les croisés prennent-ils Constantinople ?',
+            answer: 'En 1204.'
+          },
+          {
+            question: 'Quel État successeur joue un rôle central dans la reconquête de Constantinople ?',
+            answer: 'L’Empire de Nicée.'
+          },
+          {
+            question: 'En quelle année l’Empire latin prend-il fin ?',
+            answer: 'En 1261, lorsque les Byzantins reprennent Constantinople.'
+          }
+        ],
+        sources: [
+          { title: 'Oxford Handbook of Byzantine Studies — Political-Historical Survey, 1204–1453', url: 'https://academic.oup.com/edited-volume/29470/chapter-abstract/247163242' },
+          { title: 'The Metropolitan Museum of Art — Constantinople after 1261', url: 'https://www.metmuseum.org/essays/constantinople-after-1261' },
+          { title: 'The Cambridge Companion to Constantinople — Introduction', url: 'https://api.pageplace.de/preview/DT0400.9781108641739_A45554931/preview-9781108641739_A45554931.pdf' },
+          { title: 'World History Encyclopedia — Fourth Crusade', url: 'https://www.worldhistory.org/Fourth_Crusade/' }
+        ]
+      }
+    },
+    {
+      id: 'restauration-et-chute-1453',
+      title: 'La Constantinople des Paléologues et la conquête ottomane de 1453',
+      field: 'Histoire · Bas Moyen Âge · 1261–1453',
+      summary: 'Comprendre la restauration de la capitale sous les Paléologues, le déclin territorial et démographique de l’Empire, puis la conquête de Constantinople par Mehmed II.',
+      lesson: {
+        sections: [
+          'Le 25 juillet 1261, des troupes liées à l’Empire de Nicée reprennent Constantinople, alors que l’empereur latin se trouve absent de la ville. Michel VIII Paléologue entre ensuite dans la capitale et fonde la dynastie des Paléologues. La reconquête restaure le gouvernement byzantin à Constantinople, mais ne reconstitue pas l’Empire dans ses anciennes dimensions. Le pouvoir doit réparer des bâtiments, rétablir des institutions et défendre des territoires dispersés, avec des ressources plus limitées qu’avant 1204.',
+          'La restauration s’accompagne d’une activité culturelle importante. Des églises et monastères sont réparés, des ateliers artistiques fonctionnent et les milieux savants entretiennent l’étude des textes antiques et chrétiens. La période paléologue est marquée par des réalisations remarquables dans les arts, la littérature et la théologie. Cette vitalité intellectuelle ne doit cependant pas masquer les difficultés matérielles de la ville : une partie de ses quartiers est moins densément peuplée, les finances impériales sont fragiles et le commerce est largement concurrencé par les réseaux marchands italiens.',
+          'Au XIVe siècle, les guerres civiles, les rivalités aristocratiques et les pertes territoriales réduisent encore la capacité de l’État. La peste noire atteint Constantinople en 1347 et contribue à la crise démographique, même si l’ampleur exacte de ses effets locaux demeure difficile à mesurer. Les Ottomans étendent parallèlement leur puissance en Anatolie et dans les Balkans. Constantinople conserve un prestige religieux, historique et diplomatique considérable, mais elle se trouve progressivement entourée par des territoires contrôlés par les Ottomans.',
+          'Mehmed II devient sultan en 1451 et prépare la conquête de Constantinople. La ville est défendue par l’empereur Constantin XI Paléologue et par une population et des forces militaires très inférieures aux moyens mobilisés par les Ottomans. Le siège commence en avril 1453 et s’achève le 29 mai par la prise de la ville. L’artillerie joue un rôle dans les opérations, mais la chute résulte d’un ensemble de facteurs militaires, politiques, démographiques et logistiques. Il serait réducteur de l’expliquer par une seule innovation technique.',
+          'La mort de Constantin XI au cours de la défense et la prise de la capitale mettent fin à l’Empire byzantin en tant qu’État impérial indépendant. Mehmed II fait de Constantinople une capitale ottomane et engage sa réorganisation. La ville ne disparaît pas : ses fonctions politiques, commerciales et religieuses se transforment sous une nouvelle dynastie et dans un nouvel empire. Le nom d’Istanbul s’impose progressivement dans les usages, tandis que Constantinople demeure longtemps employé dans différentes langues et traditions. La conquête de 1453 marque donc la fin de l’Empire byzantin, mais aussi le début d’une nouvelle phase de l’histoire urbaine de la ville.'
+        ],
+        example: {
+          statement: 'Constantinople est reprise par les Byzantins en 1261 et conquise par les Ottomans en 1453. Quelle durée sépare ces deux événements ?',
+          calculation: '1453 − 1261 = 192 années.',
+          answer: '192 années séparent la restauration du pouvoir byzantin à Constantinople et la conquête ottomane de 1453.'
+        },
+        exercise: {
+          question: 'Pourquoi la reconquête de 1261 ne signifie-t-elle pas le retour à la puissance byzantine d’avant 1204 ?',
+          answer: 'Parce que l’Empire restauré possède un territoire plus réduit, des ressources financières limitées, une population diminuée et doit faire face à de puissants concurrents commerciaux et militaires.'
+        },
+        exercises: [
+          {
+            question: 'Quelle dynastie gouverne l’Empire byzantin après la reconquête de 1261 ?',
+            answer: 'La dynastie des Paléologues.'
+          },
+          {
+            question: 'Quel sultan dirige la conquête de Constantinople en 1453 ?',
+            answer: 'Mehmed II, également appelé Mehmed le Conquérant.'
+          },
+          {
+            question: 'À quelle date Constantinople tombe-t-elle aux mains des Ottomans ?',
+            answer: 'Le 29 mai 1453.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Constantinople after 1261', url: 'https://www.metmuseum.org/essays/constantinople-after-1261' },
+          { title: 'Oxford Handbook of Byzantine Studies — Political-Historical Survey, 1204–1453', url: 'https://academic.oup.com/edited-volume/29470/chapter-abstract/247163242' },
+          { title: 'The Cambridge Companion to Constantinople — Introduction', url: 'https://api.pageplace.de/preview/DT0400.9781108641739_A45554931/preview-9781108641739_A45554931.pdf' },
+          { title: 'History.com — Constantinople', url: 'https://www.history.com/articles/constantinople' },
+          { title: 'World History Encyclopedia — Fall of Constantinople', url: 'https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/' }
+        ]
+      }
+    }
+  ]
+},
+
+
+
 
 ]
 
