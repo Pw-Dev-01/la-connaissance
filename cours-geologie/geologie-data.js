@@ -3849,6 +3849,283 @@ sources: [
   ]
 },
 
+{
+  id: 'etude-roches',
+  title: 'L’étude des roches',
+  note: 'Discipline : géologie. Six chapitres approfondis pour comprendre la formation et le cycle des roches, les roches magmatiques, sédimentaires et métamorphiques, les minéraux, les outils d’observation et d’analyse, ainsi que les méthodes de datation géologique. Les âges et les interprétations doivent être rapportés avec leurs incertitudes et leur contexte ; une roche ne possède pas toujours un âge unique correspondant à tous les événements de son histoire.',
+  chapters: [
+    {
+      id: 'formation-terre-cycle-roches',
+      title: 'La Terre, les matériaux géologiques et le cycle des roches',
+      field: 'Géologie · Géodynamique interne et externe',
+      summary: 'Comprendre ce qu’est une roche, comment les matériaux terrestres se forment et se transforment, et pourquoi le cycle des roches ne constitue pas une succession obligatoire d’étapes.',
+      lesson: {
+        sections: [
+          'Une roche est un matériau naturel solide constitué d’un assemblage de minéraux, de fragments de roches, de matière organique ou de verre naturel, selon son origine. Un minéral est caractérisé par une composition chimique et une structure atomique définies, avec des domaines de composition possibles pour certaines familles. Il faut donc distinguer la roche, qui est souvent un assemblage, du minéral, qui est l’un de ses constituants. Le granite, par exemple, contient généralement du quartz, des feldspaths et des micas, tandis qu’un calcaire peut être composé principalement de calcite ou de fragments carbonatés.',
+          'La Terre est un système dynamique. L’énergie interne, principalement liée à la chaleur résiduelle de sa formation et à la désintégration d’isotopes radioactifs, contribue aux mouvements du manteau et à la tectonique des plaques. À la surface, l’énergie solaire, l’eau, le vent, la glace et la gravité participent à l’altération, à l’érosion et au transport des matériaux. Ces processus agissent à des vitesses très variables : certains événements sont rapides à l’échelle géologique, tandis que d’autres nécessitent des milliers à des millions d’années.',
+          'Le cycle des roches décrit les transformations possibles entre les grandes familles. Une roche exposée peut être altérée et érodée ; les particules transportées puis déposées peuvent être enfouies, compactées et cimentées pour former une roche sédimentaire. Une roche déjà existante peut être enfouie et transformée à l’état solide par augmentation de température, de pression ou circulation de fluides : elle devient alors métamorphique. Si elle fond, totalement ou partiellement, le magma produit peut ensuite cristalliser et former une roche magmatique. Ces voies ne sont pas obligatoires ni toujours complètes : une roche peut suivre plusieurs chemins ou rester longtemps dans un même état.',
+          'La tectonique des plaques explique une grande partie de la répartition des processus géologiques. Aux dorsales océaniques, la remontée et la fusion partielle du manteau produisent des magmas qui construisent une nouvelle croûte océanique. Dans les zones de subduction, une plaque plonge sous une autre ; l’eau libérée par les roches subduites favorise la fusion partielle du manteau sus-jacent et peut alimenter des arcs volcaniques. Dans les chaînes de montagnes, l’enfouissement, la déformation, le métamorphisme, l’exhumation et l’érosion associent les processus internes et externes.',
+          'Pour reconstituer cette histoire, les géologues ne se fondent pas sur une seule caractéristique. Ils combinent la composition minéralogique, la texture, les structures observées sur le terrain, les relations entre les couches et les intrusions, les fossiles éventuels et les résultats des analyses de laboratoire. Une interprétation solide distingue les observations directement mesurées des hypothèses sur les conditions de formation. Le cycle des roches est ainsi un cadre explicatif général, et non une chronologie universelle identique pour toutes les roches.'
+        ],
+        example: {
+          statement: 'Un affleurement présente une roche ancienne recouverte par des couches de sédiments consolidés. Quel processus général peut expliquer la formation de ces couches à partir de matériaux issus de l’altération de la roche ancienne ?',
+          calculation: 'La roche initiale peut être altérée et érodée. Les particules sont transportées, déposées, puis enfouies. La compaction et la cimentation transforment progressivement le sédiment en roche sédimentaire. Il s’agit d’une succession de processus, et non d’une durée calculable à partir de la seule description.',
+          answer: 'La lithification des sédiments, principalement par compaction et cimentation après dépôt, peut produire les couches sédimentaires. Leur âge et la durée de leur formation ne peuvent pas être déterminés sans données supplémentaires.'
+        },
+        exercise: {
+          question: 'Pourquoi le cycle des roches ne doit-il pas être représenté comme une suite obligatoire où chaque roche passe successivement par les trois familles ?',
+          answer: 'Parce que les transformations possibles dépendent des conditions géologiques. Une roche peut être altérée, métamorphisée, fondue ou simplement préservée ; elle ne traverse pas nécessairement toutes les étapes.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence faut-il faire entre une roche et un minéral ?',
+            answer: 'Une roche est un matériau naturel généralement constitué d’un assemblage de minéraux ou d’autres constituants ; un minéral est une substance naturelle caractérisée par une composition chimique et une structure atomique.'
+          },
+          {
+            question: 'Quel est le nom du processus qui transforme des sédiments meubles en roche sédimentaire ?',
+            answer: 'La lithification, qui comprend notamment la compaction et la cimentation.'
+          },
+          {
+            question: 'Quel rôle joue la tectonique des plaques dans la formation des roches ?',
+            answer: 'Elle organise de nombreux contextes de formation et de transformation : création de croûte aux dorsales, magmatisme en subduction, enfouissement et métamorphisme dans les zones de convergence, puis exhumation et érosion.'
+          }
+        ],
+        sources: [
+          { title: 'British Geological Survey — Rocks and minerals', url: 'https://www.bgs.ac.uk/discovering-geology/rocks-and-minerals/' },
+          { title: 'National Geographic Society — The Rock Cycle', url: 'https://education.nationalgeographic.org/resource/rock-cycle/' },
+          { title: 'American Museum of Natural History — Three Types of Rock', url: 'https://www.amnh.org/exhibitions/permanent/planet-earth/how-do-we-read-the-rocks/three-types' }
+        ]
+      }
+    },
+    {
+      id: 'roches-magmatiques',
+      title: 'Les roches magmatiques : magma, volcanisme et cristallisation',
+      field: 'Pétrologie magmatique · Roches ignées plutoniques et volcaniques',
+      summary: 'Étudier l’origine des magmas, les mécanismes de fusion et de cristallisation, les textures et les critères de classification des roches magmatiques.',
+      lesson: {
+        sections: [
+          'Les roches magmatiques, également appelées roches ignées, résultent du refroidissement et de la solidification d’un magma ou d’une lave. Le terme magma désigne le matériau fondu présent en profondeur, qui peut contenir des cristaux et des gaz dissous ; le terme lave est utilisé lorsque ce matériau atteint la surface. Les magmas se forment notamment par fusion partielle de roches du manteau ou de la croûte. La fusion partielle ne fait pas fondre nécessairement toute la roche : le liquide produit peut avoir une composition différente de celle de la roche source.',
+          'La composition d’un magma dépend de sa source, du degré de fusion partielle, des interactions avec les roches traversées et de son évolution pendant le refroidissement. La cristallisation fractionnée peut retirer progressivement certains minéraux du liquide, ce qui modifie la composition du magma restant. L’assimilation de matériaux encaissants et le mélange de magmas peuvent également intervenir. Il serait donc inexact de déduire toute l’histoire d’un magma à partir de sa seule couleur ou d’un seul minéral.',
+          'La vitesse et le lieu de refroidissement influencent la texture. Les roches plutoniques cristallisent généralement en profondeur et refroidissent assez lentement pour développer des cristaux visibles à l’œil nu ; le granite et le gabbro en sont des exemples. Les roches volcaniques se solidifient à la surface ou près de celle-ci et présentent souvent une pâte à grains très fins, comme le basalte. Un refroidissement extrêmement rapide peut produire une matière vitreuse, comme l’obsidienne. Certaines roches volcaniques présentent aussi une texture vacuolaire liée aux bulles de gaz, comme la pierre ponce ou certaines scories.',
+          'La classification des roches magmatiques utilise principalement la composition minéralogique et chimique ainsi que la texture. Pour les roches plutoniques suffisamment cristallisées, les proportions de quartz, feldspaths alcalins, plagioclases et feldspathoïdes peuvent être reportées dans le diagramme QAPF selon les règles de l’Union internationale des sciences géologiques. Pour de nombreuses roches volcaniques à grains trop fins pour être identifiées précisément à l’œil nu, une classification chimique peut être nécessaire. Le granite et la rhyolite ont souvent des compositions globalement apparentées, tout comme le gabbro et le basalte, mais leur texture et leur contexte de mise en place diffèrent.',
+          'Les géologues décrivent aussi les relations de terrain : filons, dykes, sills, plutons, coulées, dépôts pyroclastiques et contacts avec les roches encaissantes. Ces relations permettent de comprendre où le magma s’est déplacé et solidifié. Une intrusion qui recoupe des couches est postérieure aux couches recoupées, sous réserve que les relations observées soient correctement interprétées. L’étude pétrographique en lame mince complète les observations de terrain en révélant les minéraux, leurs formes, leurs relations et parfois les indices de plusieurs générations de cristallisation.'
+        ],
+        example: {
+          statement: 'Deux roches magmatiques ont une composition minéralogique comparable. La première présente de gros cristaux visibles, tandis que la seconde possède une pâte très fine. Quelle différence de mise en place est compatible avec ces observations ?',
+          calculation: 'Une texture grenue indique généralement que les cristaux ont eu le temps de croître pendant un refroidissement relativement lent. Une texture microlitique ou très fine indique généralement une cristallisation plus rapide, souvent à faible profondeur ou en surface. La texture fournit un indice, mais doit être confrontée à la composition et au contexte de terrain.',
+          answer: 'La première roche est compatible avec une cristallisation plutonique lente en profondeur ; la seconde avec un refroidissement plus rapide dans un contexte volcanique ou subvolcanique. La texture seule ne suffit pas à établir toute l’histoire du magma.'
+        },
+        exercise: {
+          question: 'Pourquoi un granite et un basalte présentent-ils généralement des tailles de cristaux différentes ?',
+          answer: 'Le granite cristallise généralement lentement en profondeur, ce qui permet la croissance de cristaux visibles. Le basalte refroidit le plus souvent plus rapidement en surface ou près de la surface, ce qui produit une texture fine.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence existe-t-il entre magma et lave ?',
+            answer: 'Le magma est le matériau fondu présent en profondeur ; lorsqu’il atteint la surface, il est appelé lave.'
+          },
+          {
+            question: 'Citer une roche magmatique plutonique et une roche volcanique de composition généralement apparentée.',
+            answer: 'Le granite est une roche plutonique et la rhyolite une roche volcanique généralement apparentée par leur composition felsique. Le gabbro et le basalte forment un autre couple plutonique-volcanique courant.'
+          },
+          {
+            question: 'Pourquoi une roche volcanique très fine peut-elle nécessiter une analyse en laboratoire pour être classée ?',
+            answer: 'Ses cristaux peuvent être trop petits pour que les minéraux soient identifiés de manière fiable à l’œil nu. Une lame mince, la microscopie ou une analyse chimique peut alors être nécessaire.'
+          }
+        ],
+        sources: [
+          { title: 'British Geological Survey — Rocks and minerals', url: 'https://www.bgs.ac.uk/discovering-geology/rocks-and-minerals/' },
+          { title: 'British Geological Survey — Rock Classification Scheme', url: 'https://www.bgs.ac.uk/technologies/bgs-rock-classification-scheme/' },
+          { title: 'U.S. Geological Survey — Collecting Rocks: Types of Rocks', url: 'https://pubs.usgs.gov/gip/collect1/collectgip.html' },
+          { title: 'American Museum of Natural History — Three Types of Rock', url: 'https://www.amnh.org/exhibitions/permanent/planet-earth/how-do-we-read-the-rocks/three-types' }
+        ]
+      }
+    },
+    {
+      id: 'roches-sedimentaires',
+      title: 'Les roches sédimentaires : dépôts, stratification et fossilisation',
+      field: 'Sédimentologie · Stratigraphie et milieux de dépôt',
+      summary: 'Comprendre l’altération, le transport, le dépôt, la diagenèse, les principales catégories de roches sédimentaires et les informations conservées dans les strates.',
+      lesson: {
+        sections: [
+          'Les roches sédimentaires se forment à partir de matériaux déposés à la surface de la Terre ou au fond des bassins. Une première famille est constituée de débris issus de roches préexistantes : ce sont les roches détritiques ou silicoclastiques. Une deuxième famille résulte de précipitations chimiques ou biochimiques de minéraux, notamment les roches carbonatées et certaines évaporites. Une troisième catégorie, souvent distinguée selon les classifications utilisées, comprend les roches riches en matière organique, comme certains charbons. Ces catégories peuvent présenter des transitions et des mélanges.',
+          'L’altération physique fragmente les roches sans nécessairement modifier leur composition minéralogique ; l’altération chimique transforme ou dissout certains minéraux. L’érosion détache et mobilise les matériaux, tandis que le transport s’effectue par l’eau, le vent, la glace ou la gravité. Pendant le transport, les grains peuvent être triés selon leur taille, leur densité et les conditions hydrodynamiques. Leur forme, leur degré d’arrondi et leur composition peuvent fournir des indices sur leur origine et leur histoire, mais ces indices ne donnent pas à eux seuls une réponse unique sur le milieu de dépôt.',
+          'Le dépôt intervient lorsque l’énergie du milieu ne permet plus de transporter les particules, ou lorsque des substances dissoutes précipitent. Les sédiments s’accumulent dans des environnements variés : rivières, deltas, lacs, déserts, plages, plateformes marines et bassins océaniques. Les couches successives constituent des strates. Leur géométrie, leur granulométrie, leurs structures sédimentaires et leur contenu fossilifère aident à interpréter les conditions de dépôt. Les variations latérales et verticales des faciès montrent que les milieux évoluent dans le temps et dans l’espace.',
+          'Après le dépôt, la diagenèse transforme progressivement le sédiment en roche. La compaction réduit généralement les espaces entre les grains sous le poids des dépôts sus-jacents ; la cimentation précipite des minéraux dans les pores et solidarise les particules. D’autres réactions diagénétiques peuvent dissoudre, remplacer ou recristalliser des constituants. Le grès est souvent formé de grains de sable cimentés ; le conglomérat contient des éléments grossiers arrondis ; le mudstone ou la pélite est constitué de particules très fines. Le calcaire peut être d’origine biologique, chimique ou mixte.',
+          'Les roches sédimentaires sont essentielles à la reconstitution des environnements anciens. Elles peuvent préserver des fossiles, des traces d’activité biologique, des empreintes de courant, des rides de vagues et des structures de dessiccation. Toutefois, le registre sédimentaire est incomplet : érosion, non-dépôt, déformation et métamorphisme peuvent effacer ou modifier les archives. Les fossiles et les assemblages fossiles contribuent à la biostratigraphie, mais leur utilisation doit tenir compte de leur répartition géographique, de leur durée d’existence et des remaniements possibles.'
+        ],
+        example: {
+          statement: 'Une succession montre des galets arrondis à la base, puis du sable, puis des particules argileuses vers le sommet. Quelle évolution générale de l’énergie du milieu peut expliquer cette succession dans un contexte de dépôt continu ?',
+          calculation: 'Les éléments grossiers nécessitent généralement une énergie de transport plus élevée que les particules fines. Une succession allant de dépôts grossiers vers des dépôts plus fins peut donc traduire une diminution de l’énergie du courant ou une évolution du milieu. D’autres facteurs, comme la disponibilité des sédiments et les variations du niveau d’eau, doivent aussi être examinés.',
+          answer: 'Cette succession peut correspondre à un affaiblissement progressif de l’énergie du milieu de dépôt. Il s’agit d’une interprétation possible qui doit être vérifiée par les structures sédimentaires et le contexte géologique.'
+        },
+        exercise: {
+          question: 'Quelle différence existe-t-il entre érosion, transport, dépôt et diagenèse ?',
+          answer: 'L’érosion détache et mobilise les matériaux ; le transport les déplace ; le dépôt les accumule ; la diagenèse transforme le sédiment après son dépôt, notamment par compaction et cimentation.'
+        },
+        exercises: [
+          {
+            question: 'Qu’est-ce qu’une strate ?',
+            answer: 'Une strate est une couche de roche sédimentaire ou de dépôt présentant une certaine continuité et délimitée par des surfaces de stratification.'
+          },
+          {
+            question: 'Comment un sable meuble peut-il devenir un grès ?',
+            answer: 'Après son enfouissement, le sable peut être compacté et ses grains cimentés par des minéraux précipités dans les pores ; ces transformations relèvent de la diagenèse et de la lithification.'
+          },
+          {
+            question: 'Pourquoi les roches sédimentaires sont-elles importantes pour l’étude des anciens environnements ?',
+            answer: 'Elles peuvent conserver des fossiles, des structures de dépôt, des variations granulométriques et des indices chimiques qui renseignent sur les milieux anciens.'
+          }
+        ],
+        sources: [
+          { title: 'British Geological Survey — Rocks and minerals', url: 'https://www.bgs.ac.uk/discovering-geology/rocks-and-minerals/' },
+          { title: 'British Geological Survey — Rock Classification Scheme', url: 'https://www.bgs.ac.uk/technologies/bgs-rock-classification-scheme/' },
+          { title: 'U.S. Geological Survey — Rocks', url: 'https://www.nps.gov/subjects/geology/rocks.htm' },
+          { title: 'National Geographic Society — The Rock Cycle', url: 'https://education.nationalgeographic.org/resource/rock-cycle/' }
+        ]
+      }
+    },
+    {
+      id: 'roches-metamorphiques',
+      title: 'Les roches métamorphiques : pression, température et déformation',
+      field: 'Pétrologie métamorphique · Minéralogie et tectonique',
+      summary: 'Étudier les transformations à l’état solide, les facteurs du métamorphisme, les textures foliées ou non foliées et les principaux contextes géodynamiques.',
+      lesson: {
+        sections: [
+          'Le métamorphisme correspond à l’ensemble des transformations minéralogiques, chimiques et texturales qu’une roche subit à l’état solide sous l’effet de nouvelles conditions physiques et chimiques. La roche initiale est appelée protolithe. Elle peut être magmatique, sédimentaire ou métamorphique. Le métamorphisme se distingue de l’altération superficielle et de la fusion complète : les réactions métamorphiques se produisent principalement sans que la roche ne devienne entièrement liquide. En cas de fusion partielle, des liquides peuvent être produits et donner naissance à des migmatites ou alimenter des processus magmatiques.',
+          'Les principaux facteurs du métamorphisme sont la température, la pression, la contrainte différentielle et la composition des fluides. L’augmentation de température favorise les réactions entre minéraux ; la pression et les contraintes influencent la stabilité des assemblages et la déformation. Les fluides, souvent riches en eau et en espèces dissoutes, facilitent les réactions et peuvent transporter des éléments chimiques. La composition initiale de la roche reste déterminante : deux protolithes différents soumis à des conditions voisines ne produisent pas nécessairement les mêmes minéraux.',
+          'Le métamorphisme régional est associé à de vastes zones affectées par l’enfouissement, l’épaississement crustal et la tectonique, notamment dans les chaînes de montagnes. Le métamorphisme de contact se développe autour d’une intrusion magmatique, où la chaleur du magma transforme les roches encaissantes. D’autres contextes existent, notamment le métamorphisme hydrothermal lié à la circulation de fluides chauds et le métamorphisme de haute pression caractéristique de certaines zones de subduction. Les conditions varient selon la profondeur, la température, la pression et la durée des processus.',
+          'La foliation est une organisation planaire de la roche, souvent liée à l’orientation préférentielle des minéraux ou à une alternance de niveaux de compositions différentes. Elle peut être discrète dans l’ardoise, plus marquée dans le schiste et former un rubanement gneissique dans le gneiss. Toutes les roches métamorphiques ne sont toutefois pas foliées : le marbre et la quartzite présentent généralement une texture non foliée lorsque leur composition et leur histoire favorisent une recristallisation sans orientation planaire marquée. Les noms des roches dépendent de critères descriptifs et minéralogiques ; ils ne doivent pas être attribués sur la seule base de la couleur.',
+          'Les assemblages minéraux permettent d’estimer les conditions de pression et de température atteintes par une roche, à condition de connaître les réactions pertinentes et la composition du système. Certains minéraux sont dits index parce qu’ils caractérisent des domaines de conditions métamorphiques dans des contextes donnés. Les relations de recoupement, les inclusions, les zonations des cristaux et les textures de réaction peuvent conserver une partie de l’histoire prograde, au cours de l’augmentation des conditions, puis rétrograde, pendant le refroidissement ou la décompression. Une roche métamorphique peut donc enregistrer plusieurs épisodes et ne se résume pas à une seule température ou à un seul âge.'
+        ],
+        example: {
+          statement: 'Un calcaire recristallise au voisinage d’une intrusion magmatique sans fondre entièrement. Quelle roche métamorphique peut-il former ?',
+          calculation: 'Le protolithe est un calcaire, généralement riche en carbonates. La chaleur de l’intrusion provoque un métamorphisme de contact. La recristallisation des carbonates peut produire un marbre. La composition initiale et les éventuelles impuretés influencent les minéraux secondaires.',
+          answer: 'Il peut former un marbre. Cette transformation est un exemple de métamorphisme de contact ; elle ne suppose pas la fusion complète du calcaire.'
+        },
+        exercise: {
+          question: 'Pourquoi le métamorphisme est-il généralement décrit comme une transformation à l’état solide ?',
+          answer: 'Parce que les changements minéralogiques et texturaux se produisent principalement sans fusion complète de la roche. Une fusion partielle peut néanmoins se produire dans certaines conditions et conduire à des migmatites.'
+        },
+        exercises: [
+          {
+            question: 'Comment appelle-t-on la roche avant sa transformation métamorphique ?',
+            answer: 'Le protolithe.'
+          },
+          {
+            question: 'Quelle différence générale existe-t-il entre métamorphisme régional et métamorphisme de contact ?',
+            answer: 'Le métamorphisme régional affecte de vastes zones, souvent dans des contextes tectoniques d’enfouissement et de déformation ; le métamorphisme de contact est principalement lié à la chaleur d’une intrusion magmatique dans les roches encaissantes.'
+          },
+          {
+            question: 'Le marbre est-il nécessairement une roche foliée ?',
+            answer: 'Non. Le marbre est généralement non folié, même si des déformations ou des impuretés peuvent produire des structures particulières.'
+          }
+        ],
+        sources: [
+          { title: 'British Geological Survey — Rocks and minerals', url: 'https://www.bgs.ac.uk/discovering-geology/rocks-and-minerals/' },
+          { title: 'British Geological Survey — Rock Classification Scheme', url: 'https://www.bgs.ac.uk/technologies/bgs-rock-classification-scheme/' },
+          { title: 'U.S. National Park Service — Rocks and Minerals', url: 'https://www.nps.gov/subjects/geology/rocks-and-minerals.htm' },
+          { title: 'American Museum of Natural History — Three Types of Rock', url: 'https://www.amnh.org/exhibitions/permanent/planet-earth/how-do-we-read-the-rocks/three-types' }
+        ]
+      }
+    },
+    {
+      id: 'mineraux-outils-analyses',
+      title: 'Les minéraux, l’identification des roches et les outils du géologue',
+      field: 'Minéralogie · Pétrographie · Méthodes de terrain et de laboratoire',
+      summary: 'Découvrir les propriétés diagnostiques des minéraux, la description des échantillons, les outils de terrain et les techniques instrumentales utilisées pour caractériser les roches.',
+      lesson: {
+        sections: [
+          'L’identification d’une roche commence par une description méthodique, sans conclure trop vite à son origine. Le géologue note la couleur, la granulométrie, la forme des grains, la texture, la structure, la présence de fossiles, la réaction éventuelle à certains tests adaptés et les relations avec les roches voisines. La couleur est un critère peu fiable lorsqu’il est utilisé seul, car elle dépend de plusieurs facteurs : composition, altération, impuretés, taille des grains et conditions d’observation. Les classifications professionnelles privilégient des critères descriptifs reproductibles.',
+          'Les propriétés physiques des minéraux comprennent notamment la dureté relative, le clivage, la fracture, l’éclat, la couleur, la trace et la densité. L’échelle de Mohs classe la résistance à la rayure de dix minéraux de référence, du talc à 1 au diamant à 10 ; elle est ordinale et non linéaire, ce qui signifie qu’un minéral de dureté 8 n’est pas simplement deux fois plus dur qu’un minéral de dureté 4. Le clivage correspond à des plans de rupture liés à la structure cristalline, tandis que la fracture décrit une rupture qui ne suit pas ces plans. Ces propriétés doivent être observées et interprétées avec prudence.',
+          'Sur le terrain, les géologues utilisent notamment un carnet de terrain, des cartes géologiques, une loupe de terrain, une boussole-clinomètre, un système de positionnement, une échelle granulométrique et du matériel de documentation photographique. La boussole-clinomètre permet de mesurer l’orientation de structures planes ou linéaires, par exemple la direction et le pendage d’une couche. Les observations doivent être associées à leur localisation, à la description du contexte et à une identification claire des échantillons. Le prélèvement et la manipulation d’échantillons suivent les règles de sécurité, les autorisations d’accès et les protocoles scientifiques du site.',
+          'En laboratoire, la lame mince est une préparation de roche suffisamment fine pour être étudiée au microscope polarisant. En lumière polarisée non analysée et analysée, les géologues observent les propriétés optiques, les limites des grains, les relations entre minéraux, les textures et les indices de déformation ou de recristallisation. La microscopie permet de préciser une identification qui resterait incertaine sur un échantillon macroscopique. Elle ne remplace pas l’analyse de terrain : les deux approches sont complémentaires.',
+          'D’autres instruments apportent des informations chimiques, minéralogiques ou microstructurales. La diffraction des rayons X (DRX) identifie des phases cristallines à partir de leurs signatures de diffraction. La fluorescence X (XRF) mesure la composition élémentaire, souvent utilisée pour déterminer les éléments majeurs et certains éléments traces selon l’appareil et la préparation. La microscopie électronique à balayage, couplée à une spectrométrie de rayons X à dispersion d’énergie (MEB-EDS), permet d’observer des détails à petite échelle et d’obtenir des informations élémentaires locales. Les spectromètres de masse sont utilisés notamment pour les analyses isotopiques et la géochronologie. Chaque méthode répond à une question précise et possède des limites de résolution, de précision et de préparation.'
+        ],
+        example: {
+          statement: 'Un échantillon présente des grains visibles, un assemblage de quartz et de feldspaths et une texture grenue. Quelles observations supplémentaires permettraient de consolider son identification ?',
+          calculation: 'Il faut décrire les proportions minérales, rechercher les micas ou autres minéraux accessoires, observer les limites et les formes des cristaux, puis comparer l’échantillon à une lame mince si nécessaire. Le contexte de terrain, la présence éventuelle d’une foliation et les relations avec les roches voisines complètent l’identification.',
+          answer: 'Une description minéralogique et texturale détaillée, complétée si besoin par une lame mince, permettrait de tester l’hypothèse d’une roche plutonique comme un granite. La seule présence de quartz et de feldspaths ne suffit pas à attribuer un nom définitif.'
+        },
+        exercise: {
+          question: 'Pourquoi un géologue associe-t-il les observations de terrain à des analyses de laboratoire ?',
+          answer: 'Le terrain fournit le contexte spatial et les relations géologiques ; le laboratoire précise la composition, les minéraux et les textures à des échelles parfois invisibles à l’œil nu. Leur combinaison rend l’interprétation plus fiable.'
+        },
+        exercises: [
+          {
+            question: 'À quoi sert principalement une lame mince observée au microscope polarisant ?',
+            answer: 'À observer les minéraux, leurs propriétés optiques, leurs relations et les textures de la roche afin d’en préciser la description et la classification.'
+          },
+          {
+            question: 'Quelle information la diffraction des rayons X apporte-t-elle ?',
+            answer: 'Elle permet d’identifier des phases cristallines à partir de leurs motifs de diffraction.'
+          },
+          {
+            question: 'Pourquoi l’échelle de Mohs ne doit-elle pas être interprétée comme une échelle linéaire ?',
+            answer: 'Parce qu’elle classe les minéraux selon leur résistance relative à la rayure, mais les écarts entre les degrés ne représentent pas des différences quantitatives égales.'
+          }
+        ],
+        sources: [
+          { title: 'British Geological Survey — Rock observation resources', url: 'https://www.bgs.ac.uk/discovering-geology/maps-and-resources/rock-observation-resources/' },
+          { title: 'British Geological Survey — Rocks under the microscope', url: 'https://www.bgs.ac.uk/discovering-geology/maps-and-resources/rocks-under-the-microscope-activity/' },
+          { title: 'British Geological Survey — Rock Classification Scheme', url: 'https://www.bgs.ac.uk/technologies/bgs-rock-classification-scheme/' },
+          { title: 'U.S. National Park Service — Rocks and Minerals', url: 'https://www.nps.gov/subjects/geology/rocks-and-minerals.htm' }
+        ]
+      }
+    },
+    {
+      id: 'datation-roches-temps-geologique',
+      title: 'La datation des roches et la mesure du temps géologique',
+      field: 'Géochronologie · Stratigraphie · Géochimie isotopique',
+      summary: 'Distinguer datation relative et âge numérique, comprendre les principes stratigraphiques, les méthodes radiométriques et les limites liées à l’histoire complexe des roches.',
+      lesson: {
+        sections: [
+          'La géochronologie cherche à déterminer quand se sont produits les événements de l’histoire de la Terre. Il faut distinguer l’âge relatif, qui ordonne des événements les uns par rapport aux autres, et l’âge numérique, exprimé en années avec une incertitude. L’expression « âge absolu » est encore rencontrée, mais « âge numérique » est souvent préférée car les mesures et les calibrations peuvent être affinées. Une date géologique doit toujours être associée à ce qui a réellement été daté : cristallisation d’un minéral, dépôt d’une couche, refroidissement, métamorphisme ou exposition d’une surface.',
+          'La datation relative s’appuie sur des principes stratigraphiques. Dans une série sédimentaire non renversée et non bouleversée, le principe de superposition indique que les couches inférieures sont généralement plus anciennes que les couches qui les recouvrent. Le principe de recoupement indique qu’une faille ou une intrusion qui coupe une formation est postérieure à celle-ci. Les inclusions sont généralement plus anciennes que la roche qui les englobe. La continuité latérale, les relations de discordance et la succession des fossiles permettent également de corréler et d’ordonner des événements. Ces principes doivent être appliqués après analyse des déformations et de la géométrie des couches.',
+          'La datation radiométrique repose sur la désintégration radioactive d’un isotope parent en isotope fils à un rythme caractérisé par une constante de désintégration et une période radioactive. En mesurant les proportions isotopiques dans un minéral ou une roche, et en utilisant un modèle adapté, les géochronologues estiment le temps écoulé depuis un événement que le système isotopique enregistre. Les couples uranium-plomb, potassium-argon ou argon-argon, rubidium-strontium et samarium-néodyme sont utilisés dans des contextes différents. Le choix dépend de l’âge attendu, des minéraux disponibles, de leur composition, de leur histoire thermique et de la question scientifique.',
+          'La méthode uranium-plomb est souvent appliquée à des minéraux comme le zircon, qui peut incorporer de l’uranium lors de sa cristallisation et généralement très peu de plomb initial, mais l’interprétation doit examiner les héritages, les pertes de plomb et les épisodes de recristallisation. Les méthodes potassium-argon et argon-argon sont utilisées notamment pour dater des minéraux ou des roches volcaniques lorsque le système a enregistré un refroidissement ou un événement approprié. Le carbone 14 ne date pas directement la plupart des roches : il sert à dater des matières organiques relativement récentes, dans une plage utile qui dépend du contexte et des limites analytiques, généralement jusqu’à plusieurs dizaines de milliers d’années.',
+          'Les roches sédimentaires sont souvent difficiles à dater directement par radiochronologie, car leurs grains détritiques peuvent être beaucoup plus anciens que le dépôt qui les rassemble. On peut encadrer leur âge grâce à des niveaux de cendres volcaniques datables, à des fossiles stratigraphiques, à des relations de recoupement ou à la datation de grains détritiques les plus jeunes, selon les conditions. Les roches métamorphiques peuvent enregistrer l’âge de croissance de nouveaux minéraux, de recristallisation ou de refroidissement ; ces événements ne correspondent pas forcément à l’âge du protolithe. Une interprétation rigoureuse précise donc l’événement daté, les hypothèses, les incertitudes et les éventuels épisodes géologiques ultérieurs.',
+          'Les âges numériques servent à construire l’échelle des temps géologiques, organisée en éons, ères, périodes, époques et âges. La Commission internationale de stratigraphie publie la charte chronostratigraphique internationale et actualise les limites et les âges de référence. Les valeurs numériques peuvent être révisées à mesure que les méthodes, les calibrations et les données s’améliorent. Il est donc préférable de citer la version de la charte utilisée et de ne pas présenter une limite géologique comme une valeur immuable indépendante de son incertitude.'
+        ],
+        example: {
+          statement: 'Une couche sédimentaire est recoupée par un filon magmatique. Une datation fiable du filon donne un âge numérique de 120 millions d’années. Que peut-on conclure sur l’âge de la couche ?',
+          calculation: 'Le principe de recoupement indique que le filon est postérieur à la couche qu’il traverse. En exprimant les âges en années avant le présent, un événement plus récent possède une valeur numérique plus faible. La couche est donc plus ancienne que le filon, sous réserve que la relation observée soit bien un recoupement et que l’âge du filon date correctement sa mise en place.',
+          answer: 'La couche est antérieure à la mise en place du filon et son âge est donc supérieur à 120 millions d’années avant le présent. Cette relation ne fournit pas à elle seule son âge exact.'
+        },
+        exercise: {
+          question: 'Pourquoi faut-il préciser quel événement est daté lorsqu’on annonce l’âge d’une roche métamorphique ?',
+          answer: 'Parce qu’une mesure peut dater la croissance d’un minéral, une recristallisation ou un refroidissement, et non la formation initiale du protolithe. Une roche peut enregistrer plusieurs épisodes successifs.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence existe-t-il entre datation relative et datation numérique ?',
+            answer: 'La datation relative ordonne les événements sans fournir nécessairement un âge en années ; la datation numérique estime un âge exprimé en unités de temps et accompagné d’une incertitude.'
+          },
+          {
+            question: 'Pourquoi le carbone 14 ne permet-il généralement pas de dater directement la cristallisation d’un granite ?',
+            answer: 'Le carbone 14 date des matières contenant du carbone provenant d’organismes ou de matières organiques relativement récentes. Il ne constitue pas une méthode adaptée à la datation directe de la cristallisation des minéraux d’un granite.'
+          },
+          {
+            question: 'Une intrusion datée à 80 millions d’années recoupe une couche sédimentaire. Quelle contrainte relative peut-on établir ?',
+            answer: 'La couche recoupée est antérieure à l’intrusion ; elle s’est donc déposée avant la mise en place de celle-ci. Son âge numérique est supérieur à 80 millions d’années, si l’âge obtenu date bien l’intrusion.'
+          },
+          {
+            question: 'Pourquoi les grains détritiques d’un grès ne donnent-ils pas nécessairement l’âge du dépôt ?',
+            answer: 'Parce que ces grains peuvent provenir de roches beaucoup plus anciennes et avoir été érodés puis transportés avant le dépôt du sédiment. Leur âge correspond alors à une étape antérieure de leur histoire.'
+          }
+        ],
+        sources: [
+          { title: 'U.S. Geological Survey — A beginner’s guide to dating rocks', url: 'https://www.usgs.gov/observatories/yvo/news/a-beginners-guide-dating-rocks' },
+          { title: 'U.S. National Park Service — Geologic Timescale and Dating Techniques', url: 'https://www.nps.gov/articles/000/grcatime-timescale.htm' },
+          { title: 'U.S. National Park Service — Radiometric Age Dating', url: 'https://www.nps.gov/subjects/geology/radiometric-age-dating.htm' },
+          { title: 'International Commission on Stratigraphy — International Chronostratigraphic Chart', url: 'https://stratigraphy.org/chart' },
+          { title: 'U.S. Geological Survey — Geologic Time: Radiometric Time Scale', url: 'https://pubs.usgs.gov/gip/geotime/radiometric.html' }
+        ]
+      }
+    }
+  ]
+},
+
 ]
 
 
