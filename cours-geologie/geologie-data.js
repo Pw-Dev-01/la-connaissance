@@ -129,9 +129,9 @@ window.courseCatalog = [
           ],
           sources: [
             { title: 'Physical Geology', url: https://opentextbc.ca/physicalgeology2ed/part/chapter-1-introduction-to-geology/' },
-            { title: 'Physical Geology, 2e éd. — Chapitre 4 : Volcanism', url: 'https://opentextbc.ca/physicalgeology2ed/chapter/4-volcanism/' }.
+            { title: 'Physical Geology, 2e éd. — Chapitre 4 : Volcanism', url: 'https://opentextbc.ca/physicalgeology2ed/chapter/4-volcanism/' },
 { title: 'Les roches magmatiques', url: 'https://geo.univ-batna2.dz/sites/default/files/geo/files/roches_magmatic.pdf' },
-{ title: 'Les roches magmatiques : Cours préparatoire', url: https://www.svt-tanguy-jean.com/uploads/1/2/0/4/120408978/tb-tp-6-2-roches-magmatiques-etudiant.pdf' }
+{ title: 'Les roches magmatiques : Cours préparatoire', url: 'https://www.svt-tanguy-jean.com/uploads/1/2/0/4/120408978/tb-tp-6-2-roches-magmatiques-etudiant.pdf' }
 
           ]
         }
@@ -4344,6 +4344,7 @@ sources: [
 },
 
 ]
+
 
 
 
