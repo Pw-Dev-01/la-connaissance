@@ -128,8 +128,11 @@ window.courseCatalog = [
             }
           ],
           sources: [
-            { title: 'Physical Geology, 2e éd. — Chapitre 3 : Intrusive Igneous Rocks', url: 'https://opentextbc.ca/physicalgeology2ed/chapter/3-intrusive-igneous-rocks/' },
-            { title: 'Physical Geology, 2e éd. — Chapitre 4 : Volcanism', url: 'https://opentextbc.ca/physicalgeology2ed/chapter/4-volcanism/' }
+            { title: 'Physical Geology', url: https://opentextbc.ca/physicalgeology2ed/part/chapter-1-introduction-to-geology/' },
+            { title: 'Physical Geology, 2e éd. — Chapitre 4 : Volcanism', url: 'https://opentextbc.ca/physicalgeology2ed/chapter/4-volcanism/' }.
+{ title: 'Les roches magmatiques', url: 'https://geo.univ-batna2.dz/sites/default/files/geo/files/roches_magmatic.pdf' },
+{ title: 'Les roches magmatiques : Cours préparatoire', url: https://www.svt-tanguy-jean.com/uploads/1/2/0/4/120408978/tb-tp-6-2-roches-magmatiques-etudiant.pdf' }
+
           ]
         }
       }
@@ -4167,7 +4170,7 @@ sources: [
       }
     },
     {
-      id: 'roches-magmatiques',
+      id: 'cycle-roches-magmatiques',
       title: 'Les roches magmatiques : origine, composition et classification',
       field: 'Géologie · Pétrologie magmatique · Volcanologie',
       summary: 'Étudier la cristallisation des magmas, les roches plutoniques et volcaniques, leurs textures, leurs minéraux et leurs classifications.',
@@ -4201,7 +4204,7 @@ sources: [
       }
     },
     {
-      id: 'roches-sedimentaires',
+      id: 'cycle-roches-sedimentaires',
       title: 'Les roches sédimentaires : sédiments, dépôts et diagenèse',
       field: 'Géologie · Sédimentologie · Stratigraphie',
       summary: 'Comprendre l’altération, le transport, le dépôt, l’enfouissement et la lithification, ainsi que les principales familles de roches sédimentaires.',
@@ -4269,7 +4272,7 @@ sources: [
       }
     },
     {
-      id: 'outils-identification-analyses',
+      id: 'cycle-outils-identification-analyses',
       title: 'Outils du géologue : observation, identification et analyses en laboratoire',
       field: 'Géologie · Pétrographie · Géochimie · Méthodes analytiques',
       summary: 'Présenter les outils de terrain et de laboratoire qui permettent de décrire, identifier et caractériser les roches, leurs minéraux et leur composition.',
@@ -4303,7 +4306,7 @@ sources: [
       }
     },
     {
-      id: 'datation-roches-chronologie',
+      id: 'cycle-datation-roches-chronologie',
       title: 'Datation des roches et chronologie géologique',
       field: 'Géologie · Géochronologie · Stratigraphie · Géologie isotopique',
       summary: 'Distinguer datation relative et datation numérique, comprendre les méthodes radiométriques et interpréter correctement l’âge mesuré.',
