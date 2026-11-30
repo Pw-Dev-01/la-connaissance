@@ -4451,6 +4451,1691 @@ window.courseCatalog = [
 },
 
 
+{
+  id: 'litterature-oeuvres-francaises',
+  title: 'Les chefs-d’œuvre de la littérature française : de la Renaissance à nos jours',
+  note: 'Cinquante chapitres consacrés à cinquante œuvres majeures de la littérature française, du XVIe au XXIe siècle. Chaque chapitre approfondit une œuvre, son auteur, son contexte historique, ses thèmes, sa construction et son importance dans l’histoire littéraire. Le parcours comprend romans, poésie, théâtre, essais et récits autobiographiques. Les dates correspondent à la première publication, sauf indication particulière pour les œuvres théâtrales ou publiées de manière posthume. La sélection est chronologique et représentative, sans prétendre constituer un classement définitif.',
+  chapters: [
+
+    // RENAISSANCE ET HUMANISME
+
+    {
+      id: 'litterature-oeuvres-francaises-gargantua',
+      title: 'Gargantua — François Rabelais (1534)',
+      field: 'Littérature française · Renaissance et humanisme · Roman satirique · 1534',
+      summary: 'Découvrir l’humanisme de Rabelais, la satire des institutions et sa conception d’une éducation fondée sur le savoir, la liberté et le développement de l’esprit.',
+      lesson: {
+        sections: [
+          'Publié en 1534, Gargantua appartient à l’œuvre romanesque de François Rabelais. Le livre raconte la naissance, l’éducation et les aventures du géant Gargantua, fils de Grandgousier. Sous l’apparence d’un récit comique et parfois extravagant, Rabelais propose une réflexion sur la connaissance, les institutions religieuses, l’éducation et le pouvoir. Le gigantisme des personnages permet d’exagérer les situations et de transformer les conventions sociales en objets de satire.',
+          'L’éducation occupe une place essentielle. Rabelais oppose les méthodes scolastiques traditionnelles, fondées sur la répétition mécanique, à une formation humaniste associant lecture des textes anciens, observation du monde, exercice physique et réflexion morale. L’éducation idéale doit développer simultanément le corps et l’intelligence. Cette conception correspond à l’esprit de la Renaissance, marqué par le retour aux sources antiques et la confiance dans les capacités humaines.',
+          'Le style de Rabelais se caractérise par l’abondance lexicale, les inventions verbales, les listes comiques, les références savantes et les jeux de langage. Le rire constitue un instrument critique : il permet de remettre en question les autorités et les habitudes intellectuelles. Gargantua est ainsi une œuvre fondamentale de l’humanisme français, qui associe plaisir narratif, réflexion philosophique et liberté intellectuelle.'
+        ],
+        example: {
+          statement: 'Pourquoi Rabelais utilise-t-il un personnage gigantesque pour critiquer les institutions de son époque ?',
+          calculation: 'Observer les exagérations, les situations impossibles et les décalages entre les personnages et les comportements sociaux représentés.',
+          answer: 'Le gigantisme permet d’amplifier les défauts humains et institutionnels. Le comique devient un moyen de critique sociale et intellectuelle.'
+        },
+        exercise: {
+          question: 'Quelle conception de l’éducation Rabelais défend-il dans Gargantua ?',
+          answer: 'Une éducation humaniste qui associe connaissances, observation, exercice physique, réflexion personnelle et formation morale.'
+        },
+        exercises: [
+          { question: 'En quelle année Gargantua paraît-il ?', answer: 'En 1534.' },
+          { question: 'Quel mouvement intellectuel influence Rabelais ?', answer: 'L’humanisme de la Renaissance.' },
+          { question: 'Quel est le rôle du rire dans le roman ?', answer: 'Il permet de critiquer les institutions, les dogmatismes et les comportements humains.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' },
+          { title: 'Gallica — Ouvrages de référence en lettres et langues', url: 'https://gallica.bnf.fr/selections/fr/html/ouvrages-de-reference-en-lettres-et-langues' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-defense-illustration',
+      title: 'Défense et illustration de la langue française — Joachim du Bellay (1549)',
+      field: 'Littérature française · Renaissance · Humanisme et Pléiade · 1549',
+      summary: 'Comprendre le programme de la Pléiade, la volonté d’enrichir la langue française et l’affirmation d’une littérature nationale inspirée de l’Antiquité.',
+      lesson: {
+        sections: [
+          'Publié en 1549, Défense et illustration de la langue française est un manifeste littéraire de Joachim du Bellay. L’auteur y défend la capacité du français à devenir une langue de création aussi riche que le grec et le latin. À une époque où le latin conserve une place dominante dans les savoirs et les lettres, Du Bellay affirme que le français peut exprimer les idées les plus complexes et produire de grandes œuvres.',
+          'Le manifeste encourage les écrivains à enrichir leur langue par l’imitation des auteurs antiques et italiens, mais aussi par l’invention. Il recommande notamment de développer le vocabulaire, de renouveler les formes poétiques et de travailler les images. L’imitation n’est pas une reproduction servile : elle doit permettre aux écrivains de dépasser leurs modèles en assimilant leurs qualités.',
+          'L’ouvrage est associé à la Pléiade, groupe de poètes qui souhaite donner au français une dignité littéraire nouvelle. Il contribue à l’affirmation de la langue française comme instrument de création savante et poétique. Son importance dépasse la poésie : il participe à la construction d’une conscience linguistique et culturelle à la Renaissance.'
+        ],
+        example: {
+          statement: 'Pourquoi Du Bellay encourage-t-il les écrivains français à imiter les auteurs antiques ?',
+          calculation: 'Distinguer l’imitation créatrice, qui assimile des modèles, de la copie qui reproduit sans inventer.',
+          answer: 'Pour enrichir la langue française, maîtriser de grandes formes littéraires et produire des œuvres originales capables de rivaliser avec les modèles anciens.'
+        },
+        exercise: {
+          question: 'Quel est l’objectif principal de Défense et illustration de la langue française ?',
+          answer: 'Défendre le français comme langue littéraire capable d’exprimer toutes les formes de pensée et de création.'
+        },
+        exercises: [
+          { question: 'En quelle année le manifeste paraît-il ?', answer: 'En 1549.' },
+          { question: 'À quel mouvement littéraire est associé Joachim du Bellay ?', answer: 'La Pléiade.' },
+          { question: 'Que signifie l’imitation créatrice ?', answer: 'S’inspirer des modèles anciens pour produire une œuvre nouvelle et originale.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-amours',
+      title: 'Les Amours — Pierre de Ronsard (1552)',
+      field: 'Littérature française · Renaissance · Poésie lyrique et Pléiade · 1552',
+      summary: 'Étudier le lyrisme amoureux, l’influence de l’Antiquité et le renouvellement de la poésie française par Ronsard.',
+      lesson: {
+        sections: [
+          'Les Amours paraissent en 1552 et constituent l’un des recueils majeurs de Pierre de Ronsard. Le premier ensemble est notamment consacré à Cassandre Salviati. Ronsard reprend des formes et des thèmes de la poésie antique et pétrarquiste pour développer une expression personnelle du sentiment amoureux. La poésie devient un espace où se rencontrent l’expérience affective, la culture savante et le travail formel.',
+          'Le recueil utilise des images naturelles, des références mythologiques et des comparaisons pour représenter la beauté, le désir et la fuite du temps. La nature sert souvent de miroir aux émotions du poète. Les fleurs, les saisons et les éléments naturels permettent d’exprimer la fragilité de la jeunesse et l’urgence de vivre.',
+          'Ronsard renouvelle la poésie française par son ambition musicale et son travail sur les formes fixes, notamment le sonnet. Il participe au programme de la Pléiade, qui veut enrichir la langue française et lui donner une dignité comparable à celle des langues anciennes. Les Amours constituent un repère essentiel de la poésie lyrique française.'
+        ],
+        example: {
+          statement: 'Pourquoi la nature occupe-t-elle une place importante dans la poésie amoureuse de Ronsard ?',
+          calculation: 'Identifier les images naturelles et établir le lien entre leur évolution et les sentiments exprimés.',
+          answer: 'La nature fournit des images permettant de représenter la beauté, le désir, la jeunesse et la fuite du temps.'
+        },
+        exercise: {
+          question: 'Comment Ronsard associe-t-il héritage antique et expression personnelle ?',
+          answer: 'Il reprend des formes et des références de l’Antiquité pour exprimer une expérience amoureuse et une sensibilité propres à son époque.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît le premier recueil des Amours ?', answer: 'En 1552.' },
+          { question: 'À quelle femme le premier ensemble est-il consacré ?', answer: 'Cassandre Salviati.' },
+          { question: 'À quel groupe littéraire Ronsard appartient-il ?', answer: 'La Pléiade.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'Gallica — Histoire de la poésie française de la Renaissance au Romantisme', url: 'https://gallica.bnf.fr/selections/fr/html/ouvrages-de-reference-en-lettres-et-langues' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-heptameron',
+      title: 'L’Heptaméron — Marguerite de Navarre (1559)',
+      field: 'Littérature française · Renaissance · Nouvelle et récit-cadre · 1559',
+      summary: 'Découvrir une œuvre narrative majeure de la Renaissance, fondée sur le récit enchâssé, l’analyse des passions et la réflexion morale.',
+      lesson: {
+        sections: [
+          'L’Heptaméron est publié à titre posthume en 1559. Marguerite de Navarre avait conçu un ensemble de nouvelles organisées autour d’un récit-cadre inspiré notamment du Décaméron de Boccace. Des personnages réunis dans un lieu isolé racontent des histoires afin de passer le temps. Le projet initial prévoyait dix journées de dix récits, mais l’œuvre est restée inachevée à la mort de l’autrice.',
+          'Les nouvelles abordent les relations amoureuses, les conflits conjugaux, les rapports entre hommes et femmes, la religion et les comportements sociaux. Les personnages qui racontent les histoires discutent ensuite leur interprétation. Cette confrontation de points de vue empêche de réduire les récits à des exemples moraux simples : les mêmes événements peuvent susciter des jugements différents.',
+          'L’œuvre témoigne de la culture humaniste de Marguerite de Navarre et de son intérêt pour la complexité de la conscience humaine. Le dispositif narratif met en valeur la parole, la discussion et le débat. L’Heptaméron constitue une étape importante dans l’histoire de la nouvelle française et dans la représentation littéraire des relations sociales.'
+        ],
+        example: {
+          statement: 'Plusieurs personnages discutent une même histoire et en proposent des interprétations différentes. Quel intérêt possède ce procédé ?',
+          calculation: 'Comparer les arguments et les valeurs mobilisés par les différents narrateurs.',
+          answer: 'Il montre que l’interprétation morale dépend du point de vue et que la littérature peut ouvrir un débat plutôt que donner une conclusion unique.'
+        },
+        exercise: {
+          question: 'Pourquoi le récit-cadre est-il essentiel à la construction de L’Heptaméron ?',
+          answer: 'Il relie les nouvelles entre elles et permet aux personnages de discuter leurs significations, créant ainsi une réflexion collective.'
+        },
+        exercises: [
+          { question: 'En quelle année L’Heptaméron paraît-il ?', answer: 'En 1559, après la mort de Marguerite de Navarre.' },
+          { question: 'Quel modèle littéraire inspire notamment son organisation ?', answer: 'Le Décaméron de Boccace.' },
+          { question: 'L’œuvre a-t-elle été achevée ?', answer: 'Non, elle est restée inachevée.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-essais',
+      title: 'Essais — Michel de Montaigne (1580)',
+      field: 'Littérature française · Renaissance · Essai philosophique et humanisme · 1580',
+      summary: 'Comprendre la naissance de l’essai moderne, la connaissance de soi, le doute et la réflexion de Montaigne sur la condition humaine.',
+      lesson: {
+        sections: [
+          'Les deux premiers livres des Essais paraissent en 1580. Michel de Montaigne y développe une forme littéraire nouvelle, dans laquelle l’auteur examine librement des sujets variés à partir de son expérience, de ses lectures et de ses observations. Le mot essai désigne précisément une tentative : Montaigne ne prétend pas posséder une vérité définitive, mais cherche à comprendre en examinant et en confrontant les idées.',
+          'La connaissance de soi constitue un axe essentiel de l’œuvre. Montaigne observe ses habitudes, ses contradictions, ses émotions et les transformations de son jugement. Il refuse de présenter l’être humain comme une réalité stable et parfaitement maîtrisable. Sa célèbre interrogation sur le savoir et l’ignorance invite à reconnaître les limites de la connaissance et à se méfier des certitudes absolues.',
+          'Les Essais abordent également l’éducation, l’amitié, la mort, la politique, la religion et les différences culturelles. Montaigne utilise les auteurs antiques sans renoncer à son jugement personnel. Son écriture, souvent digressive, suit les mouvements de la pensée. L’œuvre fonde une tradition de réflexion personnelle qui influence durablement la philosophie et la littérature européennes.'
+        ],
+        example: {
+          statement: 'Pourquoi Montaigne présente-t-il sa réflexion comme un essai plutôt que comme un système philosophique définitif ?',
+          calculation: 'Comparer une démonstration qui prétend établir une vérité absolue avec une réflexion qui examine des expériences et accepte de se corriger.',
+          answer: 'Parce que Montaigne considère la pensée comme une recherche évolutive et reconnaît les limites du jugement humain.'
+        },
+        exercise: {
+          question: 'Quelle innovation littéraire Montaigne apporte-t-il avec les Essais ?',
+          answer: 'Il développe une forme souple de réflexion personnelle qui associe expérience, culture, observation et examen critique.'
+        },
+        exercises: [
+          { question: 'En quelle année paraissent les deux premiers livres des Essais ?', answer: 'En 1580.' },
+          { question: 'Que signifie le mot essai dans le projet de Montaigne ?', answer: 'Une tentative de réflexion et d’examen, sans prétention à une vérité définitive.' },
+          { question: 'Quel est l’un des thèmes centraux de l’œuvre ?', answer: 'La connaissance de soi et les limites du jugement humain.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    // XVIIe SIÈCLE
+
+    {
+      id: 'litterature-oeuvres-francaises-cid',
+      title: 'Le Cid — Pierre Corneille (1637)',
+      field: 'Littérature française · XVIIe siècle · Théâtre classique et tragi-comédie · 1637',
+      summary: 'Étudier le conflit entre amour et honneur, la construction dramatique et la place du devoir dans le théâtre de Corneille.',
+      lesson: {
+        sections: [
+          'Le Cid est représenté en 1637 et publié la même année. Pierre Corneille s’inspire d’une pièce espagnole de Guillén de Castro et de la légende de Rodrigo Díaz de Vivar. L’intrigue met en scène Rodrigue et Chimène, deux jeunes gens amoureux dont les familles sont opposées par une querelle d’honneur. Rodrigue doit choisir entre son amour et son devoir envers son père.',
+          'Le conflit dramatique repose sur l’opposition de valeurs également importantes. Rodrigue et Chimène ne peuvent satisfaire simultanément leur amour et les exigences sociales de l’honneur familial. Les personnages sont confrontés à des décisions qui les obligent à sacrifier une partie de leurs désirs. Cette tension donne au théâtre cornélien sa dimension héroïque.',
+          'La pièce provoque une querelle littéraire importante, notamment sur sa vraisemblance, ses règles dramatiques et sa conformité aux attentes du théâtre régulier. L’Académie française intervient dans la controverse. Le Cid reste une œuvre majeure parce qu’il met en scène la grandeur morale, le conflit intérieur et la difficulté de concilier sentiments personnels et devoirs collectifs.'
+        ],
+        example: {
+          statement: 'Rodrigue aime Chimène mais doit défendre l’honneur de son père. Quel conflit dramatique apparaît ?',
+          calculation: 'Identifier les deux valeurs opposées et expliquer pourquoi le personnage ne peut les satisfaire simultanément.',
+          answer: 'Le conflit entre amour personnel et devoir familial, au cœur du théâtre cornélien.'
+        },
+        exercise: {
+          question: 'Pourquoi Le Cid est-il associé au théâtre de l’honneur ?',
+          answer: 'Parce que les personnages organisent leurs décisions autour de la réputation, du devoir familial et de la reconnaissance sociale.'
+        },
+        exercises: [
+          { question: 'En quelle année Le Cid est-il représenté ?', answer: 'En 1637.' },
+          { question: 'Quel est le nom du héros ?', answer: 'Rodrigue.' },
+          { question: 'Quel conflit structure la pièce ?', answer: 'L’opposition entre l’amour et l’honneur.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-misanthrope',
+      title: 'Le Misanthrope — Molière (1666)',
+      field: 'Littérature française · XVIIe siècle · Comédie de caractère et satire sociale · 1666',
+      summary: 'Analyser la critique de l’hypocrisie mondaine, le personnage d’Alceste et les contradictions entre sincérité personnelle et vie sociale.',
+      lesson: {
+        sections: [
+          'Le Misanthrope est créé au Palais-Royal en 1666. Molière y met en scène Alceste, homme qui refuse les conventions de la politesse mondaine et exige une sincérité absolue. Pourtant, il est amoureux de Célimène, jeune femme qui apprécie les jeux de société et les conversations spirituelles. Cette contradiction constitue le moteur de la comédie.',
+          'La pièce examine les comportements d’une société dominée par les apparences, la flatterie et les stratégies de réputation. Alceste dénonce ces pratiques, mais son intransigeance le rend lui-même difficile à vivre. Molière ne présente donc pas simplement un héros vertueux face à un monde corrompu : il montre également les limites d’une sincérité qui refuse toute adaptation aux autres.',
+          'La comédie de caractère repose sur l’exagération d’un trait psychologique. Alceste incarne l’exigence de vérité, mais son refus des compromis produit des conflits permanents. Le rire permet de mettre à distance les comportements sociaux et d’interroger les excès individuels. Le Misanthrope demeure une œuvre centrale dans l’analyse des relations entre morale, langage et société.'
+        ],
+        example: {
+          statement: 'Pourquoi Alceste est-il à la fois un personnage critique de la société et une figure comique ?',
+          calculation: 'Comparer la justesse de ses critiques et les conséquences de son refus de toute nuance dans les relations humaines.',
+          answer: 'Il dénonce réellement l’hypocrisie, mais son intransigeance devient excessive et révèle ses propres contradictions.'
+        },
+        exercise: {
+          question: 'Quelle contradiction centrale caractérise Alceste ?',
+          answer: 'Il exige une sincérité absolue tout en étant amoureux de Célimène, qui maîtrise parfaitement les conventions mondaines qu’il condamne.'
+        },
+        exercises: [
+          { question: 'En quelle année Le Misanthrope est-il créé ?', answer: 'En 1666.' },
+          { question: 'Quel est le nom du personnage principal ?', answer: 'Alceste.' },
+          { question: 'Quel défaut social la pièce critique-t-elle particulièrement ?', answer: 'L’hypocrisie et la flatterie mondaines.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-fables',
+      title: 'Fables — Jean de La Fontaine (1668)',
+      field: 'Littérature française · XVIIe siècle · Poésie narrative et apologue · 1668',
+      summary: 'Découvrir la portée morale, politique et sociale des Fables, ainsi que l’art de La Fontaine dans la narration en vers.',
+      lesson: {
+        sections: [
+          'Le premier recueil des Fables paraît en 1668. Jean de La Fontaine s’inspire notamment d’Ésope et de Phèdre, mais transforme les récits hérités en créations poétiques originales. Les animaux personnifiés représentent des comportements humains et permettent d’observer les rapports de force, les défauts et les contradictions de la société.',
+          'Chaque fable associe généralement un récit bref et une portée morale. La morale peut apparaître explicitement ou être laissée à la réflexion du lecteur. La Fontaine ne se contente pas de transmettre une leçon : il montre souvent les limites de la justice, les effets de la puissance et la difficulté des faibles à résister aux plus forts.',
+          'La diversité des mètres, le rythme, les dialogues et les changements de ton donnent aux fables une grande vivacité. Le fabuliste associe simplicité apparente et complexité sociale. Les animaux permettent de représenter les hommes sans les désigner directement, ce qui donne au recueil une portée critique durable.'
+        ],
+        example: {
+          statement: 'Pourquoi La Fontaine utilise-t-il des animaux pour représenter les comportements humains ?',
+          calculation: 'Repérer les caractéristiques humaines attribuées aux animaux et établir leur correspondance avec des comportements sociaux.',
+          answer: 'L’animalisation rend les situations plus accessibles et permet une critique indirecte des rapports de pouvoir et des défauts humains.'
+        },
+        exercise: {
+          question: 'Qu’est-ce qu’un apologue et pourquoi les Fables en sont-elles un exemple ?',
+          answer: 'Un apologue est un récit bref qui transmet une réflexion morale. Les Fables associent narration, personnages symboliques et enseignement.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît le premier recueil des Fables ?', answer: 'En 1668.' },
+          { question: 'Quels auteurs antiques ont notamment inspiré La Fontaine ?', answer: 'Ésope et Phèdre.' },
+          { question: 'Quelle est la fonction de la morale ?', answer: 'Elle propose une réflexion sur les comportements humains et les rapports sociaux.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'Gallica — Ouvrages de référence en lettres et langues', url: 'https://gallica.bnf.fr/selections/fr/html/ouvrages-de-reference-en-lettres-et-langues' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-pensees',
+      title: 'Pensées — Blaise Pascal (1670)',
+      field: 'Littérature française · XVIIe siècle · Philosophie, apologétique et prose fragmentaire · 1670',
+      summary: 'Étudier la réflexion pascalienne sur la condition humaine, la raison, la foi, le divertissement et les limites du savoir.',
+      lesson: {
+        sections: [
+          'Les Pensées paraissent à titre posthume en 1670. Elles rassemblent des fragments laissés par Blaise Pascal en vue d’une grande œuvre apologétique destinée à défendre la foi chrétienne. Le projet n’a pas été achevé. Les éditeurs ont organisé les fragments après sa mort, ce qui explique que les éditions modernes présentent des classements et des interprétations différentes.',
+          'Pascal analyse la condition humaine comme une tension entre grandeur et misère. L’être humain possède une capacité de réflexion exceptionnelle, mais il reste fragile, limité et conscient de sa finitude. Le divertissement désigne les activités par lesquelles les individus évitent de penser à leur condition et à leur mortalité. Cette analyse associe philosophie morale, observation psychologique et réflexion religieuse.',
+          'La forme fragmentaire contribue à la puissance de l’œuvre. Les pensées sont parfois des raisonnements construits, parfois des formules brèves ou des intuitions. Le lecteur doit reconstruire les liens entre les fragments. Pascal montre également que la raison humaine possède des limites et qu’elle ne peut répondre seule à toutes les questions fondamentales.'
+        ],
+        example: {
+          statement: 'Pourquoi Pascal considère-t-il le divertissement comme une manière d’éviter la réflexion sur la condition humaine ?',
+          calculation: 'Comparer les occupations qui absorbent l’individu et les questions existentielles qu’elles lui permettent de ne pas affronter.',
+          answer: 'Le divertissement détourne l’attention de la finitude, de la fragilité et des interrogations fondamentales de l’existence.'
+        },
+        exercise: {
+          question: 'Que signifie la tension entre grandeur et misère chez Pascal ?',
+          answer: 'L’être humain est capable de penser et de connaître, mais il reste fragile, limité et confronté à sa finitude.'
+        },
+        exercises: [
+          { question: 'En quelle année les Pensées paraissent-elles ?', answer: 'En 1670, après la mort de Pascal.' },
+          { question: 'Quel était le projet initial de Pascal ?', answer: 'Une apologie de la religion chrétienne.' },
+          { question: 'Que désigne le divertissement ?', answer: 'Les occupations qui détournent l’être humain de la réflexion sur sa condition.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-phedre',
+      title: 'Phèdre — Jean Racine (1677)',
+      field: 'Littérature française · XVIIe siècle · Tragédie classique · 1677',
+      summary: 'Étudier la tragédie racinienne, la passion destructrice, la fatalité et les règles de composition du théâtre classique.',
+      lesson: {
+        sections: [
+          'Phèdre est représentée pour la première fois en 1677. Jean Racine reprend un sujet mythologique issu de la tradition grecque et romaine. Phèdre, épouse de Thésée, éprouve une passion interdite pour Hippolyte, fils de son mari. La tragédie se développe autour de cette passion, de la culpabilité du personnage et des conséquences irréversibles des paroles et des décisions.',
+          'La tragédie racinienne repose sur l’analyse des passions. Les personnages comprennent souvent le caractère destructeur de leurs désirs, mais ne parviennent pas à s’en libérer. Le langage révèle les contradictions intérieures et transforme la parole en lieu de lutte entre raison, désir, honte et culpabilité.',
+          'La pièce respecte les grandes exigences du théâtre classique : unité de temps, de lieu et d’action, concentration dramatique et vraisemblance. Racine réduit les événements représentés directement et privilégie les récits, les confidences et les confrontations verbales. Cette sobriété renforce l’intensité psychologique de la tragédie.'
+        ],
+        example: {
+          statement: 'Pourquoi Phèdre ne parvient-elle pas à maîtriser sa passion malgré sa conscience de son caractère interdit ?',
+          calculation: 'Distinguer la connaissance morale du personnage et sa capacité réelle à agir conformément à cette connaissance.',
+          answer: 'La tragédie montre le conflit entre la raison et une passion qui domine progressivement la volonté.'
+        },
+        exercise: {
+          question: 'Quelle place la passion occupe-t-elle dans le théâtre de Racine ?',
+          answer: 'Elle constitue une force intérieure qui oppose le désir à la raison et entraîne les personnages vers des conséquences tragiques.'
+        },
+        exercises: [
+          { question: 'En quelle année Phèdre est-elle créée ?', answer: 'En 1677.' },
+          { question: 'Qui est l’objet de la passion de Phèdre ?', answer: 'Hippolyte.' },
+          { question: 'Quelles sont les trois unités du théâtre classique ?', answer: 'Unité de temps, unité de lieu et unité d’action.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-princesse-cleves',
+      title: 'La Princesse de Clèves — Madame de Lafayette (1678)',
+      field: 'Littérature française · XVIIe siècle · Roman psychologique et historique · 1678',
+      summary: 'Comprendre la naissance du roman psychologique moderne à travers l’analyse des sentiments, du devoir et des contraintes de la société de cour.',
+      lesson: {
+        sections: [
+          'La Princesse de Clèves paraît anonymement en 1678. Madame de Lafayette situe son récit à la cour d’Henri II, au XVIe siècle. Mademoiselle de Chartres épouse le prince de Clèves, mais éprouve une passion pour le duc de Nemours. L’intrigue repose sur le conflit entre les sentiments intérieurs, les obligations matrimoniales et les normes sociales de la cour.',
+          'Le roman accorde une place centrale à l’analyse psychologique. Les personnages observent leurs propres sentiments, interprètent les gestes d’autrui et tentent de contrôler leurs désirs. L’aveu de la passion au mari constitue une scène essentielle, car il révèle la difficulté de concilier sincérité, fidélité et préservation de soi.',
+          'L’œuvre se distingue par la sobriété de son écriture et la profondeur de son analyse morale. Le cadre historique permet de représenter une société dominée par l’apparence, la réputation et les stratégies de pouvoir. La Princesse de Clèves est souvent considérée comme un jalon majeur dans l’évolution du roman psychologique français.'
+        ],
+        example: {
+          statement: 'Pourquoi la princesse refuse-t-elle de suivre simplement son désir amoureux ?',
+          calculation: 'Mettre en relation son sentiment, ses engagements matrimoniaux, sa conscience morale et les conséquences sociales de ses choix.',
+          answer: 'Elle cherche à préserver sa liberté morale et à ne pas se laisser entièrement gouverner par la passion.'
+        },
+        exercise: {
+          question: 'En quoi le roman est-il psychologique ?',
+          answer: 'Il accorde une place centrale à l’analyse des sentiments, aux hésitations intérieures et aux conflits entre désir et devoir.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1678.' },
+          { question: 'Qui est l’autrice ?', answer: 'Madame de Lafayette.' },
+          { question: 'Quel conflit structure le récit ?', answer: 'Le conflit entre passion amoureuse, devoir conjugal et exigences sociales.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-caracteres',
+      title: 'Les Caractères — Jean de La Bruyère (1688)',
+      field: 'Littérature française · XVIIe siècle · Moraliste et littérature d’observation · 1688',
+      summary: 'Analyser l’art du portrait, la critique des comportements sociaux et la tradition moraliste de La Bruyère.',
+      lesson: {
+        sections: [
+          'La première édition des Caractères paraît en 1688. Jean de La Bruyère s’inspire des Caractères de Théophraste, qu’il traduit et complète par ses propres observations. L’œuvre rassemble des remarques, des portraits, des réflexions et des maximes sur les comportements humains. Elle propose une observation minutieuse de la société française du XVIIe siècle.',
+          'La Bruyère décrit les courtisans, les puissants, les avares, les prétentieux et les individus dominés par le désir de reconnaissance. Les portraits ne sont pas seulement des descriptions individuelles : ils révèlent des types de comportements et des mécanismes sociaux. L’écriture moraliste cherche à rendre visibles les contradictions entre les apparences et les motivations réelles.',
+          'Le style repose sur la concision, l’ironie, l’antithèse et la formule frappante. Les remarques courtes donnent au lecteur l’impression d’une observation directe, tandis que les portraits plus développés mettent en scène les ridicules sociaux. L’œuvre constitue un témoignage littéraire important sur la société de cour et sur les ambitions de la littérature moraliste.'
+        ],
+        example: {
+          statement: 'Pourquoi La Bruyère construit-il des portraits plutôt que de raconter une seule intrigue continue ?',
+          calculation: 'Observer comment chaque portrait isole un comportement et le transforme en exemple général.',
+          answer: 'Le portrait permet de concentrer l’attention sur un défaut ou une attitude et de proposer une critique morale et sociale.'
+        },
+        exercise: {
+          question: 'Qu’est-ce qu’un moraliste dans la littérature classique ?',
+          answer: 'Un écrivain qui observe les comportements humains et analyse les passions, les défauts et les mécanismes sociaux.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît la première édition des Caractères ?', answer: 'En 1688.' },
+          { question: 'Quel auteur antique inspire le projet de La Bruyère ?', answer: 'Théophraste.' },
+          { question: 'Quel procédé domine dans l’œuvre ?', answer: 'Le portrait moral et social.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    // XVIIIe SIÈCLE : LES LUMIÈRES
+
+    {
+      id: 'litterature-oeuvres-francaises-lettres-persanes',
+      title: 'Lettres persanes — Montesquieu (1721)',
+      field: 'Littérature française · XVIIIe siècle · Roman épistolaire et Lumières · 1721',
+      summary: 'Étudier le regard étranger comme instrument de critique sociale, religieuse et politique.',
+      lesson: {
+        sections: [
+          'Les Lettres persanes paraissent anonymement en 1721 à Amsterdam. Montesquieu imagine la correspondance de voyageurs persans, notamment Usbek et Rica, qui découvrent la société française. Leurs lettres décrivent les institutions, les habitudes, les croyances et les contradictions de la société européenne. Le regard extérieur permet de rendre étranges des pratiques que les habitants considèrent comme normales.',
+          'Le roman utilise le décalage culturel pour développer une critique des institutions et des préjugés. Les voyageurs observent notamment la monarchie, les rapports religieux, la condition des femmes et les comportements mondains. La diversité des correspondants permet de multiplier les perspectives et d’éviter un discours unique.',
+          'La forme épistolaire donne une grande liberté au récit. Les lettres peuvent être descriptives, philosophiques, satiriques ou personnelles. Le livre participe pleinement à l’esprit des Lumières en encourageant l’examen critique des coutumes et des pouvoirs. Il montre que les sociétés doivent être observées et comparées plutôt qu’acceptées sans réflexion.'
+        ],
+        example: {
+          statement: 'Pourquoi Montesquieu choisit-il des voyageurs étrangers pour critiquer la société française ?',
+          calculation: 'Comparer le regard familier des habitants et le regard extérieur des voyageurs.',
+          answer: 'Le regard étranger révèle le caractère relatif des habitudes sociales et permet de critiquer les institutions sans adopter directement le point de vue dominant.'
+        },
+        exercise: {
+          question: 'Quelle fonction remplit le regard étranger dans les Lettres persanes ?',
+          answer: 'Il transforme les habitudes françaises en objets d’étonnement et permet une critique des institutions et des préjugés.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1721.' },
+          { question: 'Quels sont les deux principaux voyageurs ?', answer: 'Usbek et Rica.' },
+          { question: 'Quel genre littéraire structure l’œuvre ?', answer: 'Le roman épistolaire.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-manon-lescaut',
+      title: 'Manon Lescaut — Abbé Prévost (1731)',
+      field: 'Littérature française · XVIIIe siècle · Roman sentimental et moral · 1731',
+      summary: 'Analyser la passion amoureuse, l’ambiguïté morale et la représentation des conflits entre désir, argent et ordre social.',
+      lesson: {
+        sections: [
+          'L’Histoire du chevalier des Grieux et de Manon Lescaut paraît en 1731 dans les Mémoires et aventures d’un homme de qualité de l’abbé Prévost. Le récit présente la passion de Des Grieux pour Manon, jeune femme dont les choix sont influencés par le désir de confort matériel et de sécurité. Leur relation les conduit à des situations de dépendance, de transgression et de conflit avec la société.',
+          'Le roman explore les contradictions de la passion. Des Grieux connaît les dangers de sa relation, mais reste incapable de s’en détacher. Manon est également un personnage complexe, dont les décisions ne peuvent être réduites à une simple opposition entre vertu et corruption. L’argent, le statut social et les contraintes économiques jouent un rôle majeur dans leur trajectoire.',
+          'La narration à la première personne donne accès à la sensibilité de Des Grieux, mais impose aussi une distance critique : le lecteur reçoit les événements à travers le regard d’un personnage passionné. Cette subjectivité rend le récit émotionnellement intense et moralement ambigu. Manon Lescaut annonce plusieurs caractéristiques du roman moderne, notamment l’importance de la psychologie et de la narration subjective.'
+        ],
+        example: {
+          statement: 'Pourquoi faut-il distinguer les faits racontés et le jugement de Des Grieux sur Manon ?',
+          calculation: 'Identifier les événements et les commentaires affectifs du narrateur, puis comparer leurs effets.',
+          answer: 'Parce que Des Grieux raconte sous l’influence de sa passion ; son témoignage est subjectif et peut orienter le jugement du lecteur.'
+        },
+        exercise: {
+          question: 'Quel rôle l’argent joue-t-il dans le destin des personnages ?',
+          answer: 'Il conditionne leur sécurité, leurs choix et leur place sociale, et nourrit les tensions entre amour et intérêt matériel.'
+        },
+        exercises: [
+          { question: 'En quelle année Manon Lescaut paraît-il ?', answer: 'En 1731.' },
+          { question: 'Qui raconte principalement l’histoire ?', answer: 'Le chevalier des Grieux.' },
+          { question: 'Quel conflit traverse le roman ?', answer: 'Le conflit entre passion amoureuse, intérêt matériel et normes sociales.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-candide',
+      title: 'Candide — Voltaire (1759)',
+      field: 'Littérature française · XVIIIe siècle · Conte philosophique et Lumières · 1759',
+      summary: 'Étudier l’ironie voltairienne, la critique de l’optimisme philosophique et la réflexion sur la guerre, le fanatisme et le travail.',
+      lesson: {
+        sections: [
+          'Candide paraît anonymement en 1759. Voltaire raconte le parcours d’un jeune homme élevé dans l’idée que tout arrive pour le mieux dans le meilleur des mondes possibles. Après son expulsion du château de Thunder-ten-tronckh, Candide traverse de nombreux pays et découvre la guerre, les catastrophes naturelles, l’intolérance et les injustices.',
+          'Le conte philosophique utilise l’accumulation d’événements extrêmes pour mettre à l’épreuve les systèmes intellectuels qui prétendent expliquer le monde de manière harmonieuse. Pangloss défend une version caricaturale de l’optimisme philosophique. Les expériences de Candide montrent les limites d’une théorie lorsqu’elle ignore la souffrance réelle et les responsabilités humaines.',
+          'L’ironie est le principal instrument de Voltaire. Le narrateur adopte parfois un ton neutre pour raconter des événements atroces, ce qui accentue leur absurdité. La conclusion valorise une action concrète et limitée : cultiver son jardin. Cette formule invite à préférer le travail, la responsabilité et l’amélioration de la vie quotidienne aux spéculations stériles.'
+        ],
+        example: {
+          statement: 'Pourquoi Voltaire juxtapose-t-il des catastrophes et des discours optimistes ?',
+          calculation: 'Comparer les explications théoriques des personnages et les événements qui les contredisent.',
+          answer: 'Le décalage produit une ironie qui révèle les limites d’un optimisme abstrait face aux souffrances humaines.'
+        },
+        exercise: {
+          question: 'Que signifie la conclusion « Il faut cultiver notre jardin » ?',
+          answer: 'Elle valorise l’action concrète, le travail et la responsabilité plutôt que les spéculations qui ne changent pas la réalité.'
+        },
+        exercises: [
+          { question: 'En quelle année Candide paraît-il ?', answer: 'En 1759.' },
+          { question: 'Quel personnage défend l’optimisme caricaturé par Voltaire ?', answer: 'Pangloss.' },
+          { question: 'À quel genre appartient l’œuvre ?', answer: 'Au conte philosophique.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-confessions',
+      title: 'Les Confessions — Jean-Jacques Rousseau (1782–1789)',
+      field: 'Littérature française · XVIIIe siècle · Autobiographie et préromantisme · 1782–1789',
+      summary: 'Comprendre la naissance de l’autobiographie moderne, le récit de soi et la construction d’une identité par l’écriture.',
+      lesson: {
+        sections: [
+          'Les Confessions sont publiées en deux parties, en 1782 et 1789, après la mort de Rousseau pour la seconde partie. L’auteur entreprend de raconter sa vie depuis son enfance et affirme vouloir présenter son individualité dans toute sa singularité. Il ne cherche pas uniquement à transmettre des événements : il veut aussi expliquer ses sentiments, ses intentions et la manière dont il comprend son propre parcours.',
+          'L’œuvre repose sur un pacte autobiographique : l’auteur, le narrateur et le personnage principal renvoient à la même personne. Toutefois, le récit reste une reconstruction rétrospective. Rousseau écrit depuis le présent et sélectionne les souvenirs qu’il considère significatifs. Cette distance entre l’expérience vécue et sa narration invite à réfléchir à la mémoire et à la subjectivité.',
+          'Rousseau développe une écriture attentive aux émotions, à la sensibilité et aux expériences individuelles. Il évoque ses fautes, ses contradictions et les injustices qu’il estime avoir subies. L’autobiographie devient un moyen de défendre son identité et de rechercher une vérité personnelle. Les Confessions influencent profondément la littérature autobiographique moderne.'
+        ],
+        example: {
+          statement: 'Pourquoi un récit autobiographique ne constitue-t-il pas une reproduction exacte du passé ?',
+          calculation: 'Distinguer l’événement vécu, le souvenir conservé et le récit reconstruit au moment de l’écriture.',
+          answer: 'La mémoire sélectionne et transforme les souvenirs ; l’écriture les organise depuis le point de vue du présent.'
+        },
+        exercise: {
+          question: 'Qu’est-ce que le pacte autobiographique ?',
+          answer: 'Un engagement par lequel l’auteur présente le récit comme celui de sa propre vie, en reliant auteur, narrateur et personnage principal.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît la première partie des Confessions ?', answer: 'En 1782.' },
+          { question: 'En quelle année paraît la seconde partie ?', answer: 'En 1789.' },
+          { question: 'Quel genre littéraire l’œuvre contribue-t-elle à développer ?', answer: 'L’autobiographie moderne.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-liaisons-dangereuses',
+      title: 'Les Liaisons dangereuses — Choderlos de Laclos (1782)',
+      field: 'Littérature française · XVIIIe siècle · Roman épistolaire et analyse sociale · 1782',
+      summary: 'Analyser la manipulation, le pouvoir du langage et la critique des rapports sociaux dans le roman épistolaire de Laclos.',
+      lesson: {
+        sections: [
+          'Les Liaisons dangereuses paraissent en 1782. Pierre Choderlos de Laclos construit son roman à partir d’une correspondance entre plusieurs personnages, notamment la marquise de Merteuil et le vicomte de Valmont. Ces deux aristocrates utilisent la séduction et la manipulation pour contrôler les relations sociales et affectives de leur entourage.',
+          'La forme épistolaire permet au lecteur de comparer plusieurs versions d’un même événement. Chaque personnage écrit en fonction de ses intérêts, de ses destinataires et de l’image qu’il souhaite donner de lui-même. Les lettres deviennent des instruments de pouvoir : elles servent à convaincre, séduire, dissimuler et organiser des stratégies.',
+          'Le roman propose une critique de la société aristocratique et de ses rapports de domination. La liberté apparente des personnages repose sur une maîtrise du langage et sur une connaissance précise des faiblesses d’autrui. L’œuvre révèle cependant la fragilité de cette maîtrise : les manipulations finissent par produire des conséquences que leurs auteurs ne contrôlent plus.'
+        ],
+        example: {
+          statement: 'Pourquoi le lecteur ne doit-il pas considérer toutes les lettres comme des témoignages parfaitement sincères ?',
+          calculation: 'Identifier le destinataire, l’objectif de l’auteur et les informations que chaque lettre choisit de révéler ou de cacher.',
+          answer: 'Chaque lettre est une stratégie de communication. Elle peut présenter une version intéressée ou partielle des événements.'
+        },
+        exercise: {
+          question: 'Comment la forme épistolaire participe-t-elle à la critique sociale du roman ?',
+          answer: 'Elle montre comment le langage sert à construire une réputation, manipuler les relations et exercer un pouvoir sur autrui.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1782.' },
+          { question: 'Quels sont les deux personnages manipulateurs centraux ?', answer: 'La marquise de Merteuil et le vicomte de Valmont.' },
+          { question: 'Quel est le genre du roman ?', answer: 'Le roman épistolaire.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-mariage-figaro',
+      title: 'Le Mariage de Figaro — Beaumarchais (1784)',
+      field: 'Littérature française · XVIIIe siècle · Comédie et critique sociale · 1784',
+      summary: 'Étudier la critique des privilèges, la satire de l’aristocratie et la dimension politique du théâtre de Beaumarchais.',
+      lesson: {
+        sections: [
+          'Le Mariage de Figaro est créé à Paris en 1784 après plusieurs années de difficultés liées à la censure. Beaumarchais y reprend les personnages du Barbier de Séville. Figaro doit empêcher le comte Almaviva d’exercer son pouvoir pour obtenir les faveurs de Suzanne, sa future épouse. L’intrigue mêle quiproquos, déguisements, révélations et affrontements sociaux.',
+          'La pièce critique les privilèges de naissance et les abus de pouvoir. Figaro, personnage d’origine modeste, revendique son intelligence et son expérience face à une aristocratie qui bénéficie d’avantages institutionnels. Sa célèbre tirade sur les inégalités met en cause une société où la naissance détermine trop souvent les possibilités individuelles.',
+          'La comédie utilise le rire pour aborder des questions politiques et sociales sensibles. Le langage devient un instrument de résistance et de revendication. L’œuvre est souvent considérée comme un repère de la critique de l’Ancien Régime, même si son interprétation historique doit tenir compte de la diversité de ses enjeux dramatiques.'
+        ],
+        example: {
+          statement: 'Comment Figaro conteste-t-il la supériorité sociale du comte ?',
+          calculation: 'Comparer les privilèges liés à la naissance et les qualités personnelles revendiquées par Figaro.',
+          answer: 'Il affirme que l’intelligence, le travail et l’expérience peuvent avoir davantage de valeur que les privilèges héréditaires.'
+        },
+        exercise: {
+          question: 'Pourquoi Le Mariage de Figaro est-il considéré comme une comédie politique ?',
+          answer: 'Parce qu’il utilise les conflits comiques pour critiquer les privilèges, les abus de pouvoir et les inégalités de l’Ancien Régime.'
+        },
+        exercises: [
+          { question: 'En quelle année la pièce est-elle créée ?', answer: 'En 1784.' },
+          { question: 'Qui est le personnage principal ?', answer: 'Figaro.' },
+          { question: 'Quelle institution ou structure sociale est particulièrement critiquée ?', answer: 'Les privilèges aristocratiques et les abus liés à la naissance.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-jacques-fataliste',
+      title: 'Jacques le Fataliste et son maître — Denis Diderot (1796)',
+      field: 'Littérature française · XVIIIe siècle · Roman philosophique et expérimental · 1796',
+      summary: 'Découvrir les jeux narratifs de Diderot, la réflexion sur le déterminisme et la remise en question des conventions romanesques.',
+      lesson: {
+        sections: [
+          'Jacques le Fataliste et son maître est publié à titre posthume en 1796, bien que sa rédaction remonte principalement aux années 1760 et 1770. Le roman raconte le voyage de Jacques et de son maître, qui discutent de liberté, de destin et de causalité. Le récit est régulièrement interrompu par des anecdotes, des histoires secondaires et les interventions du narrateur.',
+          'Jacques affirme que tout est écrit là-haut, ce qui introduit une réflexion sur le déterminisme. Ses aventures permettent de confronter cette conception à la responsabilité individuelle et aux choix humains. Diderot ne transforme pas le roman en traité philosophique : il fait du dialogue et de l’humour les instruments d’une interrogation ouverte.',
+          'L’œuvre bouleverse les conventions du roman traditionnel. Le narrateur interpelle le lecteur, refuse parfois de raconter ce que celui-ci attend et attire l’attention sur la fabrication du récit. Cette dimension métanarrative fait de Jacques le Fataliste une œuvre particulièrement moderne, qui interroge la liberté des personnages et celle de l’écrivain.'
+        ],
+        example: {
+          statement: 'Pourquoi le narrateur interrompt-il régulièrement l’histoire principale ?',
+          calculation: 'Observer les récits secondaires et les commentaires qui déplacent l’attention du lecteur.',
+          answer: 'Les interruptions mettent en évidence la construction artificielle du roman et permettent de discuter les idées philosophiques qui traversent l’intrigue.'
+        },
+        exercise: {
+          question: 'En quoi Jacques le Fataliste renouvelle-t-il le roman ?',
+          answer: 'Il joue avec la narration, multiplie les récits enchâssés et fait intervenir le narrateur pour questionner les conventions du genre.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1796, après la mort de Diderot.' },
+          { question: 'Quel thème philosophique domine les discussions de Jacques ?', answer: 'Le déterminisme et la liberté humaine.' },
+          { question: 'Quel procédé narratif rend le lecteur conscient de la construction du récit ?', answer: 'Les interventions du narrateur et les ruptures métanarratives.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    // XIXe SIÈCLE
+
+    {
+      id: 'litterature-oeuvres-francaises-rene',
+      title: 'René — François-René de Chateaubriand (1802)',
+      field: 'Littérature française · XIXe siècle · Préromantisme et mélancolie · 1802',
+      summary: 'Étudier la naissance du mal du siècle, l’expression de la sensibilité individuelle et l’influence de Chateaubriand sur le romantisme.',
+      lesson: {
+        sections: [
+          'René paraît en 1802 dans Le Génie du christianisme. François-René de Chateaubriand y présente un jeune homme qui éprouve un profond sentiment de solitude et d’insatisfaction. Incapable de trouver une place stable dans le monde, René voyage et cherche un sens à son existence sans parvenir à apaiser son malaise intérieur.',
+          'Le personnage incarne une sensibilité nouvelle, caractérisée par l’ennui, la rêverie, le désir d’absolu et le sentiment d’inadaptation. Ces traits annoncent le mal du siècle romantique. La nature devient un espace privilégié où le personnage projette ses émotions : les paysages reflètent son état intérieur et donnent une forme sensible à son inquiétude.',
+          'Le récit contribue à renouveler l’expression de la subjectivité dans la littérature française. La solitude n’est plus seulement une situation sociale : elle devient une expérience existentielle. René influence durablement les écrivains romantiques et participe à la formation d’un personnage littéraire dominé par la mélancolie et la recherche d’un idéal inaccessible.'
+        ],
+        example: {
+          statement: 'Pourquoi les paysages de René reflètent-ils souvent ses sentiments ?',
+          calculation: 'Comparer les descriptions naturelles et les états émotionnels du personnage.',
+          answer: 'La nature fonctionne comme un miroir de la sensibilité et transforme les émotions en images poétiques.'
+        },
+        exercise: {
+          question: 'Qu’est-ce que le mal du siècle dans la littérature romantique ?',
+          answer: 'Un sentiment de malaise, d’ennui et d’inadaptation éprouvé par un individu qui ne trouve pas sa place dans le monde.'
+        },
+        exercises: [
+          { question: 'En quelle année René paraît-il ?', answer: 'En 1802.' },
+          { question: 'Quel écrivain en est l’auteur ?', answer: 'François-René de Chateaubriand.' },
+          { question: 'À quel mouvement littéraire l’œuvre annonce-t-elle ?', answer: 'Le romantisme.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-rouge-noir',
+      title: 'Le Rouge et le Noir — Stendhal (1830)',
+      field: 'Littérature française · XIXe siècle · Roman réaliste et psychologique · 1830',
+      summary: 'Analyser l’ambition sociale de Julien Sorel, les tensions de la société postnapoléonienne et la naissance du roman psychologique moderne.',
+      lesson: {
+        sections: [
+          'Le Rouge et le Noir paraît en 1830. Stendhal raconte l’ascension sociale de Julien Sorel, jeune homme d’origine modeste qui rêve d’échapper à sa condition. Intelligent et ambitieux, il cherche à progresser dans une société où les hiérarchies de naissance et les stratégies politiques limitent les possibilités individuelles.',
+          'Le roman représente la France de la Restauration, marquée par le retour de la monarchie et par les tensions entre héritage révolutionnaire, ambition personnelle et ordre social. Le titre a suscité de nombreuses interprétations, notamment autour de l’armée et de l’Église, mais aucune explication unique ne doit être considérée comme certaine.',
+          'Stendhal analyse les sentiments et les contradictions de Julien avec une grande précision. Le personnage oscille entre ambition, amour, orgueil et désir de reconnaissance. Le roman associe observation sociale et exploration psychologique, annonçant plusieurs caractéristiques du réalisme et du roman moderne.'
+        ],
+        example: {
+          statement: 'Pourquoi Julien Sorel considère-t-il l’ascension sociale comme un combat personnel ?',
+          calculation: 'Relier ses origines modestes, ses ambitions et les obstacles imposés par la hiérarchie sociale.',
+          answer: 'Parce que son parcours dépend de sa capacité à franchir des barrières sociales qui ne reposent pas uniquement sur le mérite individuel.'
+        },
+        exercise: {
+          question: 'Comment Stendhal associe-t-il analyse psychologique et critique sociale ?',
+          answer: 'Il décrit les ambitions et les sentiments de Julien tout en montrant comment ils sont conditionnés par les structures sociales de son époque.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1830.' },
+          { question: 'Quel est le nom du personnage principal ?', answer: 'Julien Sorel.' },
+          { question: 'Sous quel régime politique se déroule principalement l’histoire ?', answer: 'La Restauration.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-notre-dame-paris',
+      title: 'Notre-Dame de Paris — Victor Hugo (1831)',
+      field: 'Littérature française · XIXe siècle · Roman historique et romantisme · 1831',
+      summary: 'Étudier le roman historique romantique, la représentation du Moyen Âge et la critique des exclusions sociales.',
+      lesson: {
+        sections: [
+          'Notre-Dame de Paris paraît en 1831. Victor Hugo situe son roman à Paris au XVe siècle, autour de la cathédrale Notre-Dame. L’intrigue réunit notamment Esmeralda, Quasimodo, Claude Frollo et Phoebus. Les personnages sont pris dans des relations de désir, de pouvoir, de jalousie et de marginalisation.',
+          'La cathédrale constitue bien davantage qu’un décor : elle organise l’espace du roman et symbolise la mémoire historique. Hugo développe de longues descriptions architecturales et oppose la permanence du monument aux transformations de la société. Le livre participe ainsi à la sensibilisation du public à la valeur du patrimoine médiéval.',
+          'Le roman romantique valorise les contrastes, les passions et les personnages marginaux. Quasimodo, rejeté en raison de son apparence, révèle la cruauté des jugements sociaux. Hugo associe la puissance du récit historique à une réflexion sur la différence, la justice et la dignité humaine.'
+        ],
+        example: {
+          statement: 'Pourquoi la cathédrale Notre-Dame joue-t-elle un rôle symbolique dans le roman ?',
+          calculation: 'Comparer sa permanence historique aux changements des personnages et de la société représentée.',
+          answer: 'Elle représente la mémoire collective et la continuité historique au milieu des transformations humaines.'
+        },
+        exercise: {
+          question: 'Comment Hugo critique-t-il les préjugés sociaux à travers Quasimodo ?',
+          answer: 'Il oppose l’apparence physique du personnage à sa capacité d’attachement et à son humanité, révélant la cruauté des jugements superficiels.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1831.' },
+          { question: 'À quelle époque historique se déroule l’intrigue ?', answer: 'Au XVe siècle.' },
+          { question: 'Quel mouvement littéraire influence l’œuvre ?', answer: 'Le romantisme.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-indiana',
+      title: 'Indiana — George Sand (1832)',
+      field: 'Littérature française · XIXe siècle · Roman romantique et critique sociale · 1832',
+      summary: 'Étudier la condition féminine, le mariage, la liberté individuelle et la critique des rapports de domination dans le premier grand roman de George Sand.',
+      lesson: {
+        sections: [
+          'Indiana paraît en 1832 sous le pseudonyme de George Sand. Le roman raconte l’histoire d’une jeune femme mariée à un homme autoritaire, le colonel Delmare. Indiana cherche à échapper à une relation conjugale qui limite sa liberté et découvre les contradictions de la passion amoureuse et des conventions sociales.',
+          'L’œuvre critique la dépendance juridique et économique des femmes au XIXe siècle. Le mariage apparaît comme une institution qui peut placer l’épouse dans une situation d’infériorité. George Sand explore les possibilités d’émancipation de son personnage sans simplifier les obstacles sociaux et affectifs qui limitent son autonomie.',
+          'Le roman associe sensibilité romantique, analyse psychologique et réflexion sociale. La nature et les paysages participent à la représentation des émotions, tandis que les relations entre les personnages révèlent les rapports de pouvoir. Indiana constitue un jalon important dans l’engagement littéraire de George Sand en faveur de la liberté individuelle et de la dignité des femmes.'
+        ],
+        example: {
+          statement: 'Pourquoi le mariage constitue-t-il un enjeu central dans Indiana ?',
+          calculation: 'Étudier les droits, les contraintes et les possibilités d’action du personnage dans sa relation conjugale.',
+          answer: 'Le mariage révèle les inégalités juridiques et sociales qui limitent l’autonomie des femmes dans la société représentée.'
+        },
+        exercise: {
+          question: 'Comment George Sand associe-t-elle roman sentimental et critique sociale ?',
+          answer: 'Elle utilise les conflits amoureux pour montrer les contraintes institutionnelles et les inégalités qui structurent la vie des femmes.'
+        },
+        exercises: [
+          { question: 'En quelle année Indiana paraît-il ?', answer: 'En 1832.' },
+          { question: 'Quel pseudonyme utilise l’autrice ?', answer: 'George Sand.' },
+          { question: 'Quel thème social domine le roman ?', answer: 'La condition féminine et la dépendance conjugale.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et femmes de lettres', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-pere-goriot',
+      title: 'Le Père Goriot — Honoré de Balzac (1835)',
+      field: 'Littérature française · XIXe siècle · Réalisme et La Comédie humaine · 1835',
+      summary: 'Comprendre le projet de La Comédie humaine, la représentation de la société parisienne et les mécanismes de l’argent et de l’ambition.',
+      lesson: {
+        sections: [
+          'Le Père Goriot paraît en 1835 et sera intégré à La Comédie humaine. Balzac situe l’action dans la pension Vauquer, où vivent des personnages appartenant à des milieux sociaux différents. Le père Goriot a consacré une grande partie de sa fortune à ses filles, Anastasie et Delphine, tandis qu’Eugène de Rastignac cherche à pénétrer dans la haute société parisienne.',
+          'Le roman montre comment l’argent organise les relations humaines. Les sentiments familiaux sont soumis aux intérêts matériels, tandis que l’ambition sociale pousse les personnages à adapter leurs comportements. Balzac observe les mécanismes de la réussite et de l’exclusion avec une précision qui fait de Paris un véritable laboratoire social.',
+          'La narration associe description minutieuse, analyse psychologique et personnages récurrents. Le projet de La Comédie humaine vise à représenter les différents milieux de la société française et leurs interactions. Le Père Goriot constitue une œuvre centrale du réalisme balzacien, notamment par sa représentation des ambitions, de la famille et de la mobilité sociale.'
+        ],
+        example: {
+          statement: 'Pourquoi les relations entre le père Goriot et ses filles sont-elles liées à la question de l’argent ?',
+          calculation: 'Observer les sacrifices financiers du père et les comportements de ses filles envers lui.',
+          answer: 'L’argent devient un instrument de dépendance et révèle les contradictions entre amour familial et intérêts sociaux.'
+        },
+        exercise: {
+          question: 'Quel est l’objectif général de La Comédie humaine ?',
+          answer: 'Construire une vaste représentation de la société française à travers des personnages et des milieux sociaux variés.'
+        },
+        exercises: [
+          { question: 'En quelle année Le Père Goriot paraît-il ?', answer: 'En 1835.' },
+          { question: 'Quel jeune homme cherche à réussir à Paris ?', answer: 'Eugène de Rastignac.' },
+          { question: 'Quel projet littéraire englobe le roman ?', answer: 'La Comédie humaine.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-illusions-perdues',
+      title: 'Illusions perdues — Honoré de Balzac (1837–1843)',
+      field: 'Littérature française · XIXe siècle · Roman réaliste et critique du monde littéraire · 1837–1843',
+      summary: 'Analyser l’ambition littéraire, le pouvoir de la presse, les mécanismes du marché culturel et la désillusion sociale.',
+      lesson: {
+        sections: [
+          'Illusions perdues paraît en plusieurs parties entre 1837 et 1843. Balzac raconte le parcours de Lucien de Rubempré, jeune poète provincial qui souhaite réussir dans le monde littéraire parisien. Son ambition le conduit à découvrir les mécanismes économiques et sociaux qui organisent la publication, la critique et la réputation des écrivains.',
+          'Le roman montre que la réussite littéraire dépend aussi de la presse, de l’argent, des relations et des stratégies de communication. Les critiques peuvent être achetées, les réputations fabriquées et les œuvres soumises aux exigences commerciales. Balzac décrit ainsi la transformation de la littérature en marché, où la valeur artistique entre en conflit avec les intérêts économiques.',
+          'L’œuvre constitue une réflexion majeure sur les illusions de la réussite sociale. Lucien découvre progressivement que son talent ne suffit pas à garantir son indépendance. Le roman associe analyse psychologique, satire professionnelle et observation historique, et demeure particulièrement pertinent pour comprendre les rapports entre création artistique et pouvoir économique.'
+        ],
+        example: {
+          statement: 'Pourquoi la presse joue-t-elle un rôle déterminant dans le parcours de Lucien ?',
+          calculation: 'Comparer la valeur littéraire d’un texte et les mécanismes de diffusion, de publicité et de réputation.',
+          answer: 'La presse peut transformer la réputation d’un écrivain et conditionner sa réussite indépendamment de la seule qualité de son œuvre.'
+        },
+        exercise: {
+          question: 'Quelle critique Balzac formule-t-il sur le monde littéraire ?',
+          answer: 'Il montre que la création est soumise aux intérêts économiques, aux stratégies de réputation et aux rapports de pouvoir.'
+        },
+        exercises: [
+          { question: 'Quelle est la période de publication du roman ?', answer: 'Entre 1837 et 1843.' },
+          { question: 'Quel est le nom du protagoniste ?', answer: 'Lucien de Rubempré.' },
+          { question: 'Quel univers professionnel Balzac critique-t-il ?', answer: 'Le monde de la presse et de l’édition.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-trois-mousquetaires',
+      title: 'Les Trois Mousquetaires — Alexandre Dumas (1844)',
+      field: 'Littérature française · XIXe siècle · Roman historique et roman-feuilleton · 1844',
+      summary: 'Étudier l’aventure romanesque, l’amitié, le récit feuilletonnant et la représentation littéraire du pouvoir sous Louis XIII.',
+      lesson: {
+        sections: [
+          'Les Trois Mousquetaires paraît en feuilleton dans Le Siècle en 1844, avant d’être publié en volume. Alexandre Dumas raconte les aventures de d’Artagnan, jeune Gascon qui rejoint les mousquetaires du roi et se lie avec Athos, Porthos et Aramis. Le roman combine événements historiques, intrigues politiques, duels, voyages et aventures personnelles.',
+          'L’amitié constitue l’un des principes essentiels du récit. La devise des mousquetaires exprime la solidarité du groupe face aux dangers et aux manipulations. Les personnages possèdent des tempéraments différents, mais leur complémentarité leur permet de surmonter les obstacles. L’œuvre valorise ainsi la loyauté et la coopération.',
+          'Le roman-feuilleton repose sur un rythme dynamique, des péripéties nombreuses et des fins de séquence qui entretiennent l’attente du lecteur. Dumas transforme l’histoire en matière romanesque, en mêlant personnages historiques et personnages fictifs. Le succès de l’œuvre contribue à la popularité du roman d’aventures et du récit historique au XIXe siècle.'
+        ],
+        example: {
+          statement: 'Pourquoi la structure en feuilleton favorise-t-elle le suspense ?',
+          calculation: 'Observer les interruptions de l’intrigue, les révélations progressives et les situations laissées en attente.',
+          answer: 'Chaque épisode peut se terminer sur une question ou un danger qui incite le lecteur à poursuivre sa lecture.'
+        },
+        exercise: {
+          question: 'Comment Dumas associe-t-il histoire et fiction ?',
+          answer: 'Il utilise un cadre historique réel tout en intégrant des personnages fictifs et des aventures imaginées.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il en feuilleton ?', answer: 'En 1844.' },
+          { question: 'Quel est le nom du jeune héros ?', answer: 'D’Artagnan.' },
+          { question: 'Quel principe unit les quatre mousquetaires ?', answer: 'L’amitié, la loyauté et la solidarité.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-contemplations',
+      title: 'Les Contemplations — Victor Hugo (1856)',
+      field: 'Littérature française · XIXe siècle · Poésie romantique et autobiographique · 1856',
+      summary: 'Étudier la mémoire, le deuil, la nature et l’évolution spirituelle dans le grand recueil poétique de Victor Hugo.',
+      lesson: {
+        sections: [
+          'Les Contemplations paraissent en 1856. Victor Hugo organise le recueil en deux grandes parties, Autrefois et Aujourd’hui, séparées symboliquement par la mort de sa fille Léopoldine en 1843. Le livre rassemble des poèmes écrits sur une longue période et présente une trajectoire personnelle qui va de la jeunesse à l’expérience du deuil.',
+          'Le recueil explore l’amour, l’enfance, la nature, la mémoire, la mort et la réflexion métaphysique. La poésie devient un espace où l’expérience individuelle prend une dimension universelle. Hugo transforme sa douleur personnelle en méditation sur le temps, la perte et la possibilité de retrouver un lien avec les êtres disparus.',
+          'La diversité des formes poétiques et des tonalités permet d’associer lyrisme intime, descriptions naturelles et interrogations philosophiques. Les Contemplations constituent l’un des sommets de la poésie romantique française et montrent comment une œuvre autobiographique peut dépasser la seule expérience de son auteur.'
+        ],
+        example: {
+          statement: 'Pourquoi le recueil est-il organisé autour d’une séparation entre Autrefois et Aujourd’hui ?',
+          calculation: 'Comparer les poèmes de jeunesse et ceux qui suivent le drame familial de 1843.',
+          answer: 'La structure traduit une rupture biographique et spirituelle provoquée par la mort de Léopoldine.'
+        },
+        exercise: {
+          question: 'Comment Hugo transforme-t-il une expérience personnelle en poésie universelle ?',
+          answer: 'Il associe son deuil à des thèmes universels comme la mémoire, l’amour, la mort et le passage du temps.'
+        },
+        exercises: [
+          { question: 'En quelle année Les Contemplations paraissent-elles ?', answer: 'En 1856.' },
+          { question: 'Quel événement biographique marque profondément le recueil ?', answer: 'La mort de sa fille Léopoldine en 1843.' },
+          { question: 'Quelles sont les deux grandes parties du recueil ?', answer: 'Autrefois et Aujourd’hui.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-fleurs-mal',
+      title: 'Les Fleurs du mal — Charles Baudelaire (1857)',
+      field: 'Littérature française · XIXe siècle · Poésie moderne et symbolisme précurseur · 1857',
+      summary: 'Comprendre la modernité poétique de Baudelaire, l’expérience urbaine, le spleen, l’idéal et la beauté dans la mélancolie.',
+      lesson: {
+        sections: [
+          'Les Fleurs du mal paraissent en 1857. Charles Baudelaire y rassemble des poèmes qui explorent les contradictions de la condition humaine : aspiration à l’idéal, ennui, désir, beauté, corruption et souffrance. Le recueil fait l’objet d’un procès pour outrage à la morale publique et aux bonnes mœurs, à l’issue duquel plusieurs poèmes sont condamnés.',
+          'Le spleen représente un état de mélancolie profonde, d’ennui et d’enfermement intérieur. Il s’oppose à l’idéal, qui désigne la recherche d’une beauté ou d’une harmonie supérieure. Cette tension organise une grande partie du recueil. Baudelaire transforme les expériences urbaines, les sensations et les objets ordinaires en matière poétique.',
+          'La modernité de Baudelaire réside dans sa capacité à découvrir de la beauté dans des réalités jusque-là considérées comme peu dignes de poésie. Il utilise les correspondances sensorielles, les symboles et une grande précision musicale. Le recueil ouvre une voie essentielle vers la poésie moderne et influence profondément le symbolisme.'
+        ],
+        example: {
+          statement: 'Pourquoi le spleen et l’idéal sont-ils opposés dans le recueil ?',
+          calculation: 'Identifier les images d’enfermement et de mélancolie, puis les comparer aux images d’élévation et de beauté.',
+          answer: 'Ils représentent deux expériences contradictoires : la souffrance de l’existence et la recherche d’une harmonie supérieure.'
+        },
+        exercise: {
+          question: 'En quoi Baudelaire renouvelle-t-il la poésie ?',
+          answer: 'Il fait entrer dans la poésie les réalités urbaines, les sensations modernes et les contradictions de la vie intérieure.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît le recueil ?', answer: 'En 1857.' },
+          { question: 'Quel concept désigne l’ennui et la mélancolie baudelairiens ?', answer: 'Le spleen.' },
+          { question: 'Quel mouvement poétique est notamment influencé par Baudelaire ?', answer: 'Le symbolisme.' }
+        ],
+        sources: [
+          { title: 'BnF — Éditions originales et épreuves corrigées', url: 'https://www.bnf.fr/fr/editions-originales-et-epreuves-corrigees' },
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-madame-bovary',
+      title: 'Madame Bovary — Gustave Flaubert (1856–1857)',
+      field: 'Littérature française · XIXe siècle · Réalisme et roman moderne · 1856–1857',
+      summary: 'Étudier le réalisme flaubertien, les illusions romanesques et les mécanismes du désir et de la frustration.',
+      lesson: {
+        sections: [
+          'Madame Bovary paraît en feuilleton dans la Revue de Paris en 1856, puis en volume en 1857. Gustave Flaubert raconte l’histoire d’Emma Bovary, mariée au médecin Charles Bovary. Déçue par son existence provinciale, Emma cherche dans les relations amoureuses, les objets de luxe et les lectures romanesques une intensité qui lui semble absente de son quotidien.',
+          'Le roman montre comment les représentations culturelles façonnent le désir. Emma a construit ses attentes à partir de modèles romanesques et juge la réalité à l’aune d’images idéalisées. Flaubert analyse ainsi le décalage entre les rêves individuels et les conditions sociales et matérielles dans lesquelles ils se développent.',
+          'Le style flaubertien repose sur la précision du vocabulaire, la composition des scènes et le discours indirect libre. Ce procédé permet de faire entendre les pensées d’Emma sans supprimer la distance critique du narrateur. Le roman devient une analyse subtile de l’illusion, de la consommation et de la condition féminine au XIXe siècle.'
+        ],
+        example: {
+          statement: 'Comment les lectures romanesques d’Emma influencent-elles sa perception du monde ?',
+          calculation: 'Comparer les images idéalisées issues de ses lectures avec les expériences concrètes de sa vie quotidienne.',
+          answer: 'Ses lectures construisent des attentes irréalistes qui renforcent son insatisfaction face à la réalité.'
+        },
+        exercise: {
+          question: 'Quel est l’intérêt du discours indirect libre dans Madame Bovary ?',
+          answer: 'Il permet de représenter les pensées d’Emma tout en conservant une distance narrative et ironique.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il en volume ?', answer: 'En 1857.' },
+          { question: 'Dans quelle revue paraît-il d’abord ?', answer: 'Dans la Revue de Paris.' },
+          { question: 'Quel procédé narratif permet de mêler narration et pensées du personnage ?', answer: 'Le discours indirect libre.' }
+        ],
+        sources: [
+          { title: 'BnF — Éditions originales et épreuves corrigées', url: 'https://www.bnf.fr/fr/editions-originales-et-epreuves-corrigees' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-voyage-centre-terre',
+      title: 'Voyage au centre de la Terre — Jules Verne (1864)',
+      field: 'Littérature française · XIXe siècle · Roman scientifique et aventure · 1864',
+      summary: 'Étudier l’imagination scientifique, le récit d’exploration et la manière dont Jules Verne associe connaissances et aventure.',
+      lesson: {
+        sections: [
+          'Voyage au centre de la Terre paraît en 1864. Jules Verne raconte l’expédition du professeur Lidenbrock, de son neveu Axel et de leur guide Hans. À partir d’un manuscrit ancien, ils entreprennent de pénétrer dans les profondeurs de la Terre par un volcan islandais. Le récit combine connaissances géologiques de l’époque, hypothèses scientifiques et imagination romanesque.',
+          'Le roman reflète l’enthousiasme du XIXe siècle pour les sciences et les grandes explorations. Les découvertes géologiques, les fossiles et les paysages souterrains alimentent l’aventure. Toutefois, les connaissances scientifiques du récit appartiennent à leur époque et ne doivent pas être confondues avec l’état actuel de la géologie.',
+          'Jules Verne construit un récit où l’apprentissage scientifique accompagne le suspense. Axel représente souvent le doute et la peur, tandis que Lidenbrock incarne la curiosité et la volonté de découverte. L’œuvre participe à la naissance du roman scientifique et d’aventures, dans lequel les savoirs deviennent une source d’imagination narrative.'
+        ],
+        example: {
+          statement: 'Pourquoi le roman associe-t-il des connaissances scientifiques à des éléments imaginaires ?',
+          calculation: 'Distinguer les connaissances géologiques disponibles au XIXe siècle des hypothèses et inventions narratives.',
+          answer: 'L’association permet de rendre l’aventure crédible dans son contexte historique tout en développant une exploration imaginaire.'
+        },
+        exercise: {
+          question: 'Quel rôle joue la science dans les romans de Jules Verne ?',
+          answer: 'Elle fournit un cadre de connaissance et devient un moteur de l’aventure et de l’imagination.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1864.' },
+          { question: 'Quel est le nom du professeur ?', answer: 'Lidenbrock.' },
+          { question: 'Dans quel pays commence l’expédition ?', answer: 'En Islande.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-bel-ami',
+      title: 'Bel-Ami — Guy de Maupassant (1885)',
+      field: 'Littérature française · XIXe siècle · Roman réaliste et satire du journalisme · 1885',
+      summary: 'Analyser l’ambition sociale, le pouvoir de la presse, les relations d’intérêt et la critique de la société parisienne.',
+      lesson: {
+        sections: [
+          'Bel-Ami paraît en 1885. Guy de Maupassant raconte l’ascension de Georges Duroy, ancien sous-officier devenu journaliste à Paris. Grâce à ses relations, à ses séductions et à son sens de l’opportunité, il progresse dans les milieux journalistiques et mondains. Le personnage incarne une ambition sociale qui ne repose pas principalement sur le mérite intellectuel.',
+          'Le roman propose une critique de la presse et des milieux politiques et financiers. Les articles peuvent servir des intérêts privés et les relations personnelles deviennent des moyens d’obtenir de l’influence. Maupassant montre comment la réputation, l’argent et les alliances déterminent la réussite dans une société où les apparences jouent un rôle majeur.',
+          'La narration réaliste repose sur l’observation des comportements, des lieux et des rapports sociaux. Georges Duroy n’est pas présenté comme un héros moral, mais comme un personnage dont les stratégies révèlent les mécanismes d’un milieu. Bel-Ami constitue une satire importante de la société parisienne de la fin du XIXe siècle.'
+        ],
+        example: {
+          statement: 'Pourquoi Georges Duroy réussit-il davantage grâce à ses relations qu’à son travail journalistique ?',
+          calculation: 'Comparer ses compétences professionnelles et les avantages obtenus par les alliances sociales et affectives.',
+          answer: 'Le roman montre que la réussite dépend aussi des réseaux, de l’image publique et des rapports de pouvoir.'
+        },
+        exercise: {
+          question: 'Quelle critique Maupassant formule-t-il sur la presse ?',
+          answer: 'Il montre que le journalisme peut être soumis aux intérêts financiers, politiques et personnels.'
+        },
+        exercises: [
+          { question: 'En quelle année Bel-Ami paraît-il ?', answer: 'En 1885.' },
+          { question: 'Quel est le nom du protagoniste ?', answer: 'Georges Duroy.' },
+          { question: 'Quel milieu social le roman observe-t-il ?', answer: 'La société journalistique, politique et mondaine parisienne.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-germinal',
+      title: 'Germinal — Émile Zola (1885)',
+      field: 'Littérature française · XIXe siècle · Naturalisme et roman social · 1885',
+      summary: 'Comprendre le naturalisme, la représentation du monde ouvrier et la critique des inégalités économiques à travers le monde minier.',
+      lesson: {
+        sections: [
+          'Germinal paraît en 1885 et constitue le treizième roman du cycle des Rougon-Macquart. Émile Zola situe l’action dans le bassin minier du nord de la France. Étienne Lantier arrive dans une mine et découvre les conditions de travail des ouvriers, les dangers de l’exploitation et les tensions entre travailleurs et propriétaires.',
+          'Zola s’appuie sur une documentation importante concernant le monde industriel et les conditions de vie ouvrières. Le roman décrit les salaires, les logements, les accidents, les rapports de force et l’organisation collective. La grève devient un événement central qui révèle les conflits entre intérêts économiques et revendications sociales.',
+          'Le naturalisme cherche à représenter les individus dans leurs conditions matérielles, sociales et historiques. Zola accorde une place importante au milieu et à l’hérédité, conformément aux théories de son époque. Germinal est une œuvre majeure de la littérature sociale parce qu’elle donne une grande visibilité aux travailleurs et aux mécanismes de l’exploitation industrielle.'
+        ],
+        example: {
+          statement: 'Pourquoi Zola décrit-il en détail les conditions de travail et de logement des mineurs ?',
+          calculation: 'Relier les conditions matérielles à la santé, aux relations familiales et aux possibilités de mobilisation collective.',
+          answer: 'Le milieu matériel conditionne les expériences et les comportements des personnages ; il est essentiel à la compréhension du conflit social.'
+        },
+        exercise: {
+          question: 'Qu’est-ce que le naturalisme dans le roman de Zola ?',
+          answer: 'Une démarche littéraire qui cherche à représenter les individus dans leur environnement matériel, social et historique.'
+        },
+        exercises: [
+          { question: 'En quelle année Germinal paraît-il ?', answer: 'En 1885.' },
+          { question: 'Quel cycle romanesque comprend le roman ?', answer: 'Les Rougon-Macquart.' },
+          { question: 'Quel conflit social structure l’intrigue ?', answer: 'La lutte entre les mineurs et les propriétaires de la mine.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-illuminations',
+      title: 'Illuminations — Arthur Rimbaud (1886)',
+      field: 'Littérature française · XIXe siècle · Poésie moderne et symbolisme · 1886',
+      summary: 'Découvrir l’expérimentation poétique de Rimbaud, les images visionnaires et la rupture avec les formes traditionnelles du langage.',
+      lesson: {
+        sections: [
+          'Les Illuminations paraissent en 1886 dans la revue La Vogue, après une période de rédaction généralement située entre 1872 et 1875. Arthur Rimbaud y rassemble des textes en prose et quelques poèmes en vers. L’ensemble ne suit pas une organisation narrative traditionnelle : chaque pièce construit un univers autonome, fondé sur les images, les sensations et les associations inattendues.',
+          'Rimbaud transforme le langage poétique en instrument d’exploration. Les images se succèdent selon des associations parfois énigmatiques, les paysages deviennent visionnaires et les mots perdent leur fonction descriptive habituelle. Le lecteur doit accepter une poésie qui ne cherche pas toujours à raconter ou à expliquer, mais à produire une expérience sensible et intellectuelle.',
+          'L’œuvre contribue au renouvellement de la poésie moderne et annonce certaines pratiques symbolistes et surréalistes. Elle remet en cause les conventions de représentation et la séparation habituelle entre prose et poésie. Les Illuminations témoignent de la recherche d’un langage nouveau, capable de faire apparaître des réalités invisibles ou inattendues.'
+        ],
+        example: {
+          statement: 'Pourquoi certaines images des Illuminations ne peuvent-elles pas être interprétées littéralement ?',
+          calculation: 'Étudier les associations entre mots, sensations et images, puis distinguer la description réaliste de la construction symbolique.',
+          answer: 'Les images fonctionnent par associations poétiques et créent des significations qui dépassent la description ordinaire.'
+        },
+        exercise: {
+          question: 'En quoi Rimbaud renouvelle-t-il le langage poétique ?',
+          answer: 'Il rompt avec les formes descriptives traditionnelles et développe des images libres, des associations inattendues et des structures expérimentales.'
+        },
+        exercises: [
+          { question: 'En quelle année les Illuminations paraissent-elles ?', answer: 'En 1886.' },
+          { question: 'Dans quelle revue sont-elles publiées ?', answer: 'La Vogue.' },
+          { question: 'Quel type de poésie caractérise notamment le recueil ?', answer: 'Une poésie visionnaire et expérimentale, comprenant de nombreux poèmes en prose.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Éditions originales et épreuves corrigées', url: 'https://www.bnf.fr/fr/editions-originales-et-epreuves-corrigees' }
+        ]
+      }
+    },
+
+    // XXe SIÈCLE
+
+    {
+      id: 'litterature-oeuvres-francaises-du-cote-swann',
+      title: 'Du côté de chez Swann — Marcel Proust (1913)',
+      field: 'Littérature française · XXe siècle · Modernisme et roman de la mémoire · 1913',
+      summary: 'Étudier la mémoire involontaire, le temps, la perception et la naissance de la vocation littéraire dans le premier volume de la Recherche.',
+      lesson: {
+        sections: [
+          'Du côté de chez Swann paraît en 1913 et constitue le premier volume d’À la recherche du temps perdu. Marcel Proust y développe plusieurs fils narratifs, notamment les souvenirs d’enfance du narrateur à Combray et l’histoire de Charles Swann et de son amour pour Odette. Le livre ne suit pas une chronologie strictement linéaire : il associe souvenirs, perceptions et analyses.',
+          'La mémoire involontaire constitue un principe majeur de l’œuvre. Une sensation présente peut faire revenir un passé oublié avec une intensité particulière. L’expérience de la madeleine devient l’exemple le plus célèbre de ce phénomène. Proust montre que le souvenir n’est pas seulement une information conservée, mais une expérience qui peut ressurgir de manière imprévisible.',
+          'Le roman explore également les milieux sociaux, les relations amoureuses, la jalousie et la transformation des identités. La phrase proustienne accompagne les mouvements de la pensée et relie observation et réflexion. L’œuvre devient une méditation sur le temps et sur le rôle de la littérature dans la reconstruction de l’expérience vécue.'
+        ],
+        example: {
+          statement: 'Comment une sensation peut-elle faire revenir un souvenir ancien chez Proust ?',
+          calculation: 'Distinguer le rappel volontaire d’un souvenir et la résurgence spontanée provoquée par une sensation.',
+          answer: 'Une sensation peut déclencher une mémoire involontaire et restituer une expérience passée avec une intensité inattendue.'
+        },
+        exercise: {
+          question: 'Pourquoi la mémoire involontaire est-elle centrale dans le projet de Proust ?',
+          answer: 'Elle permet de retrouver des expériences passées et de comprendre comment le temps transforme la perception et la mémoire.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît Du côté de chez Swann ?', answer: 'En 1913.' },
+          { question: 'Quel aliment est associé à la scène célèbre de la mémoire involontaire ?', answer: 'Une madeleine trempée dans du thé ou une infusion.' },
+          { question: 'Quel cycle romanesque commence avec ce volume ?', answer: 'À la recherche du temps perdu.' }
+        ],
+        sources: [
+          { title: 'BnF — Proust, ressources et bibliographie', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Éditions originales et épreuves corrigées', url: 'https://www.bnf.fr/fr/editions-originales-et-epreuves-corrigees' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-alcools',
+      title: 'Alcools — Guillaume Apollinaire (1913)',
+      field: 'Littérature française · XXe siècle · Poésie moderne et avant-garde · 1913',
+      summary: 'Étudier la modernité poétique d’Apollinaire, la fragmentation du monde moderne et le renouvellement de la forme du poème.',
+      lesson: {
+        sections: [
+          'Alcools paraît en 1913. Guillaume Apollinaire y rassemble des poèmes écrits sur plusieurs années, dont certains remontent au début du XXe siècle. Le recueil associe héritage lyrique, souvenirs personnels, références mythologiques et images de la modernité urbaine. Le poète fait coexister des formes traditionnelles et des expérimentations nouvelles.',
+          'La suppression de la ponctuation dans l’ensemble du recueil constitue un choix formel important. Elle donne davantage de liberté au rythme et aux associations de sens. Les images peuvent se succéder sans liaison grammaticale explicite, ce qui oblige le lecteur à reconstruire les relations entre les éléments du poème.',
+          'Apollinaire fait entrer dans la poésie des réalités contemporaines : villes, transports, transformations techniques et expériences de la vie moderne. Il ne renonce pas pour autant à la mémoire et à la tradition. Alcools constitue ainsi un recueil majeur de la modernité poétique française, à la frontière entre héritage symboliste et avant-garde.'
+        ],
+        example: {
+          statement: 'Quel effet peut produire l’absence de ponctuation dans un poème ?',
+          calculation: 'Observer les possibilités de lecture, les changements de rythme et les relations entre les images.',
+          answer: 'Elle rend les enchaînements plus ouverts et permet plusieurs rythmes et interprétations.'
+        },
+        exercise: {
+          question: 'Pourquoi Alcools est-il considéré comme un recueil moderne ?',
+          answer: 'Il associe des formes traditionnelles à des images contemporaines et à des expérimentations formelles, notamment la suppression de la ponctuation.'
+        },
+        exercises: [
+          { question: 'En quelle année Alcools paraît-il ?', answer: 'En 1913.' },
+          { question: 'Qui en est l’auteur ?', answer: 'Guillaume Apollinaire.' },
+          { question: 'Quel choix typographique caractérise le recueil ?', answer: 'La suppression de la ponctuation dans les poèmes.' }
+        ],
+        sources: [
+          { title: 'BnF — Les classiques de la littérature', url: 'https://www.bnf.fr/fr/les-classiques-de-la-litterature' },
+          { title: 'BnF — Éditions originales et épreuves corrigées', url: 'https://www.bnf.fr/fr/editions-originales-et-epreuves-corrigees' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-faux-monnayeurs',
+      title: 'Les Faux-Monnayeurs — André Gide (1925)',
+      field: 'Littérature française · XXe siècle · Roman moderniste et mise en abyme · 1925',
+      summary: 'Analyser la réflexion sur la création littéraire, la multiplicité des points de vue et l’expérimentation romanesque de Gide.',
+      lesson: {
+        sections: [
+          'Les Faux-Monnayeurs paraît en 1925. André Gide y construit une intrigue complexe autour de plusieurs personnages, notamment Bernard, Olivier et l’écrivain Édouard. Le roman aborde les relations familiales, l’amitié, la sexualité, la morale et la création littéraire. Les histoires individuelles se croisent sans être réunies dans une intrigue unique et parfaitement linéaire.',
+          'La mise en abyme constitue un procédé essentiel. Édouard travaille à un roman intitulé Les Faux-Monnayeurs, qui réfléchit aux difficultés de l’écriture et à la relation entre fiction et réalité. Le livre contient ainsi une réflexion sur sa propre fabrication et sur les choix de l’écrivain.',
+          'Gide renouvelle le roman en multipliant les perspectives et en refusant certaines conventions narratives traditionnelles. Le journal d’Édouard, les lettres et les commentaires permettent de confronter plusieurs conceptions de la littérature. L’œuvre devient une exploration de la liberté individuelle et des possibilités du roman moderne.'
+        ],
+        example: {
+          statement: 'Pourquoi le roman contient-il un écrivain qui prépare un livre portant le même titre ?',
+          calculation: 'Comparer le récit principal et les réflexions d’Édouard sur le roman qu’il souhaite écrire.',
+          answer: 'Ce procédé constitue une mise en abyme : l’œuvre réfléchit à sa propre construction et aux problèmes de la création littéraire.'
+        },
+        exercise: {
+          question: 'Qu’est-ce que la mise en abyme dans Les Faux-Monnayeurs ?',
+          answer: 'C’est l’intégration dans le roman d’une réflexion ou d’une œuvre qui reproduit certains enjeux de l’œuvre principale.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1925.' },
+          { question: 'Qui est l’auteur ?', answer: 'André Gide.' },
+          { question: 'Quel personnage écrit un roman portant le même titre ?', answer: 'Édouard.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-voyage-bout-nuit',
+      title: 'Voyage au bout de la nuit — Louis-Ferdinand Céline (1932)',
+      field: 'Littérature française · XXe siècle · Roman moderne et langue populaire · 1932',
+      summary: 'Étudier la rupture stylistique de Céline, la représentation de la guerre et la critique de la société moderne.',
+      lesson: {
+        sections: [
+          'Voyage au bout de la nuit paraît en 1932 et reçoit le prix Renaudot la même année. Louis-Ferdinand Céline raconte le parcours de Ferdinand Bardamu, personnage qui traverse la Première Guerre mondiale, l’Afrique coloniale, les États-Unis et la France de l’entre-deux-guerres. Le récit associe expérience individuelle et critique de plusieurs formes de domination.',
+          'La guerre apparaît comme une expérience absurde et destructrice. Le narrateur découvre la violence, la peur et l’hypocrisie des discours patriotiques. Les autres espaces traversés par Bardamu révèlent également les rapports de domination économique et coloniale. Le roman développe une vision profondément pessimiste de la société.',
+          'L’innovation stylistique constitue un aspect majeur de l’œuvre. Céline utilise une langue proche de l’oral, des ruptures syntaxiques et un rythme très particulier. Cette écriture transforme la narration romanesque et influence durablement certains écrivains. Il faut toutefois distinguer l’importance stylistique de l’œuvre et les engagements politiques antisémites ultérieurs de son auteur, qui doivent être étudiés de manière critique.'
+        ],
+        example: {
+          statement: 'Pourquoi la langue orale de Bardamu contribue-t-elle à l’effet de réalisme du roman ?',
+          calculation: 'Comparer la syntaxe conventionnelle du roman classique et le rythme proche de la parole employé par le narrateur.',
+          answer: 'Elle donne au récit une voix subjective et directe, qui restitue l’expérience du personnage et sa perception du monde.'
+        },
+        exercise: {
+          question: 'Quelle innovation stylistique caractérise le roman ?',
+          answer: 'L’utilisation d’une langue fortement orale, rythmée et marquée par les ruptures syntaxiques.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1932.' },
+          { question: 'Quel est le nom du narrateur-personnage ?', answer: 'Ferdinand Bardamu.' },
+          { question: 'Quel conflit historique ouvre son parcours ?', answer: 'La Première Guerre mondiale.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-condition-humaine',
+      title: 'La Condition humaine — André Malraux (1933)',
+      field: 'Littérature française · XXe siècle · Roman historique et engagement politique · 1933',
+      summary: 'Analyser l’engagement, la solidarité et les dilemmes moraux dans un roman situé pendant l’insurrection de Shanghai.',
+      lesson: {
+        sections: [
+          'La Condition humaine paraît en 1933 et reçoit le prix Goncourt. André Malraux situe le roman à Shanghai en 1927, pendant les événements révolutionnaires qui opposent les communistes et les forces du pouvoir nationaliste. Le récit suit plusieurs personnages engagés dans les conflits politiques et militaires, notamment Tchen, Kyo et Katow.',
+          'Le roman interroge la capacité des individus à donner un sens à leur existence face à la violence et à la mort. Les personnages agissent au nom de convictions politiques, mais leurs choix les confrontent à des dilemmes personnels. La solidarité, le courage et le sacrifice deviennent des thèmes centraux.',
+          'La narration est construite autour de plusieurs personnages et de perspectives qui se répondent. Malraux ne se contente pas de raconter un événement historique : il réfléchit à la condition humaine, à la liberté et à la possibilité d’agir collectivement. Le roman constitue une œuvre importante de la littérature engagée du XXe siècle.'
+        ],
+        example: {
+          statement: 'Pourquoi les personnages doivent-ils confronter leurs convictions à des choix personnels difficiles ?',
+          calculation: 'Comparer leurs idéaux politiques aux conséquences concrètes de leurs décisions.',
+          answer: 'Le roman montre que l’engagement implique des responsabilités et des dilemmes qui ne peuvent être résolus par des principes abstraits seuls.'
+        },
+        exercise: {
+          question: 'Pourquoi La Condition humaine est-elle une œuvre engagée ?',
+          answer: 'Parce qu’elle place les personnages dans un conflit historique et politique et interroge les responsabilités individuelles et collectives.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1933.' },
+          { question: 'Dans quelle ville se déroule l’action ?', answer: 'À Shanghai.' },
+          { question: 'Quel prix littéraire reçoit-il ?', answer: 'Le prix Goncourt en 1933.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-nausee',
+      title: 'La Nausée — Jean-Paul Sartre (1938)',
+      field: 'Littérature française · XXe siècle · Roman philosophique et existentialisme · 1938',
+      summary: 'Comprendre l’expérience de la contingence, la liberté et la naissance de la pensée existentialiste dans le roman de Sartre.',
+      lesson: {
+        sections: [
+          'La Nausée paraît en 1938. Jean-Paul Sartre raconte l’expérience d’Antoine Roquentin, historien qui vit dans la ville fictive de Bouville et travaille sur la biographie d’un aristocrate du XVIIIe siècle. Progressivement, il éprouve une sensation d’étrangeté face aux objets et aux êtres qui l’entourent. Cette expérience transforme sa perception du monde.',
+          'La nausée désigne une prise de conscience de la contingence : les choses existent sans raison nécessaire et ne possèdent pas de justification absolue. Roquentin découvre que l’existence précède les catégories et les explications qu’il cherche à lui imposer. Le roman met ainsi en scène une expérience philosophique à travers les perceptions d’un individu.',
+          'La forme du journal intime permet de suivre l’évolution de la conscience du personnage. Les descriptions ordinaires deviennent progressivement des occasions de réflexion sur l’existence, la liberté et le sens. La Nausée constitue une œuvre importante pour comprendre la philosophie existentialiste de Sartre, développée ensuite dans ses essais.'
+        ],
+        example: {
+          statement: 'Que découvre Roquentin lorsqu’il prend conscience de la contingence des choses ?',
+          calculation: 'Distinguer l’existence réelle d’un objet et les raisons ou significations que l’être humain lui attribue.',
+          answer: 'Il découvre que les choses existent sans justification nécessaire et que les significations humaines ne sont pas inscrites naturellement dans le monde.'
+        },
+        exercise: {
+          question: 'Pourquoi La Nausée est-elle un roman philosophique ?',
+          answer: 'Parce que l’expérience personnelle du personnage permet d’explorer des questions fondamentales sur l’existence, la contingence et la liberté.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1938.' },
+          { question: 'Quel est le nom du protagoniste ?', answer: 'Antoine Roquentin.' },
+          { question: 'Quel concept philosophique central est exploré ?', answer: 'La contingence de l’existence.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-etranger',
+      title: 'L’Étranger — Albert Camus (1942)',
+      field: 'Littérature française · XXe siècle · Roman de l’absurde · 1942',
+      summary: 'Étudier l’absurde, l’indifférence apparente de Meursault et la critique des normes sociales et judiciaires.',
+      lesson: {
+        sections: [
+          'L’Étranger paraît en 1942. Albert Camus raconte l’histoire de Meursault, employé vivant en Algérie française, dont le comportement semble indifférent aux conventions sociales. Après la mort de sa mère, il poursuit son existence quotidienne et se trouve impliqué dans un événement qui conduit à son procès. Le récit examine le décalage entre son expérience et les attentes de la société.',
+          'Le roman est associé à la philosophie de l’absurde développée par Camus. L’être humain cherche un sens à son existence, mais le monde ne fournit pas nécessairement de réponse. Meursault ne cherche pas à construire un discours artificiel pour se conformer aux attentes morales des autres. Son attitude devient ainsi un problème social et judiciaire.',
+          'La narration à la première personne, le style sobre et les phrases souvent brèves renforcent l’impression de distance. Le procès juge autant le comportement social de Meursault que l’acte qui lui est reproché. Le roman interroge donc la justice, la sincérité, la morale et la difficulté de vivre dans un monde dépourvu de sens prédéfini.'
+        ],
+        example: {
+          statement: 'Pourquoi le procès de Meursault porte-t-il aussi sur son comportement lors des événements familiaux ?',
+          calculation: 'Comparer les faits judiciaires et les attentes sociales concernant l’expression des émotions.',
+          answer: 'Le procès révèle que la société juge également les comportements et les émotions à partir de normes collectives.'
+        },
+        exercise: {
+          question: 'Qu’est-ce que l’absurde dans l’œuvre de Camus ?',
+          answer: 'C’est le décalage entre la recherche humaine de sens et le silence ou l’absence de réponse du monde.'
+        },
+        exercises: [
+          { question: 'En quelle année L’Étranger paraît-il ?', answer: 'En 1942.' },
+          { question: 'Quel est le nom du personnage principal ?', answer: 'Meursault.' },
+          { question: 'À quel courant philosophique le roman est-il associé ?', answer: 'La pensée de l’absurde.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'Nobel Prize — Albert Camus, biographie', url: 'https://www.nobelprize.org/prizes/literature/1957/camus/biographical/' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-petit-prince',
+      title: 'Le Petit Prince — Antoine de Saint-Exupéry (1943)',
+      field: 'Littérature française · XXe siècle · Conte philosophique et récit poétique · 1943',
+      summary: 'Analyser l’amitié, la responsabilité, l’enfance et le regard critique porté sur les comportements adultes.',
+      lesson: {
+        sections: [
+          'Le Petit Prince paraît en 1943 à New York, en français et en anglais, pendant l’exil américain de Saint-Exupéry. Le narrateur, aviateur, rencontre un enfant venu d’une autre planète. Au fil de leur conversation, le petit prince raconte ses voyages et les rencontres qui lui ont permis de réfléchir aux comportements humains.',
+          'L’œuvre utilise une forme simple en apparence pour aborder des questions philosophiques : l’amitié, l’amour, la responsabilité, la solitude et la mort. Les personnages rencontrés par le petit prince représentent différentes attitudes adultes, souvent dominées par le pouvoir, la possession ou la recherche de reconnaissance.',
+          'Le style associe récit, dialogue, images symboliques et illustrations de l’auteur. La simplicité de la langue ne signifie pas que les thèmes soient simplistes. Le livre invite à retrouver une capacité d’attention aux autres et à distinguer ce qui est essentiel de ce qui relève des apparences.'
+        ],
+        example: {
+          statement: 'Pourquoi les rencontres du petit prince avec les adultes sont-elles souvent présentées comme absurdes ?',
+          calculation: 'Identifier les objectifs des personnages et les comparer aux valeurs de relation et de responsabilité défendues par le récit.',
+          answer: 'Elles montrent que les adultes peuvent être enfermés dans des comportements qui les éloignent du sens des relations humaines.'
+        },
+        exercise: {
+          question: 'Quelle place l’amitié occupe-t-elle dans le conte ?',
+          answer: 'Elle permet de comprendre la responsabilité envers autrui et la valeur des liens construits avec le temps.'
+        },
+        exercises: [
+          { question: 'En quelle année Le Petit Prince paraît-il ?', answer: 'En 1943.' },
+          { question: 'Dans quelle ville paraît la première édition ?', answer: 'À New York.' },
+          { question: 'Qui raconte le récit ?', answer: 'Un aviateur qui rencontre le petit prince dans le désert.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'The Morgan Library & Museum — The Little Prince', url: 'https://www.themorgan.org/collection/little-prince' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-deuxieme-sexe',
+      title: 'Le Deuxième Sexe — Simone de Beauvoir (1949)',
+      field: 'Littérature française · XXe siècle · Essai philosophique et féminisme · 1949',
+      summary: 'Comprendre l’analyse de la condition féminine, la construction sociale du genre et la réflexion philosophique sur la liberté.',
+      lesson: {
+        sections: [
+          'Le Deuxième Sexe paraît en 1949 en deux volumes. Simone de Beauvoir y étudie la condition des femmes à travers l’histoire, la biologie, la psychologie, les mythes, la littérature et les institutions sociales. Elle cherche à comprendre comment les femmes ont été définies comme un autre par rapport à un sujet masculin présenté comme universel.',
+          'L’ouvrage distingue les données biologiques des significations sociales attribuées aux différences entre les sexes. Beauvoir analyse la manière dont l’éducation, le travail, la famille, la sexualité et les représentations culturelles participent à la construction des rôles sociaux. Son analyse repose sur une réflexion existentialiste sur la liberté et les conditions concrètes de son exercice.',
+          'Le livre devient une référence majeure de la pensée féministe contemporaine. Il ne se limite pas à dénoncer des inégalités : il étudie les mécanismes qui les produisent et les reproduisent. Son influence dépasse la philosophie et touche la sociologie, l’histoire, les études de genre et les mouvements d’émancipation.'
+        ],
+        example: {
+          statement: 'Pourquoi Beauvoir distingue-t-elle les données biologiques des rôles sociaux attribués aux femmes ?',
+          calculation: 'Comparer les caractéristiques corporelles et les attentes culturelles ou institutionnelles qui leur sont associées.',
+          answer: 'Pour montrer que les rôles féminins ne découlent pas mécaniquement de la biologie et qu’ils sont construits dans des contextes historiques et sociaux.'
+        },
+        exercise: {
+          question: 'Quelle thèse générale structure Le Deuxième Sexe ?',
+          answer: 'La condition féminine est façonnée par des constructions sociales et historiques qui limitent la liberté des femmes.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît Le Deuxième Sexe ?', answer: 'En 1949.' },
+          { question: 'Qui en est l’autrice ?', answer: 'Simone de Beauvoir.' },
+          { question: 'À quel courant philosophique sa réflexion est-elle notamment liée ?', answer: 'L’existentialisme.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et Simone de Beauvoir', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-memoires-hadrien',
+      title: 'Mémoires d’Hadrien — Marguerite Yourcenar (1951)',
+      field: 'Littérature française · XXe siècle · Roman historique et méditation philosophique · 1951',
+      summary: 'Étudier le roman historique, la construction d’une voix impériale et la réflexion sur le pouvoir, le temps et la mort.',
+      lesson: {
+        sections: [
+          'Mémoires d’Hadrien paraît en 1951. Marguerite Yourcenar imagine les mémoires de l’empereur romain Hadrien, qui revient sur son existence, son exercice du pouvoir, ses voyages et ses relations personnelles. Le roman prend la forme d’une longue lettre adressée à Marc Aurèle, futur empereur, et construit une voix rétrospective attentive à la mémoire.',
+          'Yourcenar s’appuie sur une documentation historique importante, mais son œuvre reste une création littéraire. Elle imagine les pensées d’un personnage historique à partir des traces disponibles et d’une interprétation de son époque. Le roman explore la responsabilité politique, la gestion de l’empire, la culture, la beauté et les limites de la puissance.',
+          'La prose associe précision historique et méditation philosophique. Hadrien réfléchit à son propre vieillissement et à la fragilité de toute construction humaine. Le livre montre comment le roman historique peut dépasser la reconstitution des événements pour explorer la conscience et les contradictions d’une personnalité.'
+        ],
+        example: {
+          statement: 'Pourquoi le roman historique doit-il distinguer les faits documentés et les pensées imaginées du personnage ?',
+          calculation: 'Identifier les éléments historiquement attestés et les passages qui relèvent de la reconstruction littéraire.',
+          answer: 'Cette distinction permet de comprendre que le roman s’appuie sur l’histoire sans prétendre restituer directement la conscience réelle du personnage.'
+        },
+        exercise: {
+          question: 'Comment Yourcenar associe-t-elle histoire et philosophie ?',
+          answer: 'Elle utilise la vie d’un empereur historique pour réfléchir au pouvoir, au temps, à la mémoire et à la condition humaine.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1951.' },
+          { question: 'Quel empereur est au centre du récit ?', answer: 'Hadrien.' },
+          { question: 'À qui Hadrien adresse-t-il ses mémoires fictives ?', answer: 'À Marc Aurèle.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et Marguerite Yourcenar', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-en-attendant-godot',
+      title: 'En attendant Godot — Samuel Beckett (1952–1953)',
+      field: 'Littérature française · XXe siècle · Théâtre de l’absurde · 1952–1953',
+      summary: 'Analyser l’absurde, l’attente, la répétition et la remise en question des conventions dramatiques dans le théâtre de Beckett.',
+      lesson: {
+        sections: [
+          'En attendant Godot est publié en français en 1952 et créé sur scène en 1953 au Théâtre de Babylone à Paris, dans une mise en scène de Roger Blin. Samuel Beckett présente deux personnages, Vladimir et Estragon, qui attendent un certain Godot. Pendant cette attente, ils parlent, se disputent, se réconcilient et rencontrent Pozzo et Lucky.',
+          'La pièce ne repose pas sur une intrigue traditionnelle organisée autour d’un objectif clairement atteint. L’attente constitue l’action principale et les événements se répètent avec des variations. Cette construction met en question la notion de progression dramatique et donne au spectateur une expérience de l’incertitude.',
+          'Le langage oscille entre humour, répétition, silence et dialogue apparemment incohérent. Beckett transforme les conventions théâtrales pour représenter la difficulté de donner un sens stable à l’existence. L’œuvre devient un repère majeur du théâtre de l’absurde et influence profondément la dramaturgie contemporaine.'
+        ],
+        example: {
+          statement: 'Pourquoi l’absence d’action décisive est-elle importante dans la pièce ?',
+          calculation: 'Comparer les attentes des personnages et les événements qui ne permettent jamais de résoudre définitivement leur situation.',
+          answer: 'L’attente devient le sujet même de la pièce et révèle l’incertitude de l’existence et la répétition des comportements.'
+        },
+        exercise: {
+          question: 'Pourquoi En attendant Godot appartient-elle au théâtre de l’absurde ?',
+          answer: 'Parce qu’elle remet en cause l’intrigue traditionnelle, utilise la répétition et met en scène la difficulté de trouver un sens stable à l’existence.'
+        },
+        exercises: [
+          { question: 'En quelle année la pièce est-elle publiée en français ?', answer: 'En 1952.' },
+          { question: 'En quelle année est-elle créée sur scène à Paris ?', answer: 'En 1953.' },
+          { question: 'Quels sont les deux personnages qui attendent Godot ?', answer: 'Vladimir et Estragon.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-moderato-cantabile',
+      title: 'Moderato Cantabile — Marguerite Duras (1958)',
+      field: 'Littérature française · XXe siècle · Nouveau Roman et écriture minimaliste · 1958',
+      summary: 'Étudier le silence, la répétition, le désir et les ambiguïtés de la narration dans le roman de Marguerite Duras.',
+      lesson: {
+        sections: [
+          'Moderato Cantabile paraît en 1958. Marguerite Duras raconte l’histoire d’Anne Desbaresdes, femme appartenant à la bourgeoisie d’une ville portuaire, qui assiste à une leçon de piano de son fils. Après un événement violent survenu dans un café, elle revient régulièrement sur les lieux et engage des conversations avec un homme nommé Chauvin.',
+          'Le roman repose sur la répétition des rencontres et des dialogues. Les personnages parlent d’un événement qu’ils ne connaissent qu’indirectement et construisent progressivement un récit hypothétique. Le silence, les pauses et les sous-entendus deviennent aussi importants que les paroles prononcées.',
+          'Duras réduit les explications psychologiques et laisse au lecteur le soin de reconstruire les émotions et les motivations. Cette écriture minimaliste renouvelle la représentation du désir et de la relation humaine. L’œuvre est souvent rapprochée des recherches du Nouveau Roman, même si Duras conserve une singularité stylistique forte.'
+        ],
+        example: {
+          statement: 'Pourquoi les silences et les répétitions jouent-ils un rôle important dans le roman ?',
+          calculation: 'Observer les éléments qui reviennent dans les dialogues et les informations que les personnages refusent ou ne peuvent pas formuler.',
+          answer: 'Ils rendent perceptibles les tensions et les désirs que le langage explicite ne parvient pas à exprimer.'
+        },
+        exercise: {
+          question: 'Comment Duras transforme-t-elle la narration psychologique traditionnelle ?',
+          answer: 'Elle réduit les explications directes et laisse les gestes, les silences et les répétitions suggérer les états intérieurs.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1958.' },
+          { question: 'Qui en est l’autrice ?', answer: 'Marguerite Duras.' },
+          { question: 'Quel procédé structure les rencontres entre Anne et Chauvin ?', answer: 'La répétition des dialogues et des situations.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et Marguerite Duras', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-choses',
+      title: 'Les Choses — Georges Perec (1965)',
+      field: 'Littérature française · XXe siècle · Roman sociologique et littérature expérimentale · 1965',
+      summary: 'Analyser la société de consommation, le désir matériel et la représentation du quotidien dans le premier grand roman de Perec.',
+      lesson: {
+        sections: [
+          'Les Choses paraît en 1965 et reçoit le prix Renaudot. Georges Perec raconte la vie de Jérôme et Sylvie, jeune couple qui aspire à une existence confortable et cultivée. Leur désir de posséder des objets, des vêtements et des signes de réussite structure leur imaginaire et leur rapport au monde.',
+          'Le roman observe la naissance d’une société de consommation dans laquelle les objets deviennent des marqueurs de statut et des supports de désir. Les personnages imaginent une vie idéale à travers des catalogues, des intérieurs et des biens matériels. Pourtant, cette abondance rêvée reste inaccessible et nourrit une insatisfaction permanente.',
+          'Perec utilise une écriture descriptive et distanciée qui rapproche le roman d’une analyse sociologique. Les objets occupent une place centrale, tandis que les personnages semblent parfois définis par leurs envies et leurs contraintes économiques. L’œuvre interroge ainsi le rapport entre identité, consommation et liberté.'
+        ],
+        example: {
+          statement: 'Pourquoi les objets deviennent-ils des éléments centraux de l’identité des personnages ?',
+          calculation: 'Comparer leur valeur pratique et la signification sociale qu’ils attribuent à leur possession.',
+          answer: 'Les objets représentent une image de réussite et deviennent des signes de distinction sociale.'
+        },
+        exercise: {
+          question: 'Quelle critique de la société de consommation apparaît dans le roman ?',
+          answer: 'Le désir matériel est constamment relancé par les images de réussite, sans garantir le bonheur ni la satisfaction.'
+        },
+        exercises: [
+          { question: 'En quelle année Les Choses paraît-il ?', answer: 'En 1965.' },
+          { question: 'Quels sont les deux personnages principaux ?', answer: 'Jérôme et Sylvie.' },
+          { question: 'Quel prix le roman reçoit-il ?', answer: 'Le prix Renaudot en 1965.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et Georges Perec', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-rue-boutiques-obscures',
+      title: 'Rue des Boutiques obscures — Patrick Modiano (1978)',
+      field: 'Littérature française · XXe siècle · Roman de la mémoire et de l’identité · 1978',
+      summary: 'Étudier l’oubli, l’identité et la reconstruction du passé dans le roman de Patrick Modiano.',
+      lesson: {
+        sections: [
+          'Rue des Boutiques obscures paraît en 1978 et reçoit le prix Goncourt. Patrick Modiano raconte l’histoire d’un homme amnésique qui tente de retrouver son identité en enquêtant sur son passé. Le personnage, qui a longtemps vécu sous une identité incertaine, rassemble des traces, des témoignages et des documents pour reconstruire son histoire.',
+          'Le roman explore les relations entre mémoire individuelle et histoire collective. Les recherches du personnage le conduisent vers les années de l’Occupation et vers des existences marquées par les déplacements, les pseudonymes et les disparitions. Le passé apparaît comme un ensemble de traces fragmentaires plutôt que comme un récit parfaitement reconstituable.',
+          'L’écriture de Modiano est sobre, répétitive et mélancolique. Les lieux, les noms et les souvenirs reviennent comme des indices dont la signification reste parfois incertaine. Le roman interroge la fragilité de l’identité et la possibilité de se connaître à travers les traces laissées par le temps.'
+        ],
+        example: {
+          statement: 'Pourquoi le personnage ne peut-il pas retrouver son identité à partir d’un seul document ?',
+          calculation: 'Comparer les témoignages, les archives et les souvenirs, puis identifier les contradictions et les lacunes.',
+          answer: 'L’identité est reconstruite à partir de traces fragmentaires qui ne fournissent jamais une histoire entièrement certaine.'
+        },
+        exercise: {
+          question: 'Quel rôle joue la mémoire dans le roman de Modiano ?',
+          answer: 'Elle constitue une enquête incertaine qui tente de relier des fragments du passé pour reconstruire une identité.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1978.' },
+          { question: 'Quel prix reçoit-il ?', answer: 'Le prix Goncourt.' },
+          { question: 'Quel est le thème central du récit ?', answer: 'La reconstruction d’une identité perdue à travers la mémoire et les archives.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et Patrick Modiano', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'Académie Nobel — Patrick Modiano, biographie', url: 'https://www.nobelprize.org/prizes/literature/2014/modiano/biographical/' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-desert',
+      title: 'Désert — J. M. G. Le Clézio (1980)',
+      field: 'Littérature française · XXe siècle · Roman contemporain et réflexion sur l’exil · 1980',
+      summary: 'Étudier la mémoire des peuples nomades, la violence coloniale et la recherche d’une relation renouvelée avec la nature.',
+      lesson: {
+        sections: [
+          'Désert paraît en 1980. J. M. G. Le Clézio construit son roman autour de deux temporalités. L’une raconte l’histoire d’un groupe de nomades du Sahara confronté à l’expansion coloniale ; l’autre suit Lalla, jeune femme issue d’un environnement marqué par la pauvreté et les déplacements, qui part vers l’Europe.',
+          'Le roman oppose plusieurs manières d’habiter le monde. Le désert est présenté comme un espace de mémoire, de liberté et de relation à la nature, tandis que la ville moderne peut apparaître comme un lieu d’aliénation et d’exclusion. Le Clézio met en évidence les conséquences de la domination coloniale et les expériences de l’exil.',
+          'L’écriture associe descriptions sensorielles, récits historiques et attention aux paysages. La nature n’est pas un simple décor : elle participe à la construction de l’identité et de la mémoire. Désert constitue une œuvre importante de la littérature contemporaine par sa réflexion sur les déplacements, les cultures et la relation entre humains et environnement.'
+        ],
+        example: {
+          statement: 'Pourquoi le désert possède-t-il une valeur symbolique dans le roman ?',
+          calculation: 'Comparer les espaces naturels et urbains et observer les expériences qu’ils rendent possibles.',
+          answer: 'Le désert représente la mémoire, l’appartenance et une relation au monde différente de celle des espaces urbains modernes.'
+        },
+        exercise: {
+          question: 'Comment le roman associe-t-il histoire et parcours individuel ?',
+          answer: 'Il relie la mémoire collective des populations nomades à l’expérience personnelle de Lalla et à son parcours d’exil.'
+        },
+        exercises: [
+          { question: 'En quelle année Désert paraît-il ?', answer: 'En 1980.' },
+          { question: 'Qui en est l’auteur ?', answer: 'Jean-Marie Gustave Le Clézio.' },
+          { question: 'Quel prix Nobel l’auteur reçoit-il ?', answer: 'Le prix Nobel de littérature en 2008.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et J. M. G. Le Clézio', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'Nobel Prize — J. M. G. Le Clézio, biographie', url: 'https://www.nobelprize.org/prizes/literature/2008/clezio/biographical/' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-place',
+      title: 'La Place — Annie Ernaux (1983)',
+      field: 'Littérature française · XXe siècle · Autobiographie et récit sociologique · 1983',
+      summary: 'Analyser l’écriture autobiographique, la mémoire familiale et les différences sociales à travers le portrait du père.',
+      lesson: {
+        sections: [
+          'La Place paraît en 1983 et reçoit le prix Renaudot. Annie Ernaux y raconte la vie de son père, son milieu populaire, son travail et les transformations de sa situation sociale. L’autrice cherche à comprendre la distance qui s’est progressivement installée entre elle et son environnement familial à mesure qu’elle accédait à l’éducation et à d’autres milieux sociaux.',
+          'Le récit interroge la mobilité sociale et ses effets sur l’identité. L’école permet à la narratrice d’accéder à une autre position, mais cette évolution crée aussi un sentiment de séparation avec le monde de son enfance. L’écriture tente de rendre compte de cette distance sans idéaliser le passé ni juger les personnes qui l’ont façonné.',
+          'Ernaux adopte une écriture volontairement sobre, qu’elle associe à une forme de distance objective. Elle cherche à éviter les effets romanesques et à faire apparaître les mécanismes sociaux à travers les détails de la vie quotidienne. La Place est un texte essentiel de l’autobiographie contemporaine et de l’écriture de l’expérience sociale.'
+        ],
+        example: {
+          statement: 'Pourquoi l’ascension sociale de la narratrice crée-t-elle une distance avec son milieu familial ?',
+          calculation: 'Comparer les pratiques culturelles, les habitudes linguistiques et les possibilités sociales de deux milieux.',
+          answer: 'L’éducation et la mobilité sociale transforment les références de la narratrice et modifient son rapport au milieu dont elle est issue.'
+        },
+        exercise: {
+          question: 'Pourquoi Annie Ernaux utilise-t-elle une écriture sobre dans La Place ?',
+          answer: 'Pour éviter de transformer son père en personnage romanesque et pour rendre visibles les réalités sociales à travers des faits et des détails concrets.'
+        },
+        exercises: [
+          { question: 'En quelle année La Place paraît-elle ?', answer: 'En 1983.' },
+          { question: 'Quel prix reçoit le livre ?', answer: 'Le prix Renaudot.' },
+          { question: 'Quel thème social structure le récit ?', answer: 'La mobilité sociale et la distance entre les milieux sociaux.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et Annie Ernaux', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'Nobel Prize — Annie Ernaux, biographie', url: 'https://www.nobelprize.org/prizes/literature/2022/ernaux/biographical/' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-amant',
+      title: 'L’Amant — Marguerite Duras (1984)',
+      field: 'Littérature française · XXe siècle · Récit autobiographique et mémoire · 1984',
+      summary: 'Étudier la mémoire, l’écriture fragmentaire, la colonisation et la représentation du désir dans le récit de Duras.',
+      lesson: {
+        sections: [
+          'L’Amant paraît en 1984 et reçoit le prix Goncourt. Marguerite Duras revient sur une relation vécue pendant son adolescence en Indochine française. Le récit évoque une jeune fille française et un homme chinois plus âgé, dans un contexte marqué par les différences de classe, les rapports coloniaux et les tensions familiales.',
+          'Le texte ne suit pas une chronologie autobiographique classique. Les souvenirs apparaissent par fragments, retours en arrière et répétitions. La narratrice adulte reconstruit son passé à partir d’images, de sensations et de souvenirs dont la précision varie. Cette forme montre que la mémoire est une construction et non une simple restitution.',
+          'L’œuvre associe expérience intime et histoire coloniale. Les différences de statut social, de culture et de richesse influencent profondément la relation. Duras transforme un souvenir personnel en réflexion sur le désir, le temps, la mémoire et les rapports de domination.'
+        ],
+        example: {
+          statement: 'Pourquoi le récit ne suit-il pas une chronologie strictement linéaire ?',
+          calculation: 'Observer les retours sur les mêmes souvenirs et les changements entre le point de vue de l’adolescente et celui de la narratrice adulte.',
+          answer: 'La fragmentation restitue le fonctionnement de la mémoire et montre que le passé est reconstruit depuis le présent.'
+        },
+        exercise: {
+          question: 'Comment Duras associe-t-elle récit personnel et contexte historique ?',
+          answer: 'Elle inscrit une expérience intime dans le contexte colonial et social de l’Indochine, en montrant comment les rapports de pouvoir influencent les relations individuelles.'
+        },
+        exercises: [
+          { question: 'En quelle année L’Amant paraît-il ?', answer: 'En 1984.' },
+          { question: 'Quel prix littéraire reçoit-il ?', answer: 'Le prix Goncourt.' },
+          { question: 'Quel procédé narratif caractérise le récit ?', answer: 'Une narration fragmentaire fondée sur la mémoire et les retours en arrière.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et Marguerite Duras', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-annees',
+      title: 'Les Années — Annie Ernaux (2008)',
+      field: 'Littérature française · XXIe siècle · Autobiographie collective et mémoire historique · 2008',
+      summary: 'Comprendre l’écriture transpersonnelle d’Annie Ernaux, la mémoire collective et la transformation de la société française depuis l’après-guerre.',
+      lesson: {
+        sections: [
+          'Les Années paraît en 2008. Annie Ernaux y construit une autobiographie qui dépasse le récit individuel pour représenter une mémoire collective. À travers des photographies, des souvenirs, des objets et des événements historiques, elle retrace les transformations de la société française depuis l’après-guerre jusqu’au début du XXIe siècle.',
+          'Le livre fait coexister l’expérience personnelle et les évolutions collectives. Les changements de modes de vie, les transformations du langage, les événements politiques et les pratiques de consommation constituent une mémoire partagée. Le récit montre que l’identité individuelle se construit dans une époque et dans un ensemble de références communes.',
+          'Ernaux développe une forme d’écriture transpersonnelle dans laquelle le « je » personnel cède souvent la place à des formes collectives. Le temps est représenté à travers les générations, les souvenirs et les images. Les Années constitue une œuvre majeure de la littérature autobiographique contemporaine, car elle transforme une vie individuelle en histoire sociale.'
+        ],
+        example: {
+          statement: 'Pourquoi Annie Ernaux utilise-t-elle des photographies et des souvenirs collectifs pour raconter sa propre vie ?',
+          calculation: 'Relier les éléments personnels aux événements et aux habitudes partagés par une génération.',
+          answer: 'Les photographies et les souvenirs collectifs permettent de montrer comment une existence individuelle s’inscrit dans une histoire sociale plus vaste.'
+        },
+        exercise: {
+          question: 'Qu’est-ce que l’écriture transpersonnelle dans Les Années ?',
+          answer: 'Une écriture qui dépasse le récit strictement individuel pour faire apparaître une mémoire collective et des expériences partagées.'
+        },
+        exercises: [
+          { question: 'En quelle année Les Années paraît-il ?', answer: 'En 2008.' },
+          { question: 'Qui en est l’autrice ?', answer: 'Annie Ernaux.' },
+          { question: 'Quel est le projet central du livre ?', answer: 'Construire une mémoire collective de la société française à partir d’une expérience individuelle.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et Annie Ernaux', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'Nobel Prize — Annie Ernaux, biographie', url: 'https://www.nobelprize.org/prizes/literature/2022/ernaux/biographical/' }
+        ]
+      }
+    },
+
+    {
+      id: 'litterature-oeuvres-francaises-reparer-vivants',
+      title: 'Réparer les vivants — Maylis de Kerangal (2014)',
+      field: 'Littérature française · XXIe siècle · Roman contemporain et question éthique · 2014',
+      summary: 'Étudier la narration collective, la temporalité resserrée et les enjeux humains, médicaux et éthiques du don d’organes.',
+      lesson: {
+        sections: [
+          'Réparer les vivants paraît en 2014. Maylis de Kerangal raconte les événements qui suivent un accident de la route impliquant Simon Limbres, jeune homme dont la mort cérébrale conduit à une réflexion autour du don d’organes. Le roman suit plusieurs personnages : les proches, les soignants et les personnes impliquées dans le processus médical.',
+          'Le récit se déroule sur une durée relativement courte et accorde une grande importance aux gestes, aux décisions et aux échanges. La question médicale devient une interrogation éthique sur la mort, la solidarité et la possibilité de prolonger une vie à travers le don. L’autrice évite de réduire les personnages à leurs fonctions et explore leurs émotions et leurs responsabilités.',
+          'L’écriture se caractérise par des phrases amples, une grande précision lexicale et une attention aux rythmes du corps et des institutions. Le roman associe savoir médical et expérience humaine. Il montre comment la littérature peut rendre perceptibles les enjeux complexes d’une situation collective sans se transformer en simple exposé documentaire.'
+        ],
+        example: {
+          statement: 'Pourquoi le roman multiplie-t-il les points de vue autour d’un même événement ?',
+          calculation: 'Comparer les responsabilités, les émotions et les connaissances des proches, des soignants et des autres personnes concernées.',
+          answer: 'La pluralité des points de vue montre que l’événement engage toute une communauté et soulève des enjeux humains et éthiques différents.'
+        },
+        exercise: {
+          question: 'Comment Maylis de Kerangal associe-t-elle littérature et réflexion éthique ?',
+          answer: 'Elle utilise une situation médicale précise pour explorer la mort, la solidarité, le don et les responsabilités individuelles et collectives.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 2014.' },
+          { question: 'Qui en est l’autrice ?', answer: 'Maylis de Kerangal.' },
+          { question: 'Quel thème central structure le récit ?', answer: 'Le don d’organes et ses dimensions humaines et éthiques.' }
+        ],
+        sources: [
+          { title: 'BnF — Littérature française et Maylis de Kerangal', url: 'https://www.bnf.fr/fr/litterature-francaise' },
+          { title: 'BnF — Bibliographies de littérature française', url: 'https://bnf.libguides.com/bibliographies_litterature_francaise' }
+        ]
+      }
+    }
+
+  ]
+},
+
+
 ]
 
 
