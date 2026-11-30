@@ -3204,6 +3204,628 @@ window.courseCatalog = [
 },
 
 
+{
+  id: 'litterature-oeuvres',
+  title: 'Les chefs-d’œuvre de la littérature',
+  note: 'Vingt chapitres consacrés à vingt œuvres majeures de la littérature mondiale, classées chronologiquement selon leur période de composition ou leur première publication. La sélection traverse les littératures mésopotamienne, grecque, latine, médiévale, espagnole, anglaise, française et russe. Chaque étude approfondit le contexte historique, l’auteur, la construction de l’œuvre, ses thèmes, sa portée littéraire et son héritage. Pour les textes anciens transmis oralement ou par plusieurs manuscrits, les dates sont des estimations et ne correspondent pas nécessairement à une édition originale au sens moderne.',
+  chapters: [
+    {
+      id: 'litterature-gilgamesh',
+      title: 'L’Épopée de Gilgamesh — Auteur(s) mésopotamien(s) anonyme(s) (vers 2100–1200 av. J.-C.)',
+      field: 'Littérature antique · Mésopotamie · Épopée et poésie narrative · IIIe–IIe millénaire av. J.-C.',
+      summary: 'L’Épopée de Gilgamesh est l’un des grands monuments de la littérature mondiale. Issue de traditions mésopotamiennes, elle raconte les aventures du roi d’Uruk, son amitié avec Enkidu, sa confrontation avec la mort et sa recherche de l’immortalité. Elle témoigne des premières grandes traditions narratives écrites.',
+      lesson: {
+        sections: [
+          'L’Épopée de Gilgamesh ne possède pas un auteur unique identifiable ni une date de composition précise. Les premières histoires sumériennes conservées concernant Gilgamesh remontent approximativement à la fin du IIIe millénaire avant notre ère. Elles sont connues par des manuscrits en écriture cunéiforme datant notamment du début du IIe millénaire. Une version akkadienne plus développée rassemble ensuite plusieurs épisodes dans une construction narrative cohérente. La version dite canonique est traditionnellement associée à Sîn-lēqi-unninni, dont le rôle exact dans l’élaboration du texte reste discuté.',
+          'Le récit présente Gilgamesh, roi d’Uruk, comme un souverain puissant dont le comportement devient excessif. Les dieux créent Enkidu, qui devient son compagnon après une confrontation initiale. Leur amitié transforme profondément Gilgamesh. La mort d’Enkidu constitue une rupture décisive : pour la première fois, le roi prend pleinement conscience de sa propre mortalité et entreprend une quête pour échapper à la mort.',
+          'L’œuvre développe des thèmes universels : l’amitié, le pouvoir, la gloire, la fragilité humaine et les limites de l’existence. La quête de Gilgamesh ne débouche pas sur l’immortalité personnelle, mais sur une compréhension nouvelle de la condition humaine. Son héritage est considérable pour l’étude de la littérature ancienne, de la transmission des récits et de la formation des grandes traditions épiques.'
+        ],
+        example: {
+          statement: 'Pourquoi la mort d’Enkidu constitue-t-elle le tournant essentiel du récit de Gilgamesh ?',
+          calculation: 'Avant cette disparition, Gilgamesh agit principalement dans la recherche de la gloire et dans l’accomplissement d’exploits. Après elle, son attention se déplace vers la mortalité et le sens de l’existence.',
+          answer: 'La mort d’Enkidu confronte Gilgamesh à sa propre finitude. Elle transforme le récit héroïque en une réflexion sur la mort, l’immortalité et la condition humaine.'
+        },
+        exercise: {
+          question: 'Quel est le thème philosophique central de l’Épopée de Gilgamesh ?',
+          answer: 'La confrontation de l’être humain à sa mortalité et la recherche du sens de l’existence.'
+        },
+        exercises: [
+          { question: 'Dans quelle civilisation l’Épopée de Gilgamesh prend-elle naissance ?', answer: 'Dans les civilisations de l’ancienne Mésopotamie.' },
+          { question: 'Quel est le nom du compagnon de Gilgamesh ?', answer: 'Enkidu.' },
+          { question: 'Pourquoi ne peut-on pas attribuer une date unique de composition à l’œuvre ?', answer: 'Parce qu’elle résulte de traditions narratives successives, transmises et réélaborées sur plusieurs siècles.' }
+        ],
+        sources: [
+          { title: 'Oxford Research Encyclopedia — Gilgamesh Epic, Enrique Jiménez (2025)', url: 'https://doi.org/10.1093/acrefore/9780199381135.013.9025' },
+          { title: 'Oxford Bibliographies — Gilgamesh, Martin Worthington (2024)', url: 'https://academic.oup.com/reference/62341/reference-article-abstract/554093180' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-iliade',
+      title: 'L’Iliade — Homère (vers la fin du VIIIe siècle av. J.-C.)',
+      field: 'Littérature grecque antique · Épopée héroïque · Poésie épique · VIIIe siècle av. J.-C.',
+      summary: 'L’Iliade est une œuvre fondamentale de la littérature grecque. Elle raconte un épisode de la guerre de Troie, centré sur la colère d’Achille, et explore les notions d’honneur, de gloire, de guerre, de destin et d’humanité.',
+      lesson: {
+        sections: [
+          'L’Iliade est traditionnellement attribuée à Homère, figure dont l’existence historique et la biographie restent incertaines. Les spécialistes situent généralement la composition des poèmes homériques dans une période comprise entre le VIIIe et le début du VIIe siècle avant notre ère. L’œuvre s’inscrit dans une longue tradition de poésie orale, dans laquelle les récits héroïques étaient transmis par des chanteurs professionnels avant leur fixation écrite.',
+          'Le poème ne raconte pas toute la guerre de Troie. Il se concentre sur une période limitée de la dernière phase du conflit et sur la colère d’Achille, provoquée par son affrontement avec Agamemnon. Le retrait d’Achille du combat entraîne de graves conséquences pour les Grecs. La mort de Patrocle pousse finalement le héros à reprendre les armes et à affronter Hector.',
+          'L’Iliade dépasse le simple récit militaire. Elle montre la fragilité des héros, la souffrance des familles, la violence de la guerre et l’inéluctabilité de la mort. La rencontre entre Achille et Priam constitue un moment majeur de l’œuvre : la douleur d’un père et celle d’un guerrier ennemi permettent de retrouver une humanité commune au-delà du conflit.'
+        ],
+        example: {
+          statement: 'Pourquoi la colère d’Achille structure-t-elle l’ensemble de l’Iliade ?',
+          calculation: 'La querelle initiale provoque le retrait d’Achille, puis les défaites grecques, la mort de Patrocle et le retour du héros au combat.',
+          answer: 'La colère d’Achille constitue le moteur narratif de l’œuvre. Elle relie les événements militaires à une réflexion sur l’honneur, l’orgueil et les conséquences des décisions individuelles.'
+        },
+        exercise: {
+          question: 'Quel est le principal sujet narratif de l’Iliade ?',
+          answer: 'La colère d’Achille et ses conséquences pendant la guerre de Troie.'
+        },
+        exercises: [
+          { question: 'À quel poète l’Iliade est-elle traditionnellement attribuée ?', answer: 'À Homère.' },
+          { question: 'Qui est le principal adversaire d’Achille dans le récit ?', answer: 'Hector, prince et défenseur de Troie.' },
+          { question: 'L’Iliade raconte-t-elle l’intégralité de la guerre de Troie ?', answer: 'Non. Elle se concentre sur un épisode limité de la dernière partie de la guerre.' }
+        ],
+        sources: [
+          { title: 'Oxford University Press — Homer, Oxford Bibliographies', url: 'https://academic.oup.com/reference/62365/reference-article-abstract/554615572' },
+          { title: 'Cambridge University Press — Homer: Iliad Book I', url: 'https://assets.cambridge.org/97811084/20082/excerpt/9781108420082_excerpt.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oedipe-roi',
+      title: 'Œdipe roi — Sophocle (vers 430 av. J.-C.)',
+      field: 'Littérature grecque antique · Tragédie · Théâtre classique · Ve siècle av. J.-C.',
+      summary: 'Œdipe roi est l’une des tragédies les plus étudiées de Sophocle. Elle met en scène un souverain qui cherche à découvrir l’origine du mal frappant Thèbes et finit par découvrir une vérité bouleversant son identité et son existence.',
+      lesson: {
+        sections: [
+          'Sophocle est l’un des trois grands dramaturges tragiques de la Grèce antique, avec Eschyle et Euripide. Œdipe roi aurait été représenté dans les années 430 avant notre ère, sans que sa date exacte de création soit définitivement établie. La pièce s’inscrit dans le cadre du théâtre athénien, où les représentations tragiques étaient associées à des concours publics et à des célébrations religieuses.',
+          'Au début de la pièce, Thèbes est frappée par une épidémie. Le roi Œdipe cherche à comprendre la cause de cette catastrophe et découvre qu’elle est liée au meurtre de son prédécesseur, Laïos. En menant son enquête, il rassemble progressivement des témoignages qui révèlent sa propre implication involontaire dans le drame. La vérité établit qu’il a tué son père et épousé sa mère sans connaître leurs identités.',
+          'La tragédie interroge la connaissance, le destin, la responsabilité et les limites de la volonté humaine. Sophocle construit une intrigue dans laquelle le héros poursuit activement la vérité, mais cette recherche provoque sa propre chute. L’œuvre a profondément marqué la théorie du théâtre, notamment par son utilisation de la reconnaissance, du renversement de situation et de l’ironie tragique.'
+        ],
+        example: {
+          statement: 'Comment Sophocle crée-t-il une ironie tragique dans Œdipe roi ?',
+          calculation: 'Le spectateur connaît progressivement la relation entre le passé d’Œdipe et la catastrophe de Thèbes, tandis que le personnage cherche encore à identifier le responsable.',
+          answer: 'L’ironie tragique repose sur le décalage entre les informations accessibles au spectateur et celles dont dispose le personnage. La recherche de la vérité conduit ainsi Œdipe à découvrir sa propre responsabilité involontaire.'
+        },
+        exercise: {
+          question: 'Quel procédé dramatique organise la progression de l’intrigue d’Œdipe roi ?',
+          answer: 'Une enquête progressive fondée sur la révélation de la vérité et la reconnaissance de l’identité du héros.'
+        },
+        exercises: [
+          { question: 'Quel dramaturge a écrit Œdipe roi ?', answer: 'Sophocle.' },
+          { question: 'Quel problème frappe la ville de Thèbes au début de la pièce ?', answer: 'Une épidémie qui provoque une crise collective.' },
+          { question: 'Quel est le rôle de la reconnaissance dans la tragédie ?', answer: 'Elle permet au héros de découvrir son identité réelle et la vérité de son passé.' }
+        ],
+        sources: [
+          { title: 'Oxford Bibliographies — Sophocles’ Oedipus the King, P. J. Finglass', url: 'https://academic.oup.com/reference/62365/reference-article-abstract/554625311' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-eneide',
+      title: 'L’Énéide — Virgile (composition vers 29–19 av. J.-C.)',
+      field: 'Littérature latine · Épopée romaine · Mythologie et fondation nationale · Ier siècle av. J.-C.',
+      summary: 'L’Énéide est le grand poème épique de Virgile. Elle raconte le voyage d’Énée après la chute de Troie et la destinée qui le conduit vers l’Italie, où ses descendants sont associés à la future fondation de Rome.',
+      lesson: {
+        sections: [
+          'Virgile entreprend la composition de l’Énéide vers 29 avant notre ère et y travaille jusqu’à sa mort en 19 avant notre ère. Le poème est publié après sa disparition, malgré son caractère inachevé. L’œuvre est composée de douze chants en hexamètres dactyliques et s’inscrit dans le contexte politique et culturel du règne d’Auguste.',
+          'Le récit suit Énée, survivant de la guerre de Troie, qui doit quitter sa ville détruite et rechercher une nouvelle patrie. Les six premiers chants racontent principalement son voyage et ses épreuves, tandis que les six derniers décrivent son arrivée en Italie et les conflits nécessaires à l’établissement de son peuple. Virgile reprend des éléments des épopées homériques, mais les transforme pour construire un récit lié aux origines mythiques de Rome.',
+          'L’œuvre associe aventure, politique, religion et réflexion morale. Énée doit souvent renoncer à ses désirs personnels pour accomplir une mission présentée comme supérieure à son intérêt individuel. La notion de pietas, qui renvoie au devoir envers les dieux, la famille et la communauté, occupe une place centrale. L’Énéide devient ainsi un texte majeur de la culture romaine et exerce une influence considérable sur la poésie européenne.'
+        ],
+        example: {
+          statement: 'Comment l’Énéide transforme-t-elle le modèle de l’épopée grecque en épopée romaine ?',
+          calculation: 'Virgile reprend des structures narratives de l’Iliade et de l’Odyssée, mais place au centre la destinée collective du peuple romain.',
+          answer: 'L’œuvre reprend les modèles homériques tout en leur donnant une finalité politique et culturelle romaine : expliquer mythiquement les origines et la vocation de Rome.'
+        },
+        exercise: {
+          question: 'Quelle valeur morale caractérise principalement le comportement d’Énée ?',
+          answer: 'La pietas, c’est-à-dire le sens du devoir envers les dieux, la famille et la communauté.'
+        },
+        exercises: [
+          { question: 'Qui est l’auteur de l’Énéide ?', answer: 'Le poète latin Virgile.' },
+          { question: 'Combien de chants composent l’Énéide ?', answer: 'Douze chants.' },
+          { question: 'Pourquoi l’œuvre est-elle liée à l’histoire politique de Rome ?', answer: 'Elle inscrit les origines mythiques de Rome dans une destinée collective associée à l’époque d’Auguste.' }
+        ],
+        sources: [
+          { title: 'Cambridge University Press — Virgil, The Aeneid', url: 'https://www.cambridge.org/core/books/virgil-the-aeneid/reading-the-aeneid/1DBB2FEBA6CDB2F10E5011C7F60ECE11' },
+          { title: 'Harvard University Press — Eclogues, Georgics, Aeneid', url: 'https://www.hup.harvard.edu/books/9780674995833' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-divine-comedie',
+      title: 'La Divine Comédie — Dante Alighieri (1307–1321)',
+      field: 'Littérature médiévale italienne · Poésie allégorique · Voyage spirituel · XIVe siècle',
+      summary: 'La Divine Comédie est une vaste œuvre poétique qui décrit le voyage symbolique de Dante à travers l’Enfer, le Purgatoire et le Paradis. Elle constitue un sommet de la littérature médiévale et une œuvre fondatrice de la langue littéraire italienne.',
+      lesson: {
+        sections: [
+          'Dante Alighieri commence la rédaction de La Divine Comédie vers 1307 et poursuit son travail jusqu’à sa mort en 1321. L’œuvre est composée en italien vernaculaire, et non en latin, ce qui contribue à donner à cette langue une place majeure dans la littérature européenne. Le titre initial est Commedia ; l’adjectif divina est associé à la tradition postérieure, notamment à l’influence de Boccace.',
+          'Le poème est divisé en trois parties : l’Enfer, le Purgatoire et le Paradis. Dante y raconte un voyage guidé d’abord par Virgile, puis par Béatrice. Chaque espace représente une étape de l’ordre moral et spirituel médiéval. L’Enfer présente les conséquences du péché, le Purgatoire la purification des âmes et le Paradis l’approche progressive de la connaissance divine.',
+          'L’œuvre associe théologie, philosophie, politique, poésie et réflexion sur la justice. Dante y fait intervenir des personnages historiques, des figures mythologiques et des contemporains. La construction symbolique, la précision des descriptions et l’organisation en tercets donnent au poème une cohérence remarquable. Son influence sur la langue italienne et sur la littérature mondiale est considérable.'
+        ],
+        example: {
+          statement: 'Pourquoi le voyage de Dante peut-il être interprété comme un parcours moral et spirituel ?',
+          calculation: 'Les trois espaces du poème correspondent à des étapes distinctes : confrontation au péché, purification et rapprochement de la connaissance divine.',
+          answer: 'Le voyage représente une transformation intérieure. Le personnage passe de l’égarement à une compréhension plus élevée de la justice et de l’ordre spirituel.'
+        },
+        exercise: {
+          question: 'Quelles sont les trois grandes parties de La Divine Comédie ?',
+          answer: 'L’Enfer, le Purgatoire et le Paradis.'
+        },
+        exercises: [
+          { question: 'Qui accompagne Dante dans une grande partie de son voyage ?', answer: 'Virgile, puis Béatrice dans la partie céleste.' },
+          { question: 'En quelle langue Dante écrit-il principalement son œuvre ?', answer: 'En italien vernaculaire.' },
+          { question: 'Pourquoi cette œuvre est-elle importante pour la littérature italienne ?', answer: 'Elle contribue à donner au toscan une place majeure dans la constitution de la langue littéraire italienne.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — La divina commedia', url: 'https://catalogue.bnf.fr/ark:/12148/cb11952658b' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-decameron',
+      title: 'Le Décaméron — Giovanni Boccaccio (1349–1353)',
+      field: 'Littérature médiévale italienne · Nouvelle · Récit-cadre · XIVe siècle',
+      summary: 'Le Décaméron rassemble cent nouvelles racontées par dix jeunes gens qui se retirent à la campagne pour échapper à l’épidémie de peste qui frappe Florence. Boccace y explore la société, les passions, l’intelligence humaine et les contradictions morales.',
+      lesson: {
+        sections: [
+          'Giovanni Boccaccio rédige Le Décaméron principalement entre 1349 et 1353, dans le contexte de la grande peste qui ravage l’Europe au milieu du XIVe siècle. L’œuvre est écrite en italien vernaculaire et se compose d’un récit-cadre organisé autour de dix jeunes personnages qui quittent Florence pour se réfugier dans une propriété à la campagne.',
+          'Pendant dix journées, chacun des dix narrateurs raconte une nouvelle selon un thème quotidien. Le recueil comporte ainsi cent récits. Les histoires abordent l’amour, l’argent, la ruse, la religion, la chance, le pouvoir et les comportements sociaux. Les personnages appartiennent à des milieux variés, ce qui permet à Boccace de représenter une société diversifiée, allant des marchands aux nobles et aux religieux.',
+          'Le Décaméron est remarquable par sa diversité narrative et par son observation de la nature humaine. L’auteur alterne les situations comiques, tragiques, érotiques au sens historique du genre, satiriques et morales. L’œuvre contribue au développement de la nouvelle européenne et influence de nombreux écrivains des siècles suivants.'
+        ],
+        example: {
+          statement: 'Comment le récit-cadre du Décaméron donne-t-il une unité à cent nouvelles différentes ?',
+          calculation: 'Les dix narrateurs appartiennent au même groupe et se retrouvent dans un même lieu pendant une période déterminée. Leurs récits s’inscrivent dans cette situation commune.',
+          answer: 'Le récit-cadre relie les nouvelles par un contexte partagé, une organisation quotidienne et des personnages récurrents.'
+        },
+        exercise: {
+          question: 'Combien de nouvelles composent le Décaméron ?',
+          answer: 'Cent nouvelles racontées par dix jeunes narrateurs pendant dix journées.'
+        },
+        exercises: [
+          { question: 'Qui est l’auteur du Décaméron ?', answer: 'Giovanni Boccaccio, appelé Boccace en français.' },
+          { question: 'Quel événement historique constitue le contexte initial du récit ?', answer: 'La peste qui frappe Florence en 1348.' },
+          { question: 'Quel genre littéraire l’œuvre contribue-t-elle à développer ?', answer: 'La nouvelle littéraire.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Boccace : bibliographie', url: 'https://www.bnf.fr/fr/boccace-1313-1375-bibliographie' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-contes-canterbury',
+      title: 'Les Contes de Canterbury — Geoffrey Chaucer (1387–1400)',
+      field: 'Littérature médiévale anglaise · Récit-cadre · Poésie narrative · XIVe siècle',
+      summary: 'Les Contes de Canterbury présentent un groupe de pèlerins qui racontent des histoires au cours de leur voyage vers Canterbury. L’œuvre offre une représentation variée de la société anglaise médiévale et constitue un monument de la littérature anglaise.',
+      lesson: {
+        sections: [
+          'Geoffrey Chaucer commence la rédaction des Contes de Canterbury vers 1387 et poursuit le travail jusqu’à sa mort en 1400. Le projet initial prévoyait un nombre de récits beaucoup plus important que celui qui a été effectivement achevé. L’œuvre est écrite en moyen anglais, à une époque où le latin et le français occupent encore une place importante dans les usages savants et administratifs.',
+          'Le récit-cadre rassemble des pèlerins qui se dirigent vers le sanctuaire de Thomas Becket à Canterbury. Pour rendre le voyage plus agréable, ils racontent des histoires. Les personnages représentent différents groupes sociaux : chevaliers, marchands, religieux, artisans et autres figures de la société. Les récits adoptent des tons variés, allant de la satire à la morale, en passant par le comique et le romanesque.',
+          'Chaucer utilise les récits pour observer les rapports entre les classes sociales, les institutions religieuses, l’argent et les comportements humains. La diversité des voix et des styles constitue l’une des grandes innovations de l’œuvre. Les Contes de Canterbury sont également importants pour l’histoire de la langue anglaise, car ils contribuent au prestige littéraire du moyen anglais.'
+        ],
+        example: {
+          statement: 'Comment Chaucer utilise-t-il les différents pèlerins pour représenter la société médiévale ?',
+          calculation: 'Chaque personnage possède une fonction sociale, une manière de parler et une vision du monde qui influencent le récit qu’il choisit de raconter.',
+          answer: 'La diversité des pèlerins permet de construire une représentation sociale plurielle et de mettre en scène les tensions entre les groupes de la société médiévale.'
+        },
+        exercise: {
+          question: 'Quel procédé narratif organise les Contes de Canterbury ?',
+          answer: 'Un récit-cadre dans lequel plusieurs personnages racontent successivement des histoires pendant un pèlerinage.'
+        },
+        exercises: [
+          { question: 'Qui est l’auteur des Contes de Canterbury ?', answer: 'Geoffrey Chaucer.' },
+          { question: 'Quelle est la destination des pèlerins ?', answer: 'Canterbury, en Angleterre.' },
+          { question: 'Combien de contes Chaucer a-t-il achevés ?', answer: 'Vingt-quatre contes sont conservés comme achevés ou partiellement achevés dans l’état transmis de l’œuvre.' }
+        ],
+        sources: [
+          { title: 'British Library — Geoffrey Chaucer’s Canterbury Tales', url: 'https://www.britishlibrary.cn/en/works/canterbury-tales/' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-hamlet',
+      title: 'Hamlet — William Shakespeare (vers 1600–1603)',
+      field: 'Littérature anglaise · Tragédie élisabéthaine · Théâtre de la Renaissance · XVIIe siècle',
+      summary: 'Hamlet est l’une des tragédies les plus célèbres de Shakespeare. La pièce suit le prince du Danemark confronté à la mort de son père, au remariage de sa mère et à la révélation d’un crime qui bouleverse son royaume.',
+      lesson: {
+        sections: [
+          'William Shakespeare écrit Hamlet autour de 1600–1601, même si la date exacte de composition demeure discutée. Le texte est publié pour la première fois en 1603 dans une édition appelée Premier Quarto, puis dans une version plus développée en 1604. Les éditions anciennes présentent des différences importantes, ce qui rend l’établissement du texte moderne particulièrement complexe.',
+          'Le prince Hamlet apprend que son père serait mort assassiné par son frère Claudius, qui a ensuite épousé la reine Gertrude et pris le pouvoir. Le héros cherche à établir la vérité avant d’agir. Cette hésitation structure la pièce et donne naissance à une réflexion profonde sur la vengeance, la conscience, la justice, la mort et la difficulté de décider.',
+          'Shakespeare construit une tragédie dans laquelle les personnages sont constamment confrontés au doute, à la dissimulation et aux apparences. Le théâtre devient lui-même un instrument d’enquête, puisque Hamlet organise une représentation destinée à observer la réaction du roi. La complexité psychologique du personnage et la richesse du langage font de la pièce un sommet du théâtre européen.'
+        ],
+        example: {
+          statement: 'Pourquoi Hamlet utilise-t-il une représentation théâtrale pour vérifier les accusations contre Claudius ?',
+          calculation: 'Il organise une pièce qui reproduit un meurtre semblable à celui décrit par le spectre et observe la réaction du roi.',
+          answer: 'Le théâtre devient un moyen de révélation : la réaction de Claudius doit permettre à Hamlet de vérifier la véracité de l’accusation.'
+        },
+        exercise: {
+          question: 'Quel conflit intérieur structure le personnage de Hamlet ?',
+          answer: 'Le conflit entre son désir d’agir pour rétablir la justice et ses interrogations morales, intellectuelles et personnelles.'
+        },
+        exercises: [
+          { question: 'Qui est l’auteur de Hamlet ?', answer: 'William Shakespeare.' },
+          { question: 'En quelle année paraît le premier Quarto ?', answer: 'En 1603.' },
+          { question: 'Quel procédé Hamlet utilise-t-il pour mettre Claudius à l’épreuve ?', answer: 'Une représentation théâtrale reproduisant un meurtre similaire à celui de son père.' }
+        ],
+        sources: [
+          { title: 'Folger Shakespeare Library — Hamlet : early printed texts', url: 'https://www.folger.edu/explore/shakespeares-works/hamlet/' },
+          { title: 'Royal Shakespeare Company — Hamlet : dates and sources', url: 'https://www.rsc.org.uk/hamlet/about-the-play/dates-and-sources' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-don-quichotte',
+      title: 'Don Quichotte — Miguel de Cervantès (1605 et 1615)',
+      field: 'Littérature espagnole · Roman moderne · Parodie et satire · XVIIe siècle',
+      summary: 'Don Quichotte est une œuvre fondatrice du roman moderne. Cervantès raconte les aventures d’un gentilhomme qui, nourri de romans de chevalerie, décide de devenir chevalier errant et interprète le monde réel à travers ses illusions.',
+      lesson: {
+        sections: [
+          'Miguel de Cervantès publie la première partie de Don Quichotte en 1605 et la seconde en 1615. L’œuvre apparaît dans une Espagne marquée par les transformations politiques, sociales et culturelles du Siècle d’or. Elle détourne les codes des romans de chevalerie, alors très populaires, en confrontant les idéaux héroïques à la réalité ordinaire.',
+          'Le personnage principal, Alonso Quijano, se persuade qu’il doit devenir un chevalier errant sous le nom de Don Quichotte. Il part sur les routes accompagné de Sancho Panza, paysan qui devient son écuyer. Le décalage entre les perceptions du chevalier et les situations réelles produit une grande partie du comique du récit, mais permet aussi d’interroger la frontière entre imagination et réalité.',
+          'L’œuvre est particulièrement novatrice par sa construction narrative, ses changements de points de vue, ses récits enchâssés et sa réflexion sur la fiction elle-même. La seconde partie intègre même la réception de la première partie dans l’univers du récit. Don Quichotte influence profondément le développement du roman européen et les formes modernes de narration.'
+        ],
+        example: {
+          statement: 'Comment Cervantès utilise-t-il le décalage entre l’imagination de Don Quichotte et la réalité ?',
+          calculation: 'Le personnage interprète des situations ordinaires selon les codes chevaleresques, tandis que les autres personnages et le lecteur perçoivent leur véritable nature.',
+          answer: 'Ce décalage produit un effet comique et permet à Cervantès de critiquer les conventions littéraires et les illusions humaines.'
+        },
+        exercise: {
+          question: 'Pourquoi Don Quichotte est-il considéré comme un jalon majeur du roman moderne ?',
+          answer: 'Parce que l’œuvre renouvelle la narration, multiplie les points de vue et interroge la relation entre fiction, imagination et réalité.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît la première partie de Don Quichotte ?', answer: 'En 1605.' },
+          { question: 'En quelle année paraît la seconde partie ?', answer: 'En 1615.' },
+          { question: 'Quel personnage accompagne Don Quichotte ?', answer: 'Sancho Panza.' }
+        ],
+        sources: [
+          { title: 'Library of Congress — The Ingenious Gentleman Don Quixote of La Mancha', url: 'https://www.loc.gov/item/2021666762/' },
+          { title: 'University of Glasgow — Don Quixote, 1605 and 1615', url: 'https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/hispanica/literature.html' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-paradis-perdu',
+      title: 'Le Paradis perdu — John Milton (1667)',
+      field: 'Littérature anglaise · Épopée biblique · Poésie philosophique · XVIIe siècle',
+      summary: 'Le Paradis perdu est une vaste épopée poétique consacrée à la chute de l’homme selon le récit biblique. Milton y développe des réflexions sur la liberté, le mal, la responsabilité et la relation entre l’être humain et le divin.',
+      lesson: {
+        sections: [
+          'John Milton publie la première édition du Paradis perdu en 1667, sous la forme d’un poème réparti en dix livres. Une édition ultérieure, publiée en 1674, réorganise l’œuvre en douze livres. Milton s’inspire du récit biblique de la Genèse, mais lui donne une ampleur épique et philosophique comparable aux grandes œuvres de l’Antiquité.',
+          'Le poème raconte la révolte de Satan contre Dieu, son expulsion du Paradis et sa décision de tenter Adam et Ève. L’action se déroule dans plusieurs espaces symboliques, notamment le Ciel, l’Enfer et le jardin d’Éden. Le récit met en scène des conflits entre liberté, obéissance, ambition et responsabilité.',
+          'Milton ne se contente pas de reprendre un récit religieux. Il construit une œuvre dans laquelle les personnages sont dotés d’une forte dimension argumentative et psychologique. Satan, en particulier, est représenté comme une figure complexe, dont le discours peut séduire tout en révélant l’orgueil et la volonté de domination. L’œuvre est un jalon majeur de la poésie anglaise et de la réflexion sur la liberté humaine.'
+        ],
+        example: {
+          statement: 'Comment Milton transforme-t-il le récit biblique de la chute en réflexion philosophique ?',
+          calculation: 'Il développe les choix des personnages, leurs motivations et les conséquences morales de leurs actes.',
+          answer: 'La chute devient une réflexion sur la liberté, la responsabilité individuelle, la tentation et les conséquences du refus de l’ordre moral.'
+        },
+        exercise: {
+          question: 'Quel événement central est raconté dans Le Paradis perdu ?',
+          answer: 'La révolte de Satan et la chute d’Adam et Ève après la transgression de l’interdit divin.'
+        },
+        exercises: [
+          { question: 'Qui est l’auteur du Paradis perdu ?', answer: 'John Milton.' },
+          { question: 'En quelle année paraît la première édition ?', answer: 'En 1667.' },
+          { question: 'Quel thème philosophique est essentiel dans l’œuvre ?', answer: 'La liberté humaine et la responsabilité morale.' }
+        ],
+        sources: [
+          { title: 'Oxford Dictionary of National Biography — John Milton', url: 'https://doi.org/10.1093/ref:odnb/18800' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-candide',
+      title: 'Candide ou l’Optimisme — Voltaire (1759)',
+      field: 'Littérature française · Conte philosophique · Lumières · XVIIIe siècle',
+      summary: 'Candide est un conte philosophique dans lequel Voltaire critique l’optimisme abstrait, l’intolérance, la guerre, le fanatisme et les injustices sociales. À travers un récit de voyage et d’apprentissage, l’auteur interroge la possibilité de comprendre le monde et d’y agir.',
+      lesson: {
+        sections: [
+          'Voltaire publie Candide ou l’Optimisme en 1759, dans le contexte intellectuel des Lumières. L’œuvre paraît anonymement et sous un titre volontairement trompeur, qui contribue à créer une distance entre l’auteur et le récit. Le conte philosophique permet à Voltaire de traiter des questions complexes à travers une narration rapide, ironique et accessible.',
+          'Candide est élevé dans le château du baron de Thunder-ten-tronckh et reçoit l’enseignement de Pangloss, qui affirme que tout arrive nécessairement pour le mieux dans le meilleur des mondes possibles. Chassé du château, le personnage traverse plusieurs pays et découvre la guerre, les catastrophes, l’esclavage, les persécutions et les injustices. Chaque expérience met à l’épreuve les idées de son précepteur.',
+          'Voltaire utilise l’ironie, l’exagération et l’accumulation des malheurs pour critiquer les systèmes philosophiques qui justifient trop facilement la souffrance. La conclusion valorise une attitude concrète et mesurée face à l’existence. La formule finale sur le travail et le jardin exprime une orientation vers l’action, la responsabilité et la limitation des discours abstraits.'
+        ],
+        example: {
+          statement: 'Comment Voltaire critique-t-il l’optimisme philosophique de Pangloss ?',
+          calculation: 'Il confronte les affirmations optimistes du personnage à une succession de situations où les souffrances humaines sont manifestes.',
+          answer: 'L’ironie et le contraste entre discours et événements montrent les limites d’une doctrine qui prétend justifier toutes les souffrances au nom d’un ordre supposé parfait.'
+        },
+        exercise: {
+          question: 'Quel est le genre littéraire de Candide ?',
+          answer: 'Le conte philosophique.'
+        },
+        exercises: [
+          { question: 'En quelle année Candide est-il publié ?', answer: 'En 1759.' },
+          { question: 'Quel personnage défend l’optimisme philosophique dans le récit ?', answer: 'Pangloss.' },
+          { question: 'Quelle attitude la conclusion de l’œuvre valorise-t-elle ?', answer: 'Une action concrète, le travail et une responsabilité quotidienne plutôt que les spéculations abstraites.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Notice de titre conventionnel Candide', url: 'https://catalogue.bnf.fr/ark:/12148/cb11957478m.public' },
+          { title: 'Catalogue collectif de France — Candide ou l’Optimisme, édition de 1759', url: 'https://ccfr.bnf.fr/portailccfr/ark:/16871/0013053104' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-faust',
+      title: 'Faust, première partie — Johann Wolfgang von Goethe (1808)',
+      field: 'Littérature allemande · Tragédie philosophique · Romantisme et classicisme · XIXe siècle',
+      summary: 'Faust est une œuvre majeure de Goethe qui reprend une légende ancienne pour explorer les limites du savoir, le désir, la tentation, la responsabilité et la quête de sens. La première partie développe notamment le destin de Faust et de Marguerite.',
+      lesson: {
+        sections: [
+          'Goethe publie la première partie de Faust en 1808. La pièce est le résultat d’un travail de longue durée, commencé plusieurs décennies auparavant avec les premières versions du texte. L’auteur reprend une tradition légendaire allemande consacrée à un savant qui conclut un pacte avec une puissance démoniaque afin d’obtenir une expérience et des connaissances dépassant les limites humaines.',
+          'Faust est un homme instruit qui éprouve une profonde insatisfaction face aux limites du savoir théorique. Il conclut un pacte avec Méphistophélès et découvre un univers d’expériences, de désirs et de conséquences morales. L’histoire de Marguerite occupe une place centrale dans la première partie et transforme la quête intellectuelle de Faust en drame humain.',
+          'L’œuvre interroge les rapports entre connaissance et désir, liberté et responsabilité, ainsi que les conséquences des ambitions individuelles. Goethe mêle scènes comiques, philosophiques, lyriques et tragiques. Faust devient une figure emblématique de l’homme moderne, animé par une recherche permanente qui peut produire autant de découvertes que de destructions.'
+        ],
+        example: {
+          statement: 'Pourquoi Faust est-il présenté comme un personnage en crise malgré son savoir ?',
+          calculation: 'Ses connaissances théoriques ne suffisent pas à répondre à ses interrogations sur le sens de l’existence et sur les limites de l’expérience humaine.',
+          answer: 'Faust incarne l’insatisfaction intellectuelle et existentielle. Son désir de dépasser les limites du savoir le conduit à rechercher des expériences dont il doit ensuite assumer les conséquences.'
+        },
+        exercise: {
+          question: 'Quel est le principal conflit philosophique de la première partie de Faust ?',
+          answer: 'Le conflit entre la recherche illimitée de connaissance et les limites morales et humaines de l’action.'
+        },
+        exercises: [
+          { question: 'Qui est l’auteur de Faust ?', answer: 'Johann Wolfgang von Goethe.' },
+          { question: 'En quelle année la première partie est-elle publiée ?', answer: 'En 1808.' },
+          { question: 'Quel personnage conclut un pacte avec Faust ?', answer: 'Méphistophélès.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Faust I', url: 'https://catalogue.bnf.fr/ark:/12148/cb11955753m' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-orgueil-prejuges',
+      title: 'Orgueil et Préjugés — Jane Austen (1813)',
+      field: 'Littérature anglaise · Roman de mœurs · Satire sociale · XIXe siècle',
+      summary: 'Orgueil et Préjugés est un roman de Jane Austen qui analyse les relations sociales, les préjugés, le mariage, la réputation et les différences de classe dans l’Angleterre de la fin du XVIIIe siècle.',
+      lesson: {
+        sections: [
+          'Jane Austen publie Orgueil et Préjugés en janvier 1813, anonymement sous la mention « par l’auteur de Raison et Sentiments ». Le roman avait été initialement conçu sous le titre First Impressions dans les années 1796–1797, puis profondément remanié avant sa publication. Austen observe avec précision les usages de la société anglaise, notamment les contraintes économiques et sociales qui pèsent sur les femmes.',
+          'L’intrigue suit Elizabeth Bennet, deuxième fille d’une famille dont l’avenir dépend en partie de la situation matrimoniale de ses filles. Sa rencontre avec Fitzwilliam Darcy est marquée par des jugements réciproques et des malentendus. Au fil du récit, les personnages découvrent que leurs premières impressions ne correspondent pas nécessairement à la réalité.',
+          'Austen utilise l’ironie, les dialogues et la narration indirecte libre pour dévoiler les motivations des personnages. Le roman ne se limite pas à une histoire sentimentale : il critique les conventions sociales, les calculs matrimoniaux, l’importance excessive accordée à la fortune et les préjugés de classe. Sa finesse psychologique explique sa place durable dans l’histoire du roman.'
+        ],
+        example: {
+          statement: 'Comment le titre Orgueil et Préjugés résume-t-il l’évolution des deux personnages principaux ?',
+          calculation: 'Elizabeth et Darcy interprètent d’abord leurs comportements respectifs à travers des jugements incomplets, puis révisent progressivement leurs opinions.',
+          answer: 'Le titre désigne les obstacles psychologiques qui empêchent les personnages de se comprendre. Leur évolution repose sur la remise en question de leurs jugements.'
+        },
+        exercise: {
+          question: 'Quel procédé narratif permet à Austen de faire apparaître les jugements et les contradictions des personnages ?',
+          answer: 'L’ironie, notamment à travers les dialogues et la narration indirecte libre.'
+        },
+        exercises: [
+          { question: 'En quelle année Orgueil et Préjugés est-il publié ?', answer: 'En 1813.' },
+          { question: 'Qui est l’héroïne du roman ?', answer: 'Elizabeth Bennet.' },
+          { question: 'Quel thème social majeur le roman critique-t-il ?', answer: 'Les conventions matrimoniales et les préjugés liés à la classe sociale et à la fortune.' }
+        ],
+        sources: [
+          { title: 'Folger Shakespeare Library — Jane Austen, Pride and Prejudice', url: 'https://www.folger.edu/explore/the-stuart-and-mimi-rose-collection/jane-austen/' },
+          { title: 'Jane Austen’s House — First edition of Pride and Prejudice', url: 'https://janeaustens.house/object/pride-and-prejudice-first-edition/' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-frankenstein',
+      title: 'Frankenstein ou le Prométhée moderne — Mary Shelley (1818)',
+      field: 'Littérature anglaise · Roman gothique · Science-fiction précoce · XIXe siècle',
+      summary: 'Frankenstein est un roman de Mary Shelley qui interroge les conséquences de la création scientifique, la responsabilité du créateur, la solitude et la place de l’individu dans la société. L’œuvre est souvent considérée comme un texte fondateur de la science-fiction.',
+      lesson: {
+        sections: [
+          'Mary Shelley publie anonymement Frankenstein; or, The Modern Prometheus en 1818. Le roman prend forme dans un contexte intellectuel marqué par les débats sur les sciences naturelles, l’électricité, la physiologie et les limites de la connaissance. L’édition de 1818 précède une révision importante publiée en 1831, qui comporte notamment une nouvelle préface et des modifications du texte.',
+          'Le récit suit Victor Frankenstein, un jeune étudiant qui entreprend de créer un être vivant à partir de matières organiques. Une fois sa création animée, il en rejette la responsabilité et l’abandonne. Le récit alterne plusieurs voix narratives, notamment celles de Walton, de Victor et de la créature, ce qui permet de confronter plusieurs points de vue sur les événements.',
+          'Le roman explore la responsabilité scientifique, les limites de l’ambition humaine, l’exclusion sociale et le besoin de reconnaissance. La créature n’est pas présentée uniquement comme une figure monstrueuse : son expérience de la solitude et du rejet conduit le lecteur à s’interroger sur les conditions de sa violence. Frankenstein reste ainsi une œuvre essentielle pour penser les rapports entre science, éthique et société.'
+        ],
+        example: {
+          statement: 'Pourquoi la responsabilité de Victor Frankenstein est-elle au cœur du roman ?',
+          calculation: 'Victor crée un être vivant, mais refuse ensuite de l’accompagner, de le comprendre ou d’assumer les conséquences de son acte.',
+          answer: 'Le roman montre que la capacité de créer implique une responsabilité morale. L’abandon de la créature devient une cause centrale du conflit.'
+        },
+        exercise: {
+          question: 'Quelle question éthique majeure Mary Shelley pose-t-elle dans Frankenstein ?',
+          answer: 'La responsabilité d’un créateur envers ce qu’il produit et les conséquences humaines de la recherche scientifique.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît la première édition de Frankenstein ?', answer: 'En 1818.' },
+          { question: 'Qui est le créateur de la créature dans le roman ?', answer: 'Victor Frankenstein.' },
+          { question: 'Pourquoi faut-il distinguer les éditions de 1818 et de 1831 ?', answer: 'Parce que Mary Shelley a révisé le texte et ajouté une nouvelle préface pour l’édition de 1831.' }
+        ],
+        sources: [
+          { title: 'National Library of Medicine — Frankenstein: The Birth of Frankenstein', url: 'https://www.nlm.nih.gov/exhibition/frankenstein/exhibition1.html' },
+          { title: 'Christ’s College Cambridge — Treasures of the Old Library, Frankenstein (1818)', url: 'https://www.christs.cam.ac.uk/sites/default/files/inline-files/Treasures_of_the_Old_Library_2012.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-madame-bovary',
+      title: 'Madame Bovary — Gustave Flaubert (1856–1857)',
+      field: 'Littérature française · Réalisme · Roman psychologique · XIXe siècle',
+      summary: 'Madame Bovary est un roman majeur de Gustave Flaubert. Il décrit la vie d’Emma Bovary, confrontée à l’écart entre ses rêves romanesques et les réalités de son existence provinciale. L’œuvre renouvelle profondément l’écriture romanesque.',
+      lesson: {
+        sections: [
+          'Gustave Flaubert publie Madame Bovary en feuilleton dans la Revue de Paris entre octobre et décembre 1856, avant sa publication en volume en 1857. Le roman provoque une importante controverse et donne lieu à un procès pour atteinte à la morale publique. Flaubert est finalement acquitté. Cette réception révèle les tensions entre les normes sociales du Second Empire et les nouvelles formes de représentation littéraire.',
+          'Emma Bovary épouse Charles Bovary, médecin de campagne, mais son existence ne correspond pas aux attentes nourries par ses lectures romanesques. Elle recherche une vie passionnée et brillante, alors que son quotidien est marqué par la monotonie. Ses relations sentimentales et ses dépenses l’entraînent progressivement dans une situation financière et personnelle dramatique.',
+          'Flaubert développe une écriture fondée sur la précision du style, la composition rigoureuse et l’observation des comportements. La narration indirecte libre permet de mêler la voix du narrateur aux pensées du personnage sans toujours les distinguer explicitement. Le roman critique les illusions romantiques, le conformisme provincial et les mécanismes sociaux qui enferment les individus.'
+        ],
+        example: {
+          statement: 'Comment Flaubert fait-il ressentir le décalage entre les rêves d’Emma et sa vie quotidienne ?',
+          calculation: 'Le récit confronte les représentations idéalisées qu’Emma construit à partir de ses lectures avec les détails ordinaires de son environnement.',
+          answer: 'Le contraste entre idéal romanesque et réalité provinciale révèle les illusions du personnage et permet une critique des modèles sociaux et littéraires.'
+        },
+        exercise: {
+          question: 'Quel procédé narratif est particulièrement important dans Madame Bovary ?',
+          answer: 'La narration indirecte libre, qui permet de faire entendre les pensées des personnages dans le récit.'
+        },
+        exercises: [
+          { question: 'En quelle année Madame Bovary paraît-il en volume ?', answer: 'En 1857.' },
+          { question: 'Qui est le mari d’Emma Bovary ?', answer: 'Charles Bovary.' },
+          { question: 'Quel courant littéraire est souvent associé au roman ?', answer: 'Le réalisme, même si l’écriture de Flaubert dépasse les classifications simples.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Madame Bovary, notice bibliographique', url: 'https://catalogue.bnf.fr/ark:/12148/cb35284670v' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-miserables',
+      title: 'Les Misérables — Victor Hugo (1862)',
+      field: 'Littérature française · Roman social et historique · XIXe siècle',
+      summary: 'Les Misérables est une vaste fresque sociale et historique dans laquelle Victor Hugo décrit la pauvreté, l’injustice, la rédemption, la loi, la révolution et la solidarité. Le roman suit notamment le parcours de Jean Valjean.',
+      lesson: {
+        sections: [
+          'Victor Hugo publie Les Misérables en 1862, alors qu’il est en exil à Guernesey. Le roman est publié en plusieurs volumes et constitue l’aboutissement d’un long travail de rédaction commencé en 1845. Hugo inscrit son récit dans une histoire de la France qui traverse plusieurs décennies du XIXe siècle, en particulier les conséquences de la Révolution française et les bouleversements politiques qui suivent.',
+          'Le personnage central, Jean Valjean, est condamné au bagne pour le vol d’un pain et demeure marqué par cette expérience. Après sa libération, il rencontre l’évêque Myriel, dont la générosité provoque une transformation morale. Sous une nouvelle identité, Valjean cherche à mener une vie juste, mais il est poursuivi par l’inspecteur Javert. Le roman fait également intervenir Fantine, Cosette, Marius et de nombreux personnages qui représentent différentes situations sociales.',
+          'Hugo utilise une narration ample, des digressions historiques et des descriptions détaillées pour analyser les mécanismes de l’exclusion. L’œuvre défend une conception humaniste de la justice et critique les institutions qui enferment les individus dans leur condition sociale. Elle associe le destin personnel des personnages aux transformations collectives de la société française.'
+        ],
+        example: {
+          statement: 'Comment la rencontre entre Jean Valjean et l’évêque Myriel transforme-t-elle la trajectoire du personnage ?',
+          calculation: 'L’évêque choisit la confiance et le pardon plutôt que la condamnation, ce qui conduit Valjean à remettre en question son rapport au monde.',
+          answer: 'Cette rencontre constitue un point de départ de la transformation morale de Valjean. Elle montre que la compassion peut ouvrir la possibilité d’une rédemption.'
+        },
+        exercise: {
+          question: 'Quelle grande question sociale traverse Les Misérables ?',
+          answer: 'La relation entre pauvreté, injustice sociale, exclusion et possibilité de transformation morale.'
+        },
+        exercises: [
+          { question: 'En quelle année Les Misérables sont-ils publiés ?', answer: 'En 1862.' },
+          { question: 'Qui est le principal personnage du roman ?', answer: 'Jean Valjean.' },
+          { question: 'Quel personnage représente la poursuite rigoureuse de la loi ?', answer: 'L’inspecteur Javert.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Les Misérables, notice d’œuvre', url: 'https://catalogue.bnf.fr/ark:/12148/cb13516296h' },
+          { title: 'Bibliothèque nationale de France — Bibliographie de Victor Hugo', url: 'https://expositions.bnf.fr/hugo/biblio/psd/biblio.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-guerre-paix',
+      title: 'Guerre et Paix — Léon Tolstoï (1865–1869)',
+      field: 'Littérature russe · Roman historique et philosophique · XIXe siècle',
+      summary: 'Guerre et Paix est une vaste fresque romanesque consacrée à la société russe pendant les guerres napoléoniennes. Tolstoï y associe des destins individuels, des événements historiques et une réflexion sur le rôle des individus dans l’histoire.',
+      lesson: {
+        sections: [
+          'Léon Tolstoï publie les premières versions de Guerre et Paix en feuilleton à partir de 1865, dans la revue Russki Vestnik. Le roman paraît ensuite sous forme de livre en 1869, après plusieurs remaniements. Il se déroule principalement entre 1805 et 1812, période durant laquelle la Russie est confrontée aux campagnes militaires de Napoléon.',
+          'L’œuvre suit plusieurs familles aristocratiques, notamment les Bolkonski et les Rostov, ainsi que Pierre Bézoukhov et André Bolkonski. Leurs histoires personnelles sont étroitement liées aux transformations politiques et militaires de leur époque. Les batailles, les relations familiales, les questions morales et les bouleversements sociaux forment un ensemble narratif particulièrement vaste.',
+          'Tolstoï remet en question les explications simplistes de l’histoire qui attribuent les événements à la volonté de quelques grands hommes. Il insiste sur l’accumulation des actions individuelles, des circonstances et des forces collectives. Guerre et Paix dépasse ainsi le roman historique pour devenir une réflexion sur le temps, la liberté, la mort et le sens de l’histoire.'
+        ],
+        example: {
+          statement: 'Pourquoi Tolstoï refuse-t-il d’expliquer les événements historiques uniquement par les décisions des grands dirigeants ?',
+          calculation: 'Il met en relation les décisions politiques avec les actions de milliers d’individus, les circonstances matérielles et les mouvements collectifs.',
+          answer: 'Pour Tolstoï, l’histoire résulte d’une multitude de causes et d’actions interdépendantes. Elle ne peut pas être réduite à la volonté d’un seul dirigeant.'
+        },
+        exercise: {
+          question: 'Quelle est la particularité majeure de la construction de Guerre et Paix ?',
+          answer: 'L’association permanente entre les destins individuels de personnages fictifs et les grands événements historiques.'
+        },
+        exercises: [
+          { question: 'Qui est l’auteur de Guerre et Paix ?', answer: 'Léon Tolstoï.' },
+          { question: 'À partir de quelle année le roman paraît-il en feuilleton ?', answer: 'À partir de 1865.' },
+          { question: 'Quel événement historique occupe une place majeure dans le récit ?', answer: 'L’invasion de la Russie par Napoléon en 1812.' }
+        ],
+        sources: [
+          { title: 'University of Pennsylvania — The Online Books Page, War and Peace', url: 'https://onlinebooks.library.upenn.edu/webbin/work?id=olbp106403' },
+          { title: 'University of Toronto Libraries — Crime and Punishment at 150, publication history', url: 'https://exhibits.library.utoronto.ca/exhibits/show/cp150/translations' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-crime-chatiment',
+      title: 'Crime et Châtiment — Fiodor Dostoïevski (1866–1867)',
+      field: 'Littérature russe · Roman psychologique et philosophique · XIXe siècle',
+      summary: 'Crime et Châtiment explore les conséquences psychologiques et morales d’un meurtre commis par Raskolnikov. Dostoïevski étudie la culpabilité, la conscience, la pauvreté, la responsabilité et la possibilité de rédemption.',
+      lesson: {
+        sections: [
+          'Fiodor Dostoïevski publie Crime et Châtiment en feuilleton dans la revue Le Messager russe en 1866. Une édition en volume paraît en 1867. Le roman s’inscrit dans le contexte social et intellectuel de la Russie du XIXe siècle, marqué par les débats sur la pauvreté urbaine, les idées radicales et la place de l’individu dans la société.',
+          'Raskolnikov, ancien étudiant vivant dans la pauvreté à Saint-Pétersbourg, élabore une théorie selon laquelle certains individus exceptionnels pourraient dépasser les règles morales ordinaires. Il commet un meurtre dans le but de mettre cette théorie à l’épreuve. Mais son expérience provoque une crise psychologique profonde, marquée par la culpabilité, l’angoisse et la désorganisation de son existence.',
+          'Dostoïevski construit un roman dans lequel l’action extérieure est constamment accompagnée d’une analyse de la conscience. Les dialogues deviennent des confrontations philosophiques, tandis que les relations entre Raskolnikov, Sonia et les enquêteurs font évoluer le personnage. L’œuvre interroge la responsabilité individuelle et montre que les idées abstraites ne peuvent pas effacer les conséquences humaines des actes.'
+        ],
+        example: {
+          statement: 'Comment Dostoïevski montre-t-il l’échec de la théorie de Raskolnikov ?',
+          calculation: 'Le personnage pense pouvoir agir au-dessus des règles morales, mais son expérience révèle une souffrance psychologique et une impossibilité de se libérer des conséquences de son acte.',
+          answer: 'L’échec de Raskolnikov réside dans le décalage entre sa théorie abstraite et la réalité de sa conscience morale.'
+        },
+        exercise: {
+          question: 'Quel est le conflit intérieur principal de Raskolnikov ?',
+          answer: 'Le conflit entre sa théorie de l’individu exceptionnel et sa conscience morale, qui le confronte à la culpabilité et à la responsabilité.'
+        },
+        exercises: [
+          { question: 'Qui est l’auteur de Crime et Châtiment ?', answer: 'Fiodor Dostoïevski.' },
+          { question: 'En quelle année le roman paraît-il en feuilleton ?', answer: 'En 1866.' },
+          { question: 'Quel personnage joue un rôle essentiel dans le cheminement moral de Raskolnikov ?', answer: 'Sonia Marméladova.' }
+        ],
+        sources: [
+          { title: 'University of Toronto Libraries — Crime and Punishment at 150', url: 'https://exhibits.library.utoronto.ca/exhibits/show/cp150/translations' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-cote-swann',
+      title: 'Du côté de chez Swann — Marcel Proust (1913)',
+      field: 'Littérature française · Roman moderniste · Mémoire et temporalité · XXe siècle',
+      summary: 'Du côté de chez Swann est le premier volume d’À la recherche du temps perdu. Proust y développe une réflexion sur la mémoire, le temps, les sensations, l’amour et la formation de l’identité à travers les souvenirs du narrateur.',
+      lesson: {
+        sections: [
+          'Marcel Proust publie Du côté de chez Swann en 1913, à compte d’auteur chez Grasset, après avoir rencontré des difficultés pour faire accepter son manuscrit par un éditeur. Une version modifiée paraît ensuite chez Gallimard en 1919. Ce premier volume ouvre À la recherche du temps perdu, vaste cycle romanesque qui se poursuivra jusqu’à la publication posthume de ses derniers volumes.',
+          'Le récit commence par une réflexion sur le sommeil, le réveil et les souvenirs. Le narrateur évoque son enfance à Combray, les habitudes familiales, les lieux fréquentés et les figures qui ont marqué son passé. L’épisode de la madeleine illustre la manière dont une sensation présente peut faire resurgir involontairement un souvenir ancien et toute une expérience du temps.',
+          'Proust renouvelle la narration en donnant une place centrale à la conscience, à la perception et à la mémoire involontaire. Les événements ne sont pas seulement racontés selon leur ordre chronologique : ils sont reconstruits par la pensée et les associations sensibles du narrateur. L’œuvre constitue un sommet du roman moderne par sa réflexion sur la mémoire, l’identité et la création littéraire.'
+        ],
+        example: {
+          statement: 'Pourquoi l’épisode de la madeleine est-il essentiel dans Du côté de chez Swann ?',
+          calculation: 'Une sensation gustative provoque le retour involontaire d’un souvenir d’enfance que le narrateur ne parvenait pas à retrouver par un simple effort de mémoire volontaire.',
+          answer: 'L’épisode illustre la mémoire involontaire : une sensation présente fait resurgir une expérience passée et montre que le temps vécu peut être retrouvé par les sens.'
+        },
+        exercise: {
+          question: 'Quel phénomène psychologique Proust met-il particulièrement en valeur dans son œuvre ?',
+          answer: 'La mémoire involontaire, qui permet à une sensation de faire ressurgir spontanément un souvenir ancien.'
+        },
+        exercises: [
+          { question: 'En quelle année Du côté de chez Swann paraît-il ?', answer: 'En 1913.' },
+          { question: 'Quel est le titre du cycle romanesque auquel appartient le livre ?', answer: 'À la recherche du temps perdu.' },
+          { question: 'Quel objet alimentaire est associé à l’épisode célèbre de la mémoire involontaire ?', answer: 'Une madeleine trempée dans du thé ou une infusion.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Du côté de chez Swann', url: 'https://data.bnf.fr/fr/ark:/12148/cb12010842s' },
+          { title: 'Bibliothèque nationale de France — Édition originale de Du côté de chez Swann', url: 'https://www.bnf.fr/fr/ledition-originale-de-du-cote-de-chez-swann-avec-une-lettre-dedicace-exceptionnelle-de-marcel' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-ulysses',
+      title: 'Ulysse — James Joyce (1922)',
+      field: 'Littérature irlandaise · Roman moderniste · Expérimentation narrative · XXe siècle',
+      summary: 'Ulysse est un roman majeur du modernisme littéraire. Joyce transpose certains motifs de l’Odyssée dans le Dublin du début du XXe siècle et explore la conscience, le langage, la vie urbaine et les possibilités de la narration romanesque.',
+      lesson: {
+        sections: [
+          'James Joyce publie Ulysse à Paris le 2 février 1922 chez Shakespeare and Company. Le roman a d’abord été diffusé en partie sous forme de feuilleton dans la revue américaine The Little Review, avant que sa publication intégrale ne rencontre des difficultés liées à la censure. L’œuvre se déroule principalement le 16 juin 1904 à Dublin et s’organise autour des déplacements et des pensées de plusieurs personnages.',
+          'Le personnage de Leopold Bloom constitue le centre d’une grande partie du récit. Stephen Dedalus et Molly Bloom jouent également des rôles essentiels. Joyce reprend librement des correspondances avec l’Odyssée d’Homère : les épisodes du roman moderne peuvent être rapprochés de ceux du voyage d’Ulysse, sans que l’œuvre soit une simple adaptation de l’épopée antique.',
+          'Ulysse est particulièrement célèbre pour ses expérimentations formelles. Joyce utilise le monologue intérieur, les changements de styles, les jeux de langage, les références culturelles et les variations de narration. Le roman transforme les événements ordinaires d’une journée en une exploration complexe de la conscience et de la vie moderne. Il devient une œuvre majeure de la littérature du XXe siècle.'
+        ],
+        example: {
+          statement: 'Comment Joyce transforme-t-il le modèle de l’Odyssée dans Ulysse ?',
+          calculation: 'Il transpose des motifs et des structures de l’épopée antique dans une journée ordinaire vécue par des personnages de Dublin.',
+          answer: 'Joyce transforme le voyage héroïque en exploration de la vie quotidienne et de la conscience moderne. La structure antique sert de modèle symbolique à une narration profondément expérimentale.'
+        },
+        exercise: {
+          question: 'Quel procédé narratif est particulièrement associé à Ulysse ?',
+          answer: 'Le monologue intérieur, notamment dans les passages où le texte suit directement le flux de pensée des personnages.'
+        },
+        exercises: [
+          { question: 'Qui est l’auteur d’Ulysse ?', answer: 'James Joyce.' },
+          { question: 'En quelle année le roman est-il publié ?', answer: 'En 1922.' },
+          { question: 'Dans quelle ville se déroule principalement le roman ?', answer: 'À Dublin, en Irlande.' }
+        ],
+        sources: [
+          { title: 'Morgan Library & Museum — Ulysses, first publication (1922)', url: 'https://www.themorgan.org/printed-books/84980' },
+          { title: 'Morgan Library & Museum — Ulysses, bibliographic record', url: 'https://www.themorgan.org/printed-books/228466' }
+        ]
+      }
+    }
+  ]
+},
+
+
+
 ]
 
 
