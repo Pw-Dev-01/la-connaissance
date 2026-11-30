@@ -3203,10 +3203,9 @@ window.courseCatalog = [
   ]
 },
 
-
 {
-  id: 'litterature-oeuvres',
-  title: 'Les chefs-d’œuvre de la littérature',
+  id: 'litterature-oeuvres-1',
+  title: 'Les chef d’œuvre de la littérature: De l’antiquité au début du XXème siècle.',
   note: 'Vingt chapitres consacrés à vingt œuvres majeures de la littérature mondiale, classées chronologiquement selon leur période de composition ou leur première publication. La sélection traverse les littératures mésopotamienne, grecque, latine, médiévale, espagnole, anglaise, française et russe. Chaque étude approfondit le contexte historique, l’auteur, la construction de l’œuvre, ses thèmes, sa portée littéraire et son héritage. Pour les textes anciens transmis oralement ou par plusieurs manuscrits, les dates sont des estimations et ne correspondent pas nécessairement à une édition originale au sens moderne.',
   chapters: [
     {
@@ -3825,7 +3824,634 @@ window.courseCatalog = [
 },
 
 
+{
+  id: 'litterature-oeuvres-2',
+  title: 'Les chef-d’œuvre de la littérature: Du XIVème siècle à nos jours.',
+  note: 'Vingt chapitres consacrés à vingt œuvres majeures publiées de 1813 à 2011. Le parcours suit la première publication connue, y compris en feuilleton lorsque cela est pertinent. La sélection est internationale et indicative : elle met en regard plusieurs langues, traditions narratives et contextes historiques sans prétendre établir un classement définitif. Les analyses distinguent les faits bibliographiques des interprétations littéraires.',
+  chapters: [
+    {
+      id: 'litterature-oeuvres-2-pride-and-prejudice',
+      title: 'Orgueil et Préjugés — Jane Austen (1813)',
+      field: 'Littérature anglaise · Roman de mœurs et roman sentimental · 1813',
+      summary: 'Étudier comment Jane Austen associe ironie, observation sociale et évolution psychologique pour interroger le mariage, la classe sociale et les jugements précipités.',
+      lesson: {
+        sections: [
+          'Publié anonymement en janvier 1813, Orgueil et Préjugés met en scène Elizabeth Bennet, l’une des cinq filles d’une famille de petite gentry, et Fitzwilliam Darcy, propriétaire fortuné. Dans l’Angleterre de l’époque, le mariage est aussi une question économique et juridique : l’héritage de Longbourn est soumis à une entail qui favorise la lignée masculine. Le roman ne raconte donc pas seulement une histoire sentimentale ; il montre les contraintes qui pèsent sur les choix des femmes et sur leur sécurité matérielle.',
+          'Austen construit le récit autour des perceptions incomplètes. Elizabeth interprète d’abord Darcy à partir de son attitude distante et des propos de Wickham ; Darcy, de son côté, doit reconnaître que son rang et son orgueil faussent son jugement. Les révélations successives obligent les personnages et le lecteur à réviser leurs certitudes. Le titre désigne ainsi deux obstacles réciproques : l’orgueil social et les préjugés intellectuels ou affectifs.',
+          'La narration à la troisième personne épouse souvent les pensées d’Elizabeth par le discours indirect libre. Cette technique permet de mêler la voix du narrateur et les perceptions du personnage, tout en laissant apparaître l’ironie de l’autrice. Le style repose sur les dialogues, les scènes de visite et les conversations mondaines : des événements apparemment ordinaires deviennent des instruments d’analyse des rapports de pouvoir, de réputation et de classe.'
+        ],
+        example: {
+          statement: 'Dans une scène mondaine, un personnage tire une conclusion sur une autre personne à partir d’une seule rencontre. Quel mécanisme du roman cette situation illustre-t-elle ?',
+          calculation: 'Repérer l’information disponible, la première interprétation, puis les faits ultérieurs qui la confirment ou la corrigent.',
+          answer: 'Elle illustre le jugement hâtif. Austen fait évoluer les personnages en confrontant leurs impressions initiales à des informations nouvelles.'
+        },
+        exercise: {
+          question: 'Pourquoi le titre Orgueil et Préjugés peut-il s’appliquer aux deux personnages principaux ?',
+          answer: 'Parce qu’Elizabeth et Darcy doivent tous deux reconnaître que leur perception de l’autre a été déformée par leur orgueil, leurs préjugés et leur connaissance partielle des faits.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il pour la première fois ?', answer: 'En 1813, anonymement, sous la formule « By the author of Sense and Sensibility ».' },
+          { question: 'Quel procédé narratif permet d’approcher les pensées d’Elizabeth sans employer systématiquement le discours direct ?', answer: 'Le discours indirect libre.' },
+          { question: 'Pourquoi l’héritage est-il un enjeu central pour les Bennet ?', answer: 'La propriété familiale est soumise à une entail qui empêche les filles d’en hériter directement, ce qui rend leur avenir économique dépendant du mariage.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Jane Austen, bibliographie', url: 'https://www.bnf.fr/fr/jane-austen-1775-1817-bibliographie' },
+          { title: 'Jane Austen Society of North America — Pride and Prejudice', url: 'https://jasna.org/austen/works/pride-prejudice' },
+          { title: 'Cambridge University Press — Pride and Prejudice, front matter', url: 'https://assets.cambridge.org/97805218/25146/frontmatter/9780521825146_frontmatter.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-frankenstein',
+      title: 'Frankenstein — Mary Shelley (1818)',
+      field: 'Littérature britannique · Roman gothique et réflexion philosophique · 1818',
+      summary: 'Analyser le récit à plusieurs voix, la figure du créateur et les questions de responsabilité, d’exclusion et de savoir scientifique.',
+      lesson: {
+        sections: [
+          'Publié anonymement en 1818, Frankenstein ou le Prométhée moderne est le roman de Mary Shelley. Son récit-cadre prend la forme de lettres envoyées par l’explorateur Robert Walton à sa sœur. Walton recueille Victor Frankenstein dans les régions arctiques ; Victor lui raconte ensuite son histoire, puis la créature prend à son tour la parole. Cette construction enchâssée empêche de réduire le livre à un récit d’épouvante : chaque voix propose une perspective et invite à interroger la fiabilité des jugements.',
+          'Victor Frankenstein, étudiant passionné par les sciences naturelles, donne vie à un être qu’il abandonne aussitôt. La créature, d’abord dépourvue de langage et de repères, apprend en observant les humains et en lisant. Son intelligence et son désir de relation contrastent avec le rejet qu’elle subit en raison de son apparence. Le roman met ainsi en tension l’origine d’un acte, ses conséquences et la responsabilité de celui qui refuse d’assumer ce qu’il a créé.',
+          'L’œuvre appartient au romantisme et au roman gothique, mais elle dialogue aussi avec les débats de son temps sur l’électricité, la physiologie et les limites de la connaissance. Le sous-titre renvoie au mythe de Prométhée, figure qui dérobe le feu aux dieux. La question essentielle n’est pas simplement de savoir si l’être humain peut créer la vie, mais s’il est capable d’en prendre soin et d’en répondre moralement.'
+        ],
+        example: {
+          statement: 'Deux narrateurs décrivent le même événement de manière différente. Que doit faire le lecteur ?',
+          calculation: 'Comparer leur position, leurs intérêts, ce qu’ils savent et ce qu’ils ignorent avant de confronter leurs récits.',
+          answer: 'Il doit examiner les points de vue plutôt que considérer automatiquement une seule voix comme une vérité complète.'
+        },
+        exercise: {
+          question: 'En quoi la structure narrative de Frankenstein est-elle importante pour son interprétation ?',
+          answer: 'Elle juxtapose plusieurs voix et oblige à distinguer les faits racontés des perceptions des personnages, notamment dans le jugement porté sur la créature.'
+        },
+        exercises: [
+          { question: 'En quelle année Frankenstein paraît-il pour la première fois ?', answer: 'En 1818.' },
+          { question: 'Qui raconte l’histoire au début du roman ?', answer: 'Robert Walton, dans les lettres qu’il adresse à sa sœur.' },
+          { question: 'À quel mythe renvoie le sous-titre Le Prométhée moderne ?', answer: 'Au mythe de Prométhée, associé au vol du feu et à la transgression des limites imposées aux humains.' }
+        ],
+        sources: [
+          { title: 'British Library — Mary Shelley et Frankenstein', url: 'https://www.bl.uk/stories/blogs/posts/spine-tingling-stories-in-the-blood-curdling-british-library' },
+          { title: 'Cambridge University Press — Frankenstein, chronology', url: 'https://www.degruyterbrill.com/document/doi/10.1525/9780520341562-003/pdf?licenseType=free' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-moby-dick',
+      title: 'Moby-Dick — Herman Melville (1851)',
+      field: 'Littérature américaine · Roman maritime, épique et symbolique · 1851',
+      summary: 'Comprendre le mélange de récit d’aventure, d’encyclopédie maritime et de méditation symbolique qui fait de Moby-Dick une œuvre singulière.',
+      lesson: {
+        sections: [
+          'Publié à Londres en octobre 1851 sous le titre The Whale, puis aux États-Unis en novembre sous le titre Moby-Dick; or, The Whale, le roman de Herman Melville s’appuie sur l’expérience maritime de l’auteur et sur une documentation considérable concernant la chasse à la baleine. Le narrateur, Ishmaël, embarque à bord du Pequod, commandé par le capitaine Achab. Le voyage prend progressivement la forme d’une poursuite obsessionnelle de Moby Dick, cachalot blanc auquel Achab attribue une signification qui dépasse l’animal lui-même.',
+          'Le roman alterne scènes dramatiques, descriptions techniques, réflexions philosophiques, digressions scientifiques et passages proches du théâtre. Cette hétérogénéité donne au livre son ampleur : la baleine est à la fois un être vivant, un objet de connaissance, une ressource économique et un écran sur lequel les personnages projettent leurs croyances. Ishmaël, plus réflexif qu’Achab, offre un regard mobile sur l’équipage et sur la diversité des cultures embarquées.',
+          'La quête d’Achab peut être lue comme une méditation sur l’obsession, la volonté de maîtrise et les limites de l’interprétation humaine. Le roman ne fixe pas une signification unique du cachalot blanc. Sa puissance vient précisément de l’incertitude symbolique : les personnages tentent de donner un sens absolu à un monde qui résiste à leurs explications.'
+        ],
+        example: {
+          statement: 'Un même animal est présenté comme un être biologique, une richesse commerciale et un symbole. Que montre cette pluralité ?',
+          calculation: 'Distinguer les registres descriptif, économique et symbolique, puis observer comment ils se répondent dans le récit.',
+          answer: 'Elle montre que le roman superpose plusieurs modes de connaissance et refuse de réduire son sujet à une seule interprétation.'
+        },
+        exercise: {
+          question: 'Pourquoi Moby-Dick ne peut-il pas être considéré uniquement comme un roman d’aventures ?',
+          answer: 'Parce que le récit maritime est constamment interrompu ou enrichi par des développements scientifiques, philosophiques, symboliques et sociaux.'
+        },
+        exercises: [
+          { question: 'Quel est le nom du narrateur ?', answer: 'Ishmaël.' },
+          { question: 'Quel est le nom du navire commandé par Achab ?', answer: 'Le Pequod.' },
+          { question: 'Sous quel titre le roman paraît-il d’abord à Londres en 1851 ?', answer: 'The Whale.' }
+        ],
+        sources: [
+          { title: 'British Library — Moby Dick, notice de présentation', url: 'https://support.bl.uk/Book/Detail/1b90e3f0-5427-4a8e-b125-a1da00a7c948' },
+          { title: 'Rizzoli — 100 Books That Changed the World, Moby-Dick', url: 'https://www.rizzoliusa.com/wp-content/uploads/2024/12/100-Books-That-Changed-the-World.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-madame-bovary',
+      title: 'Madame Bovary — Gustave Flaubert (1856–1857)',
+      field: 'Littérature française · Réalisme et roman moderne · 1856–1857',
+      summary: 'Étudier le réalisme flaubertien, la représentation du désir et l’écart entre les rêves romanesques d’Emma et son existence provinciale.',
+      lesson: {
+        sections: [
+          'Madame Bovary paraît d’abord en feuilleton dans la Revue de Paris du 1er octobre au 15 décembre 1856, puis en volume chez Michel Lévy en 1857. Gustave Flaubert raconte l’histoire d’Emma, mariée au médecin Charles Bovary, qui éprouve un profond décalage entre ses aspirations sentimentales et la vie quotidienne qu’elle mène en province. Nourrie de lectures romanesques, elle cherche dans les relations amoureuses, le luxe et la consommation une intensité que son environnement ne lui apporte pas.',
+          'Le roman observe les mécanismes de l’illusion et de la frustration sans transformer Emma en simple caricature. Les objets, les achats, les discours amoureux et les lieux participent à la construction de ses attentes. Flaubert montre comment les modèles culturels influencent le désir : Emma ne rêve pas dans le vide, elle emprunte des images et des scénarios à ses lectures, puis tente de les faire entrer dans une réalité qui leur résiste.',
+          'Le style de Flaubert se caractérise par un travail exigeant sur le rythme, le choix des mots et les points de vue. Le discours indirect libre permet de faire entendre les pensées d’Emma tout en conservant une distance narrative. Cette ambiguïté évite au narrateur de délivrer une morale simple. L’œuvre est devenue un repère du réalisme et une réflexion majeure sur la puissance des représentations littéraires.'
+        ],
+        example: {
+          statement: 'Emma imagine une vie idéale à partir de modèles romanesques, puis juge son quotidien à l’aune de cet idéal. Quel contraste structure le roman ?',
+          calculation: 'Comparer les attentes construites par les lectures et les expériences concrètes qui les déçoivent.',
+          answer: 'Le contraste entre l’imaginaire romanesque et la réalité sociale et matérielle.'
+        },
+        exercise: {
+          question: 'Comment le discours indirect libre contribue-t-il à la complexité du personnage d’Emma ?',
+          answer: 'Il donne accès à ses pensées et à ses illusions tout en maintenant une distance ironique, ce qui laisse au lecteur le soin de juger.'
+        },
+        exercises: [
+          { question: 'Dans quelle revue le roman paraît-il en feuilleton en 1856 ?', answer: 'Dans la Revue de Paris.' },
+          { question: 'En quelle année paraît l’édition en volume ?', answer: 'En 1857.' },
+          { question: 'Quel procédé permet de mêler la voix narrative aux pensées d’un personnage ?', answer: 'Le discours indirect libre.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Madame Bovary, notice d’œuvre', url: 'https://data.bnf.fr/ark:/12148/cb11938746n' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-les-miserables',
+      title: 'Les Misérables — Victor Hugo (1862)',
+      field: 'Littérature française · Roman social, historique et épique · 1862',
+      summary: 'Explorer la fresque sociale de Victor Hugo, ses personnages, sa réflexion sur la justice et son articulation entre destins individuels et histoire collective.',
+      lesson: {
+        sections: [
+          'Les Misérables paraît en 1862 en plusieurs volumes. Victor Hugo construit une vaste fresque dont Jean Valjean constitue l’un des principaux fils conducteurs. Ancien forçat, Valjean tente de reconstruire son existence après sa rencontre avec l’évêque Myriel. Le policier Javert incarne une conception rigide de la loi, tandis que Fantine, Cosette, Marius et Gavroche permettent d’explorer différentes formes de vulnérabilité et d’injustice.',
+          'Le roman relie les trajectoires personnelles aux structures sociales. La pauvreté, l’exclusion, l’accès à l’éducation, le travail des enfants et le système pénal ne sont pas de simples décors : ils conditionnent les possibilités d’action des personnages. Hugo oppose fréquemment la légalité formelle à l’exigence morale et demande si une société peut se dire juste lorsqu’elle enferme durablement les individus dans leur passé.',
+          'La narration est ample et digressive. Hugo interrompt parfois l’action pour développer des réflexions historiques, politiques, architecturales ou philosophiques. Ces développements élargissent l’échelle du récit et donnent à l’intrigue une portée collective. La bataille de Waterloo et l’insurrection parisienne de juin 1832 inscrivent les destins fictifs dans une histoire nationale traversée par les conflits et les espoirs de transformation.'
+        ],
+        example: {
+          statement: 'Jean Valjean est condamné par son passé, mais cherche à devenir un autre homme. Quelle opposition morale le personnage met-il en évidence ?',
+          calculation: 'Comparer la sanction juridique attachée à son passé et les actes présents par lesquels il tente de se transformer.',
+          answer: 'L’opposition entre une justice réduite à l’application de la loi et une justice attentive à la dignité et à la possibilité de rédemption.'
+        },
+        exercise: {
+          question: 'Pourquoi Les Misérables est-il à la fois un roman individuel et une fresque sociale ?',
+          answer: 'Parce que les parcours des personnages sont constamment reliés aux institutions, aux inégalités et aux événements historiques de leur époque.'
+        },
+        exercises: [
+          { question: 'En quelle année Les Misérables paraît-il ?', answer: 'En 1862.' },
+          { question: 'Quel personnage incarne l’application inflexible de la loi ?', answer: 'Javert.' },
+          { question: 'Quel événement historique sert de toile de fond à l’épisode de l’insurrection parisienne ?', answer: 'L’insurrection républicaine de juin 1832.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Les Misérables, notice bibliographique', url: 'https://catalogue.bnf.fr/ark:/12148/cb306255232' },
+          { title: 'Bibliothèque nationale de France — Notice de l’œuvre Les Misérables', url: 'https://catalogue.bnf.fr/ark:/12148/cb13516296h.public' },
+          { title: 'BnF — Bibliographie de l’exposition Victor Hugo', url: 'https://expositions.bnf.fr/hugo/biblio/psd/biblio.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-crime-et-chatiment',
+      title: 'Crime et Châtiment — Fiodor Dostoïevski (1866)',
+      field: 'Littérature russe · Roman psychologique et philosophique · 1866',
+      summary: 'Analyser la conscience divisée de Raskolnikov, la construction du suspense moral et les rapports entre théorie, culpabilité et responsabilité.',
+      lesson: {
+        sections: [
+          'Crime et Châtiment paraît d’abord en feuilleton dans la revue russe Le Messager russe en 1866 ; l’édition en livre suit en 1867. Le roman se déroule principalement à Saint-Pétersbourg et suit Rodion Raskolnikov, ancien étudiant pauvre qui élabore une théorie selon laquelle certains individus exceptionnels pourraient s’autoriser à transgresser les règles communes. Il met cette idée à l’épreuve par un meurtre, mais l’acte déclenche une crise psychologique qui devient le centre du récit.',
+          'Dostoïevski construit un roman où l’action extérieure est inséparable des mouvements de la conscience. Fièvre, rêves, conversations, silences et contradictions révèlent un personnage qui tente de maîtriser rationnellement les conséquences de son geste tout en étant traversé par la peur, la honte et le besoin de relation. Le lecteur n’assiste pas seulement à une enquête : il suit une lutte intérieure dont les enjeux sont éthiques et existentiels.',
+          'Les personnages secondaires, notamment Sonia, Razoumikhine, Dounia et Porphyre, confrontent Raskolnikov à différentes conceptions de la souffrance, de la solidarité et de la responsabilité. Le roman interroge les limites des raisonnements abstraits lorsqu’ils prétendent justifier la violence faite à autrui. Sa forme polyphonique, marquée par la confrontation de voix et d’idées, laisse se déployer un débat moral complexe plutôt qu’une démonstration simplifiée.'
+        ],
+        example: {
+          statement: 'Un personnage défend une théorie générale, puis découvre que son expérience concrète ne correspond pas à ses principes. Quel conflit apparaît ?',
+          calculation: 'Comparer la logique théorique du personnage à ses réactions affectives et aux conséquences réelles de ses actes.',
+          answer: 'Un conflit entre abstraction intellectuelle, conscience morale et réalité humaine.'
+        },
+        exercise: {
+          question: 'Pourquoi le roman est-il qualifié de psychologique et philosophique ?',
+          answer: 'Parce que l’intrigue examine en profondeur la conscience du protagoniste tout en mettant en débat des questions de morale, de justice et de responsabilité.'
+        },
+        exercises: [
+          { question: 'Dans quelle revue le roman paraît-il en feuilleton en 1866 ?', answer: 'Dans Le Messager russe (Russkiy Vestnik).' },
+          { question: 'Quel est le nom du protagoniste ?', answer: 'Rodion Romanovitch Raskolnikov.' },
+          { question: 'Quelle question morale centrale son projet met-il à l’épreuve ?', answer: 'La prétention d’un individu à se placer au-dessus des règles communes et à justifier ses actes par une théorie de l’exception.' }
+        ],
+        sources: [
+          { title: 'University College London — Crime and Punishment, first editions', url: 'https://www.ucl.ac.uk/arts-humanities/ssees/research/research-guides/150th-anniversary-crime-and-punishment/first-editions' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-anna-karenine',
+      title: 'Anna Karénine — Léon Tolstoï (1875–1878)',
+      field: 'Littérature russe · Roman réaliste et social · 1875–1878',
+      summary: 'Étudier la composition à plusieurs intrigues, la représentation du mariage et la tension entre normes sociales, désir et recherche de sens.',
+      lesson: {
+        sections: [
+          'Anna Karénine paraît en plusieurs livraisons dans la revue Le Messager russe entre 1875 et 1877 ; la première édition complète et définitive est publiée en 1878. Tolstoï fait alterner l’histoire d’Anna, mariée à Alexis Karénine et engagée dans une relation avec le comte Vronski, et celle de Levine, propriétaire terrien qui cherche une manière juste de vivre. Cette double construction empêche de réduire le roman à une seule intrigue amoureuse.',
+          'Le roman observe les institutions du mariage, la famille, les hiérarchies sociales et les attentes imposées aux femmes et aux hommes. Anna est confrontée à une société qui tolère différemment les comportements selon le genre et le rang. Levine, de son côté, interroge le travail agricole, la vie familiale et la possibilité d’une existence accordée à ses convictions. Les deux parcours se répondent sans se confondre.',
+          'Tolstoï associe une narration réaliste précise à une attention soutenue aux mouvements intérieurs. Les scènes collectives, les bals, les réunions mondaines et les activités rurales donnent une épaisseur sociale au récit. Les descriptions ne sont pas de simples ornements : elles révèlent les valeurs d’un milieu et les contradictions entre les normes publiques et les expériences privées.'
+        ],
+        example: {
+          statement: 'Deux intrigues présentent des personnages qui cherchent une vie cohérente avec leurs aspirations. Pourquoi les comparer ?',
+          calculation: 'Identifier pour chacun les attentes sociales, les choix personnels et les conséquences de ces choix.',
+          answer: 'La comparaison met en évidence plusieurs réponses aux tensions entre désir individuel, famille et normes sociales.'
+        },
+        exercise: {
+          question: 'Quel est l’intérêt de l’intrigue de Levine à côté de celle d’Anna ?',
+          answer: 'Elle élargit la réflexion du roman au travail, à la vie familiale et à la recherche de sens, et empêche de limiter l’œuvre à un drame sentimental.'
+        },
+        exercises: [
+          { question: 'Dans quelle revue le roman paraît-il d’abord ?', answer: 'Dans Le Messager russe.' },
+          { question: 'Quelle année correspond à la première édition complète et définitive ?', answer: '1878.' },
+          { question: 'Quel personnage porte une intrigue parallèle à celle d’Anna ?', answer: 'Konstantin Dmitrievitch Levine.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Anna Karenina, notice d’œuvre', url: 'https://catalogue.bnf.fr/ark:/12148/cb11970672t' },
+          { title: 'British Library — Archives, mention d’Anna Karenina (1877)', url: 'https://searcharchives.bl.uk/catalog/040-003379132' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-huckleberry-finn',
+      title: 'Les Aventures de Huckleberry Finn — Mark Twain (1884)',
+      field: 'Littérature américaine · Roman d’apprentissage et satire sociale · 1884',
+      summary: 'Examiner la voix narrative de Huck, l’usage de la langue orale et la critique de l’esclavage et des conventions sociales dans l’Amérique du XIXe siècle.',
+      lesson: {
+        sections: [
+          'Les Aventures de Huckleberry Finn paraît d’abord au Royaume-Uni en décembre 1884, puis aux États-Unis en février 1885. Mark Twain reprend le personnage de Huck, déjà présent dans Les Aventures de Tom Sawyer, et le place au centre d’un voyage sur le Mississippi. Huck fuit un environnement violent et rencontre Jim, un homme réduit en esclavage qui cherche à rejoindre un territoire où il pourra vivre libre. Leur déplacement structure le roman et confronte les personnages aux institutions et aux préjugés de leur société.',
+          'Le récit est raconté à la première personne par Huck, dont la langue reproduit des formes orales, des variations régionales et une syntaxe non académique. Cette voix donne au lecteur accès à une conscience en formation. Huck a intériorisé les normes racistes de son époque, mais son expérience de l’amitié avec Jim entre en conflit avec ce qu’on lui a appris à considérer comme moralement correct.',
+          'Le roman associe aventure, humour et satire. Les épisodes rencontrés sur le fleuve exposent la violence, l’hypocrisie religieuse, les querelles familiales et les impostures sociales. L’œuvre est importante dans l’histoire du roman américain pour son usage de la langue vernaculaire et pour la manière dont elle met en scène le décalage entre la morale institutionnelle et l’expérience humaine.'
+        ],
+        example: {
+          statement: 'Huck croit devoir respecter une norme sociale, mais son expérience lui fait éprouver de la loyauté envers Jim. Quel conflit le roman met-il en scène ?',
+          calculation: 'Comparer la règle apprise par Huck et le jugement qu’il construit à partir de sa relation avec Jim.',
+          answer: 'Le conflit entre une morale sociale raciste intériorisée et une conscience personnelle nourrie par l’expérience et l’amitié.'
+        },
+        exercise: {
+          question: 'Pourquoi le choix d’un narrateur comme Huck est-il déterminant ?',
+          answer: 'Sa voix orale et sa compréhension incomplète du monde permettent au roman de révéler les contradictions de la société à travers le regard d’un adolescent en apprentissage.'
+        },
+        exercises: [
+          { question: 'Quel fleuve structure le voyage de Huck et Jim ?', answer: 'Le Mississippi.' },
+          { question: 'En quelle année le livre paraît-il d’abord au Royaume-Uni ?', answer: 'En 1884.' },
+          { question: 'Quel procédé linguistique caractérise la narration ?', answer: 'Une langue vernaculaire à la première personne, qui cherche à restituer l’oralité et les variations de parole.' }
+        ],
+        sources: [
+          { title: 'Penguin Random House — Autobiographical Writings, chronologie de Mark Twain', url: 'https://penguinrandomhouselibrary.com/book/?isbn=9780143106678' },
+          { title: 'British Library — Egerton MS 2952 A, correspondance de Mark Twain', url: 'https://searcharchives.bl.uk/catalog/040-003389525' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-dorian-gray',
+      title: 'Le Portrait de Dorian Gray — Oscar Wilde (1890–1891)',
+      field: 'Littérature britannique · Roman décadent et fantastique · 1890–1891',
+      summary: 'Étudier le pacte fantastique, la réflexion esthétique et les tensions entre apparence publique, conscience morale et responsabilité.',
+      lesson: {
+        sections: [
+          'Le Portrait de Dorian Gray paraît d’abord sous forme de récit dans le magazine Lippincott’s Monthly Magazine en 1890. Une version remaniée et augmentée est publiée en volume en 1891. Oscar Wilde raconte l’histoire d’un jeune homme dont le portrait peint par Basil Hallward conserve les traces du vieillissement et des dégradations morales, tandis que Dorian garde une apparence juvénile. Ce dispositif fantastique matérialise la séparation entre l’image sociale et la vie intérieure.',
+          'Influencé par Lord Henry Wotton, Dorian adopte une philosophie qui valorise la sensation, la beauté et la recherche du plaisir. Le roman interroge les conséquences d’une esthétique détachée de toute responsabilité. La beauté du portrait et la beauté du modèle deviennent deux réalités divergentes : l’image révèle ce que le visage dissimule. Le fantastique donne ainsi une forme visible à la conscience et au temps.',
+          'Wilde mobilise l’esprit, le paradoxe et le dialogue pour discuter l’art, la morale et les conventions victoriennes. Le livre ne se réduit pas à une condamnation univoque de l’esthétisme : il met en scène les ambiguïtés d’une doctrine lorsqu’elle devient un principe de conduite. La préface de l’édition de 1891 formule plusieurs paradoxes sur l’art et la critique, qui participent à la réception de l’œuvre.'
+        ],
+        example: {
+          statement: 'Le portrait vieillit alors que Dorian conserve son apparence. Quelle fonction symbolique remplit cette opposition ?',
+          calculation: 'Mettre en relation l’état visible du portrait, l’apparence de Dorian et les actes qu’il accomplit.',
+          answer: 'Le portrait matérialise les conséquences morales et le passage du temps que l’apparence physique du personnage semble masquer.'
+        },
+        exercise: {
+          question: 'Comment le fantastique sert-il la réflexion morale du roman ?',
+          answer: 'Il rend visible la dissociation entre l’apparence publique et la réalité intérieure, transformant le portrait en révélateur symbolique des actes de Dorian.'
+        },
+        exercises: [
+          { question: 'Où le texte paraît-il d’abord en 1890 ?', answer: 'Dans Lippincott’s Monthly Magazine.' },
+          { question: 'En quelle année paraît la version remaniée en volume ?', answer: 'En 1891.' },
+          { question: 'Quel personnage peint le portrait de Dorian ?', answer: 'Basil Hallward.' }
+        ],
+        sources: [
+          { title: 'The Morgan Library & Museum — The Picture of Dorian Gray, éditions de 1890 et 1891', url: 'https://www.themorgan.org/printed-books/130859' },
+          { title: 'The Morgan Library & Museum — The Picture of Dorian Gray, présentation historique', url: 'https://www.themorgan.org/collection/oscar-wilde/the-picture-of-dorian-gray' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-heart-of-darkness',
+      title: 'Au cœur des ténèbres — Joseph Conrad (1899)',
+      field: 'Littérature britannique · Récit-cadre et critique de l’impérialisme · 1899',
+      summary: 'Analyser le récit enchâssé, l’ambiguïté du narrateur et la représentation critique de la violence coloniale au Congo sous domination européenne.',
+      lesson: {
+        sections: [
+          'Au cœur des ténèbres paraît d’abord en trois épisodes dans le Blackwood’s Magazine en 1899, avant d’être repris en volume en 1902. Joseph Conrad s’inspire de son expérience de marin sur le fleuve Congo en 1890. Le récit est raconté par Marlow, marin qui relate à des compagnons sa remontée d’un fleuve africain pour retrouver Kurtz, agent commercial européen devenu une figure influente dans une station isolée.',
+          'La progression géographique vers l’intérieur du continent s’accompagne d’une découverte de la brutalité du système colonial. Le discours officiel de la mission civilisatrice contraste avec l’exploitation, la coercition et la violence observées. Le texte expose les contradictions de l’impérialisme européen, même si sa représentation de l’Afrique et des Africains reste marquée par les limites et les préjugés de son contexte historique ; cette dimension fait l’objet de débats critiques importants.',
+          'Le récit-cadre et la narration de Marlow créent une distance entre les événements et leur interprétation. Les images de lumière et d’obscurité ne possèdent pas un sens stable : elles peuvent désigner l’ignorance, la violence ou l’aveuglement moral. La prose fragmentaire, les silences et les répétitions rendent l’expérience difficile à ordonner. Le lecteur doit donc interroger autant le système colonial décrit que le regard du narrateur qui le raconte.'
+        ],
+        example: {
+          statement: 'Un discours prétend apporter le progrès alors que les faits racontés montrent l’exploitation. Quelle contradiction le texte révèle-t-il ?',
+          calculation: 'Comparer les justifications officielles de la colonisation aux pratiques décrites dans les stations et sur le fleuve.',
+          answer: 'L’écart entre la rhétorique de la mission civilisatrice et la réalité de la domination coloniale.'
+        },
+        exercise: {
+          question: 'Pourquoi faut-il analyser aussi le point de vue de Marlow et pas seulement les événements qu’il raconte ?',
+          answer: 'Parce que son récit est subjectif et situé ; sa manière de représenter l’Afrique et les Européens influence la signification du texte et doit être examinée de façon critique.'
+        },
+        exercises: [
+          { question: 'En quelle année le récit paraît-il en revue ?', answer: 'En 1899.' },
+          { question: 'Quel personnage raconte l’essentiel de l’histoire ?', answer: 'Marlow.' },
+          { question: 'Quel est le statut éditorial de la version en volume ?', answer: 'Elle paraît en 1902 dans le recueil Youth: A Narrative; and Two Other Stories.' }
+        ],
+        sources: [
+          { title: 'Cambridge University Press — The Cambridge Companion to Joseph Conrad, chapitre Heart of Darkness', url: 'https://www.cambridge.org/core/books/abs/cambridge-companion-to-joseph-conrad/heart-of-darkness/0C20FE2FCD7F266BD2F0D74F2C4BFACA' },
+          { title: 'COVE — édition critique de Heart of Darkness', url: 'https://editions.covecollective.org/edition/heart-darkness' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-recherche-temps-perdu',
+      title: 'À la recherche du temps perdu — Marcel Proust (1913–1927)',
+      field: 'Littérature française · Cycle romanesque moderniste · 1913–1927',
+      summary: 'Comprendre le rôle de la mémoire involontaire, du temps, de la perception et de la vocation artistique dans le grand cycle romanesque de Proust.',
+      lesson: {
+        sections: [
+          'À la recherche du temps perdu est un cycle de sept volumes écrit entre 1906 et 1922 et publié de 1913 à 1927. Le premier volume, Du côté de chez Swann, paraît en 1913. Le narrateur, dont le prénom n’est pas donné de manière constante et simple, reconstitue progressivement son passé, les milieux qu’il a fréquentés et la naissance de sa vocation d’écrivain. Le livre ne suit pas une chronologie linéaire : souvenirs, sensations, analyses et scènes sociales s’entrecroisent.',
+          'La mémoire involontaire désigne le retour inattendu d’un passé à partir d’une sensation présente. Le goût d’un aliment, une texture ou un son peut faire ressurgir une expérience oubliée avec une intensité que le souvenir volontaire ne parvient pas toujours à retrouver. Cette expérience permet à Proust d’explorer la manière dont le temps transforme les êtres et les lieux, mais aussi la possibilité de retrouver, par l’écriture, une vérité de l’expérience vécue.',
+          'Le cycle est également une vaste analyse des milieux sociaux, des salons, des hiérarchies et des désirs. Les personnages changent au fil du temps ; leur identité n’est jamais entièrement fixe. La phrase proustienne, souvent longue et sinueuse, reproduit les mouvements de la pensée et relie observation, comparaison et réflexion. La littérature devient à la fois le sujet du livre et le moyen de comprendre le temps.'
+        ],
+        example: {
+          statement: 'Une sensation présente fait revenir un souvenir ancien avec une grande vivacité. Quel concept proustien permet de décrire ce phénomène ?',
+          calculation: 'Distinguer le rappel volontaire d’un fait passé et la résurgence spontanée déclenchée par une sensation.',
+          answer: 'La mémoire involontaire.'
+        },
+        exercise: {
+          question: 'Pourquoi le temps est-il à la fois un thème et un principe de composition dans le cycle ?',
+          answer: 'Parce que le narrateur réfléchit aux transformations provoquées par le temps et que la narration elle-même associe souvenirs, sensations et retours en arrière plutôt qu’une chronologie strictement linéaire.'
+        },
+        exercises: [
+          { question: 'Quel est le titre du premier volume ?', answer: 'Du côté de chez Swann.' },
+          { question: 'En quelle année paraît ce premier volume ?', answer: 'En 1913.' },
+          { question: 'Comment nomme-t-on le retour spontané d’un souvenir déclenché par une sensation ?', answer: 'La mémoire involontaire.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — À la recherche du temps perdu, notice d’œuvre', url: 'https://catalogue.bnf.fr/ark:/12148/cb11940457r' },
+          { title: 'Bibliothèque nationale de France — Du côté de chez Swann, édition originale', url: 'https://catalogue.bnf.fr/ark:/12148/cb35285551j' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-metamorphose',
+      title: 'La Métamorphose — Franz Kafka (1915)',
+      field: 'Littérature germanophone · Récit moderniste et fantastique · 1915',
+      summary: 'Étudier l’absurde, la déshumanisation et la crise de l’identité à travers la transformation de Gregor Samsa et les réactions de son entourage.',
+      lesson: {
+        sections: [
+          'La Métamorphose (Die Verwandlung) est écrite par Franz Kafka en 1912 et publiée en revue puis en livre en 1915. Le récit commence par un événement inexplicable : Gregor Samsa, voyageur de commerce, se réveille transformé en une créature monstrueuse dont la forme exacte n’est pas définie de manière zoologique. Kafka ne fournit pas d’explication scientifique ou surnaturelle à cette transformation ; il traite l’impossible comme un fait auquel les personnages doivent réagir.',
+          'Avant même la transformation, Gregor est défini par son travail et par l’obligation de subvenir aux besoins de sa famille. Son incapacité à reprendre son activité révèle la fragilité de sa place dans le foyer. Les réactions de ses proches évoluent entre inquiétude, gêne, dépendance et rejet. Le récit met ainsi en question la valeur accordée à une personne lorsque celle-ci ne peut plus remplir la fonction économique qu’on attend d’elle.',
+          'La narration conserve un ton relativement neutre face à une situation extraordinaire. Ce décalage produit l’effet kafkaïen : l’absurde s’inscrit dans les détails administratifs et domestiques du quotidien. La métamorphose peut être lue comme une image de l’aliénation, de l’exclusion et de la difficulté à communiquer, sans qu’il soit nécessaire de lui attribuer une interprétation unique.'
+        ],
+        example: {
+          statement: 'Un événement impossible est raconté avec un ton calme et concret. Quel effet littéraire ce contraste produit-il ?',
+          calculation: 'Comparer le caractère extraordinaire de l’événement avec la précision ordinaire de la narration et des réactions.',
+          answer: 'Il crée un effet d’étrangeté et d’absurde, caractéristique de l’écriture de Kafka.'
+        },
+        exercise: {
+          question: 'En quoi la transformation de Gregor modifie-t-elle sa place dans sa famille ?',
+          answer: 'Elle l’empêche de travailler et de communiquer comme auparavant ; sa valeur aux yeux de ses proches devient progressivement liée à son utilité et à la charge qu’il représente.'
+        },
+        exercises: [
+          { question: 'En quelle année La Métamorphose paraît-elle en livre ?', answer: 'En 1915.' },
+          { question: 'Quel est le nom du personnage principal ?', answer: 'Gregor Samsa.' },
+          { question: 'Quel contraste caractérise le ton du récit ?', answer: 'Un événement fantastique et inexplicable est raconté dans un style sobre, précis et presque quotidien.' }
+        ],
+        sources: [
+          { title: 'De Gruyter — Étude de la publication de Die Verwandlung', url: 'https://www.degruyterbrill.com/document/doi/10.3138/9781442623798-005/html' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-ulysses',
+      title: 'Ulysse — James Joyce (1922)',
+      field: 'Littérature irlandaise · Roman moderniste et expérimental · 1922',
+      summary: 'Découvrir la structure en épisodes, les expérimentations stylistiques et la représentation de la conscience dans une journée ordinaire à Dublin.',
+      lesson: {
+        sections: [
+          'Ulysse paraît à Paris le 2 février 1922, publié par Sylvia Beach dans sa librairie Shakespeare and Company. James Joyce situe l’action principale le 16 juin 1904 à Dublin et suit notamment Leopold Bloom, Stephen Dedalus et Molly Bloom. Le titre renvoie à l’Odyssée d’Homère : le roman transpose certains motifs du voyage épique dans les déplacements quotidiens d’individus ordinaires au sein d’une ville moderne.',
+          'L’œuvre se compose de dix-huit épisodes dont les formes et les styles varient fortement. Joyce utilise notamment le monologue intérieur, le flux de conscience, la parodie de genres, les jeux de mots et les changements de registre. Ces expérimentations ne sont pas de simples ornements : elles cherchent à rendre la diversité des perceptions, des souvenirs et des associations mentales.',
+          'La journée racontée donne au roman une unité temporelle, tandis que les références homériques lui offrent une architecture symbolique. L’épopée se déplace du monde héroïque vers la vie ordinaire, le corps, la nourriture, la publicité, les conversations et les pensées intimes. Ulysse est ainsi un jalon majeur du modernisme, tout en restant ancré dans une représentation précise de Dublin.'
+        ],
+        example: {
+          statement: 'Un roman suit une seule journée mais multiplie les styles et les pensées intérieures. Comment comprendre cette construction ?',
+          calculation: 'Distinguer l’unité du temps de l’action et la diversité des procédés narratifs utilisés pour représenter l’expérience.',
+          answer: 'L’unité temporelle organise le récit, tandis que les variations stylistiques rendent la pluralité des consciences et des expériences urbaines.'
+        },
+        exercise: {
+          question: 'Pourquoi le titre Ulysse est-il significatif alors que le roman décrit une journée ordinaire ?',
+          answer: 'Il établit un parallèle avec l’Odyssée et transforme les déplacements quotidiens des personnages en équivalents modernes, ironiques et symboliques du voyage épique.'
+        },
+        exercises: [
+          { question: 'En quelle année Ulysse paraît-il pour la première fois ?', answer: 'En 1922.' },
+          { question: 'Dans quelle ville se déroule l’action principale ?', answer: 'À Dublin.' },
+          { question: 'Quel procédé donne accès au déroulement des pensées des personnages ?', answer: 'Le monologue intérieur et, plus largement, le flux de conscience.' }
+        ],
+        sources: [
+          { title: 'Morgan Library & Museum — Ulysses, édition de 1922', url: 'https://www.themorgan.org/printed-books/228466' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-great-gatsby',
+      title: 'Gatsby le Magnifique — F. Scott Fitzgerald (1925)',
+      field: 'Littérature américaine · Roman moderniste et critique du rêve américain · 1925',
+      summary: 'Analyser la narration de Nick Carraway, le symbolisme de la lumière verte et la critique des hiérarchies sociales dans l’Amérique des années 1920.',
+      lesson: {
+        sections: [
+          'Gatsby le Magnifique paraît le 10 avril 1925 chez Charles Scribner’s Sons. F. Scott Fitzgerald situe son roman dans la région de Long Island et à New York au début des années 1920. Nick Carraway, narrateur et voisin de Jay Gatsby, découvre progressivement la fortune spectaculaire de celui-ci, ses fêtes et son désir de retrouver Daisy Buchanan, qu’il a aimée avant la guerre.',
+          'Le roman examine la richesse, la réputation et les frontières entre les classes sociales. Les fortunes anciennes des Buchanan et la richesse récente de Gatsby ne donnent pas accès au même statut. La fête et l’abondance masquent des rapports de domination et une grande fragilité morale. L’ascension économique ne garantit donc ni l’intégration sociale ni la réalisation des rêves.',
+          'La narration rétrospective de Nick est essentielle : il admire Gatsby tout en gardant une distance critique. Les symboles, notamment la lumière verte visible depuis la maison de Gatsby, condensent le désir d’un avenir idéal et l’impossibilité de retrouver exactement le passé. Fitzgerald associe ainsi une intrigue sentimentale à une réflexion sur le temps, la mémoire et le rêve américain.'
+        ],
+        example: {
+          statement: 'Gatsby possède une grande fortune mais ne parvient pas à retrouver le passé ni à être pleinement accepté par l’élite. Que révèle ce paradoxe ?',
+          calculation: 'Comparer la réussite matérielle du personnage à son statut social réel et à son objectif affectif.',
+          answer: 'La richesse ne suffit pas à abolir les barrières de classe ni à rendre le passé reproductible.'
+        },
+        exercise: {
+          question: 'Quel rôle joue Nick Carraway dans la construction du roman ?',
+          answer: 'Il est à la fois personnage, témoin et narrateur rétrospectif ; son regard organise les informations et oriente l’interprétation de Gatsby.'
+        },
+        exercises: [
+          { question: 'Quelle est la date de première publication de Gatsby le Magnifique ?', answer: 'Le 10 avril 1925.' },
+          { question: 'Qui raconte l’histoire ?', answer: 'Nick Carraway.' },
+          { question: 'Que symbolise généralement la lumière verte ?', answer: 'Le désir, l’espoir projeté dans l’avenir et l’idéal inaccessible associé à Daisy et au passé.' }
+        ],
+        sources: [
+          { title: 'Cambridge University Press — The Great Gatsby, chronologie de publication', url: 'https://assets.cambridge.org/97810094/14593/frontmatter/9781009414593_frontmatter.pdf' },
+          { title: 'Cambridge University Press — The Great Gatsby, édition critique', url: 'https://assets.cambridge.org/97805217/66203/frontmatter/9780521766203_frontmatter.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-things-fall-apart',
+      title: 'Le Monde s’effondre — Chinua Achebe (1958)',
+      field: 'Littérature nigériane · Roman postcolonial · 1958',
+      summary: 'Étudier la représentation de la société igbo, le choc de la colonisation et la réappropriation du récit africain dans la littérature anglophone.',
+      lesson: {
+        sections: [
+          'Things Fall Apart, traduit en français sous le titre Le Monde s’effondre, paraît en 1958 chez Heinemann. Chinua Achebe situe le roman dans une communauté igbo du sud-est du Nigeria, avant et pendant l’installation de l’administration coloniale britannique et des missions chrétiennes. Le personnage d’Okonkwo, guerrier et agriculteur reconnu, cherche à préserver une réputation construite autour de la force et de la réussite matérielle.',
+          'Le roman décrit les institutions, les croyances, les pratiques agricoles, les cérémonies, les relations familiales et les formes de justice de la société igbo. Cette représentation détaillée contredit l’image coloniale d’une Afrique sans histoire ni organisation sociale. Achebe ne présente toutefois pas cette communauté comme uniforme ou parfaite : les tensions internes, les conflits de générations et les exclusions sont également visibles.',
+          'La colonisation bouleverse les équilibres politiques, religieux et culturels. Le titre évoque l’effondrement d’un ordre social, mais le roman montre aussi les contradictions internes qui le fragilisent. Écrit en anglais par un auteur nigérian, le livre s’approprie la langue du pouvoir colonial pour raconter une histoire depuis un point de vue africain et déplacer le centre de gravité du récit historique.'
+        ],
+        example: {
+          statement: 'Un roman décrit en détail les institutions d’une société avant l’arrivée des colonisateurs. Quel enjeu littéraire et historique cela représente-t-il ?',
+          calculation: 'Identifier qui raconte l’histoire, quelles pratiques sont décrites et quelles représentations antérieures sont ainsi corrigées.',
+          answer: 'Le roman restitue une société dans sa complexité et conteste les représentations coloniales qui la réduisaient à une absence de culture ou d’organisation.'
+        },
+        exercise: {
+          question: 'Pourquoi peut-on qualifier Le Monde s’effondre de roman postcolonial ?',
+          answer: 'Parce qu’il réexamine l’histoire de la colonisation depuis une perspective africaine et interroge les effets politiques, culturels et linguistiques de la domination coloniale.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1958.' },
+          { question: 'Quel est le nom du personnage principal ?', answer: 'Okonkwo.' },
+          { question: 'Quelle société le roman représente-t-il principalement ?', answer: 'Une communauté igbo du sud-est du Nigeria.' }
+        ],
+        sources: [
+          { title: 'African Union Library — Things Fall Apart, notice bibliographique', url: 'https://library.au.int/things-fall-apart-14' },
+          { title: 'Arizona State University — édition Heinemann et contexte du roman', url: 'https://provost.asu.edu/sites/g/files/litvpz671/files/gsc/2217/afh300g.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-cent-ans-solitude',
+      title: 'Cent ans de solitude — Gabriel García Márquez (1967)',
+      field: 'Littérature colombienne · Réalisme magique et roman historique · 1967',
+      summary: 'Comprendre la construction de Macondo, la saga des Buendía et l’entrelacement du merveilleux, de la mémoire collective et de l’histoire latino-américaine.',
+      lesson: {
+        sections: [
+          'Cien años de soledad paraît le 30 mai 1967 à Buenos Aires. Gabriel García Márquez raconte l’histoire de plusieurs générations de la famille Buendía dans le village fictif de Macondo, fondé par José Arcadio Buendía et Úrsula Iguarán. Le temps familial, les répétitions de prénoms et les retours de situations construisent une impression de cycle, tandis que les événements politiques et économiques transforment progressivement le village.',
+          'Le roman est souvent associé au réalisme magique, expression qui désigne ici une narration où les événements extraordinaires sont intégrés au quotidien sans rupture de ton. Le merveilleux n’est pas isolé dans un monde séparé : il coexiste avec les conflits familiaux, les guerres civiles, les inventions et les transformations matérielles. Cette manière de raconter donne une forme littéraire à des mémoires culturelles où le réel et le merveilleux ne s’excluent pas nécessairement.',
+          'Macondo peut être lu comme une représentation imaginaire de l’histoire latino-américaine, marquée par les conflits politiques, les interventions économiques extérieures et les violences collectives. La narration mêle mémoire, légende et histoire, ce qui rend parfois incertaine la frontière entre faits vécus et récits transmis. Le roman interroge ainsi la répétition des erreurs, l’oubli et la difficulté de construire une mémoire commune.'
+        ],
+        example: {
+          statement: 'Un événement extraordinaire est raconté avec le même ton que les tâches quotidiennes. Quel procédé cela illustre-t-il ?',
+          calculation: 'Observer si la narration marque une rupture entre le merveilleux et le réel ou les présente dans un même régime de récit.',
+          answer: 'Cela illustre le réalisme magique, où le merveilleux s’intègre au quotidien sans être traité comme une anomalie narrative.'
+        },
+        exercise: {
+          question: 'Comment la structure familiale contribue-t-elle au thème du temps dans le roman ?',
+          answer: 'Les générations, les prénoms récurrents et les situations qui se répètent donnent au temps une forme cyclique et soulignent la difficulté de rompre avec le passé.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1967.' },
+          { question: 'Quel est le nom du village fictif ?', answer: 'Macondo.' },
+          { question: 'Quelle famille est au centre du récit ?', answer: 'La famille Buendía.' }
+        ],
+        sources: [
+          { title: 'HISTORY — Publication de One Hundred Years of Solitude, 1967', url: 'https://www.history.com/this-day-in-history/may-30/one-hundred-years-of-solitude-is-published' },
+          { title: 'Nobel Prize — Gabriel García Márquez, biographie et œuvre', url: 'https://www.nobelprize.org/prizes/literature/1982/marquez/biographical/' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-bluest-eye',
+      title: 'L’Œil le plus bleu — Toni Morrison (1970)',
+      field: 'Littérature afro-américaine · Roman de formation et critique du racisme · 1970',
+      summary: 'Analyser la construction polyphonique du roman et sa critique des normes raciales de beauté, de la violence sociale et de l’intériorisation du mépris.',
+      lesson: {
+        sections: [
+          'The Bluest Eye, publié en 1970, est le premier roman de Toni Morrison. L’histoire se déroule principalement à Lorain, dans l’Ohio, au début des années 1940. Pecola Breedlove, une jeune fille noire, grandit dans un environnement marqué par la pauvreté, les violences familiales et le racisme. Elle désire avoir les yeux bleus parce qu’elle a intériorisé l’idée que les traits associés à la blancheur seraient le modèle de la beauté et de la valeur personnelle.',
+          'Le roman montre comment les représentations dominantes pénètrent les relations quotidiennes et affectent la perception de soi. La publicité, les images populaires, les récits familiaux et les attitudes de l’entourage participent à la diffusion d’une norme esthétique racialisée. Morrison ne réduit pas la souffrance de Pecola à une question individuelle : elle examine les mécanismes sociaux qui rendent cette norme crédible et qui fragilisent celles et ceux qu’elle exclut.',
+          'La narration est fragmentée et polyphonique. Claudia MacTeer raconte une partie de l’histoire depuis son enfance, tandis que d’autres voix et temporalités élargissent la compréhension du milieu familial et social. Les changements de perspective empêchent de considérer un seul personnage comme détenteur de toute la vérité. La forme du roman participe ainsi à sa critique : elle restitue les conditions collectives d’une expérience souvent isolée et mal comprise.'
+        ],
+        example: {
+          statement: 'Un personnage adopte comme idéal personnel une norme esthétique imposée par la société. Quel mécanisme critique le roman met-il en évidence ?',
+          calculation: 'Relier les images culturelles dominantes aux jugements sociaux et à la manière dont le personnage se perçoit.',
+          answer: 'L’intériorisation d’une norme racialisée de beauté, qui transforme une hiérarchie sociale en jugement contre soi-même.'
+        },
+        exercise: {
+          question: 'Pourquoi la narration à plusieurs voix est-elle importante dans L’Œil le plus bleu ?',
+          answer: 'Elle replace l’histoire de Pecola dans un réseau de relations et de regards, et montre que son expérience est liée à des structures sociales plus larges.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: 'En 1970.' },
+          { question: 'Dans quelle ville de l’Ohio l’histoire est-elle principalement située ?', answer: 'À Lorain.' },
+          { question: 'Quel idéal physique Pecola souhaite-t-elle acquérir ?', answer: 'Des yeux bleus, associés dans son imaginaire à la beauté et à l’acceptation sociale.' }
+        ],
+        sources: [
+          { title: 'Cornell University Library — Toni Morrison, Fiction', url: 'https://guides.library.cornell.edu/morrison/fiction' },
+          { title: 'Princeton University Library — The Bluest Eye, première édition', url: 'https://dpul.princeton.edu/tonimorrison/feature/part-1-beginnings' },
+          { title: 'Ohioana Library — Toni Morrison and The Bluest Eye, 50 Years Later', url: 'https://www.ohioana.org/toni-morrison-and-the-bluest-eye-50-years-later/' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-handmaids-tale',
+      title: 'La Servante écarlate — Margaret Atwood (1985)',
+      field: 'Littérature canadienne · Dystopie politique et féministe · 1985',
+      summary: 'Étudier la dystopie de Gilead, la dépossession du corps et de l’identité, ainsi que les procédés de narration et de mémoire.',
+      lesson: {
+        sections: [
+          'The Handmaid’s Tale paraît en 1985 chez Jonathan Cape. Margaret Atwood imagine la République de Gilead, régime autoritaire qui a remplacé les institutions démocratiques des États-Unis dans le monde fictionnel du roman. La narratrice, appelée Defred dans la traduction française, est assignée à une fonction reproductive au sein d’une hiérarchie politique et religieuse. Le récit est présenté à travers sa mémoire, ses observations et ses tentatives de préserver une identité personnelle.',
+          'La dystopie transforme des tendances politiques et sociales en système institutionnel extrême. Le contrôle de la lecture, des déplacements, des vêtements, des noms et de la reproduction permet au régime de gouverner les individus jusque dans leur vie privée. Le roman montre que la domination ne repose pas uniquement sur la force : elle s’appuie aussi sur la surveillance, la ritualisation et la réorganisation du langage.',
+          'La narration n’est pas une chronique omnisciente de Gilead. Elle est subjective, fragmentaire et marquée par les souvenirs d’avant le régime. Cette alternance entre présent et passé met en évidence la perte des libertés et l’instabilité de la mémoire. L’œuvre invite à réfléchir aux conditions qui rendent possible un pouvoir totalitaire et aux moyens, parfois ténus, par lesquels les individus tentent de préserver leur autonomie.'
+        ],
+        example: {
+          statement: 'Un régime contrôle les mots, les vêtements, les déplacements et les relations familiales. Pourquoi ces mesures sont-elles complémentaires ?',
+          calculation: 'Identifier comment chacune limite l’accès à l’information, l’autonomie individuelle et la possibilité de créer des liens indépendants.',
+          answer: 'Elles forment un système global de contrôle : le pouvoir encadre à la fois les comportements visibles, les relations sociales et la construction de l’identité.'
+        },
+        exercise: {
+          question: 'Pourquoi le récit de Defred est-il fragmentaire ?',
+          answer: 'Parce qu’il est construit à partir de sa mémoire et de son expérience limitée ; les retours vers le passé montrent ce qui a été perdu et rappellent que le récit n’est pas un compte rendu omniscient.'
+        },
+        exercises: [
+          { question: 'En quelle année La Servante écarlate paraît-elle ?', answer: 'En 1985.' },
+          { question: 'Quel est le nom du régime fictionnel ?', answer: 'La République de Gilead.' },
+          { question: 'À quel genre littéraire l’œuvre appartient-elle ?', answer: 'À la dystopie politique, avec une forte dimension féministe.' }
+        ],
+        sources: [
+          { title: 'The Booker Prizes — The Handmaid’s Tale', url: 'https://thebookerprizes.com/the-booker-library/books/the-handmaids-tale' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-beloved',
+      title: 'Beloved — Toni Morrison (1987)',
+      field: 'Littérature afro-américaine · Roman historique et mémoire de l’esclavage · 1987',
+      summary: 'Étudier la mémoire traumatique, les traces de l’esclavage et la manière dont le fantastique permet de représenter un passé qui continue d’agir sur le présent.',
+      lesson: {
+        sections: [
+          'Beloved paraît en 1987 chez Alfred A. Knopf. Toni Morrison situe son roman après la guerre de Sécession, principalement dans l’Ohio, et s’inspire notamment de l’histoire de Margaret Garner, femme anciennement réduite en esclavage qui avait fui le Kentucky. Le personnage de Sethe vit avec sa fille Denver dans une maison hantée par un passé qui ne cesse de revenir. L’arrivée de Beloved rend ce passé plus présent encore et bouleverse l’équilibre familial.',
+          'Le roman explore les conséquences de l’esclavage sur les corps, les familles, les liens de parenté et la mémoire. L’émancipation juridique ne suffit pas à effacer les expériences vécues ni les structures de domination. Morrison donne une place centrale à l’intériorité des personnes anciennement esclavisées, à leurs souvenirs fragmentés et aux difficultés de raconter ce qui a été subi.',
+          'Le fantastique et la fragmentation temporelle permettent de représenter un passé qui ne se laisse pas enfermer dans une chronologie révolue. Les voix, les souvenirs et les répétitions construisent une mémoire collective à partir d’expériences singulières. Le roman interroge aussi les limites de la représentation : comment écrire une histoire longtemps marginalisée, sans la réduire à un récit explicatif ou à une simple archive ?'
+        ],
+        example: {
+          statement: 'Un événement passé continue d’organiser les relations et les décisions d’une famille longtemps après sa fin. Quel rôle joue la mémoire dans le récit ?',
+          calculation: 'Repérer les retours du passé, les silences, les souvenirs contradictoires et leurs effets sur les personnages au présent.',
+          answer: 'La mémoire agit comme une force active : elle façonne les identités et les relations, plutôt que de rester un simple souvenir ancien.'
+        },
+        exercise: {
+          question: 'Pourquoi le fantastique est-il un moyen pertinent pour raconter le passé dans Beloved ?',
+          answer: 'Il donne une présence narrative à un passé qui continue d’affecter le présent et permet de représenter la mémoire traumatique sans la réduire à une chronologie linéaire.'
+        },
+        exercises: [
+          { question: 'En quelle année Beloved paraît-il ?', answer: 'En 1987.' },
+          { question: 'Quel personnage est au centre du roman ?', answer: 'Sethe.' },
+          { question: 'Quel prix littéraire le roman reçoit-il en 1988 ?', answer: 'Le prix Pulitzer de la fiction.' }
+        ],
+        sources: [
+          { title: 'Bibliothèque nationale de France — Beloved, notice bibliographique', url: 'https://catalogue.bnf.fr/ark:/12148/cb34931022n' },
+          { title: 'Smithsonian Institution Libraries — Beloved, notice et prix', url: 'https://siris-libraries.si.edu/ipac20/ipac.jsp?booklistformat=&profile=liball&session=1V7403040C5G6.72751&uri=full%3D3100001~%21526902~%210' },
+          { title: 'Indiana University — Beloved, notice bibliographique', url: 'https://iucat.iu.edu/iub/6775556' }
+        ]
+      }
+    },
+    {
+      id: 'litterature-oeuvres-2-my-brilliant-friend',
+      title: 'L’Amie prodigieuse — Elena Ferrante (2011)',
+      field: 'Littérature italienne contemporaine · Roman de formation et saga sociale · 2011',
+      summary: 'Analyser l’amitié entre Elena et Lila, la narration rétrospective et la représentation des transformations sociales dans un quartier populaire de Naples.',
+      lesson: {
+        sections: [
+          'L’amie prodigieuse (L’amica geniale) paraît en Italie en 2011 et ouvre le cycle napolitain d’Elena Ferrante. La narratrice Elena Greco revient sur son amitié avec Raffaella Cerullo, surnommée Lila, depuis leur enfance dans un quartier populaire de Naples. Le récit suit leur formation, leurs rivalités, leurs choix scolaires et familiaux, ainsi que les différences de possibilités qui se creusent entre elles.',
+          'L’amitié est décrite comme une relation à la fois affective, intellectuelle et compétitive. Les deux filles se stimulent, se comparent et se définissent l’une par rapport à l’autre. L’école apparaît comme un instrument d’émancipation possible, mais l’accès aux études dépend des ressources familiales, des normes de genre et des attentes du milieu social. Le roman montre ainsi comment les trajectoires individuelles se construisent dans des conditions inégales.',
+          'La narration rétrospective donne au récit une tonalité de mémoire et d’enquête. Elena écrit à partir d’un passé dont elle ne maîtrise pas tous les éléments ; l’image de Lila reste changeante, parfois insaisissable. Le quartier napolitain constitue un espace social en transformation, traversé par les hiérarchies, les violences et les aspirations à une autre vie. L’œuvre associe donc roman d’apprentissage, chronique familiale et observation sociale.'
+        ],
+        example: {
+          statement: 'Deux amies disposent de ressources scolaires et familiales différentes. Comment cette différence influe-t-elle sur leurs trajectoires ?',
+          calculation: 'Comparer leur accès à l’éducation, leurs obligations familiales et les possibilités concrètes de poursuivre des études.',
+          answer: 'Leurs trajectoires dépendent à la fois de leurs capacités et des conditions sociales qui facilitent ou limitent leurs choix.'
+        },
+        exercise: {
+          question: 'Pourquoi la relation entre Elena et Lila dépasse-t-elle le thème de l’amitié ?',
+          answer: 'Parce qu’elle permet d’examiner la compétition, l’identité, l’éducation et les inégalités sociales qui structurent leurs parcours.'
+        },
+        exercises: [
+          { question: 'En quelle année le premier volume paraît-il en Italie ?', answer: 'En 2011.' },
+          { question: 'Dans quelle ville se déroule principalement le cycle ?', answer: 'À Naples.' },
+          { question: 'Qui raconte l’histoire ?', answer: 'Elena Greco, qui revient rétrospectivement sur son amitié avec Lila.' }
+        ],
+        sources: [
+          { title: 'Site officiel d’Elena Ferrante — My Brilliant Friend', url: 'https://elenaferrante.com/works/my-brilliant-friend/' }
+        ]
+      }
+    }
+  ]
+},
+
 
 ]
+
 
 
