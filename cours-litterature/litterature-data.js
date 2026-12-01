@@ -6134,6 +6134,1563 @@ window.courseCatalog = [
 
   ]
 },
+{
+  id: 'litterature-oeuvres-uk',
+  title: 'Les chefs-d’œuvre de la littérature des îles Britanniques : De la Renaissance à nos jours',
+  note: 'Cinquante chapitres consacrés à cinquante œuvres majeures des traditions littéraires des îles Britanniques, de la Renaissance au XXIe siècle. Le parcours intègre les littératures anglaise, écossaise, irlandaise et galloise, ainsi que leurs productions en anglais, en Scots, en gaélique écossais, en irlandais et en gallois. Chaque chapitre étudie une œuvre, son auteur, son contexte historique, sa construction littéraire, ses thèmes, sa réception et son influence. Les dates indiquées correspondent prioritairement à la première publication ou représentation connue ; pour les textes anciens, elles peuvent être approximatives.',
+  chapters: [
+    {
+      id: 'utopia-litterature-oeuvres-uk-01',
+      title: 'Utopia — Thomas More (1516)',
+      field: 'Littérature anglaise · Humanisme de la Renaissance · Philosophie politique',
+      summary: 'Étudier Utopia, œuvre fondatrice de la pensée humaniste européenne, dans laquelle Thomas More imagine une société organisée autour de principes politiques, économiques et moraux différents de ceux de l’Europe de son époque.',
+      lesson: {
+        sections: [
+          'Thomas More publie Utopia en latin à Louvain en 1516. Le titre renvoie à un jeu de mots entre le grec ou-topos, qui signifie « aucun lieu », et eu-topos, qui évoque un lieu heureux. L’œuvre appartient à la tradition humaniste de la Renaissance, qui réexamine les institutions politiques, les savoirs antiques et les possibilités de réforme de la société.',
+          'Le récit est construit autour du voyage de Raphaël Hythlodée, personnage qui décrit une île imaginaire et ses institutions. L’organisation collective des biens, le travail, l’éducation, les lois et la tolérance religieuse constituent des sujets essentiels. La description de cette société ne doit cependant pas être réduite à un programme politique directement défendu par More : le dialogue conserve une dimension ironique et ambiguë.',
+          'L’importance d’Utopia réside dans sa capacité à transformer la fiction en instrument de réflexion politique. L’œuvre influence durablement la littérature utopique et dystopique. Elle invite à distinguer la description d’une société idéale de l’approbation absolue de toutes ses institutions.'
+        ],
+        example: {
+          statement: 'Pourquoi le titre Utopia peut-il être interprété de deux manières ?',
+          calculation: 'Ou-topos signifie « aucun lieu », tandis que eu-topos évoque un « lieu heureux ».',
+          answer: 'Le titre associe l’idée d’un lieu inexistant à celle d’une société idéale, ce qui entretient l’ambiguïté fondamentale de l’œuvre.'
+        },
+        exercise: {
+          question: 'Pourquoi Utopia appartient-elle à la tradition humaniste ?',
+          answer: 'Parce qu’elle mobilise le dialogue, la réflexion politique et l’héritage antique pour examiner de manière critique les institutions humaines.'
+        },
+        exercises: [
+          { question: 'En quelle année Utopia est-elle publiée ?', answer: '1516.' },
+          { question: 'Dans quelle langue Thomas More écrit-il initialement son ouvrage ?', answer: 'En latin.' },
+          { question: 'Quel personnage décrit l’île imaginaire ?', answer: 'Raphaël Hythlodée.' }
+        ],
+        sources: [
+          { title: 'Encyclopaedia Britannica — Thomas More', url: 'https://www.britannica.com/biography/Saint-Thomas-More' },
+          { title: 'Stanford Encyclopedia of Philosophy — Thomas More', url: 'https://plato.stanford.edu/' }
+        ]
+      }
+    },
+    {
+      id: 'faerie-queene-litterature-oeuvres-uk-02',
+      title: 'The Faerie Queene — Edmund Spenser (1590–1596)',
+      field: 'Littérature anglaise · Renaissance élisabéthaine · Poésie épique',
+      summary: 'Étudier le grand poème allégorique d’Edmund Spenser, œuvre majeure de la Renaissance anglaise qui associe chevalerie, morale chrétienne, mythologie et représentation politique.',
+      lesson: {
+        sections: [
+          'Edmund Spenser publie les trois premiers livres de The Faerie Queene en 1590, puis trois autres livres en 1596. Le projet initial devait comporter davantage de parties, mais l’œuvre est restée inachevée. Spenser s’inspire de l’épopée antique, des romans de chevalerie médiévaux et de la poésie italienne de la Renaissance.',
+          'Les personnages et les aventures fonctionnent comme des allégories. Les chevaliers incarnent notamment des vertus morales telles que la sainteté, la tempérance et la chasteté. La reine des fées Gloriana représente une figure idéale du pouvoir, généralement associée à la reine Élisabeth Ire. Cette dimension politique doit être étudiée avec les références religieuses et morales du poème.',
+          'Spenser développe une forme poétique originale, la strophe spensérienne, composée de neuf vers avec un schéma de rimes particulier. Son œuvre marque profondément la poésie anglaise et devient une référence pour les générations romantiques, notamment pour son imaginaire médiéval et chevaleresque.'
+        ],
+        example: {
+          statement: 'Quelle est la fonction principale de l’allégorie dans The Faerie Queene ?',
+          calculation: 'Un personnage ou un événement possède simultanément un sens narratif et une signification morale ou politique.',
+          answer: 'L’allégorie permet de représenter les vertus, les vices et les idéaux politiques à travers des aventures chevaleresques.'
+        },
+        exercise: {
+          question: 'Pourquoi cette œuvre est-elle considérée comme une épopée de la Renaissance ?', 
+          answer: 'Elle reprend les modèles épiques antiques tout en les adaptant aux préoccupations religieuses, morales et politiques de l’Angleterre élisabéthaine.'
+        },
+        exercises: [
+          { question: 'En quelle année paraissent les trois premiers livres ?', answer: '1590.' },
+          { question: 'Comment appelle-t-on la strophe utilisée par Spenser ?', answer: 'La strophe spensérienne.' },
+          { question: 'Quelle reine est généralement associée à la figure de Gloriana ?', answer: 'Élisabeth Ire.' }
+        ],
+        sources: [
+          { title: 'Poetry Foundation — Edmund Spenser', url: 'https://www.poetryfoundation.org/poets/edmund-spenser' },
+          { title: 'The British Library — Discovering Literature', url: 'https://www.bl.uk/learning/timeline' }
+        ]
+      }
+    },
+    {
+      id: 'sonnets-litterature-oeuvres-uk-03',
+      title: 'Sonnets — William Shakespeare (1609)',
+      field: 'Littérature anglaise · Renaissance · Poésie lyrique',
+      summary: 'Analyser le recueil de 154 sonnets de Shakespeare, consacré notamment au temps, à la beauté, à l’amour, à la jalousie, à la mémoire et à la fragilité humaine.',
+      lesson: {
+        sections: [
+          'Le recueil des Sonnets est publié en 1609 par l’éditeur Thomas Thorpe. Il rassemble 154 poèmes dont la composition exacte ne peut pas être datée avec certitude. La majorité suit la forme du sonnet anglais, composé de trois quatrains et d’un distique final.',
+          'Les poèmes mettent en scène plusieurs figures poétiques, notamment un jeune homme désigné par les critiques comme le Fair Youth et une femme traditionnellement appelée la Dark Lady. Les relations entre ces figures, le locuteur et l’auteur réel ne peuvent pas être identifiées avec certitude. Il faut donc distinguer le sujet lyrique de la biographie de Shakespeare.',
+          'Le temps constitue un thème majeur : la beauté physique disparaît, les êtres vieillissent et la mort menace toute existence. La poésie apparaît cependant comme un moyen de préserver symboliquement une personne ou une émotion. Shakespeare renouvelle ainsi la tradition pétrarquiste en introduisant des contradictions, des ambiguïtés et une psychologie complexe.'
+        ],
+        example: {
+          statement: 'Comment la poésie peut-elle lutter symboliquement contre le temps dans les Sonnets ?',
+          calculation: 'Le corps est soumis au vieillissement, mais le poème conserve une représentation de la personne.',
+          answer: 'L’écriture poétique offre une forme de mémoire durable qui s’oppose symboliquement à la disparition physique.'
+        },
+        exercise: {
+          question: 'Pourquoi faut-il éviter de lire les Sonnets comme une autobiographie directe ?', 
+          answer: 'Parce que le locuteur poétique est une construction littéraire et que l’identité des destinataires demeure en partie incertaine.'
+        },
+        exercises: [
+          { question: 'Combien de sonnets comprend le recueil de 1609 ?', answer: '154.' },
+          { question: 'Quel est le schéma général du sonnet anglais ?', answer: 'Trois quatrains suivis d’un distique.' },
+          { question: 'Quel thème domine notamment le cycle ?', answer: 'Le temps et la fragilité de la beauté humaine.' }
+        ],
+        sources: [
+          { title: 'Folger Shakespeare Library — Shakespeare’s Sonnets', url: 'https://www.folger.edu/' },
+          { title: 'Poetry Foundation — William Shakespeare', url: 'https://www.poetryfoundation.org/poets/william-shakespeare' }
+        ]
+      }
+    },
+    {
+      id: 'king-james-bible-litterature-oeuvres-uk-04',
+      title: 'King James Bible — Traduction collective (1611)',
+      field: 'Littérature anglaise · Traduction biblique · Histoire de la langue',
+      summary: 'Étudier la traduction anglaise de la Bible commandée sous Jacques Ier, dont le style et les formulations ont profondément marqué la langue et la littérature anglaises.',
+      lesson: {
+        sections: [
+          'La King James Version, également appelée Authorized Version, paraît en 1611. Elle est le résultat du travail de plusieurs équipes de traducteurs et de réviseurs, et non celui d’un auteur unique. Le projet répond notamment aux débats religieux et linguistiques de l’Angleterre du début du XVIIe siècle.',
+          'La traduction s’appuie sur des textes bibliques en hébreu et en grec, ainsi que sur des traductions antérieures. Les traducteurs recherchent un équilibre entre fidélité aux textes, intelligibilité et puissance orale. La structure rythmique de nombreuses phrases contribue à son influence durable.',
+          'Son importance dépasse le domaine religieux. La traduction contribue à diffuser des tournures, des images et des expressions qui deviennent des références culturelles. Elle influence de nombreux écrivains anglophones, même lorsque ceux-ci contestent son univers religieux ou réutilisent ses images dans des contextes profanes.'
+        ],
+        example: {
+          statement: 'Pourquoi la King James Bible est-elle importante pour l’histoire littéraire anglaise ?',
+          calculation: 'Elle associe une vaste diffusion religieuse à une langue rythmée et mémorable.',
+          answer: 'Elle contribue à façonner la prose anglaise et fournit un répertoire d’images et de références aux écrivains ultérieurs.'
+        },
+        exercise: {
+          question: 'Peut-on attribuer la King James Bible à un seul écrivain ?', 
+          answer: 'Non. Elle résulte du travail collectif de plusieurs équipes de traducteurs et de réviseurs.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît la King James Version ?', answer: '1611.' },
+          { question: 'Sous quel souverain le projet est-il lancé ?', answer: 'Jacques Ier d’Angleterre.' },
+          { question: 'Quelles sont les langues principales des textes bibliques originaux utilisés ?', answer: 'L’hébreu et le grec, selon les parties du texte.' }
+        ],
+        sources: [
+          { title: 'British Library — King James Bible', url: 'https://www.bl.uk/' },
+          { title: 'Oxford Reference — King James Version', url: 'https://www.oxfordreference.com/' }
+        ]
+      }
+    },
+    {
+      id: 'paradise-lost-litterature-oeuvres-uk-05',
+      title: 'Paradise Lost — John Milton (1667)',
+      field: 'Littérature anglaise · Poésie épique · Littérature du XVIIe siècle',
+      summary: 'Étudier l’épopée de John Milton consacrée à la chute de Satan, à la désobéissance d’Adam et Ève et à la question de la liberté humaine.',
+      lesson: {
+        sections: [
+          'John Milton publie Paradise Lost en 1667. L’œuvre est d’abord composée de dix livres, puis réorganisée en douze livres dans l’édition de 1674. Milton reprend la tradition épique antique tout en donnant à son poème une matière biblique : la création, la révolte des anges, la tentation et la chute de l’humanité.',
+          'Satan occupe une place centrale dans les premiers livres. Son éloquence, son orgueil et son refus de l’autorité divine en font un personnage littérairement complexe. Cette complexité ne signifie pas que Milton approuve sa rébellion : le poème examine les mécanismes de l’ambition, de l’illusion et de la désobéissance.',
+          'Le texte est écrit en vers blancs, principalement en pentamètres iambiques non rimés. Milton cherche à justifier les voies de Dieu aux yeux des hommes, tout en explorant la liberté, la responsabilité et les conséquences du choix moral. L’œuvre devient une référence majeure de la poésie anglaise.'
+        ],
+        example: {
+          statement: 'Quel est le conflit moral central de Paradise Lost ?',
+          calculation: 'Le récit oppose la liberté de choisir à la responsabilité liée aux conséquences des choix.',
+          answer: 'L’œuvre interroge la liberté humaine et la responsabilité morale à travers la désobéissance d’Adam et Ève.'
+        },
+        exercise: {
+          question: 'Pourquoi Satan est-il un personnage littérairement complexe ?', 
+          answer: 'Parce que Milton lui donne une éloquence et une volonté puissantes, tout en montrant les limites morales de son orgueil.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît la première édition ?', answer: '1667.' },
+          { question: 'Combien de livres comprend l’édition révisée de 1674 ?', answer: '12.' },
+          { question: 'Quel type de vers Milton emploie-t-il principalement ?', answer: 'Le vers blanc, sans rime, généralement en pentamètres iambiques.' }
+        ],
+        sources: [
+          { title: 'The Milton Society of America', url: 'https://miltonsociety.org/' },
+          { title: 'Poetry Foundation — John Milton', url: 'https://www.poetryfoundation.org/poets/john-milton' }
+        ]
+      }
+    },
+    {
+      id: 'pilgrims-progress-litterature-oeuvres-uk-06',
+      title: 'The Pilgrim’s Progress — John Bunyan (1678)',
+      field: 'Littérature anglaise · Allégorie religieuse · Prose narrative',
+      summary: 'Étudier le récit allégorique de John Bunyan, dans lequel le voyage d’un pèlerin représente la recherche du salut et les difficultés de la vie spirituelle.',
+      lesson: {
+        sections: [
+          'La première partie de The Pilgrim’s Progress paraît en 1678. John Bunyan, prédicateur baptiste emprisonné à plusieurs reprises pour ses activités religieuses, écrit dans un contexte de tensions entre les autorités et les groupes protestants non conformistes.',
+          'Le protagoniste, Christian, quitte la Cité de la Destruction pour rejoindre la Cité céleste. Les lieux, les rencontres et les obstacles symbolisent des états spirituels, des tentations et des épreuves. L’allégorie transforme ainsi une expérience religieuse abstraite en parcours narratif concret.',
+          'Bunyan emploie une prose accessible, nourrie par la Bible et les formes du récit populaire. L’œuvre connaît une diffusion considérable et devient un texte important de la littérature religieuse anglophone. Sa structure de voyage symbolique influence également le roman et le récit d’apprentissage.'
+        ],
+        example: {
+          statement: 'Que symbolise le voyage de Christian ?', 
+          calculation: 'Le déplacement géographique correspond à une progression spirituelle.',
+          answer: 'Il représente le cheminement du croyant vers le salut, à travers les tentations et les épreuves.'
+        },
+        exercise: {
+          question: 'Comment fonctionne l’allégorie dans l’œuvre ?', 
+          answer: 'Les personnages, les lieux et les événements possèdent une signification spirituelle qui dépasse leur rôle dans le récit.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît la première partie ?', answer: '1678.' },
+          { question: 'Quel est le nom du protagoniste ?', answer: 'Christian.' },
+          { question: 'Quelle destination symbolique recherche-t-il ?', answer: 'La Cité céleste.' }
+        ],
+        sources: [
+          { title: 'The British Library — John Bunyan', url: 'https://www.bl.uk/' },
+          { title: 'Encyclopaedia Britannica — John Bunyan', url: 'https://www.britannica.com/biography/John-Bunyan' }
+        ]
+      }
+    },
+    {
+      id: 'gullivers-travels-litterature-oeuvres-uk-07',
+      title: 'Gulliver’s Travels — Jonathan Swift (1726)',
+      field: 'Littérature irlandaise anglophone · Satire · Roman philosophique',
+      summary: 'Analyser le récit satirique de Jonathan Swift, qui utilise des voyages imaginaires pour critiquer la politique, les sciences, la société et les prétentions humaines.',
+      lesson: {
+        sections: [
+          'Jonathan Swift publie Gulliver’s Travels en 1726. Né à Dublin dans une famille d’origine anglaise, Swift appartient à l’histoire littéraire irlandaise anglophone. L’ouvrage se présente comme le récit des voyages de Lemuel Gulliver dans des sociétés imaginaires.',
+          'Les quatre voyages conduisent Gulliver chez les Lilliputiens, les géants de Brobdingnag, les habitants de Laputa et les Houyhnhnms. Chaque société permet de déplacer le regard du lecteur et de rendre visibles les absurdités des institutions humaines. La petitesse physique des Lilliputiens, par exemple, contraste avec l’importance démesurée de leurs conflits politiques.',
+          'L’œuvre ne constitue pas un simple livre d’aventures pour enfants. Sa satire est parfois sombre et vise la guerre, la vanité intellectuelle, la corruption et l’orgueil de l’espèce humaine. La dernière partie, particulièrement critique envers l’humanité, empêche de réduire le livre à une célébration naïve du progrès.'
+        ],
+        example: {
+          statement: 'Pourquoi le voyage chez les Lilliputiens permet-il une satire politique ?', 
+          calculation: 'Les conflits humains sont transposés dans une société de personnages minuscules.',
+          answer: 'Le décalage d’échelle rend visibles le caractère disproportionné et parfois absurde des rivalités politiques.'
+        },
+        exercise: {
+          question: 'Pourquoi Gulliver’s Travels dépasse-t-il le cadre du récit d’aventures ?', 
+          answer: 'Parce que les voyages servent de dispositifs satiriques pour examiner les institutions et les comportements humains.'
+        },
+        exercises: [
+          { question: 'En quelle année le livre paraît-il ?', answer: '1726.' },
+          { question: 'Comment s’appelle le voyageur ?', answer: 'Lemuel Gulliver.' },
+          { question: 'Combien de voyages principaux le livre raconte-t-il ?', answer: '4.' }
+        ],
+        sources: [
+          { title: 'The British Library — Jonathan Swift', url: 'https://www.bl.uk/' },
+          { title: 'Encyclopaedia Britannica — Gulliver’s Travels', url: 'https://www.britannica.com/topic/Gullivers-Travels' }
+        ]
+      }
+    },
+    {
+      id: 'ossian-litterature-oeuvres-uk-08',
+      title: 'Fragments of Ancient Poetry — James Macpherson (1760)',
+      field: 'Littérature écossaise · Gaélique écossais · Ossianisme et romantisme',
+      summary: 'Étudier la publication des Fragments of Ancient Poetry attribués à Ossian, événement majeur dans la redécouverte de la poésie gaélique et dans la formation de l’imaginaire romantique européen.',
+      lesson: {
+        sections: [
+          'En 1760, James Macpherson publie Fragments of Ancient Poetry, Collected in the Highlands of Scotland, and Translated from the Galic or Erse Language. Il présente ces textes comme des fragments d’une ancienne tradition poétique gaélique associée au barde Ossian. Les publications suivantes développent considérablement cet univers littéraire.',
+          'La question de l’authenticité est fondamentale. Macpherson affirme avoir recueilli et traduit des matériaux traditionnels, mais il compose, adapte et réorganise également les textes. Les spécialistes distinguent donc les traditions orales gaéliques réellement existantes de la construction littéraire publiée sous le nom d’Ossian.',
+          'L’influence européenne de ces textes est considérable. Leur atmosphère mélancolique, leurs paysages brumeux et leur passé héroïque nourrissent l’esthétique romantique. L’œuvre contribue aussi à rendre visible la tradition gaélique écossaise, même si sa présentation éditoriale demeure controversée.'
+        ],
+        example: {
+          statement: 'Pourquoi faut-il distinguer tradition orale et texte publié par Macpherson ?', 
+          calculation: 'Une tradition orale peut être ancienne sans que chaque passage publié soit une transcription fidèle.',
+          answer: 'Parce que Macpherson a traduit, adapté et composé des matériaux, ce qui empêche d’attribuer sans examen l’ensemble du texte à une source ancienne unique.'
+        },
+        exercise: {
+          question: 'Quelle est l’importance historique de la publication de 1760 ?', 
+          answer: 'Elle contribue à la reconnaissance européenne de l’imaginaire gaélique écossais et exerce une influence majeure sur le romantisme.'
+        },
+        exercises: [
+          { question: 'Qui publie les Fragments of Ancient Poetry ?', answer: 'James Macpherson.' },
+          { question: 'En quelle année ?', answer: '1760.' },
+          { question: 'À quel personnage traditionnel les poèmes sont-ils attribués ?', answer: 'Ossian.' }
+        ],
+        sources: [
+          { title: 'The Cambridge Companion to Scottish Literature', url: 'https://www.cambridge.org/' },
+          { title: 'National Library of Scotland — Collections', url: 'https://www.nls.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'poems-chiefly-scottish-dialect-litterature-oeuvres-uk-09',
+      title: 'Poems, Chiefly in the Scottish Dialect — Robert Burns (1786)',
+      field: 'Littérature écossaise · Scots · Poésie populaire et lyrique',
+      summary: 'Étudier le premier grand recueil de Robert Burns, qui affirme la puissance littéraire du Scots et transforme les traditions populaires écossaises en poésie majeure.',
+      lesson: {
+        sections: [
+          'Robert Burns publie Poems, Chiefly in the Scottish Dialect à Kilmarnock en 1786. Le recueil est souvent appelé Kilmarnock Edition. Il rassemble des poèmes qui mettent en scène la vie rurale, les rapports sociaux, la religion, l’amour et les traditions populaires écossaises.',
+          'Burns utilise le Scots, langue germanique apparentée à l’anglais mais possédant une histoire et des formes littéraires propres. Son écriture associe oralité, humour, satire et maîtrise formelle. Il ne se contente pas de reproduire la parole populaire : il transforme les ressources linguistiques régionales en un instrument poétique élaboré.',
+          'Le recueil établit la réputation de Burns et participe à la valorisation de la culture écossaise. Son œuvre devient un élément majeur de la mémoire nationale, tout en dépassant les frontières écossaises grâce à ses thèmes universels et à sa puissance musicale.'
+        ],
+        example: {
+          statement: 'Pourquoi l’emploi du Scots est-il important dans le recueil ?', 
+          calculation: 'Le choix linguistique donne une place littéraire à une langue régionale souvent marginalisée.',
+          answer: 'Il montre que le Scots peut exprimer une poésie complexe et contribue à sa reconnaissance culturelle.'
+        },
+        exercise: {
+          question: 'Comment Burns associe-t-il tradition populaire et création littéraire ?', 
+          answer: 'Il reprend des formes, des thèmes et des rythmes populaires tout en les travaillant avec une grande maîtrise poétique.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît le recueil de Kilmarnock ?', answer: '1786.' },
+          { question: 'Dans quelle ville est-il imprimé ?', answer: 'Kilmarnock.' },
+          { question: 'Quelle langue régionale occupe une place centrale dans le recueil ?', answer: 'Le Scots.' }
+        ],
+        sources: [
+          { title: 'Robert Burns — Poetry Foundation', url: 'https://www.poetryfoundation.org/poets/robert-burns' },
+          { title: 'National Library of Scotland', url: 'https://www.nls.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'songs-of-innocence-litterature-oeuvres-uk-10',
+      title: 'Songs of Innocence and of Experience — William Blake (1789–1794)',
+      field: 'Littérature anglaise · Préromantisme · Poésie visionnaire',
+      summary: 'Étudier les deux ensembles poétiques de William Blake, qui opposent et mettent en relation l’innocence de l’enfance et les expériences sociales, politiques et spirituelles.',
+      lesson: {
+        sections: [
+          'William Blake publie Songs of Innocence en 1789, puis Songs of Experience en 1794. Les deux ensembles sont ensuite réunis sous le titre Songs of Innocence and of Experience. Blake réalise lui-même une grande partie de la gravure et de l’impression de ses livres, associant texte et image dans une œuvre artistique indissociable.',
+          'L’innocence n’est pas simplement synonyme de bonheur, pas plus que l’expérience ne représente uniquement la sagesse. Blake met en évidence les contradictions d’une société où l’enfance, la pauvreté et la religion sont traversées par des rapports de domination. Les poèmes se répondent parfois par des situations ou des images similaires, mais leurs significations divergent.',
+          'L’œuvre annonce plusieurs préoccupations du romantisme : l’imagination, la liberté individuelle, la critique des institutions et l’importance de l’expérience subjective. Sa forme matérielle, qui combine gravure et poésie, constitue également une innovation majeure.'
+        ],
+        example: {
+          statement: 'Pourquoi les deux recueils doivent-ils être lus ensemble ?', 
+          calculation: 'Une même image ou un même thème peut recevoir des interprétations différentes selon le point de vue de l’innocence ou de l’expérience.',
+          answer: 'Leur confrontation révèle les contradictions entre perception enfantine, réalité sociale et connaissance du monde.'
+        },
+        exercise: {
+          question: 'En quoi Blake renouvelle-t-il la forme du livre poétique ?', 
+          answer: 'Il associe étroitement texte, gravure, composition visuelle et impression artisanale.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît Songs of Innocence ?', answer: '1789.' },
+          { question: 'Quand paraît Songs of Experience ?', answer: '1794.' },
+          { question: 'Quel procédé artistique Blake utilise-t-il pour produire ses livres ?', answer: 'La gravure en relief combinée à l’impression et à la mise en couleur.' }
+        ],
+        sources: [
+          { title: 'The William Blake Archive', url: 'https://www.blakearchive.org/' },
+          { title: 'Tate — William Blake', url: 'https://www.tate.org.uk/art/artists/william-blake-39' }
+        ]
+      }
+    },
+    {
+      id: 'lyrical-ballads-litterature-oeuvres-uk-11',
+      title: 'Lyrical Ballads — William Wordsworth et Samuel Taylor Coleridge (1798)',
+      field: 'Littérature anglaise · Romantisme · Poésie',
+      summary: 'Étudier le recueil qui marque conventionnellement le début du romantisme anglais en donnant une place nouvelle au langage ordinaire, à l’imagination et à l’expérience individuelle.',
+      lesson: {
+        sections: [
+          'Lyrical Ballads paraît en 1798 sous les noms de William Wordsworth et Samuel Taylor Coleridge. Le recueil est un événement important dans l’histoire du romantisme anglais. Sa préface, ajoutée à l’édition de 1800 puis développée en 1802, expose plusieurs principes poétiques de Wordsworth.',
+          'Wordsworth privilégie des sujets proches de la vie quotidienne et des personnages ordinaires, tandis que Coleridge explore plus volontiers le surnaturel et l’étrange. Les deux auteurs ne défendent pas une esthétique identique, mais leur collaboration montre que la poésie peut transformer des expériences communes en événements imaginatifs.',
+          'La préface de Wordsworth propose une réflexion sur le langage poétique et les émotions. La poésie est associée à une expérience intense remémorée dans le calme. Cette conception influence durablement la littérature romantique et la réflexion moderne sur la création poétique.'
+        ],
+        example: {
+          statement: 'Quelle différence générale peut-on établir entre les orientations poétiques des deux auteurs ?', 
+          calculation: 'Wordsworth privilégie souvent l’expérience ordinaire, tandis que Coleridge explore le surnaturel.',
+          answer: 'Le recueil associe deux voies complémentaires du romantisme : l’attention au quotidien et l’imagination de l’étrange.'
+        },
+        exercise: {
+          question: 'Pourquoi Lyrical Ballads est-il un texte fondateur du romantisme anglais ?', 
+          answer: 'Parce qu’il renouvelle les sujets, le langage et la conception de la poésie en valorisant l’expérience individuelle et l’imagination.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît la première édition ?', answer: '1798.' },
+          { question: 'Quels sont les deux auteurs ?', answer: 'William Wordsworth et Samuel Taylor Coleridge.' },
+          { question: 'Quand paraît la préface développée de Wordsworth ?', answer: '1802.' }
+        ],
+        sources: [
+          { title: 'Poetry Foundation — William Wordsworth', url: 'https://www.poetryfoundation.org/poets/william-wordsworth' },
+          { title: 'Poetry Foundation — Samuel Taylor Coleridge', url: 'https://www.poetryfoundation.org/poets/samuel-taylor-coleridge' }
+        ]
+      }
+    },
+    {
+      id: 'castle-rackrent-litterature-oeuvres-uk-12',
+      title: 'Castle Rackrent — Maria Edgeworth (1800)',
+      field: 'Littérature irlandaise anglophone · Roman historique et social',
+      summary: 'Étudier le roman de Maria Edgeworth qui représente les relations sociales, économiques et linguistiques de l’Irlande sous domination anglo-irlandaise.',
+      lesson: {
+        sections: [
+          'Maria Edgeworth publie Castle Rackrent en 1800. Le roman est souvent considéré comme une œuvre pionnière du roman régional et historique. Il raconte l’histoire d’une famille de propriétaires terriens à travers le témoignage de Thady Quirk, serviteur attaché à plusieurs générations de la famille.',
+          'La narration repose sur une voix qui mêle fidélité apparente, ironie et limites de compréhension. Le langage de Thady permet de représenter des usages linguistiques et sociaux irlandais dans un texte écrit en anglais. Le lecteur doit interpréter les écarts entre ce que le narrateur affirme et ce que les événements révèlent.',
+          'Le roman examine le déclin d’une classe de propriétaires, la transmission des domaines et les rapports entre propriétaires et dépendants. Il constitue un document littéraire important sur les tensions de l’Irlande de la fin du XVIIIe siècle, sans être un simple compte rendu historique.'
+        ],
+        example: {
+          statement: 'Quel effet produit le choix de Thady comme narrateur ?', 
+          calculation: 'Le lecteur reçoit les événements à travers une voix socialement située et partiellement peu fiable.',
+          answer: 'Cette perspective crée une distance ironique et permet de montrer les hiérarchies sociales de l’intérieur.'
+        },
+        exercise: {
+          question: 'Pourquoi Castle Rackrent est-il important pour l’histoire du roman irlandais ?', 
+          answer: 'Il associe représentation régionale, mémoire familiale, critique sociale et expérimentation narrative.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1800.' },
+          { question: 'Qui est le narrateur ?', answer: 'Thady Quirk.' },
+          { question: 'Quel groupe social est au centre du récit ?', answer: 'Une famille de propriétaires terriens anglo-irlandais.' }
+        ],
+        sources: [
+          { title: 'The Cambridge History of Irish Literature', url: 'https://www.cambridge.org/' },
+          { title: 'Encyclopaedia Britannica — Maria Edgeworth', url: 'https://www.britannica.com/biography/Maria-Edgeworth' }
+        ]
+      }
+    },
+    {
+      id: 'pride-and-prejudice-litterature-oeuvres-uk-13',
+      title: 'Pride and Prejudice — Jane Austen (1813)',
+      field: 'Littérature anglaise · Roman de mœurs · Réalisme social',
+      summary: 'Analyser le roman de Jane Austen consacré aux rapports entre mariage, argent, réputation, classe sociale et jugement moral dans l’Angleterre du début du XIXe siècle.',
+      lesson: {
+        sections: [
+          'Jane Austen publie Pride and Prejudice en 1813, après avoir commencé une première version du récit plusieurs années auparavant. Le roman s’inscrit dans la tradition du roman de mœurs et examine les contraintes sociales qui pèsent sur les femmes de la gentry anglaise.',
+          'Elizabeth Bennet et Fitzwilliam Darcy construisent progressivement leur relation à travers des malentendus, des jugements hâtifs et des révisions de leurs opinions. Le titre désigne deux défauts moraux qui ne sont pas attribués de manière simpliste à un seul personnage. L’ironie narrative permet de mettre à distance les conventions matrimoniales et les préjugés de classe.',
+          'Austen utilise le dialogue, la focalisation et le discours indirect libre pour représenter la vie intérieure de ses personnages. Son œuvre ne se limite pas à une intrigue sentimentale : elle examine les rapports entre autonomie individuelle, sécurité économique et réputation sociale.'
+        ],
+        example: {
+          statement: 'Comment le titre résume-t-il le parcours des personnages ?', 
+          calculation: 'Les jugements initiaux sont progressivement confrontés aux faits et à la connaissance de l’autre.',
+          answer: 'Le récit montre que l’orgueil et les préjugés peuvent déformer le jugement, mais qu’une réflexion sur soi permet de les corriger.'
+        },
+        exercise: {
+          question: 'Pourquoi le roman est-il aussi une critique sociale ?', 
+          answer: 'Parce qu’il montre comment la fortune, le statut familial et les conventions matrimoniales déterminent les possibilités offertes aux personnages.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman est-il publié ?', answer: '1813.' },
+          { question: 'Qui est l’héroïne ?', answer: 'Elizabeth Bennet.' },
+          { question: 'Quelle technique narrative permet notamment de rapprocher le lecteur de la pensée des personnages ?', answer: 'Le discours indirect libre.' }
+        ],
+        sources: [
+          { title: 'Jane Austen’s House', url: 'https://janeaustens.house/' },
+          { title: 'The British Library — Jane Austen', url: 'https://www.bl.uk/people/jane-austen' }
+        ]
+      }
+    },
+    {
+      id: 'waverley-litterature-oeuvres-uk-14',
+      title: 'Waverley — Walter Scott (1814)',
+      field: 'Littérature écossaise anglophone · Roman historique · Romantisme',
+      summary: 'Étudier le roman de Walter Scott qui contribue à établir le modèle moderne du roman historique et met en scène les répercussions de la rébellion jacobite de 1745.',
+      lesson: {
+        sections: [
+          'Walter Scott publie Waverley anonymement en 1814. Le récit suit Edward Waverley, jeune Anglais qui se retrouve impliqué dans les événements de la rébellion jacobite de 1745. Scott utilise un passé relativement récent pour montrer les transformations politiques et culturelles de l’Écosse.',
+          'Le roman confronte plusieurs mondes sociaux et culturels, notamment les institutions britanniques et les communautés des Highlands. Le personnage principal sert de médiateur entre des univers qu’il comprend imparfaitement. Le récit évite de réduire les protagonistes à des symboles politiques simples.',
+          'Waverley contribue à populariser le roman historique moderne. Scott associe personnages fictifs et événements réels, tout en donnant une importance aux traditions, aux paysages et à la mémoire collective. Son modèle influence de nombreux romanciers européens du XIXe siècle.'
+        ],
+        example: {
+          statement: 'Comment le roman associe-t-il fiction et histoire ?', 
+          calculation: 'Un personnage inventé évolue au milieu d’événements historiques documentés.',
+          answer: 'Edward Waverley permet au lecteur de découvrir la rébellion jacobite à travers une expérience individuelle fictive.'
+        },
+        exercise: {
+          question: 'Pourquoi Waverley est-il considéré comme un jalon du roman historique ?', 
+          answer: 'Parce qu’il construit une intrigue fictive étroitement liée à des événements historiques et à des transformations sociales réelles.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît Waverley ?', answer: '1814.' },
+          { question: 'Quel événement historique constitue le cadre du roman ?', answer: 'La rébellion jacobite de 1745.' },
+          { question: 'Qui est le protagoniste ?', answer: 'Edward Waverley.' }
+        ],
+        sources: [
+          { title: 'Poetry Foundation — Walter Scott', url: 'https://www.poetryfoundation.org/poets/walter-scott' },
+          { title: 'National Library of Scotland — Walter Scott', url: 'https://www.nls.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'frankenstein-litterature-oeuvres-uk-15',
+      title: 'Frankenstein — Mary Shelley (1818)',
+      field: 'Littérature anglaise · Roman gothique · Science-fiction précoce',
+      summary: 'Étudier le roman de Mary Shelley sur la création artificielle de la vie, la responsabilité scientifique, l’exclusion et les limites morales du savoir.',
+      lesson: {
+        sections: [
+          'Mary Shelley publie Frankenstein; or, The Modern Prometheus en 1818, anonymement dans sa première édition. Le roman naît dans le contexte intellectuel du romantisme et des débats sur les sciences naturelles, l’électricité et la possibilité de comprendre les mécanismes de la vie.',
+          'Victor Frankenstein crée un être vivant mais refuse d’assumer la responsabilité de sa création. Le récit adopte une structure enchâssée : les lettres de Robert Walton contiennent le récit de Victor, qui rapporte ensuite celui de la créature. Cette organisation multiplie les points de vue et oblige le lecteur à examiner les responsabilités de chacun.',
+          'Le roman explore la solitude, le besoin d’affection, le rejet social et les conséquences d’une ambition sans réflexion morale. Il est souvent considéré comme un texte fondateur de la science-fiction, même s’il appartient également aux traditions gothique et romantique.'
+        ],
+        example: {
+          statement: 'Pourquoi la créature ne peut-elle pas être réduite à un simple monstre ?', 
+          calculation: 'Elle possède une conscience, apprend à parler et développe une réflexion sur sa place dans la société.',
+          answer: 'Le récit lui donne une voix et une histoire qui mettent en question la responsabilité de son créateur et la violence de l’exclusion.'
+        },
+        exercise: {
+          question: 'Quelle question éthique centrale le roman pose-t-il ?', 
+          answer: 'La création scientifique implique-t-elle une responsabilité envers les êtres ou les conséquences qu’elle produit ?'
+        },
+        exercises: [
+          { question: 'En quelle année paraît la première édition ?', answer: '1818.' },
+          { question: 'Qui est le créateur de la créature ?', answer: 'Victor Frankenstein.' },
+          { question: 'Quel sous-titre figure dans le titre original ?', answer: 'The Modern Prometheus.' }
+        ],
+        sources: [
+          { title: 'The Shelley-Godwin Archive', url: 'https://shelleygodwinarchive.org/' },
+          { title: 'The British Library — Frankenstein', url: 'https://www.bl.uk/romantics-and-victorians/articles/the-origins-of-frankenstein' }
+        ]
+      }
+    },
+    {
+      id: 'don-juan-litterature-oeuvres-uk-16',
+      title: 'Don Juan — Lord Byron (1819–1824)',
+      field: 'Littérature anglaise · Romantisme · Poésie satirique',
+      summary: 'Analyser le poème narratif inachevé de Byron, qui transforme le personnage traditionnel de Don Juan en figure entraînée dans les événements et les contradictions de son époque.',
+      lesson: {
+        sections: [
+          'Lord Byron publie les premiers chants de Don Juan à partir de 1819. Le poème reste inachevé à sa mort en 1824. Byron détourne la tradition du séducteur libertin : son Don Juan est souvent davantage séduit qu’il ne séduit, ce qui permet au poète de renverser les conventions du mythe.',
+          'La narration multiplie les digressions, les commentaires ironiques et les changements de ton. Le narrateur s’adresse fréquemment au lecteur et commente la politique, la société, la guerre et les mœurs. L’œuvre combine ainsi récit d’aventures, satire et réflexion personnelle.',
+          'Le poème se distingue par l’usage de l’ottava rima, forme strophique italienne adaptée à la langue anglaise. Byron exploite le décalage entre une forme poétique élégante et des sujets parfois prosaïques. Cette liberté narrative fait de Don Juan une œuvre majeure du romantisme satirique.'
+        ],
+        example: {
+          statement: 'Comment Byron renouvelle-t-il le personnage de Don Juan ?', 
+          calculation: 'Le héros traditionnellement séducteur devient souvent l’objet du désir et des événements.',
+          answer: 'Le renversement du rôle traditionnel permet de critiquer les conventions morales et les représentations sociales de la séduction.'
+        },
+        exercise: {
+          question: 'Quel rôle jouent les digressions dans le poème ?', 
+          answer: 'Elles permettent au narrateur d’élargir le récit à la satire politique, sociale et culturelle.'
+        },
+        exercises: [
+          { question: 'Quand les premiers chants paraissent-ils ?', answer: '1819.' },
+          { question: 'Le poème est-il achevé ?', answer: 'Non, il reste inachevé à la mort de Byron en 1824.' },
+          { question: 'Quelle forme strophique est employée ?', answer: 'L’ottava rima.' }
+        ],
+        sources: [
+          { title: 'Poetry Foundation — Lord Byron', url: 'https://www.poetryfoundation.org/poets/lord-byron' },
+          { title: 'The British Library — Romanticism', url: 'https://www.bl.uk/romantics-and-victorians' }
+        ]
+      }
+    },
+    {
+      id: 'the-lady-of-the-lake-litterature-oeuvres-uk-17',
+      title: 'The Lady of the Lake — Walter Scott (1810)',
+      field: 'Littérature écossaise anglophone · Poésie narrative · Romantisme',
+      summary: 'Étudier le poème narratif de Walter Scott qui contribue à diffuser une représentation romantique des Highlands et de l’histoire écossaise.',
+      lesson: {
+        sections: [
+          'The Lady of the Lake paraît en 1810. Walter Scott situe son récit dans les Highlands écossais et associe paysages, conflits politiques et traditions légendaires. Le poème met en scène plusieurs personnages pris dans les tensions entre le roi Jacques V et les clans des Highlands.',
+          'Le paysage n’est pas un simple décor. Les montagnes, les lacs et les forêts participent à l’identité des personnages et à la construction d’une mémoire écossaise. Scott transforme les lieux en éléments actifs du récit et contribue à façonner l’imaginaire romantique des Highlands.',
+          'Le succès du poème renforce la popularité de Scott avant ses grands romans historiques. Il participe également à l’intérêt touristique et culturel porté aux paysages écossais, même si l’image romantique produite par l’œuvre ne doit pas être confondue avec une description historique exhaustive.'
+        ],
+        example: {
+          statement: 'Comment le paysage contribue-t-il au sens du poème ?', 
+          calculation: 'Les lieux naturels sont associés à l’histoire, aux identités et aux émotions des personnages.',
+          answer: 'Le paysage devient un élément narratif et symbolique qui participe à la représentation de l’Écosse.'
+        },
+        exercise: {
+          question: 'Pourquoi le poème est-il important dans la représentation romantique de l’Écosse ?', 
+          answer: 'Il associe paysages des Highlands, traditions et histoire dans une œuvre largement diffusée.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît le poème ?', answer: '1810.' },
+          { question: 'Qui en est l’auteur ?', answer: 'Walter Scott.' },
+          { question: 'Quelle région écossaise constitue un cadre central ?', answer: 'Les Highlands.' }
+        ],
+        sources: [
+          { title: 'Poetry Foundation — Walter Scott', url: 'https://www.poetryfoundation.org/poets/walter-scott' },
+          { title: 'National Library of Scotland', url: 'https://www.nls.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'the-irish-melodies-litterature-oeuvres-uk-18',
+      title: 'Irish Melodies — Thomas Moore (1808–1834)',
+      field: 'Littérature irlandaise anglophone · Poésie lyrique · Tradition musicale',
+      summary: 'Étudier les poèmes de Thomas Moore conçus pour être associés à des mélodies irlandaises et leur rôle dans la construction d’une mémoire culturelle nationale.',
+      lesson: {
+        sections: [
+          'Thomas Moore publie les différentes séries des Irish Melodies entre 1808 et 1834. Les poèmes sont associés à des airs irlandais, dont certains appartiennent à des traditions musicales antérieures. Le projet associe littérature imprimée, musique et mémoire culturelle.',
+          'Moore transforme les mélodies en supports d’évocations historiques, sentimentales et patriotiques. Les textes évoquent la perte, l’exil, la fidélité et l’attachement à l’Irlande. Leur diffusion contribue à faire circuler une représentation poétique de l’identité irlandaise dans les milieux anglophones.',
+          'L’œuvre doit être replacée dans le contexte politique de l’Irlande du début du XIXe siècle, notamment après l’Acte d’Union de 1801. Elle montre comment la poésie et la musique peuvent devenir des instruments de mémoire collective, tout en passant par les conventions esthétiques de leur époque.'
+        ],
+        example: {
+          statement: 'Pourquoi l’association du poème et de la mélodie renforce-t-elle la mémoire culturelle ?', 
+          calculation: 'La musique facilite la mémorisation et la circulation collective des textes.',
+          answer: 'Les airs et les paroles permettent de transmettre des références historiques et des sentiments d’appartenance au-delà du livre imprimé.'
+        },
+        exercise: {
+          question: 'Quel est le rôle de la musique dans les Irish Melodies ?', 
+          answer: 'Elle constitue le support et le partenaire des poèmes, en reliant la création littéraire à une tradition musicale irlandaise.'
+        },
+        exercises: [
+          { question: 'Qui écrit les Irish Melodies ?', answer: 'Thomas Moore.' },
+          { question: 'Sur quelle période les différentes séries paraissent-elles ?', answer: 'De 1808 à 1834.' },
+          { question: 'Quel domaine artistique est associé à la poésie ?', answer: 'La musique traditionnelle irlandaise.' }
+        ],
+        sources: [
+          { title: 'The Oxford Companion to Irish Literature', url: 'https://academic.oup.com/book/49087' },
+          { title: 'National Library of Ireland', url: 'https://www.nli.ie/' }
+        ]
+      }
+    },
+    {
+      id: 'the-eve-of-st-agnes-litterature-oeuvres-uk-19',
+      title: 'The Eve of St Agnes — John Keats (1820)',
+      field: 'Littérature anglaise · Romantisme · Poésie narrative',
+      summary: 'Étudier le poème de Keats qui associe atmosphère médiévale, rêve, désir et richesse sensorielle dans une composition caractéristique du romantisme.',
+      lesson: {
+        sections: [
+          'The Eve of St Agnes paraît dans le recueil Lamia, Isabella, The Eve of St Agnes, and Other Poems en 1820. Keats construit une atmosphère médiévale à partir d’une légende associée à la veille de la fête de sainte Agnès. Le poème mêle tradition populaire, imaginaire gothique et recherche esthétique.',
+          'Madeline espère voir en rêve son futur époux selon une croyance populaire. Porphyro, qui appartient à un groupe rival, pénètre dans le château et cherche à la rejoindre. Le récit met en relation désir, secret, vision et incertitude, sans se réduire à une simple illustration de légende.',
+          'La richesse des descriptions sensorielles est caractéristique de Keats. Les couleurs, les textures, les sons et les sensations contribuent à créer un univers où le rêve et la réalité se rapprochent. Le poème illustre l’importance de la beauté et de l’imagination dans la poésie romantique.'
+        ],
+        example: {
+          statement: 'Comment Keats construit-il l’atmosphère du poème ?', 
+          calculation: 'Il associe descriptions sensorielles, décor médiéval et motifs du rêve.',
+          answer: 'L’accumulation de sensations et l’incertitude entre rêve et réalité créent une atmosphère romantique et presque irréelle.'
+        },
+        exercise: {
+          question: 'Pourquoi le rêve est-il un motif central ?', 
+          answer: 'Il relie les croyances populaires, le désir amoureux et l’imagination poétique.'
+        },
+        exercises: [
+          { question: 'En quelle année le poème est-il publié ?', answer: '1820.' },
+          { question: 'Qui est l’héroïne ?', answer: 'Madeline.' },
+          { question: 'Quel courant littéraire est associé à Keats ?', answer: 'Le romantisme.' }
+        ],
+        sources: [
+          { title: 'Poetry Foundation — John Keats', url: 'https://www.poetryfoundation.org/poets/john-keats' },
+          { title: 'The British Library — Romanticism', url: 'https://www.bl.uk/romantics-and-victorians' }
+        ]
+      }
+    },
+    {
+      id: 'the-private-memoirs-and-confessions-litterature-oeuvres-uk-20',
+      title: 'Confessions of an English Opium-Eater — Thomas De Quincey (1821)',
+      field: 'Littérature anglaise · Autobiographie · Essai littéraire',
+      summary: 'Étudier le texte autobiographique de De Quincey, qui transforme l’expérience personnelle en exploration de la mémoire, du rêve et de la conscience.',
+      lesson: {
+        sections: [
+          'Thomas De Quincey publie Confessions of an English Opium-Eater en 1821 dans le London Magazine, avant sa publication en volume. Le texte combine récit autobiographique, réflexion philosophique et descriptions de rêves. Il contribue au développement de formes modernes de l’écriture de soi.',
+          'Le narrateur revient sur son expérience de la consommation d’opium et sur les transformations de sa perception. Le récit s’intéresse particulièrement à la mémoire, aux associations d’idées et à la puissance des images mentales. Il faut distinguer l’intérêt littéraire du texte de toute idéalisation des substances évoquées.',
+          'De Quincey adopte une prose très travaillée, caractérisée par des phrases amples et une forte dimension réflexive. Son œuvre influence les écrivains intéressés par les états de conscience, les rêves et la relation entre expérience vécue et représentation littéraire.'
+        ],
+        example: {
+          statement: 'Pourquoi ce texte dépasse-t-il le simple récit autobiographique ?', 
+          calculation: 'L’expérience individuelle devient un point de départ pour réfléchir à la mémoire et à la conscience.',
+          answer: 'De Quincey transforme le récit de soi en exploration littéraire et philosophique des mécanismes de l’esprit.'
+        },
+        exercise: {
+          question: 'Quel rôle la mémoire joue-t-elle dans l’œuvre ?', 
+          answer: 'Elle organise le récit et permet de transformer les souvenirs en matière de réflexion et de création.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît le texte ?', answer: '1821.' },
+          { question: 'Quel est le nom de son auteur ?', answer: 'Thomas De Quincey.' },
+          { question: 'Dans quelle publication paraît-il initialement ?', answer: 'Le London Magazine.' }
+        ],
+        sources: [
+          { title: 'The British Library — Thomas De Quincey', url: 'https://www.bl.uk/' },
+          { title: 'Encyclopaedia Britannica — Thomas De Quincey', url: 'https://www.britannica.com/biography/Thomas-De-Quincey' }
+        ]
+      }
+    },
+    {
+      id: 'the-masque-of-anarchy-litterature-oeuvres-uk-21',
+      title: 'The Masque of Anarchy — Percy Bysshe Shelley (1832)',
+      field: 'Littérature anglaise · Poésie politique · Romantisme',
+      summary: 'Analyser le poème politique de Shelley, écrit en réaction au massacre de Peterloo en 1819 et publié après la mort du poète.',
+      lesson: {
+        sections: [
+          'Percy Bysshe Shelley écrit The Masque of Anarchy en 1819, après la répression d’une manifestation à Manchester connue sous le nom de massacre de Peterloo. Le poème n’est publié qu’en 1832, plusieurs années après la mort de son auteur.',
+          'Shelley personnifie des forces politiques et sociales sous la forme de figures allégoriques. Le poème oppose la violence institutionnelle à une conception de la résistance populaire fondée sur la solidarité et la non-violence. Sa célèbre formule « Ye are many — they are few » résume cette opposition.',
+          'L’œuvre devient une référence de la poésie politique et des mouvements de contestation pacifique. Elle montre comment la poésie romantique peut intervenir dans les débats publics et transformer un événement historique en réflexion sur le pouvoir et la justice.'
+        ],
+        example: {
+          statement: 'Quel principe politique est défendu dans le poème ?', 
+          calculation: 'Le pouvoir des gouvernants dépend de la coopération de la population.',
+          answer: 'Shelley met en avant la force collective du peuple et la possibilité d’une résistance non violente.'
+        },
+        exercise: {
+          question: 'Pourquoi la date de composition doit-elle être distinguée de la date de publication ?', 
+          answer: 'Le poème est écrit en 1819 mais publié en 1832, ce qui correspond à deux moments historiques différents.'
+        },
+        exercises: [
+          { question: 'Quel événement inspire le poème ?', answer: 'Le massacre de Peterloo de 1819.' },
+          { question: 'Quand le texte est-il écrit ?', answer: 'En 1819.' },
+          { question: 'Quand est-il publié ?', answer: 'En 1832.' }
+        ],
+        sources: [
+          { title: 'Poetry Foundation — Percy Bysshe Shelley', url: 'https://www.poetryfoundation.org/poets/percy-bysshe-shelley' },
+          { title: 'The British Library — Peterloo', url: 'https://www.bl.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'in-memoriam-litterature-oeuvres-uk-22',
+      title: 'In Memoriam A.H.H. — Alfred Tennyson (1850)',
+      field: 'Littérature anglaise · Poésie victorienne · Élégie',
+      summary: 'Étudier le long poème élégiaque de Tennyson consacré à la mémoire de son ami Arthur Henry Hallam et aux interrogations religieuses et scientifiques du XIXe siècle.',
+      lesson: {
+        sections: [
+          'Alfred Tennyson publie In Memoriam A.H.H. en 1850. Le poème est lié à la mort de son ami Arthur Henry Hallam en 1833. Sa composition s’étend sur plusieurs années, ce qui explique la diversité des états émotionnels et intellectuels représentés.',
+          'L’œuvre examine le deuil, la foi, le doute, la mémoire et la possibilité de trouver un sens à la souffrance. Tennyson ne présente pas une progression simple de la douleur vers la consolation : les interrogations et les contradictions restent présentes tout au long du texte.',
+          'Le poème paraît à une époque où les sciences naturelles transforment les conceptions du vivant et du temps. Certaines sections dialoguent avec les inquiétudes intellectuelles de l’époque victorienne. La forme répétitive et structurée de l’élégie donne une unité à une expérience intérieure fragmentée.'
+        ],
+        example: {
+          statement: 'Pourquoi le poème ne présente-t-il pas le deuil comme une progression linéaire ?', 
+          calculation: 'Les sections alternent entre souvenirs, désespoir, interrogation et moments de consolation.',
+          answer: 'La structure reflète le caractère discontinu du deuil et l’impossibilité de résoudre immédiatement les questions spirituelles.'
+        },
+        exercise: {
+          question: 'Comment Tennyson associe-t-il expérience personnelle et préoccupations de son époque ?', 
+          answer: 'Il part de la perte d’un ami pour interroger la foi, la nature, la science et la place de l’être humain dans le monde.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît le poème ?', answer: '1850.' },
+          { question: 'À qui est-il consacré ?', answer: 'Arthur Henry Hallam.' },
+          { question: 'À quel genre appartient-il ?', answer: 'L’élégie.' }
+        ],
+        sources: [
+          { title: 'Poetry Foundation — Alfred, Lord Tennyson', url: 'https://www.poetryfoundation.org/poets/alfred-lord-tennyson' },
+          { title: 'The Victorian Web — Tennyson', url: 'https://victorianweb.org/' }
+        ]
+      }
+    },
+    {
+      id: 'jane-eyre-litterature-oeuvres-uk-23',
+      title: 'Jane Eyre — Charlotte Brontë (1847)',
+      field: 'Littérature anglaise · Roman victorien · Bildungsroman',
+      summary: 'Étudier le parcours de Jane Eyre, héroïne qui cherche à concilier autonomie morale, indépendance économique et amour dans une société profondément hiérarchisée.',
+      lesson: {
+        sections: [
+          'Charlotte Brontë publie Jane Eyre en 1847 sous le pseudonyme de Currer Bell. Le roman suit la vie de Jane depuis son enfance difficile jusqu’à sa maturité. La narration à la première personne donne accès à son expérience intérieure et à sa construction morale.',
+          'Le roman aborde les inégalités de classe, l’éducation des femmes, la dépendance économique et les limites imposées à l’autonomie féminine. La relation entre Jane et Edward Rochester ne peut être comprise sans examiner les rapports de pouvoir qui structurent leur situation.',
+          'L’œuvre associe les conventions du roman d’apprentissage, du roman gothique et du réalisme social. Les espaces, notamment Thornfield Hall, participent à la construction du mystère et des conflits psychologiques. Jane Eyre demeure une œuvre centrale de la littérature victorienne et des études sur la représentation des femmes.'
+        ],
+        example: {
+          statement: 'Pourquoi Jane Eyre est-elle considérée comme une héroïne en quête d’autonomie ?', 
+          calculation: 'Elle refuse de renoncer à ses principes moraux malgré les contraintes économiques et affectives.',
+          answer: 'Son parcours repose sur la recherche d’une indépendance intérieure et matérielle, ainsi que sur le respect de sa dignité.'
+        },
+        exercise: {
+          question: 'Comment la narration à la première personne influence-t-elle la lecture ?', 
+          answer: 'Elle place l’expérience et les jugements de Jane au centre du récit, ce qui permet de suivre son évolution psychologique.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1847.' },
+          { question: 'Sous quel pseudonyme Charlotte Brontë publie-t-elle ?', answer: 'Currer Bell.' },
+          { question: 'Quel genre de roman décrit la formation d’un personnage ?', answer: 'Le Bildungsroman ou roman d’apprentissage.' }
+        ],
+        sources: [
+          { title: 'The Brontë Parsonage Museum', url: 'https://www.bronte.org.uk/' },
+          { title: 'The British Library — Charlotte Brontë', url: 'https://www.bl.uk/people/charlotte-bronte' }
+        ]
+      }
+    },
+    {
+      id: 'wuthering-heights-litterature-oeuvres-uk-24',
+      title: 'Wuthering Heights — Emily Brontë (1847)',
+      field: 'Littérature anglaise · Roman victorien · Roman gothique',
+      summary: 'Analyser le roman d’Emily Brontë, œuvre complexe sur la passion, la mémoire, la violence sociale et la transmission des conflits entre générations.',
+      lesson: {
+        sections: [
+          'Emily Brontë publie Wuthering Heights en 1847 sous le pseudonyme d’Ellis Bell. Le roman se déroule dans les landes du Yorkshire et met en scène les familles Earnshaw et Linton. Son organisation narrative repose sur plusieurs récits enchâssés, notamment ceux de Lockwood et de Nelly Dean.',
+          'La relation entre Catherine Earnshaw et Heathcliff structure le récit, mais l’œuvre dépasse largement l’histoire d’un amour contrarié. Elle examine la classe sociale, l’héritage, la vengeance, l’éducation et la violence familiale. Le paysage des landes participe à la tonalité émotionnelle et symbolique du roman.',
+          'La structure temporelle complexe oblige le lecteur à reconstruire les événements et à interroger la fiabilité des narrateurs. L’œuvre combine des éléments du roman gothique et du réalisme social, ce qui explique en partie sa réception initialement divisée et son importance ultérieure.'
+        ],
+        example: {
+          statement: 'Quel effet produit la narration enchâssée ?', 
+          calculation: 'Les événements sont rapportés par des narrateurs qui possèdent chacun une connaissance partielle.',
+          answer: 'Elle rend le récit complexe et oblige le lecteur à comparer les versions pour reconstruire l’histoire.'
+        },
+        exercise: {
+          question: 'Pourquoi le paysage est-il essentiel au roman ?', 
+          answer: 'Les landes reflètent les tensions émotionnelles et participent à la construction de l’atmosphère gothique.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1847.' },
+          { question: 'Quel pseudonyme Emily Brontë utilise-t-elle ?', answer: 'Ellis Bell.' },
+          { question: 'Quels sont les deux principaux narrateurs du récit ?', answer: 'Lockwood et Nelly Dean.' }
+        ],
+        sources: [
+          { title: 'The Brontë Parsonage Museum', url: 'https://www.bronte.org.uk/' },
+          { title: 'The British Library — Emily Brontë', url: 'https://www.bl.uk/people/emily-bronte' }
+        ]
+      }
+    },
+    {
+      id: 'david-copperfield-litterature-oeuvres-uk-25',
+      title: 'David Copperfield — Charles Dickens (1849–1850)',
+      field: 'Littérature anglaise · Roman victorien · Roman d’apprentissage',
+      summary: 'Étudier le roman de Dickens qui suit la formation d’un personnage confronté à la pauvreté, aux injustices sociales, à l’éducation et aux transformations de la société victorienne.',
+      lesson: {
+        sections: [
+          'David Copperfield paraît en feuilleton entre 1849 et 1850, avant d’être publié en volume. Charles Dickens utilise la narration rétrospective à la première personne pour retracer l’enfance, l’adolescence et l’entrée dans l’âge adulte du protagoniste.',
+          'Le roman représente plusieurs institutions sociales : l’école, le travail, la famille, la justice et les relations économiques. Les personnages secondaires sont souvent construits avec une forte dimension comique ou satirique, mais ils participent également à une réflexion sur la vulnérabilité des individus.',
+          'Le parcours de David permet d’étudier la formation d’une identité à travers les expériences, les erreurs et les rencontres. Le roman contient des éléments autobiographiques, mais il ne doit pas être confondu avec une autobiographie documentaire de Dickens.'
+        ],
+        example: {
+          statement: 'Pourquoi David Copperfield est-il un roman d’apprentissage ?', 
+          calculation: 'Le récit suit l’évolution du protagoniste depuis l’enfance jusqu’à la maturité.',
+          answer: 'Il montre comment les expériences sociales, affectives et professionnelles contribuent à la formation de son identité.'
+        },
+        exercise: {
+          question: 'Comment Dickens associe-t-il récit personnel et critique sociale ?', 
+          answer: 'L’histoire individuelle de David permet de représenter les institutions et les inégalités de la société victorienne.'
+        },
+        exercises: [
+          { question: 'Quand le roman paraît-il en feuilleton ?', answer: 'De 1849 à 1850.' },
+          { question: 'Qui est l’auteur ?', answer: 'Charles Dickens.' },
+          { question: 'Quel type de narration est employé ?', answer: 'Une narration rétrospective à la première personne.' }
+        ],
+        sources: [
+          { title: 'Charles Dickens Museum', url: 'https://dickensmuseum.com/' },
+          { title: 'The British Library — Charles Dickens', url: 'https://www.bl.uk/people/charles-dickens' }
+        ]
+      }
+    },
+    {
+      id: 'in-memoriam-welsh-litterature-oeuvres-uk-26',
+      title: 'Y Gododdin — Aneirin (tradition médiévale, manuscrit conservé du XIIIe siècle)',
+      field: 'Littérature galloise · Ancien gallois · Poésie héroïque',
+      summary: 'Découvrir la tradition poétique galloise associée à Aneirin et au poème Y Gododdin, qui célèbre les guerriers de Gododdin et constitue un témoignage majeur de la poésie brittonique ancienne.',
+      lesson: {
+        sections: [
+          'Y Gododdin est un ensemble de poèmes héroïques associés au barde Aneirin et à une bataille traditionnellement située à Catraeth. La datation de la composition est discutée : certains éléments peuvent remonter à une période ancienne, mais le texte est conservé dans le Livre d’Aneirin, manuscrit médiéval généralement daté du XIIIe siècle.',
+          'Le poème célèbre les guerriers et évoque leur courage, leur fidélité et leur mort. La poésie héroïque transforme la mémoire d’un groupe en récit collectif, tout en utilisant des procédés de louange, de répétition et de comparaison. Il faut cependant éviter de traiter tous les détails narratifs comme des faits historiques certains.',
+          'Y Gododdin est essentiel pour l’étude de la littérature galloise et des traditions poétiques brittoniques. Il permet de comprendre l’importance des bardes, de la mémoire orale et de la transmission manuscrite dans les cultures médiévales des îles Britanniques.'
+        ],
+        example: {
+          statement: 'Pourquoi faut-il distinguer la date de composition et celle du manuscrit ?', 
+          calculation: 'Un texte peut être composé oralement ou par écrit bien avant la copie conservée.',
+          answer: 'Le manuscrit du XIIIe siècle témoigne de la transmission du texte, mais ne fixe pas à lui seul la date de sa composition initiale.'
+        },
+        exercise: {
+          question: 'Quelle fonction la poésie héroïque remplit-elle dans Y Gododdin ?', 
+          answer: 'Elle conserve et célèbre la mémoire d’un groupe de guerriers et de ses valeurs collectives.'
+        },
+        exercises: [
+          { question: 'À quel barde le poème est-il traditionnellement associé ?', answer: 'Aneirin.' },
+          { question: 'Quel manuscrit conserve le texte ?', answer: 'Le Livre d’Aneirin.' },
+          { question: 'Pourquoi sa datation est-elle complexe ?', answer: 'Parce que la composition ancienne est connue à travers une transmission manuscrite médiévale plus tardive.' }
+        ],
+        sources: [
+          { title: 'Oxford Bibliographies — Medieval Welsh Poetry', url: 'https://academic.oup.com/reference/62337/reference-article-abstract/554125201' },
+          { title: 'National Library of Wales', url: 'https://www.library.wales/' }
+        ]
+      }
+    },
+    {
+      id: 'tale-of-genji-gaelic-litterature-oeuvres-uk-27',
+      title: 'An Leabhar Nua-Ghaillimhe — tradition littéraire irlandaise moderne',
+      field: 'Littérature irlandaise · Langue irlandaise · Transmission manuscrite',
+      summary: 'Étudier la continuité de la littérature en irlandais à travers les manuscrits et les traditions savantes qui préservent les formes poétiques et narratives de la langue.',
+      lesson: {
+        sections: [
+          'La littérature irlandaise en langue gaélique possède une histoire ancienne et diversifiée. Les textes médiévaux ont été transmis dans des manuscrits souvent copiés plusieurs siècles après leur composition. Cette situation impose une méthode rigoureuse : distinguer la date linguistique estimée d’un texte, la date de sa copie et les transformations introduites par les scribes.',
+          'Les traditions littéraires irlandaises comprennent les récits héroïques, les textes religieux, les généalogies, les poèmes de cour et les compositions savantes. Les manuscrits ne sont pas de simples réservoirs de textes : ils témoignent des pratiques de lecture, de copie, de commentaire et de transmission d’une culture lettrée.',
+          'L’étude de cette tradition montre que la littérature des îles Britanniques ne peut être réduite à la langue anglaise. La langue irlandaise possède ses propres genres, ses conventions poétiques et ses institutions de transmission. Cette continuité constitue un élément essentiel de l’histoire littéraire de l’Irlande.'
+        ],
+        example: {
+          statement: 'Pourquoi un manuscrit médiéval ne donne-t-il pas nécessairement la date exacte de composition d’un texte ?', 
+          calculation: 'Le texte peut avoir été composé oralement ou écrit dans une version antérieure.',
+          answer: 'La date du manuscrit correspond à la copie conservée, et non obligatoirement à la création initiale du texte.'
+        },
+        exercise: {
+          question: 'Pourquoi les traditions manuscrites sont-elles essentielles à l’histoire de la littérature irlandaise ?', 
+          answer: 'Elles permettent de conserver, de transmettre et d’étudier des œuvres dont les versions initiales ont parfois disparu.'
+        },
+        exercises: [
+          { question: 'Quelle langue est au centre de ce parcours ?', answer: 'L’irlandais.' },
+          { question: 'Quels éléments faut-il distinguer pour dater un texte ancien ?', answer: 'La composition, la transmission et la copie manuscrite.' },
+          { question: 'Cite deux genres présents dans la littérature irlandaise médiévale.', answer: 'Les récits héroïques et la poésie savante, par exemple.' }
+        ],
+        sources: [
+          { title: 'The Cambridge History of Irish Literature', url: 'https://assets.cambridge.org/052182/2246/full_version/0521822246_pub.pdf' },
+          { title: 'Oxford Companion to Irish Literature', url: 'https://academic.oup.com/book/49087' }
+        ]
+      }
+    },
+    {
+      id: 'tale-of-two-cities-litterature-oeuvres-uk-28',
+      title: 'A Tale of Two Cities — Charles Dickens (1859)',
+      field: 'Littérature anglaise · Roman historique · Révolution française',
+      summary: 'Étudier le roman historique de Dickens qui met en parallèle Londres et Paris pendant la Révolution française et interroge la violence, le sacrifice et la justice.',
+      lesson: {
+        sections: [
+          'A Tale of Two Cities paraît en feuilleton en 1859. Dickens situe son récit entre Londres et Paris, dans les années qui précèdent et accompagnent la Révolution française. Le roman associe des personnages fictifs à un contexte historique majeur.',
+          'Le récit examine les causes sociales de la violence révolutionnaire sans présenter une opposition simpliste entre bons et méchants. Les injustices de l’Ancien Régime, les mécanismes de vengeance et la transformation de la violence en terreur constituent des dimensions centrales de l’œuvre.',
+          'La structure repose sur les oppositions et les parallèles : les deux villes, les identités, les générations et les formes de sacrifice. La formule d’ouverture, construite sur des contradictions, annonce cette logique de dualité. Le roman demeure une œuvre majeure de la fiction historique victorienne.'
+        ],
+        example: {
+          statement: 'Pourquoi le titre met-il en avant deux villes ?', 
+          calculation: 'Londres et Paris représentent deux espaces politiques et sociaux mis en relation par le récit.',
+          answer: 'Le parallèle géographique permet à Dickens de comparer différentes expériences de la crise révolutionnaire et de la stabilité sociale.'
+        },
+        exercise: {
+          question: 'Comment Dickens représente-t-il la violence révolutionnaire ?', 
+          answer: 'Il la relie aux injustices antérieures tout en montrant comment la vengeance peut produire une nouvelle oppression.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1859.' },
+          { question: 'Quelles sont les deux villes du titre ?', answer: 'Londres et Paris.' },
+          { question: 'Quel événement historique constitue le cadre principal ?', answer: 'La Révolution française.' }
+        ],
+        sources: [
+          { title: 'Charles Dickens Museum', url: 'https://dickensmuseum.com/' },
+          { title: 'The British Library — Charles Dickens', url: 'https://www.bl.uk/people/charles-dickens' }
+        ]
+      }
+    },
+    {
+      id: 'alice-wonderland-litterature-oeuvres-uk-29',
+      title: 'Alice’s Adventures in Wonderland — Lewis Carroll (1865)',
+      field: 'Littérature anglaise · Littérature de jeunesse · Fantastique et non-sens',
+      summary: 'Analyser le récit de Lewis Carroll, qui transforme les règles du langage, de la logique et de l’identité en matière d’expérimentation littéraire.',
+      lesson: {
+        sections: [
+          'Lewis Carroll, pseudonyme de Charles Lutwidge Dodgson, publie Alice’s Adventures in Wonderland en 1865. Le récit trouve son origine dans une histoire racontée à Alice Liddell et à ses sœurs lors d’une excursion en bateau en 1862. Le texte imprimé est illustré par John Tenniel.',
+          'Alice traverse un monde où les dimensions, les règles sociales et le langage changent constamment. Les dialogues jouent sur les ambiguïtés, les paradoxes et les raisonnements apparemment logiques qui deviennent absurdes. Le récit questionne ainsi les conventions du monde adulte et les limites du langage.',
+          'L’œuvre renouvelle la littérature de jeunesse en refusant une morale explicite et en privilégiant l’imagination, le jeu verbal et l’instabilité du sens. Elle influence la littérature fantastique, le théâtre de l’absurde et les études sur le langage.'
+        ],
+        example: {
+          statement: 'Comment le non-sens fonctionne-t-il dans le récit ?', 
+          calculation: 'Les personnages utilisent des règles logiques dans des situations où leurs présupposés sont instables.',
+          answer: 'Le non-sens révèle que le langage et les conventions sociales reposent parfois sur des règles arbitraires.'
+        },
+        exercise: {
+          question: 'Pourquoi l’œuvre ne se limite-t-elle pas à un conte pour enfants ?', 
+          answer: 'Elle propose une réflexion complexe sur le langage, la logique, l’identité et les conventions sociales.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît le livre ?', answer: '1865.' },
+          { question: 'Quel est le véritable nom de Lewis Carroll ?', answer: 'Charles Lutwidge Dodgson.' },
+          { question: 'Qui réalise les illustrations de la première édition ?', answer: 'John Tenniel.' }
+        ],
+        sources: [
+          { title: 'The British Library — Alice’s Adventures in Wonderland', url: 'https://www.bl.uk/romantics-and-victorians/articles/alices-adventures-in-wonderland' },
+          { title: 'The Lewis Carroll Society', url: 'https://www.lewiscarroll.org/' }
+        ]
+      }
+    },
+    {
+      id: 'the-importance-of-being-earnest-litterature-oeuvres-uk-30',
+      title: 'The Importance of Being Earnest — Oscar Wilde (1895)',
+      field: 'Littérature irlandaise anglophone · Théâtre victorien · Comédie satirique',
+      summary: 'Étudier la comédie d’Oscar Wilde, qui détourne les conventions du théâtre mondain et critique l’hypocrisie sociale à travers le paradoxe et le jeu verbal.',
+      lesson: {
+        sections: [
+          'Oscar Wilde fait représenter The Importance of Being Earnest à Londres en 1895. La pièce appartient à la tradition de la comédie de mœurs et utilise les conventions du théâtre victorien pour mieux les détourner. Les identités doubles et les malentendus constituent les principaux moteurs de l’intrigue.',
+          'Les personnages inventent des identités pour échapper aux obligations sociales et organiser leurs relations amoureuses. Le nom Ernest devient un enjeu comique parce qu’il est confondu avec une qualité morale. Wilde exploite les contradictions entre apparence, réputation et vérité.',
+          'Le style repose sur l’épigramme, le paradoxe et l’inversion des valeurs. La pièce transforme les conversations mondaines en critique des conventions matrimoniales, de la hiérarchie sociale et de la morale bourgeoise. Elle demeure l’un des sommets de la comédie anglophone.'
+        ],
+        example: {
+          statement: 'Comment le titre produit-il un effet comique ?', 
+          calculation: 'Le mot earnest signifie sérieux ou sincère, mais il est également utilisé comme prénom.',
+          answer: 'Le jeu entre le sens moral du mot et son usage comme prénom résume la confusion entre identité et apparence.'
+        },
+        exercise: {
+          question: 'Pourquoi la pièce est-elle une satire sociale ?', 
+          answer: 'Elle révèle l’hypocrisie des conventions sociales à travers les mensonges, les identités inventées et les dialogues paradoxaux.'
+        },
+        exercises: [
+          { question: 'En quelle année la pièce est-elle créée ?', answer: '1895.' },
+          { question: 'Qui est son auteur ?', answer: 'Oscar Wilde.' },
+          { question: 'Quel procédé stylistique est particulièrement important ?', answer: 'Le paradoxe et l’épigramme.' }
+        ],
+        sources: [
+          { title: 'The British Library — Oscar Wilde', url: 'https://www.bl.uk/people/oscar-wilde' },
+          { title: 'Victoria and Albert Museum — Oscar Wilde', url: 'https://www.vam.ac.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'dracula-litterature-oeuvres-uk-31',
+      title: 'Dracula — Bram Stoker (1897)',
+      field: 'Littérature irlandaise anglophone · Roman gothique · Fantastique',
+      summary: 'Étudier le roman épistolaire de Bram Stoker, qui transforme le vampire en figure littéraire moderne et explore les peurs de la société victorienne.',
+      lesson: {
+        sections: [
+          'Bram Stoker publie Dracula en 1897. Né à Dublin, il construit son roman à partir de documents fictifs : journaux intimes, lettres, télégrammes, articles et notes. Cette forme documentaire donne au récit une apparence de témoignage et multiplie les perspectives.',
+          'Le comte Dracula représente une menace qui traverse les frontières et bouleverse les catégories sociales et culturelles. Le roman met en scène les tensions entre modernité technique, croyances anciennes, sexualité, maladie et peur de l’étranger. Ces thèmes doivent être replacés dans les représentations historiques de la fin du XIXe siècle.',
+          'Stoker transforme des motifs folkloriques et littéraires antérieurs en un personnage qui devient une référence mondiale. Le roman influence durablement le fantastique, le cinéma et la culture populaire. Sa structure épistolaire reste essentielle pour comprendre la manière dont le suspense est construit.'
+        ],
+        example: {
+          statement: 'Quel est l’effet de la forme épistolaire ?', 
+          calculation: 'Le lecteur reconstitue les événements à partir de documents produits par plusieurs personnages.',
+          answer: 'La multiplicité des documents crée une impression de réalité et retarde la compréhension complète des événements.'
+        },
+        exercise: {
+          question: 'Pourquoi Dracula est-il représentatif du roman gothique ?', 
+          answer: 'Il associe atmosphère inquiétante, menace surnaturelle, lieux chargés de mystère et interrogations sur les peurs sociales.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1897.' },
+          { question: 'Qui est son auteur ?', answer: 'Bram Stoker.' },
+          { question: 'Quelle forme narrative est employée ?', answer: 'Une forme épistolaire et documentaire.' }
+        ],
+        sources: [
+          { title: 'The British Library — Bram Stoker', url: 'https://www.bl.uk/people/bram-stoker' },
+          { title: 'Encyclopaedia Britannica — Dracula', url: 'https://www.britannica.com/topic/Dracula-novel' }
+        ]
+      }
+    },
+    {
+      id: 'the-wind-in-the-willows-litterature-oeuvres-uk-32',
+      title: 'The Wind in the Willows — Kenneth Grahame (1908)',
+      field: 'Littérature écossaise anglophone · Roman animalier · Littérature de jeunesse',
+      summary: 'Étudier le roman de Kenneth Grahame, qui associe récit animalier, célébration de la nature et réflexion sur l’amitié, le foyer et les changements sociaux.',
+      lesson: {
+        sections: [
+          'Kenneth Grahame publie The Wind in the Willows en 1908. L’œuvre développe un univers animalier dans lequel les personnages vivent des aventures au bord d’une rivière et dans les campagnes anglaises. Le récit trouve en partie son origine dans les histoires que Grahame racontait à son fils.',
+          'Mole, Rat, Badger et Toad représentent des tempéraments et des rapports différents au monde. Le roman oppose notamment la stabilité du foyer et de la nature à l’agitation, à l’excès et à la recherche de nouveauté. La figure de Toad permet une réflexion comique sur l’impulsivité et les conséquences des comportements irresponsables.',
+          'Le texte associe poésie descriptive, humour et aventure. Sa représentation de la campagne anglaise est fortement idéalisée, mais elle donne à l’œuvre une unité symbolique autour de l’appartenance et de l’amitié. Le livre devient un classique durable de la littérature de jeunesse.'
+        ],
+        example: {
+          statement: 'Que représente la rivière dans le roman ?', 
+          calculation: 'Elle constitue un lieu de stabilité, de rencontre et de continuité.',
+          answer: 'La rivière symbolise un espace d’appartenance et d’équilibre face aux aventures et aux changements.'
+        },
+        exercise: {
+          question: 'Pourquoi le personnage de Toad est-il comique ?', 
+          answer: 'Son enthousiasme excessif et son manque de maîtrise provoquent des situations absurdes et des conséquences répétées.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1908.' },
+          { question: 'Qui en est l’auteur ?', answer: 'Kenneth Grahame.' },
+          { question: 'Quel animal est associé au personnage de Toad ?', answer: 'Le crapaud.' }
+        ],
+        sources: [
+          { title: 'The British Library — Kenneth Grahame', url: 'https://www.bl.uk/' },
+          { title: 'Encyclopaedia Britannica — The Wind in the Willows', url: 'https://www.britannica.com/topic/The-Wind-in-the-Willows' }
+        ]
+      }
+    },
+    {
+      id: 'dubliners-litterature-oeuvres-uk-33',
+      title: 'Dubliners — James Joyce (1914)',
+      field: 'Littérature irlandaise anglophone · Modernisme · Nouvelle',
+      summary: 'Étudier le recueil de nouvelles de James Joyce, qui représente Dublin à travers des scènes quotidiennes marquées par la paralysie sociale, les désirs contrariés et les révélations intérieures.',
+      lesson: {
+        sections: [
+          'James Joyce publie Dubliners en 1914, après de longues difficultés éditoriales. Le recueil comprend quinze nouvelles organisées selon des étapes de la vie et des expériences de la société dublinoise. L’ordre du livre permet de passer de l’enfance à la vie publique et à la maturité.',
+          'Joyce développe une écriture attentive aux détails ordinaires, aux gestes et aux paroles. Les personnages sont souvent confrontés à une forme de paralysie : ils perçoivent leurs limites sans parvenir à transformer leur existence. Les épiphanies désignent des moments où une vérité intérieure apparaît soudainement.',
+          'La nouvelle The Dead, qui clôt le recueil, élargit la réflexion à la mémoire, à l’identité et à la mortalité. Joyce transforme une ville précise en espace littéraire universel. Le réalisme minutieux et la profondeur psychologique du recueil annoncent ses expérimentations modernistes ultérieures.'
+        ],
+        example: {
+          statement: 'Que désigne une épiphanie dans l’écriture de Joyce ?', 
+          calculation: 'Un détail ou un événement quotidien provoque une révélation soudaine.',
+          answer: 'Il s’agit d’un instant de compréhension qui révèle une dimension cachée de la vie d’un personnage.'
+        },
+        exercise: {
+          question: 'Pourquoi Dublin est-elle plus qu’un simple décor ?', 
+          answer: 'La ville organise les expériences sociales, les relations et les limites psychologiques des personnages.'
+        },
+        exercises: [
+          { question: 'En quelle année le recueil paraît-il ?', answer: '1914.' },
+          { question: 'Combien de nouvelles contient-il ?', answer: '15.' },
+          { question: 'Quel texte clôt le recueil ?', answer: 'The Dead.' }
+        ],
+        sources: [
+          { title: 'James Joyce Centre', url: 'https://jamesjoyce.ie/' },
+          { title: 'The Cambridge History of Irish Literature', url: 'https://assets.cambridge.org/052182/2246/full_version/0521822246_pub.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'the-waste-land-litterature-oeuvres-uk-34',
+      title: 'The Waste Land — T. S. Eliot (1922)',
+      field: 'Littérature anglophone · Modernisme · Poésie',
+      summary: 'Analyser le poème moderniste de T. S. Eliot, qui représente la fragmentation culturelle et spirituelle de l’après-guerre à travers un montage de voix, de références et de traditions.',
+      lesson: {
+        sections: [
+          'T. S. Eliot publie The Waste Land en 1922 dans le contexte de l’après-Première Guerre mondiale. Le poème est composé de cinq parties et associe des références mythologiques, religieuses, littéraires et populaires. Sa construction fragmentaire rompt avec l’idée d’une voix poétique unique et continue.',
+          'Les changements de locuteur, de langue et de registre produisent une impression de discontinuité. Les références à la tradition européenne ne servent pas simplement à célébrer le passé : elles permettent de mesurer la distance entre les héritages culturels et le présent moderne.',
+          'La genèse du poème est également liée au travail éditorial d’Ezra Pound, qui a contribué à sa forme publiée. L’œuvre devient un texte emblématique du modernisme et invite à interroger la crise de sens, la mémoire culturelle et les possibilités de renouvellement poétique.'
+        ],
+        example: {
+          statement: 'Quel effet produit la fragmentation du poème ?', 
+          calculation: 'Les voix, les langues et les références se succèdent sans former un récit linéaire.',
+          answer: 'La fragmentation représente une expérience moderne de discontinuité et oblige le lecteur à reconstruire des relations entre les fragments.'
+        },
+        exercise: {
+          question: 'Pourquoi The Waste Land est-il considéré comme un texte moderniste ?', 
+          answer: 'Il rompt avec les formes poétiques continues et utilise le montage, l’intertextualité et la multiplicité des voix.'
+        },
+        exercises: [
+          { question: 'En quelle année le poème paraît-il ?', answer: '1922.' },
+          { question: 'Combien de parties principales comprend-il ?', answer: '5.' },
+          { question: 'Quel poète intervient de manière importante dans sa préparation éditoriale ?', answer: 'Ezra Pound.' }
+        ],
+        sources: [
+          { title: 'Poetry Foundation — T. S. Eliot', url: 'https://www.poetryfoundation.org/poets/t-s-eliot' },
+          { title: 'The British Library — Modernism', url: 'https://www.bl.uk/20th-century-literature' }
+        ]
+      }
+    },
+    {
+      id: 'ulysses-litterature-oeuvres-uk-35',
+      title: 'Ulysses — James Joyce (1922)',
+      field: 'Littérature irlandaise anglophone · Modernisme · Roman expérimental',
+      summary: 'Étudier le roman de Joyce qui transforme une journée ordinaire à Dublin en une vaste exploration de la conscience, du langage et de la mémoire littéraire.',
+      lesson: {
+        sections: [
+          'James Joyce publie Ulysses en 1922. Le roman suit principalement Leopold Bloom, Stephen Dedalus et Molly Bloom pendant la journée du 16 juin 1904 à Dublin. La structure générale s’inspire de l’Odyssée d’Homère, mais transpose ses motifs dans une expérience urbaine moderne.',
+          'Chaque épisode expérimente des formes narratives différentes : monologue intérieur, parodie, imitation de styles, dialogue dramatique et jeux linguistiques. La conscience des personnages est représentée à travers des associations d’idées, des souvenirs et des perceptions quotidiennes.',
+          'La complexité du roman ne repose pas uniquement sur ses références savantes. Joyce donne une importance littéraire à la vie ordinaire, au corps, aux déplacements urbains et aux conversations. Ulysses devient une œuvre majeure du modernisme et transforme durablement les possibilités du roman.'
+        ],
+        example: {
+          statement: 'Quel rapport existe entre Ulysses et l’Odyssée ?', 
+          calculation: 'Les épisodes du roman moderne reprennent et transforment certains motifs du récit homérique.',
+          answer: 'Joyce utilise le modèle antique comme structure de référence, tout en transposant l’aventure héroïque dans la vie quotidienne de Dublin.'
+        },
+        exercise: {
+          question: 'Pourquoi le monologue intérieur est-il essentiel au roman ?', 
+          answer: 'Il permet de représenter les associations de pensées et les perceptions intimes des personnages.'
+        },
+        exercises: [
+          { question: 'En quelle année Ulysses paraît-il ?', answer: '1922.' },
+          { question: 'Quelle date fictive structure le récit ?', answer: 'Le 16 juin 1904.' },
+          { question: 'Quel personnage homérique sert de référence principale à Leopold Bloom ?', answer: 'Ulysse, ou Odysseus.' }
+        ],
+        sources: [
+          { title: 'James Joyce Centre — Ulysses', url: 'https://jamesjoyce.ie/' },
+          { title: 'The British Library — James Joyce', url: 'https://www.bl.uk/people/james-joyce' }
+        ]
+      }
+    },
+    {
+      id: 'mrs-dalloway-litterature-oeuvres-uk-36',
+      title: 'Mrs Dalloway — Virginia Woolf (1925)',
+      field: 'Littérature anglaise · Modernisme · Roman psychologique',
+      summary: 'Étudier le roman de Virginia Woolf qui suit une journée de Clarissa Dalloway et explore la conscience, le temps, la mémoire et les séquelles de la guerre.',
+      lesson: {
+        sections: [
+          'Virginia Woolf publie Mrs Dalloway en 1925. Le roman se déroule sur une journée à Londres, alors que Clarissa Dalloway prépare une réception. Cette unité temporelle apparente permet à Woolf de faire circuler le récit entre plusieurs consciences et plusieurs moments de la vie.',
+          'Le discours indirect libre et le flux de conscience permettent de représenter les associations mentales, les souvenirs et les perceptions. Le récit rapproche notamment Clarissa et Septimus Warren Smith, ancien combattant marqué par la guerre. Leurs expériences différentes sont reliées par des interrogations sur la mémoire, la souffrance et les normes sociales.',
+          'Le roman renouvelle la représentation du temps : une journée contient une multiplicité d’expériences intérieures. Woolf montre également les limites des institutions médicales et sociales de son époque à travers le traitement de Septimus. L’œuvre constitue une référence majeure du modernisme anglais.'
+        ],
+        example: {
+          statement: 'Comment Woolf représente-t-elle le temps dans le roman ?', 
+          calculation: 'Le temps chronologique d’une journée est associé à des souvenirs et à des retours vers le passé.',
+          answer: 'Le temps extérieur et le temps intérieur coexistent, donnant au récit une profondeur psychologique.'
+        },
+        exercise: {
+          question: 'Pourquoi le rapprochement entre Clarissa et Septimus est-il important ?', 
+          answer: 'Il permet de mettre en relation des expériences sociales et psychologiques différentes autour de la mémoire, de la guerre et de la fragilité humaine.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1925.' },
+          { question: 'Quelle ville constitue le cadre du récit ?', answer: 'Londres.' },
+          { question: 'Quel événement prépare Clarissa ?', answer: 'Une réception.' }
+        ],
+        sources: [
+          { title: 'The British Library — Virginia Woolf', url: 'https://www.bl.uk/people/virginia-woolf' },
+          { title: 'The Virginia Woolf Society of Great Britain', url: 'https://virginiawoolfsociety.org.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'to-the-lighthouse-litterature-oeuvres-uk-37',
+      title: 'To the Lighthouse — Virginia Woolf (1927)',
+      field: 'Littérature anglaise · Modernisme · Roman expérimental',
+      summary: 'Étudier le roman de Woolf consacré au temps, à la mémoire familiale, à la perception et à la création artistique.',
+      lesson: {
+        sections: [
+          'Virginia Woolf publie To the Lighthouse en 1927. Le roman s’organise en trois parties : The Window, Time Passes et The Lighthouse. Une famille et ses visiteurs séjournent dans une maison des Hébrides, où le projet d’une excursion au phare devient le point de départ d’une réflexion sur le temps.',
+          'La première partie privilégie les perceptions et les pensées des personnages, notamment celles de Mrs Ramsay et de son entourage. La deuxième condense plusieurs années de transformations et de pertes. La troisième revient sur la famille et sur la réalisation du voyage au phare.',
+          'La structure du roman met en évidence l’écart entre le temps vécu, le temps historique et le temps de la mémoire. La figure de Lily Briscoe permet également d’interroger la création artistique et la possibilité de donner une forme à l’expérience. Le texte est l’une des œuvres majeures du modernisme.'
+        ],
+        example: {
+          statement: 'Quel est le rôle de la partie Time Passes ?', 
+          calculation: 'Elle condense une longue période historique et familiale dans une section narrative relativement brève.',
+          answer: 'Elle rend sensible le passage du temps et les transformations qui échappent à la perception immédiate des personnages.'
+        },
+        exercise: {
+          question: 'Comment Lily Briscoe contribue-t-elle à la réflexion sur l’art ?', 
+          answer: 'Son travail de peintre représente la difficulté et la possibilité de donner une forme cohérente à l’expérience.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1927.' },
+          { question: 'Combien de parties principales comporte-t-il ?', answer: '3.' },
+          { question: 'Quel personnage est associé à la peinture ?', answer: 'Lily Briscoe.' }
+        ],
+        sources: [
+          { title: 'The British Library — Virginia Woolf', url: 'https://www.bl.uk/people/virginia-woolf' },
+          { title: 'The Virginia Woolf Society of Great Britain', url: 'https://virginiawoolfsociety.org.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'the-sound-and-the-fury-litterature-oeuvres-uk-38',
+      title: 'The Sound and the Fury — William Faulkner (1929)',
+      field: 'Littérature américaine anglophone · Modernisme · Roman expérimental',
+      summary: 'Étudier une œuvre moderniste majeure de langue anglaise pour comprendre l’influence du renouvellement narratif sur les littératures anglophones des îles Britanniques.',
+      lesson: {
+        sections: [
+          'William Faulkner publie The Sound and the Fury en 1929. L’auteur est américain : l’œuvre ne relève donc pas de la littérature des îles Britanniques au sens géographique. Elle est toutefois une référence importante pour comprendre le modernisme anglophone et ses échanges internationaux.',
+          'Le roman raconte le déclin de la famille Compson à travers plusieurs perspectives narratives. Les sections adoptent des temporalités et des voix différentes, notamment celles de Benjy, Quentin et Jason. La chronologie est fragmentée et le lecteur doit reconstruire les relations entre les événements.',
+          'L’œuvre montre comment la forme narrative peut représenter une mémoire troublée et une crise familiale. Elle permet de comparer les innovations modernistes de Faulkner avec celles de Joyce et de Woolf, sans confondre leurs contextes nationaux.'
+        ],
+        example: {
+          statement: 'Pourquoi cette œuvre est-elle incluse comme point de comparaison et non comme œuvre britannique ?', 
+          calculation: 'L’auteur est américain, mais le roman appartient au modernisme anglophone international.',
+          answer: 'Il sert de comparaison littéraire, mais ne doit pas être compté parmi les œuvres des îles Britanniques.'
+        },
+        exercise: {
+          question: 'Quelle précaution géographique faut-il prendre dans une histoire littéraire des îles Britanniques ?', 
+          answer: 'Distinguer les œuvres produites dans les îles Britanniques des œuvres étrangères qui ont influencé les écrivains anglophones.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1929.' },
+          { question: 'Quelle est la nationalité de Faulkner ?', answer: 'Américaine.' },
+          { question: 'Pourquoi le roman est-il utile à une comparaison du modernisme ?', answer: 'Il expérimente la fragmentation temporelle et la pluralité des voix narratives.' }
+        ],
+        sources: [
+          { title: 'Nobel Prize — William Faulkner', url: 'https://www.nobelprize.org/prizes/literature/1949/faulkner/biographical/' },
+          { title: 'The British Library — Modernism', url: 'https://www.bl.uk/20th-century-literature' }
+        ]
+      }
+    },
+    {
+      id: 'the-prime-of-miss-jean-brodie-litterature-oeuvres-uk-39',
+      title: 'The Prime of Miss Jean Brodie — Muriel Spark (1961)',
+      field: 'Littérature écossaise anglophone · Roman moderne · Satire sociale',
+      summary: 'Étudier le roman de Muriel Spark, qui met en scène une enseignante charismatique à Édimbourg et interroge l’éducation, l’autorité et la manipulation.',
+      lesson: {
+        sections: [
+          'Muriel Spark publie The Prime of Miss Jean Brodie en 1961. L’action se déroule dans une école de filles à Édimbourg et suit une enseignante qui sélectionne un petit groupe d’élèves qu’elle considère comme particulièrement prometteuses. Le roman examine l’influence de cette enseignante sur leur formation.',
+          'La narration joue avec la chronologie et révèle progressivement les conséquences des choix de Miss Brodie. Le personnage possède un charisme réel, mais son autorité repose aussi sur une volonté de contrôler les perceptions et les trajectoires de ses élèves. La relation pédagogique devient ainsi une question de pouvoir.',
+          'Spark utilise une prose ironique et une structure narrative non linéaire. Le roman interroge les limites entre éducation, endoctrinement et liberté individuelle. Il constitue une œuvre importante de la littérature écossaise du XXe siècle.'
+        ],
+        example: {
+          statement: 'Pourquoi Miss Brodie est-elle un personnage ambigu ?', 
+          calculation: 'Elle stimule l’imagination de ses élèves mais cherche aussi à orienter leurs choix.',
+          answer: 'Son influence associe transmission intellectuelle, charisme et contrôle, ce qui rend son rôle moralement complexe.'
+        },
+        exercise: {
+          question: 'Comment le roman interroge-t-il l’autorité éducative ?', 
+          answer: 'Il montre que l’influence d’un enseignant peut favoriser le développement des élèves tout en limitant leur autonomie.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1961.' },
+          { question: 'Dans quelle ville se déroule-t-il ?', answer: 'Édimbourg.' },
+          { question: 'Qui est son autrice ?', answer: 'Muriel Spark.' }
+        ],
+        sources: [
+          { title: 'National Library of Scotland — Muriel Spark', url: 'https://www.nls.uk/' },
+          { title: 'The Scottish Poetry Library', url: 'https://www.scottishpoetrylibrary.org.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'cre-na-cille-litterature-oeuvres-uk-40',
+      title: 'Cré na Cille — Máirtín Ó Cadhain (1949)',
+      field: 'Littérature irlandaise · Langue irlandaise · Roman moderniste',
+      summary: 'Étudier le roman de Máirtín Ó Cadhain, œuvre majeure de la littérature moderne en irlandais, construite autour des voix des morts d’un cimetière du Connemara.',
+      lesson: {
+        sections: [
+          'Máirtín Ó Cadhain publie Cré na Cille en 1949. Écrit en irlandais, le roman se déroule dans un cimetière où les morts continuent à parler et à commenter les vivants. Le dispositif transforme un espace funéraire en lieu de conversation collective et de satire sociale.',
+          'Le roman repose sur une polyphonie dense, des voix qui se répondent et des conflits qui prolongent les rivalités du monde des vivants. La langue joue un rôle central : Ó Cadhain exploite les ressources du parler du Connemara et les transforme en matière littéraire moderne.',
+          'Cré na Cille renouvelle profondément le roman en irlandais. Son humour, sa structure chorale et son expérimentation linguistique en font une œuvre majeure de la littérature irlandaise du XXe siècle. Elle montre que le modernisme ne se limite pas à la production anglophone.'
+        ],
+        example: {
+          statement: 'Pourquoi le cimetière devient-il un espace de satire sociale ?', 
+          calculation: 'Les morts poursuivent leurs conversations et leurs rivalités comme s’ils appartenaient encore à la communauté des vivants.',
+          answer: 'Le déplacement du dialogue dans l’au-delà permet de révéler la permanence des conflits, des jalousies et des hiérarchies sociales.'
+        },
+        exercise: {
+          question: 'Pourquoi la langue est-elle essentielle à l’originalité du roman ?', 
+          answer: 'L’auteur transforme les ressources du parler irlandais du Connemara en une écriture narrative moderne et expressive.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1949.' },
+          { question: 'Dans quelle langue est-il écrit ?', answer: 'En irlandais.' },
+          { question: 'Qui en est l’auteur ?', answer: 'Máirtín Ó Cadhain.' }
+        ],
+        sources: [
+          { title: 'The Oxford Companion to Irish Literature', url: 'https://academic.oup.com/book/49087' },
+          { title: 'The Cambridge History of Irish Literature', url: 'https://assets.cambridge.org/052182/2246/full_version/0521822246_pub.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'waiting-for-godot-litterature-oeuvres-uk-41',
+      title: 'Waiting for Godot — Samuel Beckett (1953)',
+      field: 'Littérature irlandaise · Théâtre moderne · Théâtre de l’absurde',
+      summary: 'Analyser la pièce de Samuel Beckett, qui met en scène deux personnages attendant un individu qui ne vient pas et interroge le temps, le langage et la condition humaine.',
+      lesson: {
+        sections: [
+          'Samuel Beckett écrit Waiting for Godot en français sous le titre En attendant Godot, puis participe à sa traduction anglaise. La pièce est créée à Paris en 1953. Son auteur est irlandais et son œuvre appartient à une tradition littéraire transnationale qui utilise plusieurs langues.',
+          'Vladimir et Estragon attendent Godot au bord d’une route. Les dialogues semblent parfois répétitifs ou absurdes, mais ils révèlent la difficulté de communiquer et de donner un sens à l’attente. Les événements ne produisent pas une progression dramatique conventionnelle.',
+          'La pièce est souvent associée au théâtre de l’absurde, même si Beckett ne se réduit pas à une école littéraire unique. Elle renouvelle le théâtre en faisant de l’inaction, du silence et de la répétition des éléments structurants. Son influence internationale est considérable.'
+        ],
+        example: {
+          statement: 'Pourquoi l’attente constitue-t-elle le véritable moteur dramatique ?', 
+          calculation: 'Les personnages restent dans une situation qui se répète sans résolution définitive.',
+          answer: 'L’absence d’événement décisif transforme le temps lui-même en matière dramatique.'
+        },
+        exercise: {
+          question: 'Comment le langage fonctionne-t-il dans la pièce ?', 
+          answer: 'Il permet aux personnages de maintenir un lien tout en révélant l’échec récurrent de la communication.'
+        },
+        exercises: [
+          { question: 'En quelle année la pièce est-elle créée ?', answer: '1953.' },
+          { question: 'Quel est son titre original français ?', answer: 'En attendant Godot.' },
+          { question: 'Quels sont les deux personnages principaux ?', answer: 'Vladimir et Estragon.' }
+        ],
+        sources: [
+          { title: 'The Samuel Beckett Society', url: 'https://www.samuel-beckett.net/' },
+          { title: 'The British Library — Samuel Beckett', url: 'https://www.bl.uk/people/samuel-beckett' }
+        ]
+      }
+    },
+    {
+      id: 'under-milk-wood-litterature-oeuvres-uk-42',
+      title: 'Under Milk Wood — Dylan Thomas (1954)',
+      field: 'Littérature galloise anglophone · Théâtre radiophonique · Poésie dramatique',
+      summary: 'Étudier la pièce radiophonique de Dylan Thomas, qui représente une journée dans un village gallois fictif à travers une langue poétique et une galerie de voix.',
+      lesson: {
+        sections: [
+          'Dylan Thomas écrit Under Milk Wood comme une œuvre destinée à la radio. Une première version est lue publiquement à New York en 1953 et la pièce radiophonique complète est diffusée par la BBC en 1954, après la mort du poète. Le texte se déroule à Llareggub, village fictif inspiré de la vie communautaire galloise.',
+          'La pièce suit les habitants pendant une journée et une nuit. Les rêves, les souvenirs, les désirs et les petites habitudes construisent une représentation collective de la communauté. Le narrateur et les voix des personnages composent une véritable architecture sonore.',
+          'Le langage de Thomas associe rythme, images, humour et musicalité. L’œuvre montre comment la poésie peut être adaptée au médium radiophonique sans perdre sa densité littéraire. Elle est devenue l’un des textes les plus connus de la littérature galloise en anglais.'
+        ],
+        example: {
+          statement: 'Comment la radio devient-elle un outil littéraire dans Under Milk Wood ?', 
+          calculation: 'Les voix, les sons et les rythmes remplacent en partie les descriptions visuelles.',
+          answer: 'La forme radiophonique transforme la parole et le son en moyens de représenter l’espace et la vie intérieure des personnages.'
+        },
+        exercise: {
+          question: 'Pourquoi le village constitue-t-il un personnage collectif ?', 
+          answer: 'Parce que l’ensemble des voix et des histoires individuelles construit le portrait d’une communauté.'
+        },
+        exercises: [
+          { question: 'En quelle année la pièce est-elle diffusée par la BBC ?', answer: '1954.' },
+          { question: 'Qui est son auteur ?', answer: 'Dylan Thomas.' },
+          { question: 'Quel est le nom du village fictif ?', answer: 'Llareggub.' }
+        ],
+        sources: [
+          { title: 'National Library of Wales — Dylan Thomas', url: 'https://www.library.wales/' },
+          { title: 'BBC — Dylan Thomas', url: 'https://www.bbc.co.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'lord-of-the-flies-litterature-oeuvres-uk-43',
+      title: 'Lord of the Flies — William Golding (1954)',
+      field: 'Littérature anglaise · Roman allégorique · Après-guerre',
+      summary: 'Étudier le roman de William Golding, qui met en scène des enfants isolés sur une île et interroge les rapports entre civilisation, pouvoir et violence.',
+      lesson: {
+        sections: [
+          'William Golding publie Lord of the Flies en 1954. Le roman raconte l’isolement d’un groupe de garçons sur une île après un accident d’avion. En l’absence d’adultes, les enfants tentent d’organiser une communauté et de répartir les responsabilités.',
+          'Ralph, Piggy et Jack incarnent des conceptions différentes de l’organisation collective. Le récit examine la fragilité des règles communes, les rivalités de pouvoir et la peur. L’île devient un espace expérimental où les conventions sociales sont mises à l’épreuve.',
+          'Le roman peut être lu comme une allégorie politique et morale, mais il ne constitue pas une démonstration scientifique de la nature humaine. Il s’inscrit dans les débats de l’après-guerre sur la violence, l’autorité et la civilisation. Golding recevra le prix Nobel de littérature en 1983.'
+        ],
+        example: {
+          statement: 'Que représente l’île dans le roman ?', 
+          calculation: 'Elle isole les personnages des institutions et des règles habituelles.',
+          answer: 'Elle devient un espace symbolique permettant d’examiner la formation du pouvoir et la fragilité des normes collectives.'
+        },
+        exercise: {
+          question: 'Pourquoi faut-il éviter de considérer le roman comme une expérience scientifique ?', 
+          answer: 'Parce qu’il s’agit d’une fiction allégorique qui construit une réflexion morale et politique, et non d’une étude empirique.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1954.' },
+          { question: 'Qui en est l’auteur ?', answer: 'William Golding.' },
+          { question: 'En quelle année Golding reçoit-il le prix Nobel ?', answer: '1983.' }
+        ],
+        sources: [
+          { title: 'Nobel Prize — William Golding', url: 'https://www.nobelprize.org/prizes/literature/1983/golding/biographical/' },
+          { title: 'The British Library — William Golding', url: 'https://www.bl.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'the-golden-notebook-litterature-oeuvres-uk-44',
+      title: 'The Golden Notebook — Doris Lessing (1962)',
+      field: 'Littérature britannique · Roman moderniste · Roman politique et féministe',
+      summary: 'Étudier le roman de Doris Lessing, qui explore la fragmentation de l’identité, l’engagement politique, les relations personnelles et la condition des femmes.',
+      lesson: {
+        sections: [
+          'Doris Lessing publie The Golden Notebook en 1962. Le roman met en scène Anna Wulf, écrivaine qui répartit ses expériences dans plusieurs carnets de couleurs différentes. Le dispositif narratif reflète les tentatives de comprendre une vie fragmentée entre création, politique, relations et mémoire.',
+          'Les carnets permettent de distinguer des domaines de l’existence sans parvenir à les séparer complètement. Le roman interroge les engagements idéologiques, les rapports de genre et les difficultés de la création littéraire. La structure formelle est indissociable des interrogations psychologiques et politiques.',
+          'L’œuvre est devenue une référence importante des débats sur le féminisme et le roman expérimental. Lessing a toutefois précisé que le livre ne devait pas être réduit à une lecture uniquement féministe : sa construction examine également la fragmentation de la conscience et les crises idéologiques du XXe siècle.'
+        ],
+        example: {
+          statement: 'Que symbolisent les différents carnets ?', 
+          calculation: 'Chaque carnet représente un domaine de l’expérience d’Anna.',
+          answer: 'Ils matérialisent la fragmentation de l’identité et la difficulté de réunir les dimensions personnelles, politiques et artistiques.'
+        },
+        exercise: {
+          question: 'Pourquoi le roman est-il considéré comme une œuvre expérimentale ?', 
+          answer: 'Sa structure fragmentée et ses changements de registres remettent en question les formes narratives traditionnelles.'
+        },
+        exercises: [
+          { question: 'En quelle année paraît le roman ?', answer: '1962.' },
+          { question: 'Quel est le nom de l’héroïne ?', answer: 'Anna Wulf.' },
+          { question: 'En quelle année Doris Lessing reçoit-elle le prix Nobel ?', answer: '2007.' }
+        ],
+        sources: [
+          { title: 'Nobel Prize — Doris Lessing', url: 'https://www.nobelprize.org/prizes/literature/2007/lessing/biographical/' },
+          { title: 'The British Library — Doris Lessing', url: 'https://www.bl.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'a-clockwork-orange-litterature-oeuvres-uk-45',
+      title: 'A Clockwork Orange — Anthony Burgess (1962)',
+      field: 'Littérature anglaise · Roman dystopique · Expérimentation linguistique',
+      summary: 'Étudier le roman dystopique de Burgess, qui interroge le libre arbitre, la violence, la responsabilité morale et les limites du contrôle institutionnel.',
+      lesson: {
+        sections: [
+          'Anthony Burgess publie A Clockwork Orange en 1962. Le roman se déroule dans une société futuriste et suit Alex, adolescent qui raconte son expérience dans une langue argotique inventée, le Nadsat. Cette langue combine notamment des éléments d’anglais et de russe.',
+          'Le récit pose une question morale centrale : une personne privée de la capacité de choisir peut-elle encore être considérée comme moralement bonne ? Le traitement institutionnel d’Alex met en tension sécurité collective, liberté individuelle et responsabilité. Le roman ne justifie pas les actes du protagoniste, mais interroge les réponses politiques à la violence.',
+          'L’invention linguistique est fondamentale. Le Nadsat crée une distance entre le lecteur et les événements, tout en donnant accès à la voix du personnage. Le roman devient une référence majeure de la dystopie et de la réflexion sur les relations entre langage, pouvoir et liberté.'
+        ],
+        example: {
+          statement: 'Quelle opposition morale structure le roman ?', 
+          calculation: 'Le contrôle du comportement peut supprimer la possibilité d’un choix volontaire.',
+          answer: 'Burgess interroge la différence entre comportement imposé et véritable responsabilité morale.'
+        },
+        exercise: {
+          question: 'Pourquoi le Nadsat est-il essentiel à l’œuvre ?', 
+          answer: 'Il construit la voix du narrateur, crée une distance linguistique et participe à la représentation de son univers social.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1962.' },
+          { question: 'Qui est le protagoniste ?', answer: 'Alex.' },
+          { question: 'Comment s’appelle l’argot inventé du roman ?', answer: 'Le Nadsat.' }
+        ],
+        sources: [
+          { title: 'The International Anthony Burgess Foundation', url: 'https://www.anthonyburgess.org/' },
+          { title: 'The British Library — Anthony Burgess', url: 'https://www.bl.uk/' }
+        ]
+      }
+    },
+    {
+      id: 'death-of-a-naturalist-litterature-oeuvres-uk-46',
+      title: 'Death of a Naturalist — Seamus Heaney (1966)',
+      field: 'Littérature irlandaise · Poésie anglophone · Mémoire et nature',
+      summary: 'Étudier le premier grand recueil de Seamus Heaney, qui associe souvenirs d’enfance, paysages ruraux, langage sensoriel et réflexion sur la transformation de l’expérience.',
+      lesson: {
+        sections: [
+          'Seamus Heaney publie Death of a Naturalist en 1966. Le recueil s’inspire notamment de son enfance dans une communauté rurale d’Irlande du Nord. Les poèmes accordent une grande attention aux paysages, aux gestes du travail et aux expériences sensorielles.',
+          'Le titre du recueil renvoie à une transformation du regard porté sur la nature. L’enfance est d’abord associée à la curiosité et à l’observation, puis certaines expériences font apparaître une nature plus inquiétante et indépendante des attentes humaines. La mémoire devient ainsi un instrument de compréhension du passage à l’âge adulte.',
+          'Heaney utilise une langue concrète, riche en sons et en images. Son écriture relie expérience locale et questions universelles sur l’identité, la mémoire et la violence du monde. Il recevra le prix Nobel de littérature en 1995.'
+        ],
+        example: {
+          statement: 'Comment le recueil transforme-t-il le regard sur la nature ?', 
+          calculation: 'L’observation enfantine et la découverte ultérieure produisent des perceptions différentes.',
+          answer: 'La nature passe d’un objet de curiosité à une réalité autonome qui peut susciter fascination et inquiétude.'
+        },
+        exercise: {
+          question: 'Pourquoi le paysage rural est-il important dans la poésie de Heaney ?', 
+          answer: 'Il constitue une source de mémoire, d’identité et d’images sensorielles qui relient l’expérience personnelle à une culture locale.'
+        },
+        exercises: [
+          { question: 'En quelle année le recueil paraît-il ?', answer: '1966.' },
+          { question: 'Qui en est l’auteur ?', answer: 'Seamus Heaney.' },
+          { question: 'En quelle année Heaney reçoit-il le prix Nobel ?', answer: '1995.' }
+        ],
+        sources: [
+          { title: 'Nobel Prize — Seamus Heaney', url: 'https://www.nobelprize.org/prizes/literature/1995/heaney/biographical/' },
+          { title: 'Poetry Foundation — Seamus Heaney', url: 'https://www.poetryfoundation.org/poets/seamus-heaney' }
+        ]
+      }
+    },
+    {
+      id: 'the-bloody-chamber-litterature-oeuvres-uk-47',
+      title: 'The Bloody Chamber — Angela Carter (1979)',
+      field: 'Littérature anglaise · Réécriture des contes · Féminisme et fantastique',
+      summary: 'Étudier le recueil d’Angela Carter qui réécrit les contes traditionnels afin d’examiner le pouvoir, le désir, la représentation des femmes et les conventions du récit merveilleux.',
+      lesson: {
+        sections: [
+          'Angela Carter publie The Bloody Chamber and Other Stories en 1979. Le recueil reprend des contes et des motifs issus de traditions européennes, notamment ceux de Barbe-Bleue, du Petit Chaperon rouge et de La Belle et la Bête. Carter ne se contente pas de moderniser les récits : elle en transforme les structures symboliques et les rapports de pouvoir.',
+          'Les héroïnes sont confrontées à des situations où le désir, la peur, la richesse et la domination s’entrecroisent. Les récits interrogent la manière dont les contes traditionnels représentent les femmes et les relations entre les sexes. La réécriture permet de rendre visibles les présupposés culturels qui semblaient naturels dans les versions anciennes.',
+          'Le style de Carter associe le gothique, le merveilleux, l’érotisme littéraire non explicite et la critique sociale. Son œuvre est devenue une référence de la réécriture féministe des contes et de la littérature postmoderne britannique.'
+        ],
+        example: {
+          statement: 'Pourquoi la réécriture d’un conte peut-elle être une critique sociale ?', 
+          calculation: 'Modifier le point de vue ou le destin d’un personnage transforme le sens moral du récit.',
+          answer: 'La réécriture permet de remettre en question les rôles sociaux et les rapports de pouvoir hérités des versions traditionnelles.'
+        },
+        exercise: {
+          question: 'Comment Carter transforme-t-elle les contes traditionnels ?', 
+          answer: 'Elle reprend leurs motifs mais modifie les perspectives, les relations de pouvoir et la construction des personnages.'
+        },
+        exercises: [
+          { question: 'En quelle année le recueil paraît-il ?', answer: '1979.' },
+          { question: 'Qui en est l’autrice ?', answer: 'Angela Carter.' },
+          { question: 'Quel genre de récit est principalement réécrit ?', answer: 'Le conte traditionnel.' }
+        ],
+        sources: [
+          { title: 'The British Library — Angela Carter', url: 'https://www.bl.uk/people/angela-carter' },
+          { title: 'The Angela Carter Society', url: 'https://angelacartersociety.com/' }
+        ]
+      }
+    },
+    {
+      id: 'midnights-children-litterature-oeuvres-uk-48',
+      title: 'Midnight’s Children — Salman Rushdie (1981)',
+      field: 'Littérature britannique contemporaine · Roman postcolonial · Réalisme magique',
+      summary: 'Étudier le roman de Salman Rushdie, qui relie l’histoire individuelle d’un personnage à l’indépendance de l’Inde et aux transformations politiques du sous-continent.',
+      lesson: {
+        sections: [
+          'Salman Rushdie publie Midnight’s Children en 1981. Le roman raconte l’histoire de Saleem Sinai, né au moment de l’indépendance de l’Inde en 1947. Son destin est lié à celui d’autres enfants nés à minuit, qui possèdent des capacités extraordinaires.',
+          'La narration associe mémoire personnelle, histoire nationale et invention fantastique. Saleem raconte les événements de manière subjective, parfois contradictoire, ce qui oblige le lecteur à interroger les relations entre mémoire, vérité et récit historique. Le roman examine également les héritages coloniaux et les tensions de la construction nationale.',
+          'L’œuvre est souvent associée au réalisme magique, mais sa richesse tient aussi à sa réflexion sur la langue, la pluralité culturelle et la mémoire collective. Elle reçoit le Booker Prize en 1981 et devient une référence majeure du roman postcolonial anglophone.'
+        ],
+        example: {
+          statement: 'Pourquoi la naissance de Saleem est-elle liée à l’histoire politique ?', 
+          calculation: 'Il naît au moment de l’indépendance de l’Inde en 1947.',
+          answer: 'Son existence devient une métaphore narrative des transformations de la nation indienne.'
+        },
+        exercise: {
+          question: 'Comment le roman interroge-t-il la mémoire historique ?', 
+          answer: 'Il montre que le récit du passé est influencé par la subjectivité, les souvenirs et les choix du narrateur.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1981.' },
+          { question: 'Quel événement historique coïncide avec la naissance de Saleem ?', answer: 'L’indépendance de l’Inde.' },
+          { question: 'Quel prix littéraire reçoit-il en 1981 ?', answer: 'Le Booker Prize.' }
+        ],
+        sources: [
+          { title: 'The Booker Prizes — Salman Rushdie', url: 'https://thebookerprizes.com/' },
+          { title: 'Encyclopaedia Britannica — Salman Rushdie', url: 'https://www.britannica.com/biography/Salman-Rushdie' }
+        ]
+      }
+    },
+    {
+      id: 'the-remains-of-the-day-litterature-oeuvres-uk-49',
+      title: 'The Remains of the Day — Kazuo Ishiguro (1989)',
+      field: 'Littérature britannique contemporaine · Roman psychologique · Mémoire et histoire',
+      summary: 'Étudier le roman de Kazuo Ishiguro, qui suit un majordome britannique confronté à ses souvenirs et aux choix moraux de son passé.',
+      lesson: {
+        sections: [
+          'Kazuo Ishiguro publie The Remains of the Day en 1989. Le roman est raconté par Stevens, majordome qui entreprend un voyage à travers l’Angleterre. Ce déplacement lui permet de revenir sur son service auprès de Lord Darlington et sur ses relations personnelles.',
+          'La narration repose sur une mémoire sélective et une voix qui cherche à justifier ses choix. Stevens valorise le professionnalisme et la dignité du service, mais ses souvenirs révèlent progressivement les limites de son jugement et les conséquences de son obéissance. Le roman examine les relations entre devoir, responsabilité et aveuglement moral.',
+          'L’œuvre utilise une narration rétrospective subtile, dans laquelle les silences et les contradictions sont aussi importants que les affirmations. Elle reçoit le Booker Prize en 1989 et contribue à la reconnaissance internationale d’Ishiguro, qui recevra le prix Nobel de littérature en 2017.'
+        ],
+        example: {
+          statement: 'Pourquoi le narrateur n’est-il pas entièrement fiable ?', 
+          calculation: 'Ses souvenirs sont filtrés par son désir de préserver une image cohérente de lui-même.',
+          answer: 'Il minimise ou reformule certains événements, ce qui crée un écart entre son interprétation et ce que le lecteur peut comprendre.'
+        },
+        exercise: {
+          question: 'Quelle question morale le roman pose-t-il ?', 
+          answer: 'Jusqu’où l’obéissance professionnelle peut-elle justifier l’abandon du jugement personnel ?'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '1989.' },
+          { question: 'Quel est le métier de Stevens ?', answer: 'Majordome.' },
+          { question: 'En quelle année Ishiguro reçoit-il le prix Nobel ?', answer: '2017.' }
+        ],
+        sources: [
+          { title: 'Nobel Prize — Kazuo Ishiguro', url: 'https://www.nobelprize.org/prizes/literature/2017/ishiguro/biographical/' },
+          { title: 'The Booker Prizes — The Remains of the Day', url: 'https://thebookerprizes.com/' }
+        ]
+      }
+    },
+    {
+      id: 'the-gathering-litterature-oeuvres-uk-50',
+      title: 'The Gathering — Anne Enright (2007)',
+      field: 'Littérature irlandaise anglophone · Roman contemporain · Mémoire familiale',
+      summary: 'Étudier le roman d’Anne Enright, qui explore les secrets familiaux, la mémoire, le traumatisme et les difficultés de raconter le passé.',
+      lesson: {
+        sections: [
+          'Anne Enright publie The Gathering en 2007. Le roman suit Veronica Hegarty, qui revient sur l’histoire de sa famille après la mort de son frère Liam. Le rassemblement familial lié aux funérailles devient le point de départ d’une enquête intérieure sur les souvenirs et les silences.',
+          'La narration est fragmentée et subjective. Veronica tente de reconstruire le passé à partir de souvenirs, d’hypothèses et d’images dont la fiabilité demeure incertaine. Le roman montre que la mémoire familiale est souvent composée de récits contradictoires et de zones d’ombre.',
+          'L’œuvre examine la transmission intergénérationnelle, les relations entre frères et sœurs et la difficulté de mettre en mots les expériences douloureuses. Elle reçoit le Booker Prize en 2007 et s’inscrit dans une littérature irlandaise contemporaine attentive aux voix individuelles et aux héritages sociaux.'
+        ],
+        example: {
+          statement: 'Pourquoi le récit de Veronica ne constitue-t-il pas une reconstitution historique certaine ?', 
+          calculation: 'La narratrice mélange souvenirs, suppositions et interprétations personnelles.',
+          answer: 'Le lecteur doit distinguer les événements établis de la manière subjective dont Veronica tente de les reconstruire.'
+        },
+        exercise: {
+          question: 'Comment le roman représente-t-il la mémoire familiale ?', 
+          answer: 'Comme une construction fragmentaire, traversée par les silences, les secrets et les interprétations personnelles.'
+        },
+        exercises: [
+          { question: 'En quelle année le roman paraît-il ?', answer: '2007.' },
+          { question: 'Qui en est l’autrice ?', answer: 'Anne Enright.' },
+          { question: 'Quel prix littéraire reçoit-il ?', answer: 'Le Booker Prize 2007.' }
+        ],
+        sources: [
+          { title: 'The Booker Prizes — Anne Enright', url: 'https://thebookerprizes.com/' },
+          { title: 'The Irish Writers Online', url: 'https://www.irishwriters-online.com/' }
+        ]
+      }
+    }
+  ]
+},
 
 
 ]
