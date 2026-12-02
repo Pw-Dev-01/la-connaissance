@@ -7,7 +7,7 @@ window.courseCatalog = [
      ===================================================================== */
   {
     id: 'archives',
-    title: 'Les archives fossiles',
+    title: 'Archives fossiles: Comparer leurs formes à travers le temps',
     note: 'Ce que sont les fossiles, comment ils se forment et ce que le registre fossile permet de conclure.',
     chapters: [
       {
@@ -131,7 +131,7 @@ window.courseCatalog = [
      ===================================================================== */
   {
     id: 'terrain-et-temps',
-    title: 'Terrain et temps',
+    title: 'Terrain et temps: La paléontologie l'épreuve de la patience',
     note: 'Documenter les découvertes, ordonner les couches et situer les fossiles dans le temps géologique.',
     chapters: [
       {
@@ -182,7 +182,7 @@ window.courseCatalog = [
      ===================================================================== */
   {
     id: 'histoire-vivant',
-    title: 'Histoire du vivant',
+    title: 'Histoire du vivant: Comparer les formes au cours du temps',
     note: 'Évolution, milieux anciens, biodiversité et extinctions lus à travers les fossiles.',
     chapters: [
       {
@@ -227,7 +227,7 @@ window.courseCatalog = [
      ===================================================================== */
   {
     id: 'outils',
-    title: 'Outils et méthodes',
+    title: 'Outils et méthodes: La précistion et l'expérience',
     note: 'Du terrain au laboratoire : découvrir, préparer, observer et documenter les fossiles.',
     chapters: [
       {
@@ -454,11 +454,11 @@ window.courseCatalog = [
     ]
   },
 // BRANCHE : LES LICHENS
-// À coller à la suite des autres branches du tableau window.courseCatalog (après la virgule de la branche précédente).
 
   {
     id: 'lichens',
-    title: 'Les Lichens',
+    sortYear: -400000000,
+    title: 'Les Lichens: Merveille indestructible',
     note: 'Sept chapitres sur la nature symbiotique des lichens, l’histoire de leur découverte, leur structure, leur reproduction, leur écologie, leur usage comme bioindicateurs et leur histoire fossile. Les nombres d’espèces et les âges fossiles sont des estimations qui varient selon les sources et les méthodes.',
     chapters: [
       {
@@ -822,7 +822,8 @@ window.courseCatalog = [
 
   {
     id: 'hominides',
-    title: 'Les premiers hommes',
+    sortYear: -2800000,
+    title: 'Les premiers hommes: Leur evolution au cours du temps',
     note: 'Sept chapitres sur les australopithèques, Homo habilis, les premiers outils de pierre, Homo erectus, les Néandertaliens, Homo sapiens et la diversité des hominines. Les dates sont des estimations en années avant le présent et la classification des espèces reste débattue.',
     chapters: [
       {
@@ -1134,7 +1135,7 @@ window.courseCatalog = [
   {
     id: 'premiers-insectes',
     sortYear: -400000000,
-    title: 'Les premiers insectes',
+    title: 'Les premiers insectes: La conquête du vol au Carbonifère',
     note: 'Sept chapitres sur l’origine des insectes, les plus anciens fossiles du Dévonien, la conquête du vol au Carbonifère, les insectes géants, la métamorphose complète, la fin du Permien et les insectes du Crétacé. Les dates sont des estimations ; les datations moléculaires et fossiles diffèrent, et plusieurs identifications de fossiles restent débattues.',
     chapters: [
       {
@@ -1463,7 +1464,7 @@ window.courseCatalog = [
   {
     id: 'premieres-fleurs',
     sortYear: -134000000,
-    title: 'Les premières fleurs',
+    title: 'Les premières fleurs: La fleur ancestrale et l’essor des angiospermes',
     note: 'Sept chapitres sur la définition de la fleur, le « mystère abominable » de Darwin, les premiers pollens, les premières fleurs fossiles du Crétacé, le débat sur les fleurs du Jurassique et l’horloge moléculaire, la fleur ancestrale et l’essor des angiospermes. Les dates sont approximatives ; l’âge d’origine des plantes à fleurs est encore débattu entre fossiles et données génétiques.',
     chapters: [
       {
@@ -2188,7 +2189,7 @@ window.courseCatalog = [
   },
 {
   id: 'micropaléontologie',
-  title: 'La micropaléontologie',
+  title: 'La micropaléontologie: Comprendre les microfossiles',
   note: 'Six chapitres pour comprendre les microfossiles, leurs principaux groupes, les méthodes de préparation et d’identification, ainsi que leurs usages en biostratigraphie et en reconstitution des anciens environnements. La taille des microfossiles varie selon les groupes : beaucoup sont microscopiques, mais certains spécimens ou tests peuvent être plus grands. Les interprétations dépendent toujours du contexte géologique, de la conservation et de la qualité de l’échantillonnage.',
   chapters: [
     {
@@ -4716,7 +4717,7 @@ window.courseCatalog = [
 
 {
   id: 'paleontologie-paleogeographie',
-  title: 'Paléogéographie',
+  title: 'Paléogéographie: Reconstruire une géographie disparue',
   note: 'Six chapitres pour apprendre à reconstruire une géographie disparue : comparer des couches de même âge, replacer les continents, puis retrouver des bassins, des rivages et des passages entre océans. Les études de cas distinguent les observations de terrain des tracés proposés sur les cartes. Ma signifie « millions d’années avant le présent ».',
   chapters: [
     {
