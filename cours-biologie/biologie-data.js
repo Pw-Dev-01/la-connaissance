@@ -1,4 +1,4 @@
-window.courseCatalog = [
+﻿window.courseCatalog = [
 // BRANCHE 1 : LES CELLULES VIVANTES
 
   {
@@ -3303,5 +3303,276 @@ window.courseCatalog = [
     }
   ]
 },
-]
 
+
+
+{
+  id: 'grands-naturalistes',
+  title: 'Les grands naturalistes',
+  note: 'Douze naturalistes, présentés par ordre de naissance, de l’Antiquité grecque au XXe siècle. Chaque chapitre part d’un objet précis : un dauphin, une coupe de liège, un nom d’espèce, un squelette, une collection insulaire ou une danse d’abeille. Les dates de Théophraste sont approximatives.',
+  chapters: [
+    {
+      id: 'grands-aristote-theophraste',
+      title: 'Aristote (384-322 av. J.-C.) et Théophraste (vers 372-vers 287 av. J.-C.) : choisir les caractères à comparer',
+      field: 'Antiquité grecque · Zoologie comparée et botanique',
+      summary: 'Pourquoi ne pas ranger ensemble tous les animaux qui nagent ? Pourquoi une plante de grande taille n’est-elle pas nécessairement un arbre ? Aristote et Théophraste montrent comment le choix d’un caractère change la manière de décrire le vivant.',
+      lesson: {
+        sections: [
+          'Dans l’Histoire des animaux, Aristote compare les animaux par les parties de leur corps, leur manière de respirer et leur reproduction. Le dauphin fait apparaître l’intérêt de ces comparaisons : il vit dans l’eau, mais possède des poumons, respire par un évent et allaite ses petits. Un classement fondé sur le seul milieu de vie effacerait ces différences. Aristote distingue ainsi les cétacés des poissons sans pour autant disposer de la classification moderne des mammifères.',
+          'Dans les Recherches sur les plantes, Théophraste distingue notamment les arbres, les arbustes, les sous-arbrisseaux et les herbes. Pour opposer l’arbre à l’arbuste, il ne s’en tient pas à la hauteur : il regarde d’où partent les branches. Il donne pour exemples le figuier, dont les branches sont portées par un tronc, et la ronce, dont les ramifications partent près de la racine. Le lecteur sait ainsi quelle partie de la plante examiner pour discuter le classement.',
+          'Théophraste signale lui-même des cas qui résistent à ses définitions. Une mauve cultivée, remarque-t-il, peut devenir assez haute et robuste pour prendre l’allure d’un arbre. Il soulève aussi une difficulté plus discrète : une feuille ou une fleur reste-t-elle une partie de la plante si elle ne dure qu’une saison ? Une définition qui n’admettrait que les parties permanentes écarterait précisément certains des organes les plus utiles pour décrire la plante.'
+        ],
+        example: {
+          statement: 'Un thon et un dauphin nagent en mer. Si l’on prépare une fiche comparative, quelles observations faut-il ajouter à la rubrique « milieu de vie » ?',
+          calculation: 'Comparer les mêmes fonctions chez les deux animaux : le thon prélève dans l’eau, par ses branchies, l’oxygène dont il a besoin ; le dauphin remonte respirer l’air et nourrit son petit avec du lait.',
+          answer: 'La mention « marin » convient aux deux animaux, mais ne les distingue pas. Les rubriques « respiration » et « alimentation du jeune » font apparaître des différences que la forme générale du corps ne révèle pas.'
+        },
+        exercise: {
+          question: 'Une mauve cultivée dépasse en hauteur un jeune figuier. Cette mesure suffit-elle à inverser leur classement chez Théophraste ?',
+          answer: 'Non. La mesure établit seulement laquelle est la plus haute ce jour-là. Pour discuter leur port, il faut notamment observer la tige principale et le point de départ des ramifications.'
+        },
+        exercises: [
+          {
+            question: 'Quel caractère du dauphin peut-on observer sans examiner ses organes internes pour établir qu’il prend de l’air en surface ?',
+            answer: 'On peut observer ses remontées et les mouvements respiratoires par l’évent. La présence de poumons est un caractère anatomique distinct de cette observation.'
+          },
+          {
+            question: 'Pourquoi une seule visite hivernale peut-elle donner une description incomplète d’un végétal ?',
+            answer: 'Des parties saisonnières, comme les fleurs ou les feuilles d’un arbre caduc, peuvent manquer au moment de la visite sans être absentes du cycle de la plante.'
+          },
+          {
+            question: 'Les catégories « arbre » et « arbuste » de Théophraste sont-elles des affirmations sur les ancêtres communs des plantes ?',
+            answer: 'Non. Dans ce passage, elles décrivent des formes de croissance. La disposition des branches est observable ; une ascendance commune est une autre question.'
+          }
+        ],
+        sources: [
+          { title: 'Aristote — Histoire des animaux, traduction française de Jules Barthélemy-Saint-Hilaire', url: 'https://fr.wikisource.org/wiki/Histoire_des_animaux' },
+          { title: 'Loeb Classical Library — Aristote, History of Animals : respiration et allaitement des cétacés', url: 'https://www.loebclassics.com/abstract/aristotle-history_animals/1965/pb_LCL438.267.xml?readMode=recto' },
+          { title: 'Bibliothèque nationale de France — Théophraste, Recherches sur les plantes : notice de l’œuvre et repères biographiques', url: 'https://data.bnf.fr/en/ark%3A/12148/cb12356211n' },
+          { title: 'Théophraste — Enquiry into Plants, livre I : les parties des plantes, traduction d’Arthur Hort', url: 'https://topostext.org/work/242' },
+          { title: 'Théophraste — Enquiry into Plants, livre I, chapitre III : les formes de croissance et leurs exceptions', url: 'https://en.wikisource.org/wiki/Enquiry_into_Plants/Volume_1/Chapter_3' }
+        ]
+      }
+    },
+    {
+      id: 'grands-hooke-merian',
+      title: 'Robert Hooke (1635-1703) et Maria Sibylla Merian (1647-1717) : dessiner une structure ou une transformation',
+      field: 'XVIIe et début du XVIIIe siècle · Microscopie, entomologie et illustration scientifique',
+      summary: 'Hooke rend visible la structure du liège en changeant la façon de le couper et de l’éclairer. Merian suit des chenilles assez longtemps pour relier des formes que leur apparence seule ne permet pas de reconnaître.',
+      lesson: {
+        sections: [
+          'Dans la Micrographia de 1665, Robert Hooke raconte une observation en deux temps. En examinant au microscope la surface lissée d’un morceau de liège, il soupçonne la présence de pores sans parvenir à en discerner la forme. Il prélève alors une tranche très mince, la pose sur un fond noir et l’éclaire à l’aide d’une lentille. Des cavités séparées par de fines cloisons deviennent visibles. Le microscope n’a pas changé : c’est la préparation de l’objet qui a rendu le détail lisible.',
+          'La planche XI permet de suivre sa description. Une vue prise dans le sens de la longueur montre des cloisons transversales : ce qui pourrait passer pour un conduit ininterrompu est divisé en petits compartiments. Hooke emploie le mot anglais « cells » et rapproche la faible quantité de matière visible de la légèreté du liège. Il décrit les parois qui subsistent dans ce tissu mort ; il n’observe ni la division d’une cellule vivante ni un mécanisme général de croissance.',
+          'Pour Maria Sibylla Merian, la difficulté est de relier des observations éloignées dans le temps. Elle élève des chenilles, note les plantes dont elles se nourrissent et suit leur passage à l’état de chrysalide, puis de papillon. Trouver un adulte posé à côté d’une chenille ne suffirait pas à les associer. Voir l’adulte sortir de la chrysalide issue de cette chenille fournit le lien que la seule ressemblance ne peut donner.',
+          'Après un séjour au Suriname de 1699 à 1701 avec sa fille cadette, Merian publie à Amsterdam, en 1705, la Metamorphosis insectorum Surinamensium. Les planches réunissent sur une même page une plante et plusieurs stades de développement d’insectes. Pour les lire, il faut donc faire l’inverse de ce que l’on ferait devant un instantané : séparer mentalement les moments que l’artiste a rapprochés, puis consulter le texte pour savoir quelle relation elle a observée.'
+        ],
+        example: {
+          statement: 'Une illustration réunit une chenille sur une feuille, une chrysalide et un papillon adulte. Peut-on en conclure que le papillon adulte mange cette feuille ?',
+          calculation: 'Distinguer les stades et les actions. Si les notes décrivent la chenille en train de manger et l’adulte sortant de la chrysalide, elles établissent deux faits différents. Aucune de ces observations ne montre ce que mange l’adulte.',
+          answer: 'Non. La feuille peut être un aliment de la chenille sans être celui du papillon adulte. Il faudrait observer l’alimentation de l’adulte pour conclure à son sujet.'
+        },
+        exercise: {
+          question: 'Quelle différence de méthode explique que Hooke ait besoin d’une seconde coupe et Merian d’observations à plusieurs dates ?',
+          answer: 'Hooke cherche une organisation dans l’espace : il doit rendre les cloisons visibles. Merian cherche une continuité dans le temps : elle doit établir qu’une forme se transforme en une autre.'
+        },
+        exercises: [
+          {
+            question: 'Qu’indique la présence de cloisons transversales sur la vue longitudinale du liège ?',
+            answer: 'L’espace observé est compartimenté dans le sens de la longueur ; il ne forme pas un canal libre sur toute la portion dessinée.'
+          },
+          {
+            question: 'Quel constat distingue une plante nourricière d’un simple support pour une chenille ?',
+            answer: 'Observer la chenille consommer la plante établit qu’elle peut s’en nourrir. Sa seule présence sur une tige ne l’établit pas.'
+          },
+          {
+            question: 'Pourquoi le séjour de Merian au Suriname et la publication de son ouvrage portent-ils des dates différentes ?',
+            answer: 'Le séjour de 1699 à 1701 correspond au travail sur place. Après son retour, Merian reprend ses dessins et ses notes pour préparer le livre publié en 1705.'
+          }
+        ],
+        sources: [
+          { title: 'Robert Hooke — Micrographia, observation XVIII : préparation et examen du liège', url: 'https://en.wikisource.org/wiki/Micrographia/Chapter_18' },
+          { title: 'Science History Institute — Micrographia, planche XI : les figures originales du liège', url: 'https://digital.sciencehistory.org/works/fx719n66r' },
+          { title: 'Royal Society, Notes and Records — Les observations de Hooke replacées dans leur contexte théorique', url: 'https://doi.org/10.1098/rsnr.2022.0049' },
+          { title: 'Université d’Utrecht, collections patrimoniales — Le voyage de Merian et la préparation de la Metamorphosis', url: 'https://www.uu.nl/en/special-collections/the-treasury/early-and-rare-prints/metamorphosis-by-merian' },
+          { title: 'Bibliothèque nationale des Pays-Bas — Metamorphosis insectorum Surinamensium : planches et descriptions', url: 'https://collecties.kb.nl/en/themes/women/sibylla-merian-metamorphosis-insectorum-surinamensium' }
+        ]
+      }
+    },
+    {
+      id: 'grands-linne-buffon',
+      title: 'Carl von Linné (1707-1778) et Georges-Louis Leclerc de Buffon (1707-1788) : nommer une espèce, décrire un organisme',
+      field: 'XVIIIe siècle · Nomenclature, collections et histoire naturelle',
+      summary: 'Un nom court permet de retrouver une espèce dans un catalogue ; il ne remplace ni le spécimen ni sa description. Les travaux de Linné et de Buffon permettent de distinguer ces trois outils.',
+      lesson: {
+        sections: [
+          'Chez Linné, classer et nommer sont deux opérations distinctes. Dans le Systema naturae de 1735, il ordonne les êtres et les objets naturels en groupes emboîtés. Pour les plantes à fleurs, son système dit « sexuel » s’appuie notamment sur le nombre et la disposition des étamines et des styles. Ces caractères fournissent un moyen pratique de chercher une plante dans un tableau. Se retrouver dans la même case ne signifie pas que deux plantes se ressemblent par tous leurs autres caractères.',
+          'Dans Species plantarum, publié en 1753, Linné emploie systématiquement des noms formés de deux termes pour les espèces végétales. Dans Primula veris, Primula est le nom du genre et veris l’épithète spécifique ; c’est leur réunion qui nomme l’espèce. Ce nom bref permet de renvoyer à la même entrée sans répéter une longue description. Il ne fournit cependant pas, à lui seul, les caractères nécessaires pour identifier une primevère inconnue.',
+          'Buffon, intendant du Jardin du roi, entreprend une Histoire naturelle dont les premiers volumes paraissent en 1749. Ses travaux sur les oiseaux s’appuient notamment sur les spécimens du Cabinet du roi, les descriptions et les planches illustrées. Buffon refuse d’adopter la nomenclature binominale de Linné pour les animaux. Cela ne rend pas ses oiseaux méconnaissables pour ses successeurs : certains utilisent précisément ses descriptions, ses images et ses spécimens pour attribuer des noms scientifiques.',
+          'Les aigles décrits par Buffon posent encore une question concrète à l’historien : à quelle espèce correspond tel oiseau de son ouvrage ? Traduire son nom français en latin ne suffit pas. Il faut confronter le plumage figuré, le texte, la provenance indiquée et, s’il subsiste, le spécimen. Les deux démarches se rejoignent ici : un nom permet de retrouver un dossier, mais ce sont les pièces du dossier qui permettent de discuter l’identification.'
+        ],
+        example: {
+          statement: 'Dans un herbier, une étiquette porte « Primula » et une autre « Primula veris ». Les deux étiquettes donnent-elles une identification de même précision ?',
+          calculation: 'Lire la première comme un nom de genre. Sur la seconde, repérer le même genre suivi de l’épithète veris. Il faut ensuite distinguer le degré de précision de l’étiquette et la justesse de la détermination.',
+          answer: 'Non. La première étiquette s’arrête au genre ; la seconde propose une espèce précise. Cette seconde identification reste vérifiable sur le spécimen : la présence de deux mots ne garantit pas qu’elle soit correcte.'
+        },
+        exercise: {
+          question: 'Un catalogue ancien et un catalogue récent donnent deux noms différents à un oiseau figuré sur la même planche. Que vérifier avant de compter deux espèces ?',
+          answer: 'Il faut retrouver la planche citée, comparer les descriptions et vérifier à quels spécimens les deux auteurs se réfèrent. Deux noms peuvent désigner le même oiseau ; leur différence n’établit pas celle des espèces.'
+        },
+        exercises: [
+          {
+            question: 'Dans Primula veris, est-il exact de dire que veris est à lui seul le nom de l’espèce ?',
+            answer: 'Non. Veris est l’épithète spécifique ; le nom de l’espèce est le binôme complet Primula veris.'
+          },
+          {
+            question: 'Quelle différence y a-t-il entre compter les étamines et attribuer un nom à une plante ?',
+            answer: 'Compter les étamines produit une observation utilisable pour comparer ou classer. Attribuer un nom revient à proposer une identification selon une nomenclature.'
+          },
+          {
+            question: 'Comment un ouvrage qui rejette les binômes zoologiques a-t-il pu servir à la nomenclature ultérieure ?',
+            answer: 'Les naturalistes suivants ont pu rattacher des noms à des oiseaux déjà documentés par les descriptions, les illustrations ou les spécimens étudiés par Buffon et ses collaborateurs.'
+          }
+        ],
+        sources: [
+          { title: 'Université d’Uppsala — Carl Linnaeus : système floral, nomenclature et exemple de Primula veris', url: 'https://www.uu.se/en/about-uu/history/prominent-people/carl-linnaeus' },
+          { title: 'Biodiversity Heritage Library — Linné, Species plantarum, tome I, édition de 1753', url: 'https://www.biodiversitylibrary.org/item/84235' },
+          { title: 'Muséum national d’Histoire naturelle — Du Jardin du roi à l’histoire naturelle : Buffon et les collections', url: 'https://www.mnhn.fr/fr/des-simples-a-l-histoire-naturelle-1719-1792' },
+          { title: 'Muséum national d’Histoire naturelle — Monument à Buffon et publication de l’Histoire naturelle', url: 'https://www.mnhn.fr/fr/monument-a-buffon' },
+          { title: 'Stéphane Schmitt et Christophe Gouraud, Zoosystema, 2024 — Les aigles de Buffon et leur identification dans les nomenclatures du XVIIIe siècle', url: 'https://sciencepress.mnhn.fr/en/periodiques/zoosystema/46/16' }
+        ]
+      }
+    },
+    {
+      id: 'grands-cuvier-anning',
+      title: 'Georges Cuvier (1769-1832) et Mary Anning (1799-1847) : ce qu’un fossile permet de reconstituer',
+      field: 'Fin du XVIIIe et première moitié du XIXe siècle · Anatomie comparée et paléontologie',
+      summary: 'Cuvier compare des mâchoires pour distinguer mammouths et éléphants vivants. À Lyme Regis, Anning découvre un plésiosaure dont les os encore associés permettent de vérifier une reconstitution jusque-là discutée.',
+      lesson: {
+        sections: [
+          'En 1796, Georges Cuvier présente une comparaison entre des restes fossiles et des éléphants vivants d’Afrique et d’Asie. Son mémoire, publié en 1800, s’appuie notamment sur les mâchoires et les molaires. Une grande défense signale une ressemblance, mais ne suffit pas à établir que l’animal fossile appartient à une espèce vivante. Cuvier compare les mêmes pièces chez plusieurs animaux et relève des différences de forme : le mammouth n’est pas simplement un éléphant d’Asie retrouvé loin de son aire habituelle.',
+          'Cette distinction anatomique donne du poids à l’idée que des espèces ont disparu. Elle n’indique pas à elle seule la cause de leur disparition. Cuvier accepte la réalité des extinctions tout en rejetant la transformation progressive des espèces. Reconnaître que des faunes anciennes diffèrent des faunes actuelles, expliquer la disparition d’une espèce et établir un lien de descendance entre deux espèces sont trois problèmes distincts.',
+          'Mary Anning collecte, prépare et vend des fossiles du Jurassique près de Lyme Regis, sur la côte anglaise. Le 10 décembre 1823, elle découvre un squelette articulé de plésiosaure. Des os articulés conservent entre eux une partie de leurs rapports anatomiques : on peut suivre les vertèbres du cou jusqu’au tronc au lieu de devoir décider, à partir de pièces isolées, si elles proviennent du même animal. Dans sa lettre du 26 décembre à Henry Bunbury, Anning joint un dessin à la plume de son spécimen.',
+          'La longueur inhabituelle du cou avait de quoi faire soupçonner un assemblage d’ossements appartenant à plusieurs animaux. Cuvier doute effectivement de l’authenticité du plésiosaure avant de changer d’avis. En 1824, William Conybeare décrit le squelette découvert par Anning. La lettre d’Anning et la publication de Conybeare ne témoignent pas du même travail : l’une documente la découverte et sa première représentation par la personne qui l’a faite ; l’autre expose la description anatomique présentée à la société savante.'
+        ],
+        example: {
+          statement: 'Pour vérifier qu’un très long cou appartient bien à un reptile marin donné, vaut-il mieux disposer de nombreuses vertèbres isolées ou d’une série de vertèbres encore reliée au tronc ?',
+          calculation: 'La forme de vertèbres isolées permet des comparaisons. Une série articulée conserve une information supplémentaire : la succession des pièces et le raccord entre le cou et le reste du squelette.',
+          answer: 'Pour cette question, la série articulée est plus probante. Elle permet de contrôler l’association anatomique au lieu de la supposer à partir d’ossements séparés.'
+        },
+        exercise: {
+          question: 'Une molaire fossile diffère de celles des éléphants vivants examinés. Quelles conclusions seraient prématurées à partir de cette seule pièce ?',
+          answer: 'On ne peut pas encore exclure une variation individuelle ou un effet de l’usure, affirmer que l’espèce est éteinte, ni expliquer sa disparition. Il faut élargir la comparaison et rechercher d’autres pièces concordantes.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence faut-il faire entre 1796 et 1800 dans le travail de Cuvier sur les éléphants ?',
+            answer: '1796 est l’année de la présentation de ses résultats ; 1800 est celle de la publication du mémoire.'
+          },
+          {
+            question: 'Quel document permet d’étudier la manière dont Mary Anning a elle-même communiqué sa découverte ?',
+            answer: 'Sa lettre du 26 décembre 1823 à Henry Bunbury contient un dessin à la plume du squelette. Elle permet de consulter sa propre représentation du fossile.'
+          },
+          {
+            question: 'Démontrer qu’une espèce a disparu revient-il à démontrer qu’elle était l’ancêtre d’une espèce actuelle ?',
+            answer: 'Non. L’extinction concerne la disparition d’une lignée ; une relation d’ascendance est une hypothèse distincte, qui demande d’autres arguments.'
+          }
+        ],
+        sources: [
+          { title: 'Biodiversity Heritage Library — Le mémoire de Cuvier sur les éléphants vivants et fossiles et ses planches comparatives', url: 'https://blog.biodiversitylibrary.org/2015/10/proving-extinction-cuvier-and-the-elephantimorpha' },
+          { title: 'Natural History Museum de Londres — Les fossiles de Mary Anning conservés dans les collections', url: 'https://www.nhm.ac.uk/discover/mary-anning-fossils.html' },
+          { title: 'Wellcome Collection — Deux lettres autographes de Mary Anning à Henry Bunbury, décembre 1823', url: 'https://wellcomecollection.org/works/ts4zcp6m' },
+          { title: 'Geological Society of London — Plesiosaurus dolichodeirus : découverte, planches de Conybeare et réaction de Cuvier', url: 'https://www.geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/reconstruction-of-life/plesiosaurus-dolichodeirus/' }
+        ]
+      }
+    },
+    {
+      id: 'grands-darwin-wallace',
+      title: 'Charles Darwin (1809-1882) et Alfred Russel Wallace (1823-1913) : des faunes insulaires à la sélection naturelle',
+      field: 'XIXe siècle · Biogéographie et évolution',
+      summary: 'Darwin suit les différences entre oiseaux des Galápagos ; Wallace compare les faunes de l’archipel malais. Leurs observations géographiques posent un problème historique, tandis que la sélection naturelle propose un mécanisme de changement au fil des générations.',
+      lesson: {
+        sections: [
+          'Aux Galápagos, en 1835, Darwin remarque que des oiseaux moqueurs recueillis sur différentes îles se ressemblent sans être tous identiques. Il conserve l’indication de leur île d’origine. Cette précision est décisive : si les étiquettes ne disaient que « Galápagos », les oiseaux resteraient comparables par leur plumage ou leur bec, mais il ne serait plus possible de relier leurs différences à des îles précises. Ces observations nourrissent une enquête poursuivie après le voyage ; elles ne livrent pas sur place une théorie toute faite.',
+          'Dans l’archipel malais, Wallace travaille à une autre échelle. Il compare non seulement des spécimens, mais aussi les ensembles d’animaux présents de part et d’autre d’un détroit. Entre Bali et Lombok, pourtant voisines, il relève un changement marqué dans la composition de la faune, notamment chez les oiseaux. Ce contraste fait partie de ce que l’on appellera la ligne de Wallace. Il s’agit d’une limite biogéographique : elle résume de nombreuses répartitions, sans supposer qu’aucune espèce ne puisse la franchir.',
+          'Darwin et Wallace formulent indépendamment le principe de la sélection naturelle. En termes actuels, les individus d’une population présentent des différences dont certaines sont héréditaires. Si, dans un milieu donné, les porteurs d’un caractère laissent en moyenne davantage de descendants et leur transmettent ce caractère, celui-ci peut devenir plus fréquent. Le point important est la contribution à la génération suivante : survivre longtemps ne confère pas nécessairement un avantage si l’on ne laisse pas de descendants.',
+          'En 1858, Wallace envoie à Darwin un essai exposant son explication. Le 1er juillet, à la Linnean Society de Londres, son texte est présenté avec des textes de Darwin, en l’absence des deux auteurs. Il ne s’agit donc pas d’un exposé rédigé ensemble ni d’une idée apparue pour la première fois dans un livre de Darwin. En novembre 1859, Darwin publie De l’origine des espèces, où il développe sa propre argumentation.'
+        ],
+        example: {
+          statement: 'Exemple fictif : huit femelles d’une forme claire laissent au total 24 jeunes qui atteignent l’âge reproducteur. Seize femelles d’une forme sombre en laissent également 24. Les deux formes ont-elles eu le même succès reproducteur moyen ?',
+          calculation: 'Rapporter le nombre de jeunes au nombre de mères : 24 ÷ 8 = 3 jeunes par femelle claire ; 24 ÷ 16 = 1,5 jeune par femelle sombre.',
+          answer: 'Non. Dans cet échantillon, la moyenne est deux fois plus élevée chez les femelles claires. Cela ne démontre ni que la couleur cause l’écart ni qu’elle est héréditaire : ces deux points demandent des observations supplémentaires.'
+        },
+        exercise: {
+          question: 'Pourquoi la différence de faune entre deux îles ne démontre-t-elle pas, à elle seule, qu’un caractère précis a évolué par sélection naturelle ?',
+          answer: 'La carte établit où se trouvent les espèces, pas pourquoi un caractère s’est répandu. Les possibilités de colonisation peuvent aussi différer. Pour tester la sélection d’un caractère, il faut notamment étudier sa transmission et son lien avec le nombre de descendants.'
+        },
+        exercises: [
+          {
+            question: 'Quelle information perd-on si l’on mélange des oiseaux de plusieurs îles en ne gardant que le nom de l’archipel ?',
+            answer: 'On perd l’association entre chaque spécimen et son île. On peut encore mesurer les différences entre oiseaux, mais plus vérifier leur répartition île par île à partir de cette collection.'
+          },
+          {
+            question: 'Une espèce présente de part et d’autre de la ligne de Wallace suffit-elle à invalider cette limite ?',
+            answer: 'Non. La limite décrit un changement marqué dans la composition générale des faunes, pas une frontière étanche pour chaque espèce.'
+          },
+          {
+            question: 'Quelle attribution convient à la communication de 1858 et au livre publié en 1859 ?',
+            answer: 'La communication de 1858 réunit des contributions de Darwin et de Wallace. De l’origine des espèces, publié en 1859, est un ouvrage de Darwin.'
+          }
+        ],
+        sources: [
+          { title: 'Christ’s College, université de Cambridge — Les observations et les étiquettes de Darwin aux Galápagos', url: 'https://darwin200.christs.cam.ac.uk/galapagos' },
+          { title: 'Western Kentucky University — Alfred Russel Wallace, On the Zoological Geography of the Malay Archipelago', url: 'https://people.wku.edu/charles.smith/wallace/S053.htm' },
+          { title: 'Darwin et Wallace — Communication originale sur la sélection naturelle, 1858', url: 'https://archive.org/details/darwin-wallace-1858-journalofproceed-00linn' },
+          { title: 'Linnean Society of London — Documents et déroulement de la séance du 1er juillet 1858', url: 'https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties' },
+          { title: 'Darwin Correspondence Project, université de Cambridge — La correspondance de 1858-1859 et la publication de De l’origine des espèces', url: 'https://www.darwinproject.ac.uk/letters/darwins-life-letters/darwin-letters-1858-1859-origin' }
+        ]
+      }
+    },
+    {
+      id: 'grands-frisch-tinbergen',
+      title: 'Karl von Frisch (1886-1982) et Nikolaas Tinbergen (1907-1988) : mettre à l’épreuve une explication du comportement',
+      field: 'XXe siècle · Éthologie et expérimentation de terrain',
+      summary: 'Que communique une abeille qui danse ? À quoi sert le transport d’une coquille par une mouette ? Dans les deux cas, une explication devient testable lorsqu’elle permet de prévoir une observation précise.',
+      lesson: {
+        sections: [
+          'Karl von Frisch étudie les mouvements des abeilles mellifères à leur retour dans la ruche. Pour savoir si une danse indique seulement la présence de nourriture ou renseigne aussi sur son emplacement, il fait visiter aux butineuses des sources de nourriture dont la position est connue. Il peut alors comparer deux grandeurs mesurées indépendamment : l’orientation réelle du trajet extérieur et celle de la phase frétillante de la danse sur le rayon.',
+          'Sur un rayon vertical, la direction vers le haut sert de référence pour la direction du Soleil à l’extérieur. L’angle de la phase frétillante par rapport à cette verticale indique l’angle du trajet à effectuer par rapport au Soleil. La durée de cette phase renseigne aussi sur la distance. Le message désigne donc une zone où chercher ; il ne faut pas le confondre avec une adresse exacte ni déduire la distance du seul angle de la danse.',
+          'Chez la mouette rieuse, Tinbergen et ses collègues étudient un geste bref : après l’éclosion, l’adulte emporte la coquille vide. Son intérieur clair pourrait rendre les œufs voisins plus repérables. L’équipe met cette hypothèse à l’épreuve en exposant des œufs dans les dunes et en faisant varier la proximité d’une coquille vide. Les œufs placés près d’une coquille sont davantage pris par des prédateurs dans les essais concernés. Ce résultat soutient une fonction de camouflage ; il ne démontre pas que la mouette anticipe consciemment le comportement du prédateur.',
+          'En 1963, Tinbergen distingue quatre questions que l’on risque de confondre en demandant simplement pourquoi un animal agit. Qu’est-ce qui déclenche et commande le geste ? Comment se met-il en place au cours de la vie de l’individu ? Quel effet a-t-il sur la survie ou la reproduction ? Quelle est son histoire évolutive ? Pour la coquille, mesurer la prédation éclaire la troisième question. Pour traiter la première, il faudrait plutôt déterminer quelles propriétés de l’objet déclenchent son enlèvement.'
+        ],
+        example: {
+          statement: 'Une abeille effectue la phase frétillante de sa danse verticalement vers le haut. À cet instant, le Soleil se trouve plein sud. Que peut-on prévoir sans avoir mesuré la durée de cette phase ?',
+          calculation: 'L’écart à la verticale ascendante est nul. Le trajet indiqué fait donc un angle nul avec la direction horizontale du Soleil. La durée, qui renseigne sur la distance, n’est pas fournie.',
+          answer: 'La danse indique de chercher vers le sud à partir de la ruche. Elle n’indique pas de monter en altitude et les données de l’énoncé ne permettent pas d’estimer la distance.'
+        },
+        exercise: {
+          question: 'On propose deux études sur la mouette : modifier la couleur de fausses coquilles et mesurer leur enlèvement ; placer une coquille près d’un œuf et mesurer la prédation. Répondent-elles à la même question ?',
+          answer: 'Non. La première teste si la couleur participe au déclenchement du geste chez la mouette. La seconde teste une conséquence possible de la présence d’une coquille pour la survie de l’œuf.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi von Frisch doit-il connaître la position de la nourriture indépendamment de la danse ?',
+            answer: 'Pour confronter l’indication qu’il pense lire à une destination connue. S’il déduisait aussi la position réelle de la danse, il ne disposerait d’aucune vérification indépendante.'
+          },
+          {
+            question: 'La prédation augmente près des coquilles vides. Ce résultat montre-t-il comment une jeune mouette apprend ou développe le geste d’enlèvement ?',
+            answer: 'Non. Il renseigne sur une conséquence du geste. Étudier son développement demanderait de suivre des individus au cours de leur vie.'
+          },
+          {
+            question: 'Quelle donnée supplémentaire permettrait de tester si les abeilles qui suivent la danse utilisent effectivement son indication de direction ?',
+            answer: 'On pourrait suivre leur trajectoire après la sortie de la ruche et la comparer à la direction annoncée, avant même qu’elles atteignent ou non la nourriture.'
+          }
+        ],
+        sources: [
+          { title: 'Karl von Frisch — Decoding the Language of the Bee, conférence Nobel de 1973', url: 'https://www.nobelprize.org/uploads/2018/06/frisch-lecture.pdf' },
+          { title: 'Nobel Prize — Karl von Frisch : notice biographique et travaux sur les abeilles', url: 'https://www.nobelprize.org/prizes/medicine/1973/frisch/facts/' },
+          { title: 'Tinbergen et collaborateurs, Behaviour, 1962 — Egg Shell Removal by the Black-Headed Gull', url: 'https://brill.com/abstract/journals/beh/19/1-2/article-p74_3.xml' },
+          { title: 'Nikolaas Tinbergen, 1963 — On Aims and Methods of Ethology : les quatre questions', url: 'https://www.esf.edu/biology/faculty/documents/Tinbergen1963onethology.pdf' },
+          { title: 'Riley et collaborateurs, Nature, 2005 — Suivi des trajectoires des abeilles recrutées par la danse', url: 'https://www.nature.com/articles/nature03526' }
+        ]
+      }
+    }
+  ]
+},
+]
