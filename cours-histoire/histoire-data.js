@@ -216,7 +216,7 @@
       },
       {
         id: 'neolithique',
-        title: 'Le Néolithique : agriculture, élevage et villages',
+        title: 'Néolithique : agriculture, élevage et villages',
         field: 'Préhistoire · Débuts de l’agriculture à des dates variables selon les régions',
         summary: 'Étudier la domestication des plantes et des animaux, la sédentarisation et la diversité des sociétés néolithiques.',
         lesson: {
@@ -3392,7 +3392,7 @@
   {
     id: 'histoire-neolithique',
     sortYear: -10000,
-    title: 'Le Néolithique',
+    title: 'Néolithique',
     note: 'Neuf chapitres sur la définition du Néolithique, la transition vers l’agriculture au Proche-Orient, la domestication, les premiers monuments et villages, les techniques, la diffusion en Europe, les mégalithes, puis les sociétés, la santé et la fin de la période. Les dates sont approximatives, varient selon les régions et selon les sources.',
     chapters: [
       {
@@ -4214,7 +4214,7 @@
 {
   id: 'Commerce-ocean-indien',
   sortYear: -3000,
-  title: 'Le commerce dans l’océan Indien',
+  title: 'Commerce dans l’océan Indien',
   note: 'Cinq chapitres retracent les échanges maritimes de l’océan Indien, des premiers contacts entre les sociétés riveraines aux réseaux commerciaux de la fin du Moyen Âge et à l’arrivée des puissances européennes. Le repère sortYear = -3000 sert uniquement au classement chronologique : il ne date pas la naissance simultanée d’un réseau commercial unifié. Les itinéraires, les marchandises et les acteurs changent selon les périodes et les régions.',
   chapters: [
     {
@@ -12144,6 +12144,273 @@ sortYear: -3200,
           { title: 'Bibracte — Un site archéologique et naturel', url: 'https://www.bibracte.fr/un-site-archeologique-et-naturel' },
           { title: 'Bibracte — Chantiers de fouilles 2025 : le quartier du Parc aux Chevaux', url: 'https://www.bibracte.fr/zoom-sur-les-chantiers-de-fouilles-2025' },
           { title: 'Jules César — Guerre des Gaules, livre VII, chapitre 63, texte traduit dans la Bibliotheca Classica Selecta de l’UCLouvain', url: 'https://bcs.fltr.ucl.ac.be/CAES/BGVII.html' }
+        ]
+      }
+    }
+  ]
+},
+
+{
+  id: 'histoire-mesolithique',
+  title: 'Mésolithique',
+  note: 'Six chapitres sur les chasseurs, pêcheurs et cueilleurs d’Europe occidentale après la dernière glaciation. Les sites étudiés se trouvent principalement en France, avec des comparaisons en Angleterre et en Écosse. Sauf indication contraire, les dates préhistoriques sont exprimées en années avant notre ère. La fin du Mésolithique varie selon les régions.',
+  chapters: [
+    {
+      id: 'histoire-mesolithique-chronologie-et-paysages',
+      title: 'Situer le Mésolithique : de la glace du Groenland aux paysages habités',
+      field: 'Chronologie et paléoenvironnements · Europe occidentale au début de l’Holocène',
+      summary: 'Distinguer une limite géologique, une période archéologique et la date d’une occupation humaine. Lire les transformations d’un paysage à partir des sédiments plutôt que de projeter la carte actuelle dans le passé.',
+      lesson: {
+        sections: [
+          'L’Holocène et le Mésolithique ne se définissent pas à partir des mêmes archives. Pour fixer le début de l’Holocène, les géologues ont choisi une couche de glace du Groenland qui enregistre le réchauffement marquant la fin du dernier épisode froid du Pléistocène. Le Mésolithique, lui, se reconnaît dans des vestiges humains : campements, outils, restes de repas ou sépultures. Pour la France, l’Inrap situe son début vers 9 600 avant notre ère. Ce repère ne signifie pas que toutes les communautés ont changé de techniques la même année.',
+          'Dans le Yorkshire, au nord de l’Angleterre, certains campements aujourd’hui éloignés de toute rive se trouvaient au bord du lac de Flixton. L’étude de carottes de sédiments prélevées en différents points de son ancien bassin permet de suivre le passage d’étendues d’eau libre à des marais, puis à des terrains tourbeux. Les grains de pollen conservés dans les couches successives renseignent sur la végétation. Pour comprendre pourquoi un groupe s’est établi à un endroit précis, il faut donc restituer le rivage de son époque, et non mesurer sa distance au cours d’eau actuel.',
+          'Un paysage reconstitué indique quelles ressources étaient accessibles, mais pas lesquelles ont été utilisées. Le pollen d’un arbre peut signaler sa présence dans les environs. Des restes de ses fruits concentrés dans une fosse apporteraient un indice différent : celui d’une collecte ou d’un traitement, à examiner dans son contexte. La distinction est importante pour l’histoire de la cueillette : une forêt connue par ses pollens n’est pas encore un inventaire des repas.',
+          'Pour dater une occupation, les archéologues peuvent mesurer le carbone 14 d’un vestige organique, par exemple une coque de noisette carbonisée. La calibration traduit la mesure en une ou plusieurs plages de dates calendaires, assorties d’une probabilité. Il reste à établir le lien entre l’échantillon et l’activité étudiée : une noisette retrouvée dans un foyer bien conservé renseigne mieux sur son utilisation qu’un charbon isolé dans des terres remuées. Même bien associée au foyer, elle ne donne pas la durée du séjour.'
+        ],
+        example: {
+          statement: 'Exemple fictif : une coque de noisette provenant d’un foyer reçoit une datation calibrée comprise entre 8 300 et 8 100 avant notre ère. Le foyer a-t-il servi pendant deux siècles ?',
+          calculation: '8 300 − 8 100 = 200 ans. Cette différence mesure la largeur de la plage proposée pour dater l’échantillon, et non le temps pendant lequel le feu a brûlé.',
+          answer: 'Non. Un événement bref peut être daté avec une incertitude de deux siècles. Pour reconnaître plusieurs utilisations du foyer, il faudrait d’autres indices, comme des couches de combustion distinctes.'
+        },
+        exercise: {
+          question: 'Un campement se trouve aujourd’hui au milieu de terres tourbeuses. Comment vérifier s’il était autrefois établi au bord d’un lac ?',
+          answer: 'Il faut identifier et dater les anciens dépôts lacustres, suivre leur répartition, puis comparer la position de la rive reconstituée avec celle du campement à la date de son occupation.'
+        },
+        exercises: [
+          {
+            question: 'Quelle archive sert de référence internationale pour définir le début de l’Holocène ?',
+            answer: 'Une carotte de glace prélevée au centre du Groenland, dans laquelle une couche enregistre la fin du dernier épisode froid du Pléistocène.'
+          },
+          {
+            question: 'Pourquoi prélever des carottes de sédiments en plusieurs points d’un ancien lac ?',
+            answer: 'La rive et le centre du bassin ne se comblent pas nécessairement au même rythme. Plusieurs prélèvements permettent de cartographier ces différences au lieu de généraliser une seule succession de couches.'
+          },
+          {
+            question: 'Du pollen de noisetier suffit-il à établir que des habitants mangeaient des noisettes ?',
+            answer: 'Non. Le pollen renseigne sur la végétation. Pour étayer une utilisation alimentaire, on cherchera notamment des coques dans des dépôts associés aux activités humaines.'
+          }
+        ],
+        sources: [
+          { title: 'Inrap — Le Mésolithique', url: 'https://www.inrap.fr/le-mesolithique-10205' },
+          { title: 'Commission internationale de stratigraphie — Définition de la base de l’Holocène', url: 'https://stratigraphy.org/gssps/holocene' },
+          { title: 'I. G. Simmons et al. — Histoire de la végétation et diagrammes polliniques de l’ancien lac de Flixton', url: 'https://www.mdpi.com/2571-550X/5/4/52' },
+          { title: 'Historic England — Radiocarbon Dating and Chronological Modelling : la datation au carbone 14', url: 'https://historicengland.org.uk/images-books/publications/radiocarbon-dating-chronological-modelling/radiocarbon-dating/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-outils-et-materiaux',
+      title: 'Du microlithe à la pirogue : retrouver les techniques au-delà du silex',
+      field: 'Culture matérielle · Outillage de pierre, travail du bois et vannerie',
+      summary: 'Lire un ensemble d’outils à trois échelles : la pièce de pierre, l’objet complet dont elle faisait partie et les activités que ses traces d’usage permettent de reconnaître.',
+      lesson: {
+        sections: [
+          'Un microlithe n’est pas simplement un petit caillou trouvé sur un site. C’est une petite pièce de pierre taillée, souvent en silex, dont certaines formes servaient d’armatures intégrées à des objets composites, notamment des flèches. À Ruffey-sur-Seille, dans le Jura, les archéologues distinguent des armatures triangulaires ou trapézoïdales, des lamelles et des nucléus, les blocs dont on a détaché des supports. Un nucléus et une armature ne documentent donc pas le même moment : l’un conserve la trace de la production, l’autre celle de la mise en forme d’un élément destiné à l’usage.',
+          'La typologie classe les pièces selon leur forme ; la tracéologie examine les marques laissées par leur utilisation. La première permet de comparer des séries entre sites ou entre couches. La seconde pose une autre question : quel matériau le bord de l’outil a-t-il travaillé ? Rue Henry-Farman, à Paris, l’étude des traces a révélé le travail de matières végétales et de matières dures animales. Des activités dont les produits ont disparu peuvent ainsi rester perceptibles sur la pierre qui a servi à les réaliser.',
+          'À Noyen-sur-Seine, en Seine-et-Marne, la tourbe humide a conservé ce qui manque à beaucoup de sites : les objets végétaux eux-mêmes. Une pirogue façonnée dans un seul tronc de pin sylvestre témoigne de la construction d’une embarcation ; des fragments de nasses attestent le travail de la vannerie pour la pêche. Un assemblage réduit aux seuls silex aurait laissé échapper la forme de ces objets et une partie des savoir-faire nécessaires à la vie sur le fleuve.',
+          'Même une conservation exceptionnelle ne rend pas l’objet intact. Le musée de Préhistoire d’Île-de-France distingue, pour la pirogue de Noyen, une longueur conservée de quatre mètres et une longueur initiale estimée entre cinq et six mètres. La différence illustre une règle de description : préciser ce qui est mesuré sur le vestige avant de proposer une restitution de ses parties manquantes.'
+        ],
+        example: {
+          statement: 'Un cartel présente la pirogue de Noyen ainsi : « Les archéologues ont mesuré une embarcation de six mètres. » Comment le corriger ?',
+          calculation: 'La mesure porte sur les quatre mètres conservés. Les cinq à six mètres concernent l’embarcation entière telle que le musée propose de la restituer.',
+          answer: 'Écrire : « Cette pirogue en pin conserve quatre mètres de longueur. Sa longueur d’origine est estimée entre cinq et six mètres. »'
+        },
+        exercise: {
+          question: 'Deux sites livrent des silex en quantité comparable. Un seul a livré des nasses en vannerie. Pourquoi ne peut-on pas en conclure que l’autre groupe ignorait la pêche ?',
+          answer: 'Il faut d’abord comparer les conditions de conservation. Une nasse peut disparaître là où le silex subsiste. Des restes de poissons ou d’autres indices pourraient documenter la pêche même en l’absence de nasse conservée.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence y a-t-il entre un nucléus et une lamelle ?',
+            answer: 'Le nucléus est le bloc de matière première dont des pièces ont été détachées. La lamelle est l’un des petits supports allongés ainsi produits.'
+          },
+          {
+            question: 'Pourquoi une armature de flèche en silex ne représente-t-elle pas la flèche entière ?',
+            answer: 'L’armature n’en est qu’un élément. La partie végétale de l’objet peut avoir disparu alors que la pierre est restée en place.'
+          },
+          {
+            question: 'Quelle méthode choisir pour rechercher si un tranchant a servi à travailler des végétaux ?',
+            answer: 'La tracéologie, qui étudie les marques d’usage du tranchant. La forme générale de la pièce ne suffit pas à déterminer la matière travaillée.'
+          }
+        ],
+        sources: [
+          { title: 'Inrap — Culture matérielle au Mésolithique', url: 'https://www.inrap.fr/culture-materielle-au-mesolithique-10210' },
+          { title: 'F. Séara, Inrap — Industrie lithique de Ruffey-sur-Seille', url: 'https://multimedia.inrap.fr/archeologie-preventive/periode/6/Epipaleolithique-Mesolithique/28/Culture-materielle/368/Industrie-lithique-d' },
+          { title: 'B. Souffi (dir.) — Occupations mésolithiques dans la moyenne vallée de la Seine : le site de la rue Farman à Paris', url: 'https://inrap.hal.science/hal-04176839' },
+          { title: 'Musée de Préhistoire d’Île-de-France — La pirogue en pin de Noyen-sur-Seine', url: 'https://www.musee-prehistoire-idf.fr/fr/pirogue-en-pin-salle-5' },
+          { title: 'Musée de Préhistoire d’Île-de-France — La nasse à poissons de Noyen-sur-Seine', url: 'https://www.musee-prehistoire-idf.fr/fr/nasse-poissons-salle-5' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-habitats-et-mobilites',
+      title: 'Habiter un territoire : haltes de la Seine et constructions de Star Carr',
+      field: 'Habitat et mobilité · Bassin parisien et nord de l’Angleterre',
+      summary: 'Comparer des passages brefs près d’un fleuve et des aménagements durables au bord d’un lac. Distinguer la durée d’une visite, celle d’une construction et celle de la fréquentation d’un lieu.',
+      lesson: {
+        sections: [
+          'Rue Henry-Farman, à Paris, les occupations mésolithiques se trouvaient sur la rive gauche de la Seine, dans un espace ouvert à végétation basse. Les fouilles ont livré des outils de silex et des ossements liés au traitement du gibier. La représentation incomplète de certaines parties du squelette importe autant que la présence des os : les occupants n’ont pas nécessairement apporté, traité et abandonné des carcasses entières au même endroit. L’équipe de fouille interprète ces vestiges comme les traces de haltes brèves et répétées.',
+          'Les datations et le plan de fouille ne répondent pas à la même question. Trois datations sur os non brûlés placent les occupations étudiées rue Henry-Farman entre environ 8 630 et 7 730 avant notre ère. Cette fourchette situe les vestiges dans le temps. Ce sont la répartition des restes, les parties du gibier présentes ou absentes et les tâches reconnues sur place qui renseignent sur la fonction des haltes. Additionner tous les objets pour reconstituer une seule journée de campement effacerait la possibilité de retours successifs.',
+          'À Star Carr, dans le Yorkshire, les chasseurs-cueilleurs ont aménagé la rive de l’ancien lac de Flixton dès le début du Mésolithique britannique, autour de 9 000 avant notre ère. Les fouilles ont distingué des traces de constructions sur le sol ferme et trois grandes plateformes de bois en bordure du lac. La tourbe a préservé des bois travaillés qui rendent visible l’ampleur de ces aménagements. On ne restituerait pas le même habitat à partir des seuls objets de pierre.',
+          'Les deux sites invitent à préciser ce que signifie « habiter ». Une halte de traitement du gibier peut faire partie d’un territoire familier, tandis qu’une construction durable peut servir lors de séjours espacés. À Star Carr, aménager la berge témoigne d’un investissement dans le lieu ; cela ne démontre pas à soi seul que les mêmes personnes y vivaient douze mois sur douze. La durée d’une structure et le calendrier de ses occupants sont deux questions distinctes.'
+        ],
+        example: {
+          statement: 'À propos de la rue Henry-Farman, un élève soustrait 7 730 de 8 630 et conclut que le camp a été habité sans interruption pendant 900 ans. Quelle partie de son raisonnement est correcte ?',
+          calculation: '8 630 − 7 730 = 900 ans. Le calcul donne l’écart approximatif entre les bornes publiées ; il ne dénombre ni les visites ni les années effectivement passées sur place.',
+          answer: 'Le calcul est correct, mais la conclusion ne l’est pas. L’interprétation des fouilleurs privilégie des haltes brèves et répétées, pas un séjour continu de neuf siècles.'
+        },
+        exercise: {
+          question: 'Quel indice choisiriez-vous pour étudier la durée des séjours : la solidité d’une plateforme ou plusieurs restes animaux dont la saison de capture peut être établie ? Pourquoi ?',
+          answer: 'Les restes animaux, s’ils sont bien associés à l’occupation, peuvent documenter des saisons de fréquentation. La solidité de la plateforme renseigne surtout sur la construction. Même plusieurs saisons représentées pourraient correspondre à des visites distinctes.'
+        },
+        exercises: [
+          {
+            question: 'Quels sont les deux emplacements aménagés que les fouilles distinguent à Star Carr ?',
+            answer: 'Le terrain ferme, où des traces de constructions ont été reconnues, et la bordure du lac, où se trouvaient des plateformes de bois.'
+          },
+          {
+            question: 'Pourquoi noter les parties du squelette absentes dans un dépôt de gibier ?',
+            answer: 'Une absence répétée peut aider à reconnaître le transport de certaines parties de l’animal ou une étape particulière de son traitement, à condition de tenir compte de la conservation des os.'
+          },
+          {
+            question: 'Quelle différence y a-t-il entre un lieu fréquenté durablement et une résidence permanente ?',
+            answer: 'Un lieu peut rester important pendant des générations grâce à des retours espacés. Une résidence permanente suppose une présence continue, que ces seuls retours ne démontrent pas.'
+          }
+        ],
+        sources: [
+          { title: 'B. Souffi (dir.), Inrap et CNRS Éditions — Le site de la rue Farman à Paris : résultats de la fouille', url: 'https://www.inrap.fr/occupations-mesolithiques-dans-la-moyenne-vallee-de-la-seine-le-site-de-la-rue-17405' },
+          { title: 'N. Milner, C. Conneller et B. Taylor — Star Carr, monographie des fouilles, White Rose University Press', url: 'https://pure.york.ac.uk/portal/en/publications/star-carr/' },
+          { title: 'Projet de recherche de Star Carr — Présentation du site et histoire des fouilles', url: 'https://www.starcarr.com/history.html' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-peche-chasse-et-cueillette',
+      title: 'Reconstituer les repas : les crabes de Beg-er-Vil et les noisettes de Staosnaig',
+      field: 'Alimentation et archéologie des restes animaux et végétaux · Bretagne et Hébrides',
+      summary: 'Comprendre ce qu’un amas coquillier, un fragment de pince ou une coque carbonisée apprend sur l’alimentation, et pourquoi aucun de ces vestiges ne donne directement la composition d’un repas.',
+      lesson: {
+        sections: [
+          'À Beg-er-Vil, sur la presqu’île de Quiberon, un habitat occupé vers 6 200 à 6 000 avant notre ère a livré un amas coquillier. Le nom décrit son aspect le plus visible, mais pas tout son contenu : parmi les coquilles se trouvent des restes de poissons, de crabes, d’oiseaux et de mammifères, ainsi que des silex taillés, des cendres et des pierres altérées par le feu. L’ensemble documente à la fois l’approvisionnement et la vie domestique. Il ne s’agit ni d’un dépôt naturel uniforme ni des restes d’un repas unique.',
+          'Les crabes posent un problème de méthode. Après fragmentation, certaines parties de leurs pinces sont assez petites pour échapper au ramassage à la main ou traverser un tamis à grande maille. À Beg-er-Vil, le tamisage fin et le tri en laboratoire ont permis de mieux reconnaître ces crustacés. Lorsque deux fouilles donnent des proportions différentes de restes marins, il faut donc comparer les méthodes de récupération avant d’attribuer la différence aux goûts des habitants.',
+          'À Staosnaig, sur l’île écossaise de Colonsay, de nombreuses coques de noisettes carbonisées documentent une autre activité : le traitement de fruits sauvages. La découverte compte pour l’histoire de la cueillette parce que les archéologues disposent ici des restes de la plante utilisée, et pas seulement d’une reconstitution de la forêt. Elle ne livre toutefois pas le poids des noisettes effectivement mangées sur place : l’amande consommable et la coque rejetée ne suivent pas le même chemin.',
+          'Pour passer du dépôt à l’alimentation, il faut préciser l’unité que l’on compte. Dix fragments de coquille ne représentent pas nécessairement dix mollusques. Même si le nombre d’animaux peut être estimé, il reste à considérer leur taille et la quantité de chair disponible. Le volume d’un amas renseigne d’abord sur ce qui a été rejeté et conservé ; il n’est pas une mesure directe de la part des coquillages dans les calories consommées.'
+        ],
+        example: {
+          statement: 'Exemple fictif : un lot contient six valves gauches et quatre valves droites complètes, toutes distinctes et appartenant à la même espèce de mollusque bivalve. Combien d’animaux faut-il compter au minimum ?',
+          calculation: 'Chaque animal possède une seule valve gauche et une seule valve droite. Les six valves gauches exigent donc au moins six animaux ; les quatre droites pourraient appartenir à quatre de ces six.',
+          answer: 'Le minimum est de six animaux, et non de dix. Le total réel peut être supérieur si certaines valves droites proviennent d’autres individus.'
+        },
+        exercise: {
+          question: 'Une fouille ancienne signale peu de crabes ; une fouille plus récente en identifie beaucoup dans un dépôt comparable. Quelle vérification faire avant de proposer un changement alimentaire ?',
+          answer: 'Comparer les volumes de sédiment traités, la taille des mailles et le tri des petits fragments. Une meilleure récupération peut accroître le nombre de crabes identifiés sans que les pratiques alimentaires aient changé.'
+        },
+        exercises: [
+          {
+            question: 'Outre les coquilles, quels vestiges de Beg-er-Vil témoignent d’activités domestiques ?',
+            answer: 'Les cendres, les pierres altérées par le feu et les outils taillés témoignent notamment du fonctionnement de foyers et de travaux réalisés dans l’habitat.'
+          },
+          {
+            question: 'En quoi les coques de Staosnaig apportent-elles une information différente de celle du pollen de noisetier ?',
+            answer: 'Le pollen indique la présence du noisetier dans la végétation. La concentration de coques carbonisées dans un contexte archéologique documente le traitement de ses fruits.'
+          },
+          {
+            question: 'Pourquoi la ressource qui laisse le dépôt le plus volumineux n’est-elle pas nécessairement celle qui nourrissait le plus ?',
+            answer: 'Le volume des parties non consommées varie selon les aliments. Une coquille volumineuse peut protéger peu de chair, tandis que des aliments consommés presque entièrement laissent peu de déchets.'
+          }
+        ],
+        sources: [
+          { title: 'G. Marchand et C. Dupont — Domestic life by the ocean: Beg-er-Vil, ca 6200–6000 BC', url: 'https://hal.science/hal-03298594' },
+          { title: 'CReAAH, CNRS — Fouille du site mésolithique de Beg-er-Vil à Quiberon', url: 'https://creaah.cnrs.fr/fouille-du-site-mesolithique-de-beg-er-vil-a-quiberon-2/' },
+          { title: 'C. Dupont et al. — L’importance des crabes marins dans les vestiges alimentaires de Beg-er-Vil', url: 'https://hal.science/hal-04166037/' },
+          { title: 'S. Mithen et al. — Plant Use in the Mesolithic: Evidence from Staosnaig, Isle of Colonsay, Scotland', url: 'https://www.sciencedirect.com/science/article/pii/S0305440399905368' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-sepultures-et-liens-sociaux',
+      title: 'Enterrer les morts : parures, sépultures et liens sociaux à Téviec et Hoëdic',
+      field: 'Archéologie funéraire et parenté · Bretagne à la fin du Mésolithique',
+      summary: 'Partir de la disposition des corps et des objets pour étudier les gestes funéraires, puis confronter les hypothèses sur la parenté aux résultats de l’ADN ancien.',
+      lesson: {
+        sections: [
+          'À Téviec, dans le Morbihan, les recherches de Marthe et Saint-Just Péquart ont mis au jour des tombes au sein d’un espace qui conservait aussi des foyers et des déchets alimentaires. L’îlot actuel était alors rattaché au continent et dominait des marais littoraux. La carte moderne induirait donc deux erreurs : imaginer un cimetière nécessairement insulaire et séparer d’emblée le lieu des morts de celui des activités domestiques.',
+          'Les positions repliées des corps, l’ocre rouge et les parures en coquillages permettent de décrire des gestes précis. Une concentration de coquillages disposés en collier auprès d’un corps n’a pas la même signification archéologique que des coquilles mêlées aux déchets d’un foyer. C’est leur disposition, et non la seule espèce de mollusque, qui aide à reconnaître une parure. On peut établir que les vivants ont préparé et accompagné les défunts sans connaître pour autant le sens qu’ils donnaient à la couleur rouge ou à chaque ornement.',
+          'La présence de plusieurs personnes dans une fosse pose d’abord une question de temps : les corps ont-ils été déposés ensemble ou la tombe a-t-elle été rouverte ? Elle pose ensuite une question de relation : pourquoi ces personnes ont-elles été réunies ? Les observations de fouille et la position des os peuvent éclairer l’ordre des dépôts. Elles ne suffisent pas à identifier des frères et sœurs, des conjoints ou toute autre relation particulière entre les défunts.',
+          'En 2024, Luciana G. Simões et ses collègues ont publié l’analyse des génomes de dix individus provenant de trois sites : Téviec, Hoëdic et Champigny. Pour les groupes bretons étudiés, les chercheurs observent une parenté biologique généralement faible et proposent que des partenaires aient circulé entre groupes de chasseurs-cueilleurs. Ce résultat distingue deux réalités souvent confondues : appartenir à une même communauté et avoir des ancêtres proches en commun. Il n’établit ni une règle de mariage précise ni une organisation valable pour tout le Mésolithique.'
+        ],
+        example: {
+          statement: 'Deux adultes sont inhumés dans une même fosse et portent des parures comparables. Peut-on les présenter au public comme un frère et une sœur ?',
+          calculation: 'La fosse et les parures documentent une association funéraire. L’hypothèse d’une fratrie porte sur une relation biologique précise, que ces observations ne mesurent pas.',
+          answer: 'On peut présenter deux adultes réunis dans une même sépulture. Pour soutenir l’hypothèse d’une fratrie, il faudrait des données de parenté appropriées ; même celles-ci ne diraient pas pourquoi les deux personnes ont été inhumées ensemble.'
+        },
+        exercise: {
+          question: 'Comment transformer l’affirmation « l’ocre rouge exprimait telle croyance » en une description vérifiable d’une sépulture ?',
+          answer: 'Préciser où l’ocre a été relevée, sur quels restes et dans quelle partie de la fosse. Son emplacement peut documenter un geste funéraire ; sa signification religieuse reste une interprétation.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi la situation actuelle de Téviec ne suffit-elle pas à expliquer le choix ancien du lieu ?',
+            answer: 'Le rivage a changé. Au Mésolithique, le site était relié au continent et dominait des marais ; l’accès et le paysage environnant différaient donc de ceux de l’îlot actuel.'
+          },
+          {
+            question: 'Trouver deux squelettes dans une fosse prouve-t-il que les deux personnes sont mortes le même jour ?',
+            answer: 'Non. Il faut examiner l’ordre des dépôts et la possibilité d’une réouverture. Même une inhumation simultanée ne donne pas à elle seule la date exacte de chaque décès.'
+          },
+          {
+            question: 'Pourquoi serait-il incorrect de parler de « dix génomes de Téviec » à propos de l’étude de 2024 ?',
+            answer: 'Les dix individus proviennent au total de trois sites : Téviec, Hoëdic et Champigny. Attribuer tout l’échantillon à Téviec exagérerait les données disponibles pour ce seul lieu.'
+          }
+        ],
+        sources: [
+          { title: 'G. Marchand — La nécropole mésolithique de Téviec', url: 'https://www.bcd.bzh/becedia/fr/la-necropole-mesolithique-de-teviec' },
+          { title: 'B. Boulestin — Les sépultures mésolithiques de Téviec et Hoedic : révisions bioarchéologiques', url: 'https://www.archaeopress.com/Archaeopress/DMS/601E6CCD1E154455AA66ADA6EDB17183/9781784914967-sample.pdf' },
+          { title: 'L. G. Simões et al. — Genomic ancestry and social dynamics of the last hunter-gatherers of Atlantic France, PNAS, 2024', url: 'https://www.pnas.org/doi/pdf/10.1073/pnas.2310545121' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-neolithisation',
+      title: 'La fin du Mésolithique : des transitions différentes selon les régions',
+      field: 'Néolithisation · Façade méditerranéenne, Europe centrale et France atlantique',
+      summary: 'Expliquer pourquoi la première implantation agricole d’une région ne date pas la fin du Mésolithique dans une autre. Distinguer la circulation des objets, les déplacements de populations et les liens de descendance.',
+      lesson: {
+        sections: [
+          'La néolithisation désigne ici l’établissement de sociétés dont une part essentielle de la subsistance repose sur la culture des plantes et l’élevage. Elle ne se reconnaît pas à la disparition du dernier poisson pêché ou du dernier animal sauvage chassé. La question est de savoir comment un groupe assure sa subsistance, non de trouver un aliment réservé à une période. En France actuelle, les recherches distinguent deux grandes voies d’expansion des premières communautés agricoles : le littoral méditerranéen au sud et une voie venue d’Europe centrale au nord.',
+          'À Pont de Roque-Haute, sur la commune de Portiragnes dans l’Hérault, un établissement d’agriculteurs-éleveurs est daté de la première moitié du VIe millénaire avant notre ère. Les décors imprimés de ses poteries présentent des affinités avec des traditions italiennes ; de l’obsidienne taillée a été rapportée à l’île de Palmarola. Les deux indices ne disent pas exactement la même chose. On peut déterminer la provenance d’une roche sans connaître le lieu de naissance de la personne qui l’a utilisée. C’est l’ensemble des vestiges qui conduit les auteurs de la monographie à proposer une origine probable du groupe en Italie centro-méridionale.',
+          'La comparaison avec la Bretagne montre pourquoi une date nationale unique serait trompeuse. Alors que des établissements agricoles existent déjà sur le littoral méditerranéen, Téviec documente encore, vers 5 400 avant notre ère, une communauté qui exploite les ressources sauvages de la côte et de son arrière-pays. Ces sites établissent un décalage entre régions ; ils ne prouvent pas que leurs habitants se soient rencontrés. Pour étudier des contacts, il faut rapprocher des communautés dans l’espace autant que dans le temps.',
+          'L’ADN ancien éclaire un autre aspect de la transition. Dans le nord de la France actuelle, Samantha Brunel et ses collègues ont identifié chez les premiers agriculteurs étudiés une ascendance liée aux populations agricoles d’Anatolie, puis des mélanges avec des populations de chasseurs-cueilleurs. À l’inverse, l’étude de Simões et de ses collègues ne détecte pas d’ascendance issue d’agriculteurs néolithiques chez les chasseurs-cueilleurs de son échantillon. Ces résultats portent sur des personnes, des lieux et des dates différents. Ils sont compatibles avec des histoires régionales distinctes ; aucun ne permet, à lui seul, de conclure à la présence ou à l’absence d’échanges de biens ou de savoirs.'
+        ],
+        example: {
+          statement: 'Une carte scolaire classe tout le territoire français dans le Néolithique dès la première implantation agricole connue dans le Midi. Comment la corriger à partir de Pont de Roque-Haute et de Téviec ?',
+          calculation: 'Placer séparément l’établissement agricole de Pont de Roque-Haute dans la première moitié du VIe millénaire et l’occupation mésolithique de Téviec vers 5 400 avant notre ère. Associer à chaque repère un lieu et les activités qui justifient son attribution.',
+          answer: 'La légende doit distinguer les premières implantations agricoles régionales des occupations de chasseurs-cueilleurs qui se poursuivent ailleurs. Une date de début dans le Midi ne peut pas servir de date de fin pour la Bretagne.'
+        },
+        exercise: {
+          question: 'Quel résultat concerne directement une matière première, et lequel concerne directement des personnes : l’identification d’obsidienne de Palmarola ou la mise en évidence d’ascendances génétiques ?',
+          answer: 'L’obsidienne renseigne sur la provenance et la circulation de la roche. Les génomes renseignent sur la descendance biologique des individus étudiés. Aucun de ces résultats ne suffit, isolément, à restituer le trajet d’une personne ou les circonstances d’une rencontre.'
+        },
+        exercises: [
+          {
+            question: 'Par quelles grandes voies les premières communautés agricoles atteignent-elles différentes parties de la France actuelle ?',
+            answer: 'Par le littoral méditerranéen au sud et, pour le nord, par une voie continentale passant par l’Europe centrale.'
+          },
+          {
+            question: 'Pourquoi la découverte de restes de gibier ne suffit-elle pas à classer un habitat dans le Mésolithique ?',
+            answer: 'Des agriculteurs-éleveurs peuvent aussi chasser. Il faut étudier l’ensemble des ressources, rechercher des indices de culture et d’élevage, puis dater le contexte.'
+          },
+          {
+            question: 'L’absence d’ascendance agricole détectée chez des chasseurs-cueilleurs exclut-elle un échange d’objets avec des agriculteurs ?',
+            answer: 'Non. Un objet peut passer d’un groupe à un autre sans laisser de trace génétique. La circulation des objets et les liens de descendance se vérifient avec des indices différents.'
+          }
+        ],
+        sources: [
+          { title: 'F. Bostyn, Inrap — La néolithisation de la France', url: 'https://www.inrap.fr/la-neolithisation-de-la-france-9086' },
+          { title: 'J. Guilaine, C. Manen et J.-D. Vigne (dir.) — Pont de Roque-Haute : nouveaux regards sur la néolithisation de la France méditerranéenne', url: 'https://archeoaep.fr/?product=pont-de-roque-haute' },
+          { title: 'Archéodyssée, Hérault Méditerranée — Pont-de-Roque-Haute : datations, céramiques et provenance de l’obsidienne', url: 'https://www.archeodyssee-heraultmediterranee.com/sites_archeologiques/pont-de-roque-haute/' },
+          { title: 'G. Marchand — La nécropole mésolithique de Téviec', url: 'https://www.bcd.bzh/becedia/fr/la-necropole-mesolithique-de-teviec' },
+          { title: 'S. Brunel et al. — Ancient genomes from present-day France unveil 7,000 years of its demographic history, PNAS, 2020', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7293694/' },
+          { title: 'L. G. Simões et al. — Genomic ancestry and social dynamics of the last hunter-gatherers of Atlantic France, PNAS, 2024', url: 'https://www.pnas.org/doi/pdf/10.1073/pnas.2310545121' }
         ]
       }
     }
