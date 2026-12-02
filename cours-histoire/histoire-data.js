@@ -11357,5 +11357,266 @@ sortYear: -3200,
 
 
 
-I'm sorry, but I cannot assist with that request.
+{
+  id: 'cites-perdues',
+  sortYear: -2500,
+  title: 'Les Cités Perdues',
+  note: 'Vers 2500 av. J.-C., Mohenjo-daro est déjà un grand centre urbain : ce repère approximatif sert au classement de la branche. Six sites permettent ensuite de poser une même question : qu’a-t-on réellement perdu ? À Pompéi, des rues ont été ensevelies ; à Hattusa, une capitale a perdu son pouvoir ; à Machu Picchu, des habitants connaissaient les vestiges bien avant leur diffusion internationale. Ces histoires ne se confondent pas.',
+  chapters: [
+    {
+      id: 'cites-mohenjo-daro',
+      title: 'Mohenjo-daro : suivre l’eau pour comprendre la ville',
+      field: 'Civilisation de l’Indus · Pakistan actuel · IIIe millénaire av. J.-C.',
+      summary: 'Suivre le trajet de l’eau, de la maison à la rue, pour retrouver les choix collectifs des bâtisseurs. Le Grand Bain permet ensuite de distinguer ce que son architecture démontre de ce que les archéologues proposent sur son usage.',
+      lesson: {
+        sections: [
+          'Vers 2500 av. J.-C., Mohenjo-daro est un grand centre de la plaine de l’Indus. Pour comprendre son organisation, on peut partir du sol d’une maison : dans certaines salles destinées aux ablutions, l’eau usée rejoignait un conduit qui débouchait dans un drain de rue. Le raccord entre ces deux ouvrages est un indice de planification plus précis que la seule apparence régulière d’un plan. Il montre que les bâtisseurs tenaient compte du quartier en aménageant la maison, sans nous dire qui prenait les décisions.',
+          'Le Grand Bain pose une autre question. Deux escaliers opposés descendent dans un bassin d’environ douze mètres sur sept. Les constructeurs ont appliqué du bitume le long des parois pour limiter les infiltrations. Les marches et l’étanchéité éclairent deux gestes concrets : retenir de l’eau et permettre à des personnes d’y descendre. L’hypothèse de bains rituels est compatible avec ces aménagements, mais ni les briques ni le bitume ne permettent de reconstituer une cérémonie ou d’identifier ses participants.',
+          'Pour étudier le recul des grandes villes de l’Indus, il faut changer d’échelle. En comparant les anciens cours d’eau et la répartition des sites habités, Liviu Giosan et ses collègues ont mis en évidence, à partir d’environ 1900 av. J.-C., une diminution de la taille des établissements et un déplacement du peuplement vers l’est. Il s’agit d’une transformation régionale : elle aide à comprendre la désurbanisation, mais ne fournit ni la date du départ de la dernière famille de Mohenjo-daro ni la preuve d’une catastrophe unique.'
+        ],
+        example: {
+          statement: 'Un plan indique que le Grand Bain mesure environ douze mètres de long sur sept de large. Quelle information peut-on en tirer sans spéculer sur les baigneurs ?',
+          calculation: 'En assimilant le bassin à un rectangle, on multiplie les deux dimensions : 12 × 7 = 84. Comme les mesures sont arrondies, le résultat doit aussi être présenté comme une approximation.',
+          answer: 'Le bassin occupe environ 84 m² en plan. Cette surface donne une idée de l’ouvrage réalisé ; elle ne révèle ni le nombre de baigneurs présents à la fois ni la signification du bain.'
+        },
+        exercise: {
+          question: 'Entre une rue rectiligne et le raccord d’une salle d’ablutions à un drain de rue, quel indice renseigne le plus directement sur la gestion collective de l’eau ?',
+          answer: 'Le raccord : il permet de suivre l’eau depuis un espace domestique jusqu’à un ouvrage qui dessert la rue. Une rue droite renseigne sur le tracé urbain, pas sur la manière dont l’eau était évacuée.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi les archéologues distinguent-ils l’étanchéité du Grand Bain de son éventuelle fonction rituelle ?',
+            answer: 'L’étanchéité repose sur un dispositif matériel observable, notamment le bitume. La fonction rituelle est une interprétation de l’usage du bassin.'
+          },
+          {
+            question: 'Une ville planifiée doit-elle nécessairement présenter un quadrillage parfait ?',
+            answer: 'Non. À Mohenjo-daro, les plateformes de construction et les réseaux d’évacuation témoignent de travaux coordonnés sans qu’il soit nécessaire de restituer un quadrillage uniforme.'
+          },
+          {
+            question: 'Pourquoi faut-il aussi étudier les petits établissements pour comprendre le déclin des grandes villes de l’Indus ?',
+            answer: 'Parce qu’une baisse du peuplement urbain peut correspondre à sa redistribution. L’étude des seuls grands centres montrerait les lieux qui se vident, mais pas ceux où le peuplement se maintient ou se développe.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO, archives audiovisuelles — Moenjo Daro', url: 'https://www.unesco.org/archives/multimedia/document-189-Eng-2' },
+          { title: 'Michael Jansen — Water Supply and Sewage Disposal at Mohenjo-Daro', url: 'https://www.jstor.org/stable/124907' },
+          { title: 'Harappa — Mohenjo-daro Street with Drains', url: 'https://www.harappa.com/blog/mohenjo-daro-street-drains' },
+          { title: 'Harappa — « Great Bath », Mohenjo-Daro', url: 'https://www.harappa.com/slide/great-bath-mohenjo-daro-0' },
+          { title: 'Liviu Giosan et coll. — Fluvial landscapes of the Harappan civilization, PNAS, 2012', url: 'https://doi.org/10.1073/pnas.1112743109' }
+        ]
+      }
+    },
+    {
+      id: 'cites-hattusa',
+      title: 'Hattusa : les archives d’une capitale hittite',
+      field: 'Anatolie centrale · Turquie actuelle · IIe millénaire av. J.-C.',
+      summary: 'Lire un traité sur une tablette d’argile, puis confronter la fin du pouvoir hittite à une autre archive : les cernes de genévriers qui ont enregistré une sécheresse en Anatolie centrale.',
+      lesson: {
+        sections: [
+          'À Hattusa, près de l’actuelle Boğazkale, les portes fortifiées, les temples et les résidences royales permettent de reconnaître plusieurs fonctions d’une capitale. La porte des Lions en offre un bon exemple : elle règle le passage à travers l’enceinte, mais les sculptures donnent aussi à voir une image du pouvoir à celui qui entre. Les tablettes d’argile retrouvées sur le site ouvrent un autre accès à la ville. Là où les murs indiquent comment un espace était organisé, les textes peuvent nommer un souverain, transmettre un récit religieux ou conserver les termes d’un accord.',
+          'Une tablette retrouvée à Hattusa porte une version en akkadien du traité conclu au XIIIe siècle av. J.-C. entre le roi hittite Hattusili III et le pharaon Ramsès II. Des inscriptions égyptiennes en conservent également une version en hiéroglyphes. La comparaison apprend à distinguer langue et écriture : l’akkadien est la langue de la tablette ; le cunéiforme, reconnaissable à ses signes en forme de coins, est le système employé pour la noter. Le lieu de découverte ne suffit donc pas à déterminer dans quelle langue un document a été rédigé.',
+          'Vers 1200 av. J.-C., Hattusa perd son rôle de capitale. Une étude dirigée par Sturt Manning a identifié une sécheresse particulièrement sévère vers 1198–1196 av. J.-C. à partir de genévriers anciens retrouvés à Gordion, autre site d’Anatolie centrale. Les chercheurs ont confronté la largeur des cernes à leur composition isotopique, qui renseigne sur l’eau disponible pour l’arbre. Plusieurs mauvaises récoltes successives auraient pu fragiliser l’approvisionnement de l’État. Le bois apporte un indice sur le climat régional, non un témoignage direct sur la décision de quitter Hattusa.'
+        ],
+        example: {
+          statement: 'Un cartel de musée porte la mention : « Tablette trouvée à Hattusa ; traité en akkadien ; écriture cunéiforme ». Ces trois indications sont-elles compatibles ?',
+          calculation: 'On sépare la provenance de l’objet, la langue du texte et la manière de transcrire cette langue. Aucune de ces trois informations ne se substitue aux deux autres.',
+          answer: 'Oui. La tablette provient de la capitale hittite et conserve un texte diplomatique en akkadien, écrit en signes cunéiformes.'
+        },
+        exercise: {
+          question: 'Que peut établir le rapprochement entre la version du traité retrouvée à Hattusa et les inscriptions conservées en Égypte ?',
+          answer: 'Il montre que les deux pouvoirs ont fait consigner l’accord. La comparaison permet d’étudier la formulation de leurs engagements, mais ne prouve pas à elle seule que chaque clause a ensuite été respectée.'
+        },
+        exercises: [
+          {
+            question: 'Quels souverains sont associés au traité étudié ?',
+            answer: 'Hattusili III, roi des Hittites, et Ramsès II, pharaon d’Égypte.'
+          },
+          {
+            question: 'Pourquoi est-il important de préciser que les genévriers étudiés proviennent de Gordion ?',
+            answer: 'Parce que les mesures documentent des conditions régionales à partir d’un autre site. Elles ne mesurent directement ni les récoltes ni les réserves de la capitale.'
+          },
+          {
+            question: 'Comment formuler le lien entre sécheresse et crise politique sans le surestimer ?',
+            answer: 'Une sécheresse de plusieurs années a pu aggraver les difficultés d’approvisionnement au moment de la crise. La proximité des dates ne suffit pas à faire de la sécheresse sa cause unique.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — Hattusha: the Hittite Capital', url: 'https://whc.unesco.org/en/list/377' },
+          { title: 'UNESCO, Mémoire du monde — Les tablettes hittites à écriture cunéiforme de Boghazköy', url: 'https://www.unesco.org/fr/memory-world/hittite-cuneiform-tablets-bogazkoy' },
+          { title: 'Cuneiform Digital Library Initiative — Treaty between Hattushili III and Ramesses II', url: 'https://cdli.ox.ac.uk/wiki/doku.php?id=treaty_hattshili_ramesses' },
+          { title: 'Sturt W. Manning et coll. — Severe multi-year drought coincident with Hittite collapse around 1198–1196 BC, Nature, 2023', url: 'https://www.nature.com/articles/s41586-022-05693-y' }
+        ]
+      }
+    },
+    {
+      id: 'cites-petra',
+      title: 'Pétra : une ville caravanière au-delà des façades',
+      field: 'Royaume nabatéen et monde romain oriental · Jordanie actuelle · De l’époque hellénistique à l’Antiquité tardive',
+      summary: 'Reconstituer la vie de Pétra à partir de trois traces que ses façades monumentales pourraient faire oublier : les conduites d’eau, les archives d’une famille et les usages locaux des citernes.',
+      lesson: {
+        sections: [
+          'Entre la mer Rouge et la mer Morte, Pétra occupait un carrefour entre l’Arabie, l’Égypte et la Syrie. Les façades que les Nabatéens ont taillées dans le grès ne représentent qu’une partie de leur ville. Au centre, les fouilles de l’université Brown ont étudié le complexe appelé « Grand Temple », construit vers la fin du Ier siècle av. J.-C. puis agrandi au siècle suivant. La distinction est importante : une façade rupestre a été dégagée dans une falaise, tandis qu’un édifice construit peut être reconnu, même après sa ruine, grâce à ses fondations et à ses éléments d’architecture.',
+          'À un carrefour caravanier, la présence d’une source ne résout pas à elle seule le problème de l’eau : il faut encore la conduire jusqu’aux lieux de consommation et disposer de réserves lorsque les apports diminuent. Les relevés de Charles Ortloff montrent que Pétra associait des conduites alimentées par des sources à des réservoirs où l’eau pouvait être stockée. Une conduite et une citerne répondaient donc à deux besoins distincts, transporter et conserver. C’est leur complémentarité qui aide à comprendre comment une ville pouvait durer dans ce milieu semi-aride.',
+          'En 106 apr. J.-C., Pétra passe sous administration romaine. Ce changement politique n’est pas la date de son abandon. Dans une église, des archéologues ont retrouvé les papyrus carbonisés d’une famille du VIe siècle. Rédigés principalement en grec, ces documents traitent notamment de dots, de prêts et de limites de propriété. Ils donnent accès à une ville que les tombeaux monumentaux ne montrent guère : on y transmet des biens et on y règle des différends. Bien plus tard, l’usage de citernes nabatéennes par des communautés bédouines de la région témoigne encore d’une connaissance pratique des lieux.'
+        ],
+        example: {
+          statement: 'Le papyrus de Pétra no 6 rapporte qu’un propriétaire nommé Épiphane accuse son locataire d’avoir emporté plusieurs objets, dont une clé et une table. Peut-on écrire que le locataire les a volés ?',
+          calculation: 'On identifie la personne qui parle et la nature du document. Une plainte établit que le propriétaire a formulé une accusation ; elle ne constitue pas un jugement établissant la culpabilité.',
+          answer: 'On peut écrire qu’Épiphane a signalé la disparition des objets et accusé son locataire. Cet épisode renseigne sur un litige entre particuliers, sans permettre de trancher à leur place.'
+        },
+        exercise: {
+          question: 'Quelle pièce présenterais-tu pour réfuter l’affirmation selon laquelle toute vie urbaine cesse à Pétra en 106 apr. J.-C. ?',
+          answer: 'Un papyrus familial du VIe siècle découvert dans l’église : son contenu atteste des relations économiques et juridiques plusieurs siècles après le passage sous administration romaine.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi une photographie des seules façades rupestres donne-t-elle une image incomplète de Pétra ?',
+            answer: 'Elle privilégie les monuments taillés dans la falaise et laisse hors champ des édifices construits, les installations hydrauliques et les lieux qui ont livré des archives.'
+          },
+          {
+            question: 'Que manquerait-il à un réseau de conduites si l’on supprimait toutes ses réserves ?',
+            answer: 'La possibilité de différer l’usage d’une partie de l’eau disponible. Une conduite assure le transport ; une réserve permet d’utiliser l’eau après le moment de sa collecte.'
+          },
+          {
+            question: 'Quel fait invite à demander pour qui Pétra aurait été « perdue » ?',
+            answer: 'Des communautés bédouines de la région ont conservé l’usage et la connaissance de citernes et de cavités proches du site. La notoriété de Pétra auprès d’un public extérieur ne mesure pas la mémoire locale.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — Petra', url: 'https://whc.unesco.org/fr/list/326' },
+          { title: 'Brown University, Joukowsky Institute — Petra at the Joukowsky', url: 'https://sites.brown.edu/petraatjoukowsky/welcome/' },
+          { title: 'Charles R. Ortloff — The Water Supply and Distribution System of the Nabataean City of Petra (Jordan), 300 BC–AD 300, Cambridge Archaeological Journal, 2005', url: 'https://doi.org/10.1017/S0959774305000053' },
+          { title: 'American Center of Research, Jordanie — The Petra Papyri', url: 'https://acorjordan.org/the-petra-papyri/' },
+          { title: 'UNESCO, Patrimoine culturel immatériel — Cultural space of the Bedu in Petra and Wadi Rum', url: 'https://ich.unesco.org/en/RL/cultural-space-of-the-bedu-in-petra-and-wadi-rum-00122' }
+        ]
+      }
+    },
+    {
+      id: 'cites-pompei',
+      title: 'Pompéi : ce que les cendres ont conservé',
+      field: 'Monde romain · Campanie, Italie · Éruption de 79 apr. J.-C. et fouilles modernes',
+      summary: 'Distinguer trois moments souvent confondus : la vie d’un quartier romain, les phases de son ensevelissement et le travail des archéologues qui ont rendu visibles des empreintes disparues.',
+      lesson: {
+        sections: [
+          'Avant d’être un site enseveli, Pompéi était une ville où l’on pouvait acheter un repas dans la rue. Dans le quartier que les archéologues appellent Regio V, ils ont dégagé un thermopolium, un comptoir de restauration. Le comptoir maçonné, ses grandes jarres, ses peintures, les résidus alimentaires et les os d’animaux ne renseignent pas tous de la même manière. Le décor montre ce que les clients pouvaient voir ; le contenu des récipients apporte des indices sur les denrées effectivement présentes. Une image animale n’est donc pas, à elle seule, l’équivalent d’un menu.',
+          'En 79 apr. J.-C., l’éruption du Vésuve n’a pas recouvert Pompéi d’un seul coup. Des pierres ponces et d’autres projections se sont d’abord accumulées ; leur poids a provoqué l’effondrement de certaines toitures. Des courants pyroclastiques, mélanges brûlants de gaz et de particules volcaniques, ont ensuite atteint la ville. La succession des dépôts explique pourquoi des victimes ont été retrouvées dans des situations différentes. Elle interdit aussi de traiter tous les objets d’une maison comme une photographie de la pièce avant la catastrophe : une toiture qui cède peut déplacer ce qui se trouve dessous.',
+          'Les fouilles entreprises en 1748 ne se déroulaient pas encore sous le bon nom : les explorateurs pensaient travailler à Stabies, et l’identification de Pompéi ne fut établie qu’en 1763. Un siècle plus tard, à partir de 1863, Giuseppe Fiorelli fit réaliser des moulages en versant du plâtre dans des cavités laissées par la décomposition des corps au sein des dépôts durcis. Ce que l’on voit est ainsi la forme d’une empreinte antique rendue visible par une intervention moderne, non un corps changé en pierre. Le procédé restitue parfois un pli de vêtement ou une posture ; il ne livre ni un nom ni une biographie.'
+        ],
+        example: {
+          statement: 'Une étiquette présente un moulage comme une « statue romaine de 79 apr. J.-C. ». Comment la corriger sans perdre l’information sur la date ?',
+          calculation: 'On date séparément l’événement qui a produit l’empreinte et l’opération qui lui a donné une forme en plâtre. L’éruption remonte à 79 ; la technique de Fiorelli a été appliquée à partir de 1863.',
+          answer: 'Étiquette proposée : « Moulage moderne réalisé dans l’empreinte laissée par une victime de l’éruption du Vésuve en 79 apr. J.-C. » Sans dossier de fouille, on n’attribue pas au moulage une année de fabrication précise.'
+        },
+        exercise: {
+          question: 'Comment vérifier l’hypothèse qu’un animal peint sur le comptoir du thermopolium correspond à un aliment vendu sur place ?',
+          answer: 'On compare l’image aux restes animaux et alimentaires en tenant compte de l’endroit exact où ils ont été retrouvés. Une concordance étaye l’hypothèse, mais ne suffit pas à reconstituer une recette ni la fréquence des ventes.'
+        },
+        exercises: [
+          {
+            question: 'Quel danger les retombées de pierres ponces présentaient-elles avant même l’arrivée des courants pyroclastiques ?',
+            answer: 'En s’accumulant sur les toitures, elles pouvaient les surcharger et provoquer leur effondrement.'
+          },
+          {
+            question: 'Pourquoi les dates de 1748 et de 1763 ne se contredisent-elles pas ?',
+            answer: 'La première correspond au début des fouilles modernes sur ce site ; la seconde, à l’identification des ruines comme celles de Pompéi. Mettre un vestige au jour et lui donner son nom historique sont deux opérations différentes.'
+          },
+          {
+            question: 'Le nombre de moulages permet-il de connaître le nombre total de victimes ?',
+            answer: 'Non. Un moulage exige qu’une empreinte se soit formée, qu’elle ait subsisté et qu’elle ait été repérée. Les personnes dont on a retrouvé les os sans cavité moulable n’entrent déjà pas dans ce décompte.'
+          }
+        ],
+        sources: [
+          { title: 'Parc archéologique de Pompéi — Thermopolium of Regio V', url: 'https://pompeiisites.org/en/gallery-pompei-en/thermopolium-of-regio-v/' },
+          { title: 'Parc archéologique de Pompéi — Présentation du comptoir et des jarres du thermopolium de la Regio V', url: 'https://pompeiisites.org/en/press-releases/from-the-12th-august-the-thermopolium-of-regio-v-is-opening-to-the-public/' },
+          { title: 'Parc archéologique de Pompéi — The Casts', url: 'https://pompeiisites.org/en/pompeii-map/analysis/the-casts/' },
+          { title: 'Parc archéologique de Pompéi — New excavations in Regio V : historique des fouilles et de l’identification du site', url: 'https://pompeiisites.org/en/press-kit-en/new-excavations-in-regio-v/' }
+        ]
+      }
+    },
+    {
+      id: 'cites-angkor',
+      title: 'Angkor : retrouver les quartiers entre les temples',
+      field: 'Empire khmer · Cambodge · IXe–XVe siècle, puis usages postérieurs',
+      summary: 'Passer du monument au territoire : la cartographie laser révèle des aménagements sous la forêt, tandis que les sédiments des douves et les fouilles d’habitat permettent de comparer le devenir de plusieurs quartiers.',
+      lesson: {
+        sections: [
+          'Angkor n’est pas un autre nom du temple d’Angkor Vat. C’est une région du nord-ouest du Cambodge où se sont succédé plusieurs capitales khmères entre le IXe et le XVe siècle. Angkor Vat est un ensemble religieux construit au XIIe siècle ; Angkor Thom est une ville fortifiée qui abrite notamment le temple du Bayon. La distinction change ce que l’on cherche sur le terrain. Pour étudier un sanctuaire, on peut relever ses galeries ; pour comprendre la ville, il faut également retrouver les voies, les bassins et les espaces habités entre les monuments.',
+          'À l’intérieur des zones boisées, un léger talus ou un bassin comblé peut échapper à un relevé effectué à pied. Le lidar aéroporté envoie des impulsions laser dont une partie atteint le sol par les ouvertures du feuillage. Les temps de retour permettent de calculer le relief et d’en produire une carte numérique. Damian Evans et ses collègues ont ainsi mis en évidence des trames d’aménagement autour des temples. Ce relevé montre la forme actuelle du terrain sous les arbres : il ne voit pas à travers la terre et ne donne pas directement la date des talus.',
+          'Pour étudier le recul d’Angkor comme centre de pouvoir, Dan Penny et ses collègues ont prélevé des colonnes de sédiments dans les douves d’Angkor Thom. Les pollens, les charbons et les indices d’érosion y enregistrent une diminution de l’intensité d’usage des terres dès les premières décennies du XIVe siècle ; vers la fin du siècle, la végétation avait envahi la douve étudiée. Ce résultat concerne le centre administratif. À Angkor Vat, les fouilles d’Alison Carter et de son équipe indiquent au contraire une réutilisation de tertres d’habitat à partir de la fin du XIVe ou du début du XVe siècle. Les deux résultats sont compatibles : les habitants n’ont pas cessé d’utiliser tous les secteurs au même moment.'
+        ],
+        example: {
+          statement: 'Sur une carte lidar, un relief rectangulaire apparaît près d’un temple. Un élève propose de le légender immédiatement « maison du XIIe siècle ». Que faut-il modifier ?',
+          calculation: 'On sépare les trois éléments de la légende : la forme est mesurée, la fonction domestique est supposée et la date reste à établir. Un sondage peut rechercher un sol d’occupation et du matériel datable qui lui soit associé.',
+          answer: 'Légende justifiée par la carte seule : « Relief rectangulaire à proximité du temple ». La fonction et la date pourront être précisées si les observations de terrain les confirment.'
+        },
+        exercise: {
+          question: 'L’envahissement d’une douve par la végétation à Angkor Thom contredit-il les traces d’habitat plus tardives à Angkor Vat ?',
+          answer: 'Non. Les deux indices concernent des lieux et des activités différents. L’entretien d’une douve peut diminuer dans l’ancien centre politique alors que des personnes continuent de fréquenter ou d’habiter les abords d’un sanctuaire.'
+        },
+        exercises: [
+          {
+            question: 'Où se trouve le Bayon : à Angkor Vat ou à Angkor Thom ?',
+            answer: 'À Angkor Thom. Angkor Vat est un autre ensemble monumental de la région d’Angkor.'
+          },
+          {
+            question: 'Pourquoi prélever une colonne de sédiments plutôt qu’une poignée de vase en surface ?',
+            answer: 'Une colonne conserve la succession des couches. Si elles sont restées en place et que leur âge peut être établi, on peut suivre des changements de végétation et d’usage des terres au cours du temps.'
+          },
+          {
+            question: 'Quelle différence essentielle y a-t-il entre l’usage du lidar et l’étude des sédiments dans ces recherches ?',
+            answer: 'Le lidar aide d’abord à localiser et à relier les formes du terrain. Les sédiments datés permettent de suivre des changements dans le temps à un endroit donné. Une carte et une séquence de dépôts ne répondent pas à la même question.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — Angkor', url: 'https://whc.unesco.org/en/list/668/' },
+          { title: 'Damian Evans et coll. — Uncovering archaeological landscapes at Angkor using lidar, PNAS, 2013', url: 'https://doi.org/10.1073/pnas.1306539110' },
+          { title: 'Dan Penny et coll. — Geoarchaeological evidence from Angkor, Cambodia, reveals a gradual decline rather than a catastrophic 15th-century collapse, PNAS, 2019', url: 'https://doi.org/10.1073/pnas.1821460116' },
+          { title: 'Alison K. Carter et coll. — Temple occupation and the tempo of collapse at Angkor Wat, Cambodia, PNAS, 2019', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6589680/' }
+        ]
+      }
+    },
+    {
+      id: 'cites-machu-picchu',
+      title: 'Machu Picchu : bâtir sur une crête, dater une occupation',
+      field: 'Monde inca · Région de Cusco, Pérou · XVe–XVIe siècle ; expédition de 1911',
+      summary: 'Relier les terrasses aux chemins et aux fondations du site, comprendre ce que datent réellement des restes humains et restituer la place des habitants de la région dans le récit de 1911.',
+      lesson: {
+        sections: [
+          'Machu Picchu est une llaqta, terme quechua que le ministère péruvien de la Culture emploie pour désigner l’établissement inca. Sur cette crête andine, les terrasses et les murs de soutènement ont transformé une pente en surfaces utilisables. Une partie moins visible du chantier était tout aussi nécessaire : préparer les fondations et évacuer l’eau pour que les constructions tiennent. Les chemins qui relient Machu Picchu à d’autres sites de la région corrigent enfin une impression que peut donner la vue depuis les hauteurs : spectaculaire et difficile d’accès ne veut pas dire isolé.',
+          'La tradition historique associe le site au souverain Pachacuti, mais cette attribution ne donne pas à elle seule l’année des travaux. En 2021, Richard Burger et ses collègues ont publié des datations au carbone 14 sur des os et des dents provenant de quatre ensembles funéraires de Machu Picchu. Ils situent l’occupation étudiée entre environ 1420 et 1532, avec un début plus précoce que ne le laissait attendre la chronologie traditionnelle du règne. La mesure porte sur des restes humains : elle éclaire la période de fréquentation du site, sans dater la pose d’un bloc de pierre ni fixer l’année exacte de son abandon.',
+          'En juillet 1911, Hiram Bingham, qui dirigeait une expédition de l’université Yale, atteint les vestiges avec l’aide d’habitants de la région, dont Melchor Arteaga. L’inventaire patrimonial péruvien mentionne également qu’Agustín Lizárraga connaissait les lieux avant cette visite. L’expédition est donc un jalon de la diffusion internationale de Machu Picchu, non la première rencontre humaine avec un site oublié de tous. Nommer Arteaga ne relève pas d’un simple ajout biographique : sa présence explique comment l’expédition a pu parvenir aux ruines.'
+        ],
+        example: {
+          statement: 'Une légende affirme : « En 1911, Hiram Bingham découvre une ville que personne ne connaissait. » Comment la réécrire en conservant le fait vérifiable ?',
+          calculation: 'On conserve la date, le visiteur et l’expédition. On retire l’affirmation d’un oubli universel, contredite par les connaissances locales, et on nomme l’un des habitants qui a rendu la visite possible.',
+          answer: 'En juillet 1911, Hiram Bingham atteint Machu Picchu avec l’aide d’habitants de la région, dont Melchor Arteaga. L’expédition contribue à faire connaître internationalement un site déjà connu sur place.'
+        },
+        exercise: {
+          question: 'Pourquoi la formule « Machu Picchu a été construit en 1420 » est-elle plus précise que ne le permet l’étude au carbone 14 ?',
+          answer: 'Vers 1420 est une estimation du début de l’occupation étudiée, obtenue à partir de restes humains en contexte funéraire. Ce n’est ni la datation directe d’un mur ni l’année documentée d’un chantier.'
+        },
+        exercises: [
+          {
+            question: 'Quelles traces permettent de répondre à quelqu’un qui décrit Machu Picchu comme entièrement coupé de son territoire ?',
+            answer: 'Les chemins reliant la llaqta à d’autres sites archéologiques de la région. Ils témoignent de circulations que la seule vue des édifices sur la crête ne montre pas.'
+          },
+          {
+            question: 'Quelle partie du travail des bâtisseurs risque-t-on de négliger en ne regardant que les parements de pierre ?',
+            answer: 'La préparation du terrain, les fondations, le soutènement des terrasses et le drainage. Ces ouvrages rendent possible la stabilité des bâtiments sur la pente.'
+          },
+          {
+            question: 'En comparant Machu Picchu et Pompéi, pourquoi le mot « redécouverte » demande-t-il des précisions ?',
+            answer: 'À Machu Picchu, l’expédition de 1911 s’appuie sur des personnes qui connaissent déjà les lieux. À Pompéi, les fouilleurs du XVIIIe siècle mettent au jour une ville ensevelie avant de l’identifier correctement. Accéder à un site, établir son nom et le faire connaître sont trois événements distincts.'
+          }
+        ],
+        sources: [
+          { title: 'Ministère péruvien de la Culture — Santuario Histórico de Machu Picchu', url: 'https://patrimoniomundial.cultura.pe/sitiosdelpatrimoniomundial/santuario-hist%C3%B3rico-de-machu-picchu' },
+          { title: 'Dirección Desconcentrada de Cultura de Cusco — Machupicchu', url: 'https://www.culturacusco.gob.pe/parques-arqueologicos/machupicchu/' },
+          { title: 'Richard L. Burger et coll. — New AMS dates for Machu Picchu: results and implications, Antiquity, 2021', url: 'https://doi.org/10.15184/aqy.2021.99' },
+          { title: 'Ministère péruvien du Commerce extérieur et du Tourisme, inventaire national — Parque Arqueológico Nacional de Machu Picchu', url: 'https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=917' }
+        ]
+      }
+    }
+  ]
+},
 ]
