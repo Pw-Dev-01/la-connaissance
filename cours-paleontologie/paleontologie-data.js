@@ -227,7 +227,7 @@ window.courseCatalog = [
      ===================================================================== */
   {
     id: 'outils',
-    title: 'Outils et méthodes: La précistion et l'expérience',
+    title: 'Outils et méthodes: Précistion et expérience',
     note: 'Du terrain au laboratoire : découvrir, préparer, observer et documenter les fossiles.',
     chapters: [
       {
@@ -1464,7 +1464,7 @@ window.courseCatalog = [
   {
     id: 'premieres-fleurs',
     sortYear: -134000000,
-    title: 'Les premières fleurs: La fleur ancestrale et l’essor des angiospermes',
+    title: 'Les premières fleurs: Essor des angiospermes',
     note: 'Sept chapitres sur la définition de la fleur, le « mystère abominable » de Darwin, les premiers pollens, les premières fleurs fossiles du Crétacé, le débat sur les fleurs du Jurassique et l’horloge moléculaire, la fleur ancestrale et l’essor des angiospermes. Les dates sont approximatives ; l’âge d’origine des plantes à fleurs est encore débattu entre fossiles et données génétiques.',
     chapters: [
       {
