@@ -131,7 +131,7 @@ window.courseCatalog = [
      ===================================================================== */
   {
     id: 'terrain-et-temps',
-    title: 'Terrain et temps: La paléontologie l'épreuve de la patience',
+    title: 'Terrain et temps: La paléontologie, épreuve de la patience',
     note: 'Documenter les découvertes, ordonner les couches et situer les fossiles dans le temps géologique.',
     chapters: [
       {
