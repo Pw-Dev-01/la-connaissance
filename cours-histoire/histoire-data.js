@@ -263,7 +263,7 @@
   {
     id: 'histoire-des-civilisations',
     sortYear: -3500,
-    title: 'Histoire des civilisations',
+    title: 'Histoire des civilisations: Six grandes civilisations',
     note: 'De la Mésopotamie à la Chine des Han : six grandes civilisations de l’Antiquité, leurs repères chronologiques, leurs sources et les dates discutées.',
     chapters: [
       {
@@ -2627,7 +2627,7 @@
   {
     id: 'histoire-ecriture',
     sortYear: -3500,
-    title: 'Histoire de l’écriture',
+    title: 'Histoire de l’écriture: Les premières et son invention',
     note: 'Neuf chapitres sur l’invention de l’écriture en Mésopotamie, son déchiffrement, les hiéroglyphes égyptiens, l’écriture chinoise, la naissance de l’alphabet, l’écriture maya et l’imprimerie. Les dates sont approximatives, les sources n’emploient pas toujours les mêmes repères et certaines origines restent débattues.',
     chapters: [
       {
@@ -3024,7 +3024,7 @@
 {
   id: 'histoire-celte',
   sortYear: -1300,
-  title: 'La civilisation Celte',
+  title: 'Civilisation Celte: Les échanges, les arts, les croyances',
   note: 'Sept chapitres sur les origines des cultures associées aux Celtes, Hallstatt et La Tène, les langues, la société, les échanges, les arts, les croyances et les transformations liées à Rome. Les dates sont approximatives et les réalités celtiques varient selon les régions. Les Celtes ne formaient pas un État unifié et les cultures archéologiques ne correspondent pas exactement à des peuples définis.',
   chapters: [
     {
@@ -3392,7 +3392,7 @@
   {
     id: 'histoire-neolithique',
     sortYear: -10000,
-    title: 'Néolithique',
+    title: "Néolithique: la transition vers l’agriculture au Proche-Orient",
     note: 'Neuf chapitres sur la définition du Néolithique, la transition vers l’agriculture au Proche-Orient, la domestication, les premiers monuments et villages, les techniques, la diffusion en Europe, les mégalithes, puis les sociétés, la santé et la fin de la période. Les dates sont approximatives, varient selon les régions et selon les sources.',
     chapters: [
       {
@@ -3787,7 +3787,7 @@
   {
     id: 'histoire-agriculture',
     sortYear: -9500,
-    title: 'Histoire de l’agriculture',
+    title: 'Histoire de l’agriculture: Aux origines de la sédentarisation',
     note: 'Dix chapitres sur les origines de l’agriculture, les foyers du Proche-Orient, d’Afrique, d’Asie et des Amériques, la diffusion des cultures, l’irrigation antique, l’échange colombien, la révolution agricole britannique et la révolution verte. Les dates sont approximatives et diffèrent parfois selon les sources.',
     chapters: [
       {
@@ -4466,7 +4466,7 @@
 {
   id: 'histoire-chine-ancienne',
   sortYear: -2070,
-  title: 'Chine ancienne',
+  title: 'Chine ancienne: Des premières dynasties aux Han',
   note: 'Six chapitres sur les sociétés anciennes de Chine, des premières dynasties aux Han (vers 2070 av. J.-C. à 220 apr. J.-C.). Les dates des Xia sont traditionnelles et leur identification historique demeure discutée ; les dates des Shang et des Zhou sont également approximatives selon les chronologies retenues. La Chine ancienne ne constitue pas une histoire uniforme : les pouvoirs, les pratiques et les cultures varient selon les régions.',
   chapters: [
     {
@@ -9358,7 +9358,7 @@ sortYear: -3200,
 {
   id: 'paris',
   sortYear: -52,
-  title: 'Paris',
+  title: 'Paris: Histoire depuis la Lutèce gauloise',
   note: 'Six chapitres approfondis retraçant l’histoire de Paris depuis la Lutèce gauloise et gallo-romaine jusqu’à la métropole contemporaine. La chronologie distingue les faits établis, les hypothèses archéologiques et les interprétations historiques. Les dates anciennes sont parfois approximatives et les transformations de la ville sont étudiées dans leurs dimensions politiques, sociales, économiques, religieuses et urbaines.',
   chapters: [
     {
@@ -11616,7 +11616,7 @@ sortYear: -3200,
 {
   id: 'histoire-groendland',
   sortYear: -2500,
-  title: 'Histoire du Groenland',
+  title: 'Histoire du Groenland: Des premiers peuplements connus à la stratégie arctique',
   note: 'Six chapitres retracent l’histoire du Groenland, des premiers peuplements connus à la stratégie arctique publiée par le gouvernement groenlandais en 2024. Le repère de 2500 av. J.-C. est approximatif. Les trois premiers chapitres se recoupent dans le temps : les vestiges du nord, de l’ouest et du sud de l’île ne racontent pas tous la même histoire.',
   chapters: [
     {
@@ -11891,7 +11891,7 @@ sortYear: -3200,
 
 {
   id: 'histoire-protohistoire',
-  sortyear: -2000,
+  sortYear: -2000,
   title: 'Protohistoire: Les sociétés des âges du Bronze et du Fer',
   note: 'Six chapitres pour étudier les sociétés des âges du Bronze et du Fer en Europe occidentale, principalement sur le territoire de la France actuelle, avec une comparaison en Angleterre. Chaque étude de site distingue ce que les archéologues ont découvert, ce qui permet de le dater et ce que l’on peut en déduire sur la vie des habitants. Les limites chronologiques sont des repères régionaux.',
   chapters: [
