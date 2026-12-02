@@ -4349,7 +4349,7 @@ sources: [
 
 {
   id: 'gravimetrie',
-  sortYear: 1672,
+  sortYear: false,
   title: 'Gravimétrie',
   note: 'Six chapitres pour passer de la mesure de la pesanteur à l’étude du sous-sol, des altitudes et des réserves d’eau. L’année 1672 sert de repère chronologique : elle renvoie aux observations de Jean Richer à Cayenne, et non à une date unique de naissance de la discipline. Les données numériques des exercices sont pédagogiques ; les études de terrain réelles sont identifiées comme telles.',
   chapters: [

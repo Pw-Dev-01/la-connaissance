@@ -11619,4 +11619,280 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-groendland',
+  sortYear: -2500,
+  title: 'Histoire du Groenland',
+  note: 'Six chapitres retracent l’histoire du Groenland, des premiers peuplements connus à la stratégie arctique publiée par le gouvernement groenlandais en 2024. Le repère de 2500 av. J.-C. est approximatif. Les trois premiers chapitres se recoupent dans le temps : les vestiges du nord, de l’ouest et du sud de l’île ne racontent pas tous la même histoire.',
+  chapters: [
+    {
+      id: 'histoire-premiers-peuplements-arctiques',
+      title: 'Les premiers peuplements : ce que révèlent les campements',
+      field: 'Archéologie du Groenland · Vers 2500 av. J.-C. au XIIIe siècle apr. J.-C.',
+      summary: 'Comparer les traditions de Saqqaq, d’Independence I et de Dorset, puis comprendre comment les conditions de conservation influencent notre connaissance des premiers habitants.',
+      lesson: {
+        sections: [
+          'Les plus anciennes traces connues de peuplement remontent à environ 4500 ans. Les archéologues distinguent notamment la tradition de Saqqaq, bien attestée dans l’ouest du Groenland, et celle d’Independence I, reconnue dans le nord et le nord-est. Ces noms désignent des ensembles de vestiges rapprochés par leurs caractéristiques et leur datation. Ils ne nous disent pas comment les habitants se nommaient eux-mêmes. Ils ne désignent pas non plus deux étapes qui se seraient succédé partout sur l’île : leurs débuts sont proches dans le temps.',
+          'Les restes animaux font apparaître des différences entre régions. La chasse en mer occupait une place importante chez les groupes de Saqqaq, tandis que le bœuf musqué était une ressource majeure pour les chasseurs d’Independence I dans le haut Arctique. Un os peut livrer deux informations distinctes : l’espèce aide à identifier les animaux exploités ; la datation au radiocarbone aide à situer le dépôt dans le temps. Dans le nord, des os de bœuf musqué associés aux vestiges d’Independence I donnent ainsi un repère voisin de 2400 av. J.-C.',
+          'À Qeqertasussuk et à Qajaa, dans la baie de Disko, le sol resté gelé a conservé du bois, de l’os, des peaux et des fanons de baleine. Ces matières complètent les outils de pierre, qui résistent mieux à la décomposition. La différence change l’interprétation d’une fouille : sur un site où seule la pierre subsiste, on risque de décrire un outillage beaucoup plus simple que celui dont disposaient les habitants. Les sites gelés permettent donc d’étudier à la fois les techniques de Saqqaq et ce qui manque ailleurs aux archéologues.',
+          'Les vestiges plus tardifs attribués au Dorset ne forment pas une séquence ininterrompue. Au Groenland, le Dorset ancien est documenté approximativement entre 700 av. J.-C. et 200 apr. J.-C. ; le Dorset récent est surtout attesté sur la côte nord-ouest et se prolonge jusque vers le XIIIe siècle. Sur certains sites récents, des foyers disposés en rangées suggèrent des rassemblements temporaires. On peut observer leur disposition ; il est plus difficile d’établir combien de personnes se réunissaient ou à quelle occasion.'
+        ],
+        example: {
+          statement: 'Deux campements livrent des lames de pierre comparables. Dans le premier, le sol gelé a aussi conservé des pièces en bois ; dans le second, aucun bois ne subsiste. Peut-on conclure que seuls les habitants du premier travaillaient le bois ?',
+          calculation: 'Il faut comparer les conditions de conservation avant de comparer les techniques. Le bois peut se décomposer là où la pierre reste intacte.',
+          answer: 'Non. Le premier site atteste le travail du bois. Le second ne permet pas, à lui seul, de déterminer si ses habitants utilisaient ou non ce matériau.'
+        },
+        exercise: {
+          question: 'Pourquoi une frise présentant Saqqaq, Independence I et Dorset comme trois populations qui se remplacent successivement dans tout le Groenland serait-elle trompeuse ?',
+          answer: 'Les premières traditions de Saqqaq et d’Independence I sont en partie contemporaines et documentées dans des régions différentes. Les phases du Dorset ont elles aussi une répartition et une chronologie régionales.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence de subsistance les vestiges font-ils apparaître entre Saqqaq et Independence I ?',
+            answer: 'La chasse en mer occupait une place majeure chez les groupes de Saqqaq ; le bœuf musqué comptait particulièrement pour les chasseurs d’Independence I dans le haut Arctique.'
+          },
+          {
+            question: 'Pourquoi un os de bœuf musqué bien associé à un campement intéresse-t-il l’archéologue au-delà de l’identification de l’animal ?',
+            answer: 'Sa datation au radiocarbone fournit un repère pour situer dans le temps l’activité humaine à laquelle il est associé.'
+          },
+          {
+            question: 'Sur un site du Dorset récent, qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation : une rangée de foyers ou une réunion de plusieurs familles ?',
+            answer: 'La rangée de foyers est observable. Le rassemblement de plusieurs familles est une interprétation de cet aménagement, non un événement dont on connaîtrait directement les participants.'
+          }
+        ],
+        sources: [
+          { title: 'Musée national et Archives du Groenland — The First People', url: 'https://en.nka.gl/museum/exhibitions/the-first-people/' },
+          { title: 'Musée national du Danemark — Saqqaq', url: 'https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/saqqaq/' },
+          { title: 'Musée national du Danemark — Independence I', url: 'https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/independence-i/' },
+          { title: 'Bjarne Grønnow — The Frozen Saqqaq Sites of Disko Bay, West Greenland: Qeqertasussuk and Qajaa', url: 'https://tidsskrift.dk/meddrgroenland_man_soc/article/view/147069' },
+          { title: 'Musée national du Danemark — Late Dorset', url: 'https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/late-dorset/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-etablissements-norrois',
+      title: 'Les établissements norrois : élever, chasser et commercer dans les fjords',
+      field: 'Groenland médiéval · Vers 985 au milieu du XVe siècle',
+      summary: 'Reconstituer la vie des communautés venues d’Islande et distinguer les indices de leur dépeuplement des hypothèses avancées pour l’expliquer.',
+      lesson: {
+        sections: [
+          'Les sources écrites médiévales associent à Érik le Rouge l’installation, vers 985, d’un groupe venu d’Islande. Deux grands ensembles de fermes se constituent. Malgré son nom, l’Établissement de l’Est ne se trouve pas sur la façade orientale de l’île : il occupe des fjords du sud-ouest. L’Établissement de l’Ouest est situé plus au nord, dans la région de l’actuelle Nuuk. Les fermes se concentrent près de l’eau douce et des terrains propices au pâturage, et non à intervalles réguliers le long de la côte.',
+          'Les Norrois élèvent notamment des bovins et des moutons. La laine peut être filée ; les herbages fournissent le fourrage dont dépend le bétail durant l’hiver. Pourtant, décrire ces habitants comme de simples éleveurs ferait disparaître une part importante de leur alimentation : les dépotoirs des fermes contiennent de nombreux os de phoques. La mer les relie aussi à l’Europe, où l’ivoire de morse est recherché. Le troupeau, les prises de chasse et les marchandises exportées répondent donc à des besoins différents au sein d’une même économie.',
+          'Les deux établissements ne se dépeuplent pas au même moment. Les sources situent l’abandon de celui de l’Ouest vers le milieu du XIVe siècle. Dans celui de l’Est, un mariage célébré à l’église de Hvalsey en 1408 est attesté par écrit. Des vestiges archéologiques et des datations au radiocarbone indiquent toutefois que l’occupation s’est poursuivie jusque vers le milieu du XVe siècle. Le mariage date un événement de la vie de la communauté, pas le départ de ses derniers habitants.',
+          'Pourquoi les fermes ont-elles été abandonnées ? Une étude de sédiments lacustres du sud du Groenland a mis en évidence un assèchement progressif et proposé un mécanisme précis : une moindre production d’herbe aurait réduit le fourrage disponible pour l’hiver. D’autres travaux, fondés notamment sur les pollens, accordent à la sécheresse un rôle plus limité dans les changements de végétation observés. Les données permettent de discuter les conditions de l’élevage ; elles ne livrent ni une cause unique de l’abandon ni les raisons du départ de chaque famille.'
+        ],
+        example: {
+          statement: 'Une légende sous une photographie de Hvalsey affirme : « En 1408, les derniers Norrois quittent le Groenland. » Comment la corriger ?',
+          calculation: 'On identifie d’abord l’événement réellement daté par l’écrit, puis on le compare aux indices archéologiques d’une occupation postérieure.',
+          answer: '« Un mariage est célébré à Hvalsey en 1408. Des datations archéologiques indiquent que l’Établissement de l’Est reste occupé après cette date. »'
+        },
+        exercise: {
+          question: 'Que révèlent ensemble une fusaïole, qui sert à filer, et des os de phoques retrouvés sur des sites norrois ?',
+          answer: 'La première renseigne sur le travail des fibres ; les seconds sur l’exploitation des ressources marines. Ces indices complémentaires montrent pourquoi l’élevage ne suffit pas à décrire la vie des fermes.'
+        },
+        exercises: [
+          {
+            question: 'Lequel des deux grands établissements norrois était situé près de l’actuelle Nuuk ?',
+            answer: 'L’Établissement de l’Ouest. Celui de l’Est se trouvait plus au sud, également du côté occidental de l’île.'
+          },
+          {
+            question: 'Comment une diminution des pluies pouvait-elle fragiliser une ferme sans provoquer immédiatement son abandon ?',
+            answer: 'Elle pouvait réduire la quantité de fourrage récoltée pour l’hiver. C’est une contrainte sur l’élevage, pas la preuve que la ferme a été quittée cette année-là.'
+          },
+          {
+            question: 'Les échanges d’ivoire de morse renseignent-ils sur la même activité que les os de phoques trouvés dans les dépotoirs ?',
+            answer: 'Non. L’ivoire documente notamment les échanges avec l’Europe ; les os de phoques renseignent surtout sur la place des ressources marines dans la vie locale.'
+          }
+        ],
+        sources: [
+          { title: 'Musée national et Archives du Groenland — Norse Greenlanders', url: 'https://en.nka.gl/museum/exhibitions/arctic-peasants-norse-greenlanders/' },
+          { title: 'Musée national du Danemark — Norse', url: 'https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/norse/' },
+          { title: 'UNESCO — Kujataa Greenland: Norse and Inuit Farming at the Edge of the Ice Cap', url: 'https://whc.unesco.org/en/list/1536' },
+          { title: 'Kenn Harper — A Wedding at Hvalsey Church', url: 'https://nunatsiaq.com/stories/article/a-wedding-at-hvalsey-church/' },
+          { title: 'Boyang Zhao et ses collègues — Prolonged Drying Trend Coincident with the Demise of Norse Settlement in Southern Greenland', url: 'https://doi.org/10.1126/sciadv.abm4346' },
+          { title: 'Étude des pollens et de la végétation de l’Établissement de l’Est — The Steady Loss', url: 'https://www.sciencedirect.com/science/article/pii/S2950236524000161' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-territoires-inuits',
+      title: 'Les Inuit : parcourir et habiter le territoire au fil des saisons',
+      field: 'Histoire inuite · De l’arrivée des groupes de tradition thuléenne vers 1200 aux échanges du XVIIe siècle',
+      summary: 'Suivre les migrations depuis l’Arctique nord-américain et comprendre, à partir d’une embarcation et d’un territoire de chasse, comment les familles reliaient mer, banquise et intérieur des terres.',
+      lesson: {
+        sections: [
+          'Vers 1200, des groupes issus d’une tradition inuite développée en Alaska atteignent le nord-ouest du Groenland après une progression vers l’est à travers l’Arctique nord-américain. Les archéologues parlent de tradition thuléenne. Ces groupes comptent parmi les ancêtres des Inuit du Groenland. À leur arrivée, des communautés du Dorset récent et des communautés norroises sont encore présentes sur l’île. Ce chevauchement chronologique est établi ; il ne suffit pas, à lui seul, à prouver une rencontre entre les occupants de deux sites particuliers.',
+          'Le qajaq, ou kayak, permet à un chasseur de se déplacer sur l’eau. L’umiaq, embarcation ouverte de plus grande taille, peut transporter plusieurs personnes et leur chargement. Le traîneau à chiens permet quant à lui de circuler sur des surfaces enneigées ou gelées. Le Musée national du Groenland conserve un témoignage matériel de ces déplacements : un umiaq d’environ onze mètres, daté des années 1470 et découvert en 1949 dans la terre de Peary, au nord de l’île. Il documente une capacité de transport que de petites pièces isolées suffiraient difficilement à restituer.',
+          'Le paysage d’Aasivissuit-Nipisat, dans le centre-ouest du Groenland, aide à comprendre l’organisation d’un territoire de chasse. Il relie Nipisat, du côté de la mer, à Aasivissuit, à l’intérieur des terres, près de la calotte glaciaire. Les maisons d’hiver et les traces de chasse au caribou ne renvoient pas à deux économies étrangères l’une à l’autre : des familles pouvaient fréquenter des lieux différents selon les saisons et les ressources. Ce paysage conserve aussi des vestiges antérieurs à l’arrivée thuléenne ; il faut donc dater chaque site avant de l’attribuer à une communauté.',
+          'La mobilité concernait aussi les relations entre groupes. À partir du XVIIe siècle, les sources écrites et archéologiques documentent, dans la moitié sud du pays, des voyages de longue distance liés à la chasse et au commerce, y compris avec des Européens. De grandes maisons communes pouvaient héberger plusieurs familles. Leur association avec ces expéditions est une piste d’interprétation, mais leur adoption et leur abandon n’ont pas suivi partout le même calendrier. La mobilité inuite n’était ni une errance ni la répétition immuable d’un trajet.'
+        ],
+        example: {
+          statement: 'Sur une carte d’Aasivissuit-Nipisat, un élève trace une frontière entre les « habitants de la mer » et les « habitants de l’intérieur ». Quelle autre représentation conviendrait mieux ?',
+          calculation: 'On rapproche les indices côtiers, les lieux de chasse au caribou et les déplacements saisonniers documentés, sans supposer que tous les vestiges sont contemporains.',
+          answer: 'Pour les périodes concernées, des itinéraires saisonniers entre côte et intérieur sont plus instructifs qu’une frontière fixe : plusieurs lieux pouvaient appartenir au territoire fréquenté par les mêmes familles.'
+        },
+        exercise: {
+          question: 'Pourquoi l’année 1949 et les années 1470 ne doivent-elles pas être placées dans la même colonne sur la fiche de l’umiaq de la terre de Peary ?',
+          answer: 'Les années 1470 correspondent à la datation de l’embarcation ; 1949 est l’année de sa découverte. L’une renseigne sur l’histoire inuite, l’autre sur celle de la recherche archéologique.'
+        },
+        exercises: [
+          {
+            question: 'Quelle région du Groenland les premiers groupes de tradition thuléenne atteignent-ils vers 1200 ?',
+            answer: 'Le nord-ouest de l’île, après une migration venue de l’ouest à travers l’Arctique nord-américain.'
+          },
+          {
+            question: 'Pourquoi le qajaq, l’umiaq et le traîneau ne sont-ils pas trois moyens de transport interchangeables ?',
+            answer: 'Les deux embarcations n’ont pas la même capacité ni les mêmes usages ; le traîneau, lui, est adapté aux trajets sur neige ou sur glace.'
+          },
+          {
+            question: 'Que faudrait-il, en plus de dates qui se chevauchent, pour soutenir l’hypothèse d’un contact entre deux communautés ?',
+            answer: 'Il faudrait un indice reliant effectivement les communautés, par exemple un objet de provenance identifiable découvert dans un contexte archéologique bien daté chez l’autre groupe.'
+          }
+        ],
+        sources: [
+          { title: 'Musée national et Archives du Groenland — New People: The Thule Culture', url: 'https://en.nka.gl/museum/exhibitions/new-people-the-thule-culture/' },
+          { title: 'Musée national et Archives du Groenland — Inuit Means of Transport', url: 'https://en.nka.gl/museum/exhibitions/inuit-means-of-transport/' },
+          { title: 'UNESCO — Aasivissuit-Nipisat, terres de chasse inuites entre mer et glace', url: 'https://whc.unesco.org/fr/list/1557' },
+          { title: 'Musée national du Danemark — Thule', url: 'https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/thule/' },
+          { title: 'Musée national et Archives du Groenland — What Do Cultural Monuments Look Like?', url: 'https://en.nka.gl/museum/ancient-monuments/what-do-cultural-monuments-look-like/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-missions-comptoirs-et-presse',
+      title: 'Missions, monopole commercial et naissance d’une presse en groenlandais',
+      field: 'Groenland colonial · De 1721 à 1933',
+      summary: 'Distinguer l’installation d’une mission, le contrôle des échanges et les revendications de souveraineté, puis lire un journal illustré pour retrouver des voix groenlandaises dans les archives coloniales.',
+      lesson: {
+        sections: [
+          'En juillet 1721, le pasteur Hans Egede et ses compagnons s’installent sur une île à l’entrée du fjord de Nuuk, sous la monarchie dano-norvégienne. En 1728, la colonie est transférée sur le site de l’actuelle Nuuk, alors nommé Godthåb. Les deux dates correspondent donc à deux lieux. Le choix initial rapproche la mission de routes déjà fréquentées par les Inuit : le journal d’Egede mentionne dès 1722 le passage de nombreuses embarcations. Ce que les nouveaux arrivants décrivent comme le début d’une colonie est, pour les familles de la région, un nouvel établissement sur un territoire déjà parcouru.',
+          'La mission chrétienne et le commerce se développent ensemble, sans se confondre. En 1774, la Couronne crée la direction royale du commerce du Groenland, connue sous le sigle KGH. Un décret de 1776 renforce son monopole. Pour les chasseurs des zones desservies par les comptoirs, l’enjeu est concret : le pouvoir colonial intervient dans le choix des partenaires autorisés à acheter leurs produits et à leur vendre des marchandises importées. En 1814, le traité de Kiel sépare les couronnes danoise et norvégienne ; le Groenland reste du côté danois.',
+          'Le premier numéro d’Atuagagdliutit paraît à Nuuk le 1er janvier 1861. Fondé à l’initiative de Hinrich Rink, le journal est diffusé gratuitement en groenlandais. Ses illustrations font voisiner des scènes de traîneau, des nouvelles étrangères et des récits traduits. La gravure de Nuuk qui figure en tête du journal est attribuée à l’artiste groenlandais Aron de Kangeq. Lire la page comme un simple message de l’administration ferait donc manquer une question essentielle : qui a choisi le point de vue depuis lequel le lecteur découvre sa propre ville ?',
+          'La représentation locale et la souveraineté internationale suivent deux histoires distinctes. En 1911, deux conseils sont établis, l’un pour le nord et l’autre pour le sud du Groenland. En 1933, la Cour permanente de Justice internationale tranche en faveur du Danemark le différend qui l’oppose à la Norvège au sujet d’une partie du Groenland oriental. L’arrêt répond à une question entre États ; il ne détermine pas quels pouvoirs les habitants exercent dans les conseils ni quelle place ils souhaitent occuper dans le royaume.'
+        ],
+        example: {
+          statement: 'Un historien dispose du journal de Hans Egede et d’un numéro illustré d’Atuagagdliutit. Lequel choisir pour étudier les déplacements près de la mission en 1722, et lequel pour étudier la représentation de Nuuk en 1861 ?',
+          calculation: 'On rapproche la date, l’auteur et le support de chaque document de la question posée. Un témoignage de passage et une image destinée à des lecteurs n’apportent pas le même type de preuve.',
+          answer: 'Le journal d’Egede renseigne sur les embarcations qu’il dit avoir observées en 1722. Le périodique de 1861 permet d’analyser l’image imprimée de Nuuk, notamment la gravure attribuée à Aron de Kangeq.'
+        },
+        exercise: {
+          question: 'Pourquoi la création de la KGH en 1774 et le traité de Kiel en 1814 ne décrivent-ils pas le même changement ?',
+          answer: 'La première réorganise le commerce colonial. Le second règle une question entre couronnes européennes et maintient le Groenland sous la Couronne danoise après la séparation d’avec la Norvège.'
+        },
+        exercises: [
+          {
+            question: 'Quelle erreur commet-on en plaçant la première installation d’Egede en 1721 exactement sur le site de la future ville de Nuuk ?',
+            answer: 'On confond l’île où la mission s’installe en 1721 avec le site où la colonie est transférée en 1728.'
+          },
+          {
+            question: 'Quel document permet de vérifier que des lecteurs disposaient d’un périodique en groenlandais dès le XIXe siècle ?',
+            answer: 'Les numéros conservés d’Atuagagdliutit, dont le premier est daté du 1er janvier 1861.'
+          },
+          {
+            question: 'L’arrêt de 1933 constitue-t-il une consultation des Groenlandais sur leur statut ?',
+            answer: 'Non. Il tranche un différend entre le Danemark et la Norvège sur le Groenland oriental ; il ne s’agit pas d’un vote de la population.'
+          }
+        ],
+        sources: [
+          { title: 'Université de Copenhague — Haabetz Colonie et les noms des premiers établissements coloniaux', url: 'https://names.ku.dk/selectednames/haabetz-colonie/' },
+          { title: 'Trap Greenland — The Colonial Period until the War Years, avec extraits du journal de Hans Egede', url: 'https://trap.gl/en/historie/the-colonial-period-until-the-war-years/' },
+          { title: 'KNI — Chronologie de la direction royale du commerce du Groenland', url: 'https://kni.gl/en/our-history/' },
+          { title: 'Bibliothèque du Congrès des États-Unis — Les premiers numéros illustrés d’Atuagagdliutit', url: 'https://blogs.loc.gov/international-collections/2016/11/atuagagdliutit-the-first-inuit-newspaper-published-in-greenland-kaltdlit-nunt/' },
+          { title: 'Inatsisartut, Parlement du Groenland — Histoire des conseils et du Parlement', url: 'https://inatsisartut.gl/da/om-inatsisartut/historie/' },
+          { title: 'Cour permanente de Justice internationale — Statut juridique du Groenland oriental, arrêt du 5 avril 1933, avec rappel du traité de Kiel', url: 'https://www.jku.at/fileadmin/gruppen/154/Leading_cases/EasternGreenlandcase_ger.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-guerre-integration-et-contestations',
+      title: 'De la guerre mondiale aux revendications d’autonomie',
+      field: 'Groenland au XXe siècle · De 1940 à 1979',
+      summary: 'Mettre en regard l’accord de défense de 1941, l’intégration constitutionnelle de 1953 et l’expérience des habitants pour comprendre ce qui nourrit les revendications d’autonomie.',
+      lesson: {
+        sections: [
+          'L’occupation du Danemark par l’Allemagne le 9 avril 1940 coupe le Groenland de ses autorités métropolitaines. Le 3 mai, les conseils groenlandais réunis à Godhavn réaffirment leur fidélité au roi danois. Le 9 avril 1941, à Washington, le représentant danois Henrik Kauffmann signe avec les États-Unis un accord de défense qui permet notamment l’établissement de bases américaines. Le texte reconnaît expressément la souveraineté danoise : il faut distinguer l’autorisation d’installer des équipements militaires de la cession d’un territoire.',
+          'Après la guerre, les deux conseils régionaux sont réunis en un seul en 1950. En 1953, la nouvelle Constitution danoise intègre le Groenland au royaume et lui assure deux sièges au Folketing, le Parlement danois. Le statut colonial prend ainsi fin sur le plan constitutionnel. Mais élire des représentants au Parlement du royaume ne revient pas à disposer au Groenland d’une assemblée capable de légiférer sur les affaires locales. La différence entre représentation et autonomie devient un enjeu politique.',
+          'L’année 1953 a une autre signification pour les Inughuit du nord-ouest. L’agrandissement de la base aérienne de Thulé entraîne le déplacement forcé des habitants d’Uummannaq, près de la base. La perte ne se réduit pas aux maisons abandonnées : elle concerne aussi l’accès à des territoires de chasse. Des habitants et leurs descendants engageront des recours. Mettre cet épisode en regard de la réforme constitutionnelle montre pourquoi une date qui marque une avancée de la représentation politique peut, dans une communauté précise, évoquer d’abord une dépossession.',
+          'Dans les années 1950 et 1960, les programmes de modernisation portent notamment sur le logement et les infrastructures. Dans le même temps, le critère du lieu de naissance entraîne des écarts de rémunération pour des personnes qui effectuent un travail comparable. Des Groenlandais, dont certains ont étudié au Danemark, contestent ces inégalités. La revendication d’autonomie porte ainsi sur des choix concrets : qui fixe les conditions de travail, qui décide des priorités et devant quelle population les décideurs doivent-ils en répondre ? Ces débats débouchent sur la consultation de 1979.'
+        ],
+        example: {
+          statement: 'Une chronologie ne comporte qu’une entrée pour 1953 : « Les Groenlandais obtiennent deux sièges au Parlement danois. » Quel événement ajouter pour rendre compte de l’histoire du nord-ouest ?',
+          calculation: 'L’échelle du royaume permet de suivre les droits de représentation. À l’échelle locale, il faut aussi examiner les décisions qui touchent les habitations et les territoires de chasse.',
+          answer: 'Ajouter le déplacement forcé des habitants inughuit d’Uummannaq lors de l’agrandissement de la base de Thulé. Les deux faits sont contemporains et éclairent des aspects différents du pouvoir.'
+        },
+        exercise: {
+          question: 'Un lecteur affirme que le Groenland devient américain en 1941. Quelle partie de l’accord de défense contredit directement cette affirmation ?',
+          answer: 'Son préambule reconnaît la souveraineté du Danemark sur le Groenland. L’accord prévoit des droits liés à la défense, pas un transfert de souveraineté aux États-Unis.'
+        },
+        exercises: [
+          {
+            question: 'Que devient en 1950 l’organisation en deux conseils groenlandais instituée en 1911 ?',
+            answer: 'Les conseils du nord et du sud sont réunis en un conseil unique.'
+          },
+          {
+            question: 'Pourquoi les deux sièges au Folketing ne suffisent-ils pas à définir une autonomie interne ?',
+            answer: 'Ces sièges donnent une représentation au Parlement danois. Une autonomie interne suppose aussi des institutions groenlandaises dotées de pouvoirs propres dans des domaines définis.'
+          },
+          {
+            question: 'Quel exemple permet d’expliquer les contestations des années 1960 sans les réduire à une opposition abstraite entre le Groenland et le Danemark ?',
+            answer: 'Les écarts de rémunération liés au lieu de naissance : des travailleurs pouvaient être traités différemment pour un travail comparable. Cette inégalité a nourri des protestations au Groenland.'
+          }
+        ],
+        sources: [
+          { title: 'United States Statutes at Large — Accord relatif à la défense du Groenland du 9 avril 1941', url: 'https://www.govinfo.gov/content/pkg/STATUTE-55/pdf/STATUTE-55-Pg1245.pdf' },
+          { title: 'Inatsisartut, Parlement du Groenland — Historique des institutions représentatives', url: 'https://inatsisartut.gl/da/om-inatsisartut/historie/' },
+          { title: 'Cour européenne des droits de l’homme — Hingitaq 53 et autres c. Danemark, faits et historique de la procédure', url: 'https://hudoc.echr.coe.int/eng?i=001-72219' },
+          { title: 'Institut danois d’études internationales — Greenlanders Displaced by the Cold War: Relocation and Compensation', url: 'https://www.diis.dk/en/research/greenlanders-displaced-by-the-cold-war-relocation-and-compensation' },
+          { title: 'Maria Ackrén — Referendums in Greenland: From Home Rule to Self-Government', url: 'https://popups.uliege.be/1374-3864/index.php?id=1892' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-autonomie-et-autodetermination',
+      title: 'Gouverner au Groenland : autonomie, ressources et autodétermination',
+      field: 'Institutions groenlandaises et relations extérieures · De 1979 à 2024',
+      summary: 'Distinguer trois choix soumis aux électeurs : instaurer une autonomie interne, quitter la Communauté économique européenne et élargir les pouvoirs du Groenland. Aucun de ces votes ne proclame l’indépendance.',
+      lesson: {
+        sections: [
+          'En 1979, après un référendum favorable, le Groenland obtient un régime d’autonomie interne, le Home Rule. Le conseil territorial fait place à une assemblée groenlandaise qui peut adopter des règles dans les domaines pris en charge localement. Le changement ne consiste donc pas seulement à élire davantage de représentants : certaines décisions peuvent désormais être prises au Groenland plutôt qu’à Copenhague. Les transferts de compétences sont progressifs et s’effectuent dans le cadre du royaume du Danemark.',
+          'La pêche donne une portée concrète au débat européen. Le Groenland était entré dans la Communauté économique européenne avec le Danemark en 1973. En 1982, les électeurs groenlandais se prononcent pour le retrait, qui devient effectif en 1985. La maîtrise de l’accès aux ressources halieutiques est au cœur du débat. Sortir de la Communauté ne signifie ni quitter le royaume ni interdire toute pêche étrangère : des accords permettent de négocier les conditions dans lesquelles des navires européens peuvent pêcher dans les eaux groenlandaises.',
+          'Le référendum du 25 novembre 2008 porte sur un nouveau régime d’autonomie. La loi qui le met en œuvre entre en vigueur le 21 juin 2009. Elle reconnaît le peuple groenlandais comme titulaire du droit à l’autodétermination et désigne le groenlandais comme langue officielle. Dans les matières transférées, l’Inatsisartut, le Parlement, exerce le pouvoir législatif et le Naalakkersuisut, le gouvernement, le pouvoir exécutif. Le transfert de la compétence sur les ressources minérales, effectif le 1er janvier 2010, illustre la différence entre la date d’une loi-cadre et celle de sa mise en œuvre dans un secteur précis.',
+          'L’article 21 de la loi de 2009 distingue la décision de principe et sa réalisation. La décision sur l’indépendance appartient au peuple groenlandais. S’il se prononce en sa faveur, le gouvernement danois et le Naalakkersuisut doivent négocier. L’accord qui en résulte requiert le consentement de l’Inatsisartut, l’approbation par référendum au Groenland et le consentement du Folketing danois. Le vote de 2008 ne remplace aucune de ces étapes : il portait sur le régime d’autonomie, non sur un accord d’indépendance.',
+          'En février 2024, le Naalakkersuisut publie sa stratégie arctique pour 2024-2033 sous le mot d’ordre « Rien sur nous sans nous ». Ce document donne à lire la position du gouvernement groenlandais lui-même : il entend participer aux décisions internationales qui concernent le territoire et sa population. Sa nature importe autant que son contenu. Une stratégie énonce des priorités politiques ; contrairement à une loi ou à un traité, sa publication ne transfère pas à elle seule une compétence et ne modifie pas le statut du Groenland.'
+        ],
+        example: {
+          statement: 'Sur une frise, trois étiquettes indiquent : « référendum de 2008 », « entrée en vigueur de la loi en 2009 » et « transfert des ressources minérales en 2010 ». À laquelle faut-il associer la prise en charge effective du secteur minier ?',
+          calculation: 'Le premier repère date la consultation politique ; le deuxième, le cadre juridique général ; le troisième, le transfert d’une compétence déterminée.',
+          answer: 'Au 1er janvier 2010. Le vote de 2008 et la loi de 2009 expliquent le cadre du changement, mais ne datent pas la prise en charge effective de ce secteur.'
+        },
+        exercise: {
+          question: 'Un manuel affirme : « En 2008, les Groenlandais ont voté pour l’indépendance, appliquée en 2009. » Comment réécrire cette phrase ?',
+          answer: 'En 2008, les électeurs groenlandais ont approuvé un régime d’autonomie renforcée, entré en vigueur en 2009. La loi reconnaît leur droit à l’autodétermination et prévoit une procédure distincte pour une éventuelle indépendance.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi 1982 et 1985 sont-elles deux dates correctes, mais non interchangeables, dans l’histoire des relations avec la Communauté économique européenne ?',
+            answer: '1982 est l’année du référendum groenlandais favorable au retrait ; 1985 est celle du retrait effectif.'
+          },
+          {
+            question: 'Dans les matières transférées, quelle est la différence entre l’Inatsisartut et le Naalakkersuisut ?',
+            answer: 'L’Inatsisartut est le Parlement groenlandais, qui adopte les lois ; le Naalakkersuisut est le gouvernement groenlandais, qui exerce le pouvoir exécutif.'
+          },
+          {
+            question: 'Pour savoir ce que le gouvernement groenlandais souhaite sur la scène arctique, puis vérifier la procédure juridique d’indépendance, quels documents faut-il consulter ?',
+            answer: 'La stratégie publiée en 2024 renseigne sur les priorités du gouvernement. Pour la procédure d’indépendance, il faut consulter l’article 21 de la loi sur l’autonomie de 2009.'
+          }
+        ],
+        sources: [
+          { title: 'Maria Ackrén — Referendums in Greenland: From Home Rule to Self-Government', url: 'https://popups.uliege.be/1374-3864/index.php?id=1892' },
+          { title: 'Parlement européen, service de recherche — EU-Greenland Relations in Fisheries', url: 'https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/769534/EPRS_BRI%282025%29769534_EN.pdf' },
+          { title: 'Retsinformation — Loi nº 473 du 12 juin 2009 sur l’autonomie du Groenland, notamment articles 1, 20, 21 et 22', url: 'https://www.retsinformation.dk/eli/lta/2009/473' },
+          { title: 'Services du Premier ministre danois — Régime d’autonomie du Groenland et transfert des compétences', url: 'https://english.stm.dk/the-prime-ministers-office/the-unity-of-the-realm/greenland/' },
+          { title: 'Naalakkersuisut, gouvernement du Groenland — Greenland in the World: Nothing About Us Without Us, stratégie 2024-2033', url: 'https://library.arcticportal.org/2920/' }
+        ]
+      }
+    }
+  ]
+},
 ]
