@@ -11895,4 +11895,264 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-protohistoire',
+  title: 'Protohistoire',
+  note: 'Six chapitres pour étudier les sociétés des âges du Bronze et du Fer en Europe occidentale, principalement sur le territoire de la France actuelle, avec une comparaison en Angleterre. Chaque étude de site distingue ce que les archéologues ont découvert, ce qui permet de le dater et ce que l’on peut en déduire sur la vie des habitants. Les limites chronologiques sont des repères régionaux.',
+  chapters: [
+    {
+      id: 'histoire-reperes-protohistoriques',
+      title: 'Définir et dater la Protohistoire',
+      field: 'Protohistoire · Sources et chronologie · Europe occidentale',
+      summary: 'Distinguer deux usages du mot « Protohistoire », puis comprendre comment les archéologues datent un site sans disposer d’un récit écrit de son occupation.',
+      lesson: {
+        sections: [
+          'Le mot « Protohistoire » ne répond pas toujours à la même question. Dans son sens traditionnel, il désigne la situation de populations qui ne produisent pas elles-mêmes de textes connus, mais dont parlent des contemporains. Dans la chronologie archéologique adoptée ici, il désigne les âges du Bronze et du Fer. La première définition porte sur l’origine des témoignages ; la seconde sert à classer des vestiges. Employer la seconde n’implique donc pas que chaque communauté de l’âge du Bronze ait été décrite par un témoin lettré.',
+          'Pour le territoire de la France actuelle, on peut retenir comme repères arrondis le début de l’âge du Bronze vers 2200 avant notre ère et celui de l’âge du Fer vers 800 avant notre ère. Les archéologues distinguent ensuite un premier et un second âge du Fer, avec une transition située vers 450 avant notre ère dans la chronologie courante. Ces bornes permettent de comparer des sites. Elles ne désignent ni le jour où un artisan a travaillé un nouveau métal pour la première fois, ni celui où les anciennes techniques ont disparu.',
+          'À Étaples et Tubersent, dans le Pas-de-Calais, des fouilles ont révélé plusieurs enclos. Au sud, des fragments de poterie décorée à la cordelette ont contribué à dater un habitat du Bronze ancien. Plus au nord, les tessons recueillis dans un enclos circulaire indiquent le Bronze moyen, attribution confortée par des datations au carbone 14. Les deux méthodes ne datent pas la même chose : la comparaison des céramiques situe un type de vase dans une série connue ; le carbone 14 date un échantillon de matière organique. Il faut donc vérifier le lien entre cet échantillon et l’occupation que l’on cherche à dater.'
+        ],
+        example: {
+          statement: 'À Étaples, l’enclos circulaire du nord est attribué au Bronze moyen. Les chercheurs proposent aussi d’y reconnaître une sépulture dont la partie supérieure a disparu. Ces deux conclusions ont-elles le même degré de certitude ?',
+          calculation: 'Les tessons et les datations au carbone 14 fournissent des indices concordants sur la période. En revanche, dater un fossé circulaire ne suffit pas à établir ce que les habitants avaient aménagé en son centre.',
+          answer: 'La datation au Bronze moyen est mieux étayée que la fonction funéraire. On peut donc dater l’enclos tout en présentant la sépulture comme une hypothèse.'
+        },
+        exercise: {
+          question: 'Une graine carbonisée est retrouvée dans la terre qui comble un fossé. Sa datation donne-t-elle nécessairement celle du creusement du fossé ?',
+          answer: 'Non. La mesure porte sur la graine. Même si celle-ci a été déposée au moment du comblement, le fossé avait déjà été creusé. Il faut distinguer la date de l’échantillon, celle du remplissage et celle de l’aménagement.'
+        },
+        exercises: [
+          {
+            question: 'Quel critère distingue le sens traditionnel de « Protohistoire » de son emploi comme nom de période ?',
+            answer: 'Le premier critère est documentaire : qui a laissé des écrits sur la population étudiée ? Le second est chronologique : à quelle période archéologique attribue-t-on les vestiges ?'
+          },
+          {
+            question: 'Dans le cadre chronologique du chapitre, à quelle période appartient un site daté vers 600 avant notre ère ?',
+            answer: 'Au premier âge du Fer : 600 avant notre ère se situe après le repère de 800 et avant celui de 450 avant notre ère.'
+          },
+          {
+            question: 'Pourquoi serait-il trompeur de dessiner tous les enclos d’Étaples sur un plan présenté comme celui d’un seul village à un moment donné ?',
+            answer: 'Le plan des fouilles réunit des vestiges de plusieurs périodes. L’habitat du Bronze ancien et les enclos du Bronze moyen ne peuvent pas être présentés comme un même village sans preuve de leur contemporanéité.'
+          }
+        ],
+        sources: [
+          { title: 'Ministère de la Culture — Glossaire : Protohistoire', url: 'https://archeologie.culture.gouv.fr/fr/glossary/protohistoire' },
+          { title: 'Inrap — Introduction : âge du Bronze et âge du Fer', url: 'https://multimedia.inrap.fr/archeologie-preventive/periode/8/Age-du-Bronze-et-age-du-Fer' },
+          { title: 'Inrap — L’âge du Fer', url: 'https://www.inrap.fr/l-age-du-fer-10233' },
+          { title: 'Inrap — Les méthodes de datation', url: 'https://www.inrap.fr/magazine/decouverte-de-larcheologie/des-sciences-au-service-dune-discipline/les-methodes-de-datation' },
+          { title: 'Ministère de la Culture — Un site de l’âge du Bronze à Étaples', url: 'https://archeologie.culture.gouv.fr/archeologie-aerienne/fr/un-site-de-lage-du-bronze-etaples' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-bronze-et-depots',
+      title: 'Le bronze, de la circulation du métal aux dépôts de Jenzat',
+      field: 'Protohistoire · Métallurgie et échanges · Âge du Bronze en France',
+      summary: 'Suivre le métal depuis l’approvisionnement des artisans jusqu’à son enfouissement, puis examiner ce que la disposition des objets révèle des gestes accomplis à Jenzat.',
+      lesson: {
+        sections: [
+          'Le bronze est un alliage principalement composé de cuivre et d’étain. Sa fabrication soulève une question de géographie autant que de technique : comment les artisans se procuraient-ils ces deux métaux ? Là où les ressources n’étaient pas disponibles ensemble, il fallait acheminer les matières ou recevoir du métal déjà allié. Une parure découverte dans un village atteste donc que l’objet y est arrivé ; elle ne prouve ni qu’un gisement se trouvait à proximité ni qu’un artisan l’a fabriquée sur place.',
+          'Le métal pouvait aussi être refondu. Une parure usée ou un outil cassé pouvait ainsi fournir la matière d’un nouvel objet. Cette possibilité change la lecture des découvertes : compter les objets conservés ne revient pas à compter tout ce qui a été produit. À l’inverse, lorsqu’une communauté enfouit des objets entiers et que ceux-ci restent en terre, les archéologues retrouvent un choix particulier de pièces, et non un échantillon représentatif de tous les biens qui circulaient.',
+          'À Jenzat, près de Gannat dans l’Allier, les recherches ont mis au jour plusieurs dépôts dans un habitat de hauteur fortifié de la fin de l’âge du Bronze, vers 800 avant notre ère. Dans deux dépôts, des objets avaient été rangés dans des vases en céramique décorés. Le dépôt désigné F17 contenait notamment des parures en forme d’anneau empilées et un galet couleur de miel. L’empilement renseigne sur le geste de rangement. Les chercheurs envisagent une offrande, mais ni le sens donné au galet ni l’occasion précise de l’enfouissement ne se lisent directement dans les objets.'
+        ],
+        example: {
+          statement: 'Un inventaire du dépôt F17 indique « parures annulaires et galet ». Que gagne-t-on à conserver aussi un relevé de leur position avant le prélèvement ?',
+          calculation: 'L’inventaire indique ce qui se trouvait dans le dépôt. Le relevé conserve une information différente : quelles pièces se touchaient, lesquelles étaient empilées et où se trouvait le galet par rapport à elles.',
+          answer: 'Le relevé permet de reconnaître un rangement intentionnel et de le comparer à celui d’autres dépôts. Un inventaire dressé après séparation des pièces ne permettrait pas de restituer cet ordre avec la même assurance.'
+        },
+        exercise: {
+          question: 'Pourquoi la possibilité de refondre le bronze ne suffit-elle pas à identifier les dépôts de Jenzat comme des réserves de métal destinées à un artisan ?',
+          answer: 'La refonte est une propriété du matériau, pas une preuve d’intention. Il faut aussi expliquer le choix de pièces entières, leur ordre et les récipients qui les contenaient. Ces observations ont notamment conduit les chercheurs à envisager des offrandes.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence y a-t-il entre identifier l’alliage d’un bracelet et identifier le lieu de sa fabrication ?',
+            answer: 'Identifier l’alliage renseigne sur la matière du bracelet. Pour localiser la fabrication, il faut d’autres indices, par exemple un atelier ou des vestiges de production associés au même type d’objet.'
+          },
+          {
+            question: 'Quel effet le recyclage peut-il avoir sur notre connaissance des objets cassés ?',
+            answer: 'Les pièces refondues ne subsistent plus sous leur forme initiale. Les fragments retrouvés en fouille ne représentent donc qu’une partie des objets qui ont été cassés.'
+          },
+          {
+            question: 'La présence du galet dans le vase autorise-t-elle à lui attribuer une signification religieuse précise ?',
+            answer: 'Non. Son association avec les parures est documentée. Le sens que les personnes ayant constitué le dépôt donnaient à sa couleur ou à sa présence n’est pas établi.'
+          }
+        ],
+        sources: [
+          { title: 'Inrap — Âge du Bronze', url: 'https://www.inrap.fr/periodes/age-du-bronze' },
+          { title: 'Inrap — Frise chronologique : âge du Bronze', url: 'https://frise-chronologique.inrap.fr/age-du-bronze' },
+          { title: 'Pierre-Yves Milcent et collaborateurs — Jenzat : un grand site à multiples dépôts métalliques de la fin de l’âge du Bronze', url: 'https://inrap.hal.science/hal-04283597v1' },
+          { title: 'CNRS Images et laboratoire TRACES — Fouille sur le site d’un habitat fortifié de l’âge du Bronze dans l’Allier', url: 'https://images.cnrs.fr/photo/20210138_0072' },
+          { title: 'CNRS Images et laboratoire TRACES — Galet et parures du dépôt F17', url: 'https://images.cnrs.fr/photo/20210138_0019' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-maisons-de-must-farm',
+      title: 'Habiter et travailler au bord de l’eau à Must Farm',
+      field: 'Protohistoire · Habitat, alimentation et textiles · Bronze final en Angleterre, vers 850 avant notre ère',
+      summary: 'Reconstituer la vie domestique à partir de maisons sur pilotis dont le contenu est tombé dans une rivière lors d’un incendie.',
+      lesson: {
+        sections: [
+          'À Must Farm, dans l’est de l’Angleterre, des maisons circulaires en bois avaient été élevées sur des pilotis au-dessus d’un cours d’eau peu profond. Des passerelles reliaient certaines maisons. Selon l’équipe de fouille, l’habitat n’avait été occupé qu’environ neuf mois à un an lorsqu’un incendie a provoqué l’effondrement des planchers. Les objets sont alors tombés dans la rivière. Le courant lent les a peu dispersés, tandis que la carbonisation de certaines matières et leur enfouissement dans des sédiments gorgés d’eau ont favorisé leur conservation.',
+          'Dans la maison appelée « structure 1 », les chercheurs ont repéré au nord-ouest un groupe de pots et de récipients en bois. Au sud-est se trouvaient plutôt des textiles et des faisceaux de fibres. C’est la répartition de ces ensembles, et pas seulement la présence de chaque objet, qui suggère un espace consacré aux préparations alimentaires et un autre au travail des fibres. Le plan indique où se concentraient certains gestes ; il ne suffit pas à restituer des pièces séparées par des cloisons.',
+          'Les vestiges corrigent aussi une idée que pourrait suggérer le paysage : habiter au-dessus de l’eau ne signifiait pas vivre uniquement de la rivière. Certains récipients contenaient encore des grains ou des restes alimentaires. Les textiles comprenaient de fines étoffes de lin, plante cultivée dont les fibres avaient été préparées, filées et tissées. Une maison sur pilotis donne ainsi accès à des activités menées sur la terre ferme. En revanche, ces découvertes ne localisent pas les champs d’où provenaient les récoltes.'
+        ],
+        example: {
+          statement: 'Des textiles et des fibres sont regroupés sous le même côté d’une maison effondrée. Pourquoi faut-il connaître la force du courant avant d’y situer une activité textile ?',
+          calculation: 'Si l’eau avait transporté les objets loin de leur point de chute, le regroupement pourrait s’être formé après l’incendie. À Must Farm, le faible courant et la conservation des ensembles sous les maisons rendent cette explication moins probable.',
+          answer: 'Le regroupement est un bon indice de l’emplacement du travail ou du rangement des fibres. Sa valeur dépend à la fois des objets identifiés et de ce qui leur est arrivé après la chute du plancher.'
+        },
+        exercise: {
+          question: 'Sur un autre site du Bronze final, les archéologues retrouvent des poteries mais aucun panier ni tissu. Peut-on en conclure que ses habitants ne travaillaient pas les fibres ?',
+          answer: 'Non. Il faut d’abord comparer les conditions de conservation. À Must Farm, les matières végétales ont bénéficié de circonstances inhabituelles ; sur un sol où elles se décomposent, la même activité peut laisser beaucoup moins de traces.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi le contenu d’une maison incendiée après une brève occupation diffère-t-il d’une accumulation de déchets formée sur plusieurs générations ?',
+            answer: 'L’effondrement a réuni des objets présents dans la maison au même moment. Un amas de déchets constitué sur une longue durée peut mêler des objets qui n’ont jamais servi ensemble.'
+          },
+          {
+            question: 'Que révèle une étoffe de lin que la seule présence de la plante ne permettrait pas d’établir ?',
+            answer: 'L’étoffe atteste une transformation des fibres en fils, puis un tissage. La plante seule ne suffirait pas à démontrer ces étapes de fabrication.'
+          },
+          {
+            question: 'Que faudrait-il vérifier avant de présenter la structure 1 comme le modèle de toutes les maisons du village ?',
+            answer: 'Il faudrait comparer les plans et la répartition des objets dans les autres maisons. Une organisation bien documentée dans l’une n’établit pas que tous les foyers répartissaient leurs activités de la même manière.'
+          }
+        ],
+        sources: [
+          { title: 'Cambridge Archaeological Unit — Must Farm : présentation et organisation des maisons', url: 'https://www.mustfarm.com/bronze-age-settlement/about/' },
+          { title: 'Université de Cambridge — Objects from the Must Farm Site', url: 'https://www.arch.cam.ac.uk/research/projects/current-projects/must-farm-project/objects-must-farm-site' },
+          { title: 'Mark Knight et collaborateurs — The Must Farm pile-dwelling settlement, Antiquity, 2019', url: 'https://doi.org/10.15184/aqy.2019.38' },
+          { title: 'McDonald Institute for Archaeological Research — Must Farm pile-dwelling settlement, volume 2 : Specialist reports, 2024', url: 'https://doi.org/10.17863/CAM.106698' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-vix-et-mont-lassois',
+      title: 'La Dame de Vix et les pouvoirs du premier âge du Fer',
+      field: 'Protohistoire · Pratiques funéraires et hiérarchies sociales · Bourgogne, fin du premier âge du Fer',
+      summary: 'Lire ensemble une tombe à char, un vase de banquet et un habitat fortifié pour comprendre les indices de pouvoir dans la vallée de la Seine.',
+      lesson: {
+        sections: [
+          'Au pied du mont Lassois, en Côte-d’Or, la tombe découverte à Vix en 1953 contenait les restes d’une femme déposée sur un char, un torque en or porté au cou et un cratère monumental en bronze. Un tumulus, butte de terre et de pierres, recouvrait la chambre funéraire. Le mobilier et le monument témoignent des moyens consacrés aux funérailles de cette femme. L’expression « princesse de Vix » traduit le caractère exceptionnel de sa sépulture ; ce n’est pas un titre politique transmis par un texte contemporain.',
+          'Le cratère mesure 1,64 mètre de haut. Sa panse a été façonnée par martelage d’une seule tôle, tandis que ses grandes anses ont été moulées séparément. Dans le monde grec, le cratère servait à mélanger l’eau et le vin lors des banquets. Les comparaisons techniques et stylistiques conduisent le musée du Pays Châtillonnais à proposer une fabrication vers 530 avant notre ère dans un atelier grec du sud de l’Italie. Cette attribution reste une hypothèse de provenance. La découverte en Bourgogne ne dit pas par quelles mains le vase est passé, ni s’il est arrivé comme achat ou comme présent.',
+          'La tombe prend un autre sens lorsqu’on regarde le sommet qui la domine. Des remparts protégeaient l’agglomération du mont Lassois ; les fouilles y ont identifié de grands bâtiments dont une extrémité est arrondie, ainsi que des greniers. Les greniers renseignent sur le stockage, les remparts sur le travail collectif mobilisé et la tombe sur la distinction accordée à une personne. Leur réunion étaye l’interprétation du site comme un centre de pouvoir. Elle n’identifie pas la défunte comme propriétaire des réserves ou comme dirigeante de toute la vallée.'
+        ],
+        example: {
+          statement: 'Un cartel de musée indique : « Cratère probablement fabriqué vers 530 avant notre ère. » Peut-on reprendre cette date comme année des funérailles de la Dame de Vix ?',
+          calculation: 'La date proposée concerne le travail de l’atelier. Le dépôt dans la tombe est un autre événement, qui suppose que le vase ait déjà été fabriqué et transporté.',
+          answer: 'Non. La fabrication fournit un repère antérieur ou, au plus tôt, contemporain du dépôt. Elle ne mesure pas le temps pendant lequel le vase a circulé ou a été conservé avant les funérailles.'
+        },
+        exercise: {
+          question: 'Réécrivez cette affirmation en séparant découverte et interprétation : « Le torque en or prouve que la Dame de Vix était reine. »',
+          answer: 'Un torque en or accompagnait la défunte. Avec le char, le cratère et le tumulus, il indique un traitement funéraire exceptionnel, compatible avec un rang social élevé. Ces indices ne suffisent pas à établir un titre de reine.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi un grand vase en bronze peut-il appartenir à une tombe de l’âge du Fer ?',
+            answer: 'L’âge du Fer est le nom d’une période, non la liste exclusive des matériaux employés. Le cratère de Vix montre précisément que le bronze restait utilisé pour une vaisselle de prestige.'
+          },
+          {
+            question: 'Qu’apprend-on de la comparaison entre la panse et les anses du cratère ?',
+            answer: 'Les artisans ont combiné plusieurs techniques dans le même ouvrage : le martelage pour la panse et le moulage pour les anses. On peut donc étudier la fabrication du vase à partir de ses différentes parties.'
+          },
+          {
+            question: 'Quelle différence y a-t-il entre connaître l’usage d’un cratère dans les banquets grecs et connaître celui du cratère de Vix en Bourgogne ?',
+            answer: 'Le premier usage est documenté pour cette catégorie de récipient. À Vix, le contexte établit que cet exemplaire a été déposé dans une tombe ; il ne révèle pas toutes les occasions où il aurait servi auparavant.'
+          }
+        ],
+        sources: [
+          { title: 'Musée du Pays Châtillonnais — La découverte du trésor de Vix et le cratère', url: 'https://www.musee-vix.fr/fr/visite-collection/7' },
+          { title: 'Inrap — Nouvelle fouille de la tombe de Vix : derniers résultats', url: 'https://www.inrap.fr/nouvelle-fouille-de-la-tombe-de-vix-derniers-resultats-15043' },
+          { title: 'Inrap — Frise chronologique : âge du Fer, structures sociales', url: 'https://frise-chronologique.inrap.fr/age-du-fer' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-echanges-et-ecritures-de-lattara',
+      title: 'Amphores et alphabets dans le port de Lattara',
+      field: 'Protohistoire · Commerce et pratiques de l’écrit · Languedoc, de la fin du VIe au IIe siècle avant notre ère',
+      summary: 'Comparer les importations successives du port de Lattara et déchiffrer ce que les inscriptions sur céramique révèlent des langues pratiquées sur place.',
+      lesson: {
+        sections: [
+          'À Lattara, sur le site de l’actuelle Lattes près de Montpellier, les archéologues suivent les échanges grâce à des récipients dont ils peuvent comparer la forme et la pâte. Entre environ 525 et 475 avant notre ère, la majorité des amphores de l’habitat ancien provient d’Étrurie. Ces amphores servaient au transport du vin. Mais les importations ne se limitent pas aux contenants de transport : des bols, des mortiers et des vases de cuisson étrusques côtoient des poteries locales. La cuisine et la table documentent ainsi des contacts que la seule étude des cargaisons laisserait de côté.',
+          'Vers 475 avant notre ère, un incendie touche les quartiers occupés par des Étrusques. Les niveaux suivants livrent moins de produits étrusques et davantage d’amphores de Marseille. La céramique de luxe produite dans la région d’Athènes pouvait elle aussi parvenir à Lattara par l’intermédiaire de Marseille. Il faut donc distinguer le lieu de fabrication d’un objet, le port qui l’a redistribué et le lieu où il a été utilisé. La succession de l’incendie et du changement commercial ne suffit pas, à elle seule, à expliquer la cause du sinistre.',
+          'Les inscriptions révèlent une chronologie différente de celle des marchandises. À Lattara, des graffites en lettres étrusques sont attestés dès la fin du VIe siècle avant notre ère, puis des graffites grecs à partir du milieu du Ve siècle. À la fin du IIIe siècle apparaît notamment l’usage de noter sur des vases des noms celtiques en caractères grecs : on parle d’inscriptions gallo-grecques. Deux abécédaires, datés de la fin du IIIe et du début du IIe siècle, apportent un indice d’apprentissage local. Ils ne permettent pas de chiffrer la proportion d’habitants qui savaient lire.'
+        ],
+        example: {
+          statement: 'Sur un vase de Lattara, un nom celtique est tracé avec des lettres grecques. Faut-il le décrire comme un nom grec ?',
+          calculation: 'On distingue la langue à laquelle appartient le nom et l’alphabet choisi pour en noter les sons. Un même alphabet peut servir à écrire plusieurs langues.',
+          answer: 'Il s’agit d’un nom celtique écrit en alphabet grec, donc d’une inscription gallo-grecque. Les lettres employées ne suffisent pas non plus à déterminer l’origine de la personne qui les a tracées.'
+        },
+        exercise: {
+          question: 'Un vase fabriqué dans la région d’Athènes est retrouvé à Lattara. Pourquoi ne suffit-il pas à prouver qu’un navire a relié directement les deux villes ?',
+          answer: 'Le lieu de fabrication et le lieu de découverte sont deux points connus, pas un itinéraire complet. La redistribution de céramiques attiques par Marseille fournit précisément un autre trajet possible.'
+        },
+        exercises: [
+          {
+            question: 'Quel changement observe-t-on dans les amphores de Lattara après environ 475 avant notre ère ?',
+            answer: 'Les amphores étrusques deviennent moins fréquentes et celles de Marseille prennent une place importante. La comparaison porte sur des ensembles successifs, pas sur un vase isolé.'
+          },
+          {
+            question: 'Que permet d’étudier un mortier de cuisine importé que ne documente pas de la même façon une amphore à vin ?',
+            answer: 'L’amphore renseigne surtout sur le transport d’une denrée. Le mortier permet aussi d’étudier l’équipement utilisé pour préparer les aliments dans l’habitat.'
+          },
+          {
+            question: 'Pourquoi un abécédaire constitue-t-il un meilleur indice d’apprentissage qu’un vase importé portant déjà une inscription ?',
+            answer: 'Une suite de lettres reproduite dans l’ordre correspond à un exercice d’écriture possible. Une inscription arrivée sur un vase déjà marqué atteste d’abord la circulation de cet objet, pas nécessairement un apprentissage sur place.'
+          }
+        ],
+        sources: [
+          { title: 'Ministère de la Culture — Lattara : les premiers temps de la cité', url: 'https://archeologie.culture.gouv.fr/lattara/fr/les-premiers-temps-de-la-cite' },
+          { title: 'Ministère de la Culture — Lattara : une période de mutations', url: 'https://archeologie.culture.gouv.fr/lattara/fr/une-periode-de-mutations' },
+          { title: 'Ministère de la Culture — Lattara : l’écriture', url: 'https://archeologie.culture.gouv.fr/lattara/fr/lecriture' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-bibracte-et-transition-romaine',
+      title: 'Bibracte, une capitale gauloise avant et après la conquête',
+      field: 'Protohistoire · Ville, artisanat et pouvoir · Morvan, IIe et Ier siècles avant notre ère',
+      summary: 'Croiser les fouilles de Bibracte et le récit de César pour distinguer le fonctionnement d’une ville gauloise, les événements de la conquête et le déplacement ultérieur de la capitale.',
+      lesson: {
+        sections: [
+          'Sur le mont Beuvray, dans le Morvan, Bibracte était la capitale des Éduens. C’est un oppidum, ici une agglomération fortifiée de la fin de l’âge du Fer. Les remparts donnent le contour de la ville, mais ce sont la voie principale, les habitations, les espaces publics et les quartiers de production qui renseignent sur son fonctionnement. Derrière la porte du Rebout, des générations d’artisans ont travaillé le fer et les alliages de cuivre. Ils ont notamment produit des fibules, agrafes servant à fixer les vêtements. Ces ateliers montrent que le site n’était pas seulement un refuge.',
+          'Bibracte est aussi connue par un auteur antique identifiable. Au livre VII de la Guerre des Gaules, César rapporte qu’une assemblée réunie à Bibracte en 52 avant notre ère confirme le commandement de Vercingétorix. Le texte nomme des acteurs et rapporte une décision que la fouille d’une rue ne saurait restituer. Son auteur est toutefois le chef romain engagé dans le conflit. Son récit éclaire les alliances qui l’intéressent, tandis que les ateliers et les monnaies retrouvés sur place documentent des activités qui ne se résument pas à la guerre.',
+          'L’année 52 avant notre ère n’est pas celle de la disparition de Bibracte. Au lieu-dit le Parc aux Chevaux, les recherches ont distingué plusieurs états de construction au cours du Ier siècle avant notre ère. Sous une grande terrasse maçonnée, par exemple, subsistent les traces de bâtiments et de caves en bois. C’est dans les décennies qui encadrent le changement d’ère que la population se déplace vers Augustodunum, l’actuelle Autun. Certains lieux de culte du mont Beuvray restent fréquentés. Une bataille, la transformation d’un quartier et le transfert d’une capitale ont donc trois chronologies distinctes.'
+        ],
+        example: {
+          statement: 'Deux documents sont proposés pour une exposition : le récit de l’assemblée de 52 avant notre ère et le plan des ateliers derrière la porte du Rebout. Lequel choisir pour expliquer comment Bibracte exerçait son rôle de capitale ?',
+          calculation: 'Le texte apporte la preuve d’une réunion politique dans la ville. Le plan et les découvertes d’atelier montrent la concentration durable d’artisans près d’un accès important. Aucun des deux documents ne répond seul aux deux questions.',
+          answer: 'Il faut les présenter ensemble, avec des légendes distinctes : l’un documente un événement politique daté, l’autre une fonction économique exercée sur plusieurs générations.'
+        },
+        exercise: {
+          question: 'Au Parc aux Chevaux, une terrasse maçonnée recouvre les traces de caves en bois. Que peut-on conclure de cette superposition sans disposer d’une date écrite ?',
+          answer: 'Les caves sont antérieures à la terrasse qui les recouvre. La superposition établit un ordre relatif ; elle ne donne ni l’année du chantier ni l’identité de la personne qui l’a décidé.'
+        },
+        exercises: [
+          {
+            question: 'Quels vestiges permettent de décrire Bibracte comme une ville plutôt que comme une simple enceinte ?',
+            answer: 'À l’intérieur des remparts, les archéologues ont reconnu une voie principale, des habitations, des espaces publics et des ateliers. Leur organisation montre que l’enceinte abritait plusieurs activités urbaines.'
+          },
+          {
+            question: 'Quelle précaution faut-il prendre en utilisant César pour étudier les Éduens ?',
+            answer: 'Il faut préciser que César écrit en acteur de la conquête. Son récit peut renseigner sur une assemblée ou une alliance sans représenter le point de vue des Éduens ni décrire l’ensemble de leur vie sociale.'
+          },
+          {
+            question: 'Comment corriger la phrase : « Après la victoire romaine de 52 avant notre ère, le mont Beuvray est immédiatement déserté » ?',
+            answer: 'Bibracte reste occupée après 52. Le déplacement vers Augustodunum intervient dans les décennies qui encadrent le changement d’ère, et certains lieux de culte continuent d’être fréquentés sur le mont Beuvray.'
+          }
+        ],
+        sources: [
+          { title: 'Bibracte — Bibracte à travers les âges', url: 'https://www.bibracte.fr/bibracte-travers-les-ages' },
+          { title: 'Bibracte — Un site archéologique et naturel', url: 'https://www.bibracte.fr/un-site-archeologique-et-naturel' },
+          { title: 'Bibracte — Chantiers de fouilles 2025 : le quartier du Parc aux Chevaux', url: 'https://www.bibracte.fr/zoom-sur-les-chantiers-de-fouilles-2025' },
+          { title: 'Jules César — Guerre des Gaules, livre VII, chapitre 63, texte traduit dans la Bibliotheca Classica Selecta de l’UCLouvain', url: 'https://bcs.fltr.ucl.ac.be/CAES/BGVII.html' }
+        ]
+      }
+    }
+  ]
+},
 ]
