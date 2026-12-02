@@ -1,13 +1,4 @@
-﻿// Data PALÉONTOLOGIE — structure commune à toutes les disciplines :
-// window.courseCatalog = [ { id, title, note, chapters: [ { id, number, title, field, summary, lesson } ] } ]
-// Lu tel quel par catalogue.js et cours.js (fichiers communs, à ne plus modifier).
-//
-// Format d'une leçon (tous les champs sont facultatifs) :
-//   heading + content (HTML)  |  sections (paragraphes)  |  fiche [[libellé, valeur]]
-//   formula {label, text}  |  equationDetails [...]  |  example {statement, calculation, answer}
-//   exercises [{question, answer}]  |  sources [{title, url}]  |  sourcesHeading
-
-window.courseDiscipline = 'paléontologie';
+﻿
 
 window.courseCatalog = [
 
@@ -4723,277 +4714,6 @@ window.courseCatalog = [
   ]
 },
 
-
-
-
-
-
-
- 
-{
-  id: 'geologie-radiometrie',
-  title: 'Géologie radiométrie',
-  note: 'Six chapitres pour passer d’une mesure isotopique à une conclusion géologique : comprendre la décroissance radioactive, lire une isochrone, dater des zircons et des éruptions, calibrer un âge au carbone 14 et encadrer l’âge d’un niveau fossilifère. Les jeux de données construits pour les exercices sont distingués des résultats publiés.',
-  chapters: [
-    {
-      id: 'geologie-decroissance-radioactive',
-      title: 'Décroissance radioactive : quel événement date-t-on ?',
-      field: 'Géochronologie · Demi-vie, système fermé et âge de refroidissement',
-      summary: 'Relier la proportion d’isotope parent à une durée, puis déterminer si cette durée remonte à la cristallisation d’un minéral, à son refroidissement ou à un événement ultérieur.',
-      lesson: {
-        sections: [
-          'Deux isotopes d’un même élément ont le même nombre de protons, mais des nombres de neutrons différents. Lorsqu’un isotope radioactif, dit parent, se désintègre, il donne naissance à un noyau fils. On ne peut pas prévoir quand un noyau particulier se désintégrera. En revanche, pour un grand nombre de noyaux parents, la quantité restante suit une loi de décroissance : N(t) = N₀ × exp(−λt). N₀ désigne la quantité initiale, t la durée écoulée et λ la constante de désintégration.',
-          'La demi-vie T est la durée au bout de laquelle il reste la moitié des noyaux parents initiaux : T = ln(2) / λ. À chaque demi-vie, c’est la moitié de la quantité restante qui disparaît, et non la moitié de la quantité de départ. Il reste donc un quart des noyaux après deux demi-vies et un huitième après trois. Pour calculer une durée en années, il faut exprimer λ en années⁻¹.',
-          'Dans une roche, la quantité initiale de parent n’est généralement pas connue. Pour un couple simple où chaque parent désintégré produit un fils stable, on peut la reconstituer si le système est resté fermé : N₀ = P + D*, où P est la quantité de parent encore présente et D* la quantité de fils produite depuis la fermeture. On obtient alors t = ln(1 + D*/P) / λ. La distinction entre fils total et fils radiogénique est décisive : compter comme produit sur place un isotope fils déjà présent au départ conduirait à surestimer l’âge.',
-          'Un système est dit fermé lorsque les échanges avec l’extérieur sont négligeables pour les isotopes considérés. Un cristal peut déjà exister alors que la diffusion laisse encore s’échapper une partie de l’isotope fils. Dans ce cas, l’âge mesuré peut dater le refroidissement plutôt que la cristallisation. La température de fermeture effective dépend notamment de la vitesse de refroidissement et de la distance que les atomes doivent parcourir pour sortir du domaine analysé. Deux minéraux d’une même roche peuvent ainsi enregistrer des étapes différentes de son histoire.'
-        ],
-        example: {
-          statement: 'Dans un modèle fictif, un isotope a une demi-vie de 20 millions d’années. Un minéral fermé contient aujourd’hui trois noyaux fils produits depuis la fermeture pour chaque noyau parent restant. Depuis combien de temps est-il fermé ?',
-          calculation: 'Pour une unité de parent restante, trois unités se sont désintégrées. La fraction de parent conservée est donc 1 / (1 + 3) = 1/4. Il a fallu deux demi-vies pour atteindre cette fraction : 2 × 20 = 40.',
-          answer: 'La fermeture remonte à 40 millions d’années, soit 40 Ma. Le calcul ne démontre pas que le minéral a cristallisé à cette date.'
-        },
-        exercise: {
-          question: 'Un cristal contient autant de noyaux fils que de noyaux parents. Peut-on en conclure qu’une demi-vie s’est écoulée ?',
-          answer: 'Pas à partir de ce seul constat. La conclusion vaut pour le modèle simple si le système est resté fermé et si les noyaux fils comptés ont tous été produits depuis la fermeture. Une composante initiale inconnue empêche cette déduction.'
-        },
-        exercises: [
-          {
-            question: 'Après trois demi-vies, quelle fraction du parent initial s’est désintégrée ?',
-            answer: 'Il reste 1/8 du parent initial ; la fraction désintégrée est donc 7/8, soit 87,5 %.'
-          },
-          {
-            question: 'Si un minéral perd une partie du fils radiogénique sans perdre de parent, dans quel sens son âge apparent varie-t-il ?',
-            answer: 'Il paraît trop jeune : le rapport D*/P diminue et le modèle fermé attribue ce rapport à une durée plus courte.'
-          },
-          {
-            question: 'Deux minéraux d’une même roche donnent des âges distincts. Quelle hypothèse examiner avant de conclure à une erreur de mesure ?',
-            answer: 'Il faut examiner si les deux systèmes isotopiques se sont fermés à des moments différents du refroidissement de la roche.'
-          }
-        ],
-        sources: [
-          { title: 'U.S. Geological Survey — Geologic Time: Radiometric Time Scale', url: 'https://pubs.usgs.gov/gip/geotime/radiometric.html' },
-          { title: 'Pieter Vermeesch, University College London — Isotope Geology, Part I: Radiometric Geochronology', url: 'https://pieter-vermeesch.es.ucl.ac.uk/geotopes/index.html' },
-          { title: 'U.S. Geological Survey — Thermochronology: Applications to Tectonics, Petrology, and Stratigraphy', url: 'https://pubs.usgs.gov/of/1991/0565/report.pdf' }
-        ]
-      }
-    },
-    {
-      id: 'geologie-isochrones-rubidium-strontium',
-      title: 'Isochrones rubidium–strontium : déduire un âge de plusieurs minéraux',
-      field: 'Géochimie isotopique · Rapports isotopiques, régression et composition initiale',
-      summary: 'Construire une droite qui permet d’estimer à la fois un âge et la composition initiale du strontium, puis vérifier que les minéraux justifient une interprétation commune.',
-      lesson: {
-        sections: [
-          'Le rubidium 87, noté ⁸⁷Rb, se désintègre en strontium 87, noté ⁸⁷Sr. Or un minéral peut contenir du ⁸⁷Sr dès sa formation. La méthode des isochrones exploite une différence entre minéraux issus d’un même réservoir homogène : ils peuvent partager le même rapport initial ⁸⁷Sr/⁸⁶Sr tout en incorporant des proportions différentes de rubidium et de strontium. Le ⁸⁶Sr, stable et non produit par cette désintégration, sert de référence commune.',
-          'Pour chaque minéral, on porte en abscisse le rapport actuel x = ⁸⁷Rb/⁸⁶Sr et en ordonnée le rapport actuel y = ⁸⁷Sr/⁸⁶Sr. Si les minéraux avaient le même rapport initial, se sont fermés au même moment et sont restés fermés, leurs compositions vérifient y = b + mx. L’ordonnée à l’origine b donne le rapport initial ⁸⁷Sr/⁸⁶Sr. La pente m vaut exp(λt) − 1 : à durée égale, un minéral plus riche en parent par rapport au ⁸⁶Sr a produit davantage de ⁸⁷Sr par unité de ⁸⁶Sr.',
-          'La pente s’estime mieux si les minéraux couvrent une gamme assez large de rapports ⁸⁷Rb/⁸⁶Sr. Les deux axes étant mesurés avec incertitude et partageant un même dénominateur, leurs erreurs peuvent être corrélées. Une régression adaptée en tient compte. Si les points s’écartent de la droite davantage que ne le prévoient les incertitudes annoncées, il faut examiner les données et les minéraux plutôt que publier la pente comme si chacun avait enregistré le même événement.',
-          'Le sens géologique de la droite se teste indépendamment du calcul. Des minéraux prélevés côte à côte ne sont pas nécessairement de la même génération. Inversement, un événement métamorphique peut réhomogénéiser le strontium entre plusieurs minéraux : l’isochrone qui s’établit après leur nouvelle fermeture peut alors dater cet épisode et non la formation initiale de la roche. L’examen des textures aide à choisir entre ces interprétations.'
-        ],
-        example: {
-          statement: 'Dans un jeu fictif sans incertitudes de mesure, trois minéraux donnent les couples (x ; y) suivants : (0,5 ; 0,7075), (1,5 ; 0,7145) et (2,5 ; 0,7215). On adopte pour l’exercice λ ≈ 1,4 × 10⁻¹¹ an⁻¹. Quel âge et quel rapport initial obtient-on ?',
-          calculation: 'La pente vaut (0,7215 − 0,7075) / (2,5 − 0,5) = 0,0070. L’ordonnée à l’origine vaut 0,7075 − 0,0070 × 0,5 = 0,7040. L’âge se calcule par t = ln(1,0070) / λ, soit environ 5,0 × 10⁸ ans avec la constante arrondie.',
-          answer: 'Le modèle donne un âge d’environ 500 Ma et un rapport initial ⁸⁷Sr/⁸⁶Sr de 0,7040, sans unité. On n’a pas supposé que les minéraux étaient initialement dépourvus de ⁸⁷Sr.'
-        },
-        exercise: {
-          question: 'Deux minéraux définissent parfaitement une droite. Pourquoi chercher un troisième minéral ou davantage ?',
-          answer: 'Deux points distincts en abscisse définissent toujours une droite. Des points supplémentaires permettent de vérifier si une relation commune reste compatible avec des mesures indépendantes et leurs incertitudes.'
-        },
-        exercises: [
-          {
-            question: 'Une ordonnée à l’origine de 0,7040 signifie-t-elle que 70,40 % des atomes de strontium étaient du ⁸⁷Sr ?',
-            answer: 'Non. C’est un rapport entre deux isotopes, ⁸⁷Sr et ⁸⁶Sr, et non la proportion de ⁸⁷Sr parmi tous les atomes de strontium.'
-          },
-          {
-            question: 'Pourquoi plusieurs analyses très précises mais presque identiques en abscisse donnent-elles une pente mal contrainte ?',
-            answer: 'L’écart horizontal est trop faible : une petite variation des ordonnées compatible avec les incertitudes peut alors modifier fortement la pente.'
-          },
-          {
-            question: 'Le minéral le plus éloigné de la droite présente une bordure d’altération. Faut-il simplement supprimer son analyse ?',
-            answer: 'Non. Il faut examiner si la mesure porte sur la bordure, sur le cœur préservé ou sur les deux, puis justifier la manière dont l’analyse est utilisée. L’écart peut renseigner sur un échange postérieur.'
-          }
-        ],
-        sources: [
-          { title: 'Pieter Vermeesch, University College London — Simple parent-daughter pairs : méthode Rb–Sr et isochrones', url: 'https://pieter-vermeesch.es.ucl.ac.uk/geotopes/indexch4.html' },
-          { title: 'Oliver Nebel — Rb–Sr Dating', url: 'https://researchmgt.monash.edu/ws/portalfiles/portal/296609599/296609450_oa.pdf' },
-          { title: 'Villa et al. — IUPAC-IUGS recommendation on the half life of ⁸⁷Rb', url: 'https://www.sciencedirect.com/science/article/pii/S0016703715003208' },
-          { title: 'Pieter Vermeesch — Errorchrons and anchored isochrons in IsoplotR', url: 'https://gchron.copernicus.org/articles/6/397/2024/' }
-        ]
-      }
-    },
-    {
-      id: 'geologie-zircons-uranium-plomb',
-      title: 'Zircons et uranium–plomb : de la cristallisation à l’âge maximal d’un dépôt',
-      field: 'Géochronologie U–Pb · Concordia, pertes de plomb et zircons détritiques',
-      summary: 'Comparer deux chronomètres dans un zircon et distinguer l’âge d’un cristal de celui de la cendre ou du grès qui le contient.',
-      lesson: {
-        sections: [
-          'Le zircon incorpore de l’uranium lors de sa croissance et, en général, peu de plomb initial. Deux chaînes de désintégration y fonctionnent en parallèle : l’uranium 238 aboutit au plomb 206 et l’uranium 235 au plomb 207. Les rapports ²⁰⁶Pb radiogénique/²³⁸U et ²⁰⁷Pb radiogénique/²³⁵U donnent donc deux estimations que l’on peut comparer. Même si le plomb initial est peu abondant, il faut en évaluer la contribution avant de traiter le plomb mesuré comme entièrement radiogénique.',
-          'Dans le diagramme classique de Wetherill, la courbe appelée concordia réunit les couples de rapports attendus lorsque les deux chronomètres indiquent le même âge. Un résultat est compatible avec la concordia si son incertitude autorise cet accord. Une perte de plomb peut produire une discordance ; une analyse portant à la fois sur un cœur ancien et une bordure plus jeune peut également mêler deux histoires. Une discordance n’indique donc pas, à elle seule, la cause ni la date de la perturbation.',
-          'La zone prélevée compte autant que le choix du minéral. Une image de cathodoluminescence peut révéler des bandes de croissance et guider des analyses séparées du cœur et de la bordure. Pour certaines mesures de haute précision, l’abrasion chimique vise à retirer préférentiellement les parties endommagées susceptibles d’avoir perdu du plomb. Les expériences de McKanna et de ses collègues montrent toutefois que des effets résiduels peuvent subsister après traitement.',
-          'Dans une cendre volcanique, un zircon magmatique peut avoir cristallisé avant l’éruption. Dans un grès, le décalage peut être beaucoup plus grand : un zircon détritique a été arraché à une roche antérieure, transporté puis déposé avec le sable. L’âge de cristallisation le plus jeune que l’on puisse établir de façon fiable donne alors un âge maximal de dépôt. Choisir mécaniquement la mesure la plus jeune serait risqué : son incertitude ou une perte de plomb pourrait la faire paraître plus jeune que le dépôt lui-même.'
-        ],
-        example: {
-          statement: 'Dans un grès fictif, les zircons détritiques forment trois populations dont les âges de cristallisation sont estimés à 950, 420 et 180 Ma. La population de 180 Ma est confirmée sur plusieurs grains. En négligeant les incertitudes pour cet exercice, quels dépôts restent possibles : 200, 180 ou 160 Ma ?',
-          calculation: 'Un dépôt de 200 Ma aurait précédé de 20 millions d’années la formation des grains de 180 Ma qu’il contient. Un dépôt vers 180 Ma ou plus tard, par exemple à 160 Ma, respecte l’ordre cristallisation puis sédimentation.',
-          answer: '180 Ma est un âge maximal de dépôt. Les valeurs de 180 et de 160 Ma restent compatibles avec cette borne ; les zircons seuls ne permettent pas de choisir entre elles.'
-        },
-        exercise: {
-          question: 'Un zircon d’une cendre donne deux âges U–Pb concordants. Cet accord prouve-t-il que l’éruption a eu lieu à cet âge ?',
-          answer: 'Non. L’accord concerne les deux chronomètres du domaine analysé. Même un âge de cristallisation bien établi peut être antérieur à l’éruption qui a entraîné le cristal.'
-        },
-        exercises: [
-          {
-            question: 'Quel isotope du plomb est le produit final de la chaîne de l’uranium 235 ?',
-            answer: 'Le plomb 207. Le plomb 206 est le produit final de la chaîne de l’uranium 238.'
-          },
-          {
-            question: 'Pourquoi analyser séparément le cœur et la bordure d’un zircon lorsque leur texture diffère ?',
-            answer: 'Ils peuvent correspondre à deux épisodes de croissance. En les mélangeant, on risque d’obtenir des rapports isotopiques qui ne datent correctement ni l’un ni l’autre.'
-          },
-          {
-            question: 'Un zircon de 950 Ma trouvé dans un grès dont le dépôt est daté indépendamment de 160 Ma constitue-t-il une contradiction ?',
-            answer: 'Non. Le cristal peut provenir d’une roche source beaucoup plus ancienne. Il renseigne alors sur l’origine des sédiments et non sur la date précise de leur dépôt.'
-          }
-        ],
-        sources: [
-          { title: 'Pieter Vermeesch, University College London — The U-Pb system', url: 'https://www.homepages.ucl.ac.uk/~ucfbpve/geotopes/indexch5.html' },
-          { title: 'U.S. Geological Survey — Images de cathodoluminescence de zircons de la région de Yellowstone', url: 'https://www.usgs.gov/media/images/cathodoluminescence-images-zircon-mineral-grains-archean-age-rock-found-yellowstone' },
-          { title: 'McKanna, Schoene et Szymanowski — Geochronological and geochemical effects of zircon chemical abrasion', url: 'https://gchron.copernicus.org/articles/6/1/2024/' },
-          { title: 'Pieter Vermeesch — Maximum depositional age estimation revisited', url: 'https://discovery.ucl.ac.uk/id/eprint/10118704/' }
-        ]
-      }
-    },
-    {
-      id: 'geologie-argon-et-eruptions',
-      title: 'Argon et éruptions : dater le refroidissement des minéraux volcaniques',
-      field: 'Géochronologie volcanique · Potassium–argon, argon–argon et chauffage par paliers',
-      summary: 'Comprendre comment un feldspath peut dater une éruption et reconnaître les situations où l’argon conservé dans le cristal raconte une histoire différente.',
-      lesson: {
-        sections: [
-          'Une partie des désintégrations du potassium 40 produit de l’argon 40 ; la voie principale produit du calcium 40. L’argon est un gaz noble : à température élevée, il peut diffuser hors du minéral. Si un feldspath dégazé refroidit rapidement au cours d’une éruption, puis conserve l’argon radiogénique produit depuis, son âge potassium–argon peut approcher l’âge de l’éruption. Si le refroidissement est lent, la fermeture peut au contraire être nettement postérieure à la cristallisation.',
-          'Dans la méthode potassium–argon classique, on détermine la teneur en potassium et la quantité d’argon radiogénique, généralement sur deux portions du prélèvement. La variante ⁴⁰Ar/³⁹Ar permet de relier les deux informations dans une même portion de minéral. Une irradiation produit du ³⁹Ar à partir du ³⁹K ; ce ³⁹Ar sert d’indicateur de la quantité de potassium. Un étalon d’âge connu irradié avec les échantillons permet de calibrer la conversion du rapport isotopique en âge.',
-          'Le chauffage par paliers libère successivement plusieurs fractions de gaz du même échantillon. Pour chaque fraction, on calcule un âge apparent que l’on représente en fonction de la fraction cumulée de ³⁹Ar libérée. Des paliers successifs d’âges compatibles peuvent définir un plateau si les critères retenus sont satisfaits. L’intérêt du spectre est aussi de rendre visibles les désaccords qu’une fusion totale du grain masquerait derrière une seule valeur.',
-          'Deux perturbations ont des effets opposés. Une perte d’argon radiogénique après la fermeture tend à rajeunir l’âge apparent ; de l’argon ancien conservé ou piégé avant l’événement visé peut le vieillir. Dans le tuf de Bishop, en Californie, Andersen et ses collègues ont mis en évidence dans des sanidines, des feldspaths potassiques, de l’argon radiogénique antérieur à l’éruption. La dispersion des âges de cristaux d’une même unité ne se réduit donc pas nécessairement à de l’imprécision instrumentale.'
-        ],
-        example: {
-          statement: 'Dans un exemple fictif, deux sanidines de la même éruption ont la même teneur en potassium. La première a complètement dégazé avant de refroidir ; la seconde a conservé un peu d’argon radiogénique antérieur. Aucune n’a perdu d’argon depuis. Quel résultat attend-on si on les traite comme deux cristaux initialement dégazés ?',
-          calculation: 'Les deux cristaux ont accumulé de l’argon depuis la même éruption, mais le second en contenait déjà au départ. Le calcul attribue à tort cet excédent à des désintégrations survenues après l’éruption.',
-          answer: 'Le second cristal donne un âge apparent trop ancien. Faire la moyenne des deux résultats n’éliminerait pas ce biais.'
-        },
-        exercise: {
-          question: 'Pourquoi le rapport ⁴⁰Ar/³⁹Ar mesuré ne correspond-il pas à la désintégration naturelle du ⁴⁰Ar en ³⁹Ar ?',
-          answer: 'Le parent naturel du chronomètre est le ⁴⁰K. Le ³⁹Ar utilisé comme indicateur du potassium est produit au laboratoire à partir du ³⁹K ; il n’est pas le fils du ⁴⁰Ar.'
-        },
-        exercises: [
-          {
-            question: 'Quel avantage présente une mesure par paliers sur une fusion totale du même grain ?',
-            answer: 'Elle permet de comparer les âges apparents de plusieurs fractions de gaz et de repérer une hétérogénéité que la fusion totale ne distinguerait pas.'
-          },
-          {
-            question: 'Un feldspath s’est entièrement dégazé pendant un réchauffement bien postérieur à sa cristallisation, puis a rapidement refroidi. Quel épisode son âge peut-il enregistrer ?',
-            answer: 'La fermeture consécutive à ce dernier refroidissement, si le feldspath a ensuite conservé l’argon produit. Son âge de cristallisation initial n’est alors pas celui que mesure le système.'
-          },
-          {
-            question: 'Des cristaux volcaniques ont été transportés par une rivière longtemps après l’éruption. Leur âge éruptif date-t-il le dépôt fluvial ?',
-            answer: 'Non. Il date un événement antérieur au transport et fournit seulement un âge maximal pour le dépôt qui contient ces cristaux remaniés.'
-          }
-        ],
-        sources: [
-          { title: 'Kellie Wall, U.S. Geological Survey — Determining volcanic eruption ages with argon geochronology', url: 'https://www.usgs.gov/observatories/yvo/news/going-going-argon-determining-volcanic-eruption-ages-argon-geochronology' },
-          { title: 'U.S. Geological Survey — Argon thermochronology of mineral deposits, Bulletin 2194', url: 'https://pubs.usgs.gov/publication/b2194' },
-          { title: 'Andersen et al. — Incremental heating of Bishop Tuff sanidine reveals preeruptive radiogenic Ar and rapid remobilization from cold storage', url: 'https://pubs.usgs.gov/publication/70259477' }
-        ]
-      }
-    },
-    {
-      id: 'geologie-radiocarbone-et-calibration',
-      title: 'Radiocarbone : choisir le reste à dater et calibrer la mesure',
-      field: 'Géochronologie du Quaternaire · Carbone organique, années BP et âge calendaire',
-      summary: 'Choisir une fraction de carbone liée à l’événement recherché, distinguer âge conventionnel et âge calendaire, et reconnaître les limites imposées par la contamination et le milieu de vie.',
-      lesson: {
-        sections: [
-          'Le carbone 14 atmosphérique entre dans les plantes par la photosynthèse, puis dans les réseaux alimentaires. Lorsqu’un tissu cesse de renouveler son carbone, le ¹⁴C qu’il contient décroît. La mesure se rapporte donc au carbone de la fraction prélevée. Dans un tronc, le bois d’un cerne interne s’est formé avant l’abattage : même une excellente mesure de ce cerne ne donne pas directement la date de chute de l’arbre ni celle de son enfouissement.',
-          'La spectrométrie de masse par accélérateur mesure le ¹⁴C relativement aux isotopes stables du carbone. Avant l’analyse, le laboratoire cherche à isoler la fraction pertinente, par exemple le collagène préservé d’un os, et à retirer le carbone étranger. Vers 50 000 ans, le ¹⁴C résiduel est si faible qu’un faible apport de carbone récent peut rajeunir fortement le résultat. Cette valeur est un ordre de grandeur de portée pratique, non une limite identique pour tous les matériaux et tous les laboratoires.',
-          'Un âge conventionnel en années ¹⁴C BP utilise 1950 comme origine et, par convention historique, une demi-vie de 5 568 ans. La demi-vie physique du ¹⁴C est d’environ 5 730 ans. Il ne suffit pas de remplacer une demi-vie par l’autre pour obtenir un âge calendaire : la teneur de l’atmosphère en ¹⁴C a elle aussi varié. Une courbe de calibration relie les deux échelles grâce à des archives datées indépendamment, notamment des cernes d’arbres.',
-          'Le choix de la courbe dépend de l’origine du carbone. IntCal20 est établie pour le carbone atmosphérique de l’hémisphère Nord ; une coquille marine ne se calibre pas directement comme une graine terrestre. Pour les milieux marins non polaires, Marine20 fournit une référence dont l’écart avec le réservoir local doit être évalué. Les irrégularités d’une courbe peuvent faire correspondre une même mesure à plusieurs intervalles calendaires : on indique alors les intervalles, leurs probabilités et la courbe utilisée, plutôt qu’une année unique.'
-        ],
-        example: {
-          statement: 'Un échantillon terrestre fictif donne une fraction moderne normalisée de 0,25. En négligeant l’incertitude de mesure, quel âge conventionnel obtient-on ? Est-ce déjà un âge calendaire ?',
-          calculation: 'Une fraction de 0,25 correspond à deux divisions par deux. Sur l’échelle conventionnelle du radiocarbone, l’âge est donc 2 × 5 568 = 11 136 années ¹⁴C BP.',
-          answer: 'Le résultat est de 11 136 années ¹⁴C BP, et non de 11 136 années calendaires avant 1950. Pour fournir un intervalle calendaire défendable, il faut notamment l’incertitude de la mesure et la courbe adaptée à l’échantillon.'
-        },
-        exercise: {
-          question: 'Une graine annuelle carbonisée et le cœur d’un vieux tronc ont brûlé dans le même feu. Lequel faut-il privilégier pour approcher la date de l’incendie, si la graine a été récoltée peu avant le feu ?',
-          answer: 'La graine : le carbone qu’elle a fixé est proche de la date de l’incendie. Celui du cœur du tronc peut être antérieur de nombreuses années. La combustion ne remet pas à zéro l’âge radiocarbone du bois.'
-        },
-        exercises: [
-          {
-            question: 'Le repère de 1950 change-t-il lorsqu’une mesure est répétée plusieurs années plus tard ?',
-            answer: 'Non. Pour les âges conventionnels en années ¹⁴C BP, 1950 reste l’origine commune, indépendamment de l’année de mesure.'
-          },
-          {
-            question: 'Pourquoi ne pas appliquer le carbone 14 à un os de dinosaure non avien vieux de plusieurs dizaines de millions d’années ?',
-            answer: 'Cet âge dépasse de très loin la portée du radiocarbone. Un signal mesurable ne fournirait pas un âge fiable du carbone originel de l’animal.'
-          },
-          {
-            question: 'Une coquille marine et une graine terrestre contemporaines donnent des âges conventionnels différents. Une contamination est-elle la seule explication ?',
-            answer: 'Non. Le carbone dissous de l’océan et le carbone atmosphérique peuvent avoir des teneurs différentes en ¹⁴C. Il faut examiner cet effet de réservoir avant d’interpréter l’écart.'
-          }
-        ],
-        sources: [
-          { title: 'CEA — La datation par le carbone 14', url: 'https://www.cea.fr/multimedia/Documents/infographies/Defis-du-CEA-infographie-datation-carbone-14.pdf' },
-          { title: 'Oxford Radiocarbon Accelerator Unit — Methods and Results', url: 'https://www.arch.ox.ac.uk/orau-methods-and-results' },
-          { title: 'Oxford Radiocarbon Accelerator Unit — Radiocarbon Calibration', url: 'https://c14.arch.ox.ac.uk/calibration.html' },
-          { title: 'Reimer et al. — The IntCal20 Northern Hemisphere Radiocarbon Age Calibration Curve', url: 'https://doi.org/10.1017/RDC.2020.41' },
-          { title: 'Heaton et al. — Marine20: The Marine Radiocarbon Age Calibration Curve', url: 'https://doi.org/10.1017/RDC.2020.68' }
-        ]
-      }
-    },
-    {
-      id: 'geologie-encadrement-des-niveaux-fossiliferes',
-      title: 'Encadrement des niveaux fossilifères : des âges mesurés aux bornes stratigraphiques',
-      field: 'Stratigraphie · Superposition, corrélation des cendres et incertitudes',
-      summary: 'Combiner les datations et les observations de terrain pour déterminer ce qui est plus ancien, ce qui est plus récent et ce que les mesures ne permettent pas de trancher.',
-      lesson: {
-        sections: [
-          'Dans une série sédimentaire à l’endroit, les couches inférieures se sont déposées avant celles qui les recouvrent. Si un niveau fossilifère est compris entre deux retombées volcaniques primaires dont les éruptions sont datées, la retombée inférieure donne un âge maximal au dépôt fossilifère et la supérieure un âge minimal. Le sens des bornes se vérifie en racontant la succession : première éruption, dépôt fossilifère, seconde éruption. Plus un âge avant le présent est grand, plus l’événement est ancien.',
-          'Cette déduction porte d’abord sur le dépôt, pas nécessairement sur la mort de l’organisme. Un fossile arraché à une couche plus ancienne puis redéposé peut être plus vieux que la couche qui le contient. La même prudence vaut pour la cendre : des cristaux volcaniques transportés par une rivière n’établissent pas que la rivière a déposé son sédiment le jour de l’éruption. Les contacts entre couches, les indices de transport et la position précise du prélèvement font donc partie de la démonstration.',
-          'Une retombée peut être trop fine au voisinage des fossiles pour y fournir les cristaux nécessaires à la datation. À Omo-Kibish, en Éthiopie, Vidal et ses collègues ont relié géochimiquement le tuf KHS, situé au-dessus du niveau ayant livré Omo I, à une éruption du volcan Shala. Les dépôts de cette éruption prélevés près du volcan ont donné un âge de 233 ± 22 milliers d’années. Selon cette corrélation publiée en 2022, Omo I est antérieur à l’éruption : le nombre date le repère volcanique et fournit une borne minimale au fossile, non une mesure de l’âge de l’os.',
-          'Il faut distinguer l’incertitude de chaque datation de la largeur de l’intervalle entre deux repères. Même si les deux éruptions étaient datées sans erreur, le fossile pourrait se situer n’importe où entre elles en l’absence d’information supplémentaire. La position à mi-hauteur ne suffit pas à imposer l’âge moyen : la vitesse de sédimentation a pu varier et une lacune peut représenter du temps sans épaisseur de sédiment correspondante.'
-        ],
-        example: {
-          statement: 'Dans une coupe fictive non renversée, une piste de pas conservée en place se situe entre deux retombées primaires. L’éruption inférieure est datée de 12,40 Ma et la supérieure de 12,10 Ma. Pour isoler le raisonnement stratigraphique, on néglige ici les incertitudes des deux dates. Que peut-on publier sur l’âge des pas ?',
-          calculation: 'Les pas ont été imprimés après la retombée de 12,40 Ma et avant celle de 12,10 Ma. L’écart entre les deux repères est de 12,40 − 12,10 = 0,30 million d’années, soit 300 000 ans.',
-          answer: 'La piste est comprise entre 12,10 et 12,40 Ma. Les 300 000 ans représentent la largeur de l’encadrement, pas la durée de formation de la piste. Rien ne permet de lui attribuer précisément 12,25 Ma.'
-        },
-        exercise: {
-          question: 'Dans cette même coupe, la couche supérieure est ultérieurement reconnue comme un dépôt fluvial contenant des cendres remaniées. Son âge éruptif de 12,10 Ma fournit-il encore un âge minimal à la piste ?',
-          answer: 'Non. Le dépôt fluvial recouvre bien la piste, mais il peut être postérieur de beaucoup à l’éruption dont proviennent les cendres. On ne sait plus si les pas précèdent cette éruption. La borne maximale de 12,40 Ma reste utilisable si la retombée inférieure est bien primaire.'
-        },
-        exercises: [
-          {
-            question: 'Dans le cas d’Omo I, quelle observation fixe le sens de la borne et quelle analyse lui donne une valeur numérique ?',
-            answer: 'Le tuf KHS recouvre le niveau fossilifère : Omo I lui est donc antérieur. La corrélation géochimique avec Shala permet d’appliquer à ce tuf l’âge mesuré sur les dépôts proches du volcan.'
-          },
-          {
-            question: 'Une coquille remaniée est trouvée dans un dépôt encadré entre 9 et 10 Ma. Peut-on exclure que l’organisme ait vécu il y a 12 Ma ?',
-            answer: 'Non. Les bornes datent le nouveau dépôt. Une coquille provenant d’une couche plus ancienne peut y avoir été incorporée bien après la mort de l’organisme.'
-          },
-          {
-            question: 'Une nouvelle retombée primaire est datée de 12,32 Ma entre la cendre inférieure de l’exemple et la piste. Comment évolue l’encadrement, en négligeant encore les incertitudes ?',
-            answer: 'La piste est postérieure à 12,32 Ma et antérieure à 12,10 Ma. L’encadrement se resserre à 0,22 million d’années, soit 220 000 ans, sans imposer d’âge ponctuel.'
-          }
-        ],
-        sources: [
-          { title: 'U.S. Geological Survey — Fossils, Rocks, and Time: Rocks and Layers', url: 'https://pubs.usgs.gov/gip/fossils/rocks-layers.html' },
-          { title: 'Commission internationale de stratigraphie — International Stratigraphic Guide: Biostratigraphic Units', url: 'https://stratigraphy.org/guide/bio' },
-          { title: 'Vidal et al. — Age of the oldest known Homo sapiens from eastern Africa, Nature, 2022', url: 'https://www.nature.com/articles/s41586-021-04275-8' }
-        ]
-      }
-    }
-  ]
-},
-
 {
   id: 'paleontologie-paleogeographie',
   title: 'Paléogéographie',
@@ -5254,4 +4974,273 @@ window.courseCatalog = [
     }
   ]
 },
+
+{
+  id: 'paleo-mesolithique',
+  sortYear: -10000,
+  title: 'Mésolithique: Les chasseurs, pêcheurs et cueilleurs',
+  note: 'Six chapitres sur les chasseurs, pêcheurs et cueilleurs d’Europe occidentale après la dernière glaciation. Les sites étudiés se trouvent principalement en France, avec des comparaisons en Angleterre et en Écosse. Sauf indication contraire, les dates préhistoriques sont exprimées en années avant notre ère. La fin du Mésolithique varie selon les régions.',
+  chapters: [
+    {
+      id: 'histoire-mesolithique-chronologie-et-paysages',
+      title: 'Situer le Mésolithique : de la glace du Groenland aux paysages habités',
+      field: 'Chronologie et paléoenvironnements · Europe occidentale au début de l’Holocène',
+      summary: 'Distinguer une limite géologique, une période archéologique et la date d’une occupation humaine. Lire les transformations d’un paysage à partir des sédiments plutôt que de projeter la carte actuelle dans le passé.',
+      lesson: {
+        sections: [
+          'L’Holocène et le Mésolithique ne se définissent pas à partir des mêmes archives. Pour fixer le début de l’Holocène, les géologues ont choisi une couche de glace du Groenland qui enregistre le réchauffement marquant la fin du dernier épisode froid du Pléistocène. Le Mésolithique, lui, se reconnaît dans des vestiges humains : campements, outils, restes de repas ou sépultures. Pour la France, l’Inrap situe son début vers 9 600 avant notre ère. Ce repère ne signifie pas que toutes les communautés ont changé de techniques la même année.',
+          'Dans le Yorkshire, au nord de l’Angleterre, certains campements aujourd’hui éloignés de toute rive se trouvaient au bord du lac de Flixton. L’étude de carottes de sédiments prélevées en différents points de son ancien bassin permet de suivre le passage d’étendues d’eau libre à des marais, puis à des terrains tourbeux. Les grains de pollen conservés dans les couches successives renseignent sur la végétation. Pour comprendre pourquoi un groupe s’est établi à un endroit précis, il faut donc restituer le rivage de son époque, et non mesurer sa distance au cours d’eau actuel.',
+          'Un paysage reconstitué indique quelles ressources étaient accessibles, mais pas lesquelles ont été utilisées. Le pollen d’un arbre peut signaler sa présence dans les environs. Des restes de ses fruits concentrés dans une fosse apporteraient un indice différent : celui d’une collecte ou d’un traitement, à examiner dans son contexte. La distinction est importante pour l’histoire de la cueillette : une forêt connue par ses pollens n’est pas encore un inventaire des repas.',
+          'Pour dater une occupation, les archéologues peuvent mesurer le carbone 14 d’un vestige organique, par exemple une coque de noisette carbonisée. La calibration traduit la mesure en une ou plusieurs plages de dates calendaires, assorties d’une probabilité. Il reste à établir le lien entre l’échantillon et l’activité étudiée : une noisette retrouvée dans un foyer bien conservé renseigne mieux sur son utilisation qu’un charbon isolé dans des terres remuées. Même bien associée au foyer, elle ne donne pas la durée du séjour.'
+        ],
+        example: {
+          statement: 'Exemple fictif : une coque de noisette provenant d’un foyer reçoit une datation calibrée comprise entre 8 300 et 8 100 avant notre ère. Le foyer a-t-il servi pendant deux siècles ?',
+          calculation: '8 300 − 8 100 = 200 ans. Cette différence mesure la largeur de la plage proposée pour dater l’échantillon, et non le temps pendant lequel le feu a brûlé.',
+          answer: 'Non. Un événement bref peut être daté avec une incertitude de deux siècles. Pour reconnaître plusieurs utilisations du foyer, il faudrait d’autres indices, comme des couches de combustion distinctes.'
+        },
+        exercise: {
+          question: 'Un campement se trouve aujourd’hui au milieu de terres tourbeuses. Comment vérifier s’il était autrefois établi au bord d’un lac ?',
+          answer: 'Il faut identifier et dater les anciens dépôts lacustres, suivre leur répartition, puis comparer la position de la rive reconstituée avec celle du campement à la date de son occupation.'
+        },
+        exercises: [
+          {
+            question: 'Quelle archive sert de référence internationale pour définir le début de l’Holocène ?',
+            answer: 'Une carotte de glace prélevée au centre du Groenland, dans laquelle une couche enregistre la fin du dernier épisode froid du Pléistocène.'
+          },
+          {
+            question: 'Pourquoi prélever des carottes de sédiments en plusieurs points d’un ancien lac ?',
+            answer: 'La rive et le centre du bassin ne se comblent pas nécessairement au même rythme. Plusieurs prélèvements permettent de cartographier ces différences au lieu de généraliser une seule succession de couches.'
+          },
+          {
+            question: 'Du pollen de noisetier suffit-il à établir que des habitants mangeaient des noisettes ?',
+            answer: 'Non. Le pollen renseigne sur la végétation. Pour étayer une utilisation alimentaire, on cherchera notamment des coques dans des dépôts associés aux activités humaines.'
+          }
+        ],
+        sources: [
+          { title: 'Inrap — Le Mésolithique', url: 'https://www.inrap.fr/le-mesolithique-10205' },
+          { title: 'Commission internationale de stratigraphie — Définition de la base de l’Holocène', url: 'https://stratigraphy.org/gssps/holocene' },
+          { title: 'I. G. Simmons et al. — Histoire de la végétation et diagrammes polliniques de l’ancien lac de Flixton', url: 'https://www.mdpi.com/2571-550X/5/4/52' },
+          { title: 'Historic England — Radiocarbon Dating and Chronological Modelling : la datation au carbone 14', url: 'https://historicengland.org.uk/images-books/publications/radiocarbon-dating-chronological-modelling/radiocarbon-dating/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-outils-et-materiaux',
+      title: 'Du microlithe à la pirogue : retrouver les techniques au-delà du silex',
+      field: 'Culture matérielle · Outillage de pierre, travail du bois et vannerie',
+      summary: 'Lire un ensemble d’outils à trois échelles : la pièce de pierre, l’objet complet dont elle faisait partie et les activités que ses traces d’usage permettent de reconnaître.',
+      lesson: {
+        sections: [
+          'Un microlithe n’est pas simplement un petit caillou trouvé sur un site. C’est une petite pièce de pierre taillée, souvent en silex, dont certaines formes servaient d’armatures intégrées à des objets composites, notamment des flèches. À Ruffey-sur-Seille, dans le Jura, les archéologues distinguent des armatures triangulaires ou trapézoïdales, des lamelles et des nucléus, les blocs dont on a détaché des supports. Un nucléus et une armature ne documentent donc pas le même moment : l’un conserve la trace de la production, l’autre celle de la mise en forme d’un élément destiné à l’usage.',
+          'La typologie classe les pièces selon leur forme ; la tracéologie examine les marques laissées par leur utilisation. La première permet de comparer des séries entre sites ou entre couches. La seconde pose une autre question : quel matériau le bord de l’outil a-t-il travaillé ? Rue Henry-Farman, à Paris, l’étude des traces a révélé le travail de matières végétales et de matières dures animales. Des activités dont les produits ont disparu peuvent ainsi rester perceptibles sur la pierre qui a servi à les réaliser.',
+          'À Noyen-sur-Seine, en Seine-et-Marne, la tourbe humide a conservé ce qui manque à beaucoup de sites : les objets végétaux eux-mêmes. Une pirogue façonnée dans un seul tronc de pin sylvestre témoigne de la construction d’une embarcation ; des fragments de nasses attestent le travail de la vannerie pour la pêche. Un assemblage réduit aux seuls silex aurait laissé échapper la forme de ces objets et une partie des savoir-faire nécessaires à la vie sur le fleuve.',
+          'Même une conservation exceptionnelle ne rend pas l’objet intact. Le musée de Préhistoire d’Île-de-France distingue, pour la pirogue de Noyen, une longueur conservée de quatre mètres et une longueur initiale estimée entre cinq et six mètres. La différence illustre une règle de description : préciser ce qui est mesuré sur le vestige avant de proposer une restitution de ses parties manquantes.'
+        ],
+        example: {
+          statement: 'Un cartel présente la pirogue de Noyen ainsi : « Les archéologues ont mesuré une embarcation de six mètres. » Comment le corriger ?',
+          calculation: 'La mesure porte sur les quatre mètres conservés. Les cinq à six mètres concernent l’embarcation entière telle que le musée propose de la restituer.',
+          answer: 'Écrire : « Cette pirogue en pin conserve quatre mètres de longueur. Sa longueur d’origine est estimée entre cinq et six mètres. »'
+        },
+        exercise: {
+          question: 'Deux sites livrent des silex en quantité comparable. Un seul a livré des nasses en vannerie. Pourquoi ne peut-on pas en conclure que l’autre groupe ignorait la pêche ?',
+          answer: 'Il faut d’abord comparer les conditions de conservation. Une nasse peut disparaître là où le silex subsiste. Des restes de poissons ou d’autres indices pourraient documenter la pêche même en l’absence de nasse conservée.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence y a-t-il entre un nucléus et une lamelle ?',
+            answer: 'Le nucléus est le bloc de matière première dont des pièces ont été détachées. La lamelle est l’un des petits supports allongés ainsi produits.'
+          },
+          {
+            question: 'Pourquoi une armature de flèche en silex ne représente-t-elle pas la flèche entière ?',
+            answer: 'L’armature n’en est qu’un élément. La partie végétale de l’objet peut avoir disparu alors que la pierre est restée en place.'
+          },
+          {
+            question: 'Quelle méthode choisir pour rechercher si un tranchant a servi à travailler des végétaux ?',
+            answer: 'La tracéologie, qui étudie les marques d’usage du tranchant. La forme générale de la pièce ne suffit pas à déterminer la matière travaillée.'
+          }
+        ],
+        sources: [
+          { title: 'Inrap — Culture matérielle au Mésolithique', url: 'https://www.inrap.fr/culture-materielle-au-mesolithique-10210' },
+          { title: 'F. Séara, Inrap — Industrie lithique de Ruffey-sur-Seille', url: 'https://multimedia.inrap.fr/archeologie-preventive/periode/6/Epipaleolithique-Mesolithique/28/Culture-materielle/368/Industrie-lithique-d' },
+          { title: 'B. Souffi (dir.) — Occupations mésolithiques dans la moyenne vallée de la Seine : le site de la rue Farman à Paris', url: 'https://inrap.hal.science/hal-04176839' },
+          { title: 'Musée de Préhistoire d’Île-de-France — La pirogue en pin de Noyen-sur-Seine', url: 'https://www.musee-prehistoire-idf.fr/fr/pirogue-en-pin-salle-5' },
+          { title: 'Musée de Préhistoire d’Île-de-France — La nasse à poissons de Noyen-sur-Seine', url: 'https://www.musee-prehistoire-idf.fr/fr/nasse-poissons-salle-5' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-habitats-et-mobilites',
+      title: 'Habiter un territoire : haltes de la Seine et constructions de Star Carr',
+      field: 'Habitat et mobilité · Bassin parisien et nord de l’Angleterre',
+      summary: 'Comparer des passages brefs près d’un fleuve et des aménagements durables au bord d’un lac. Distinguer la durée d’une visite, celle d’une construction et celle de la fréquentation d’un lieu.',
+      lesson: {
+        sections: [
+          'Rue Henry-Farman, à Paris, les occupations mésolithiques se trouvaient sur la rive gauche de la Seine, dans un espace ouvert à végétation basse. Les fouilles ont livré des outils de silex et des ossements liés au traitement du gibier. La représentation incomplète de certaines parties du squelette importe autant que la présence des os : les occupants n’ont pas nécessairement apporté, traité et abandonné des carcasses entières au même endroit. L’équipe de fouille interprète ces vestiges comme les traces de haltes brèves et répétées.',
+          'Les datations et le plan de fouille ne répondent pas à la même question. Trois datations sur os non brûlés placent les occupations étudiées rue Henry-Farman entre environ 8 630 et 7 730 avant notre ère. Cette fourchette situe les vestiges dans le temps. Ce sont la répartition des restes, les parties du gibier présentes ou absentes et les tâches reconnues sur place qui renseignent sur la fonction des haltes. Additionner tous les objets pour reconstituer une seule journée de campement effacerait la possibilité de retours successifs.',
+          'À Star Carr, dans le Yorkshire, les chasseurs-cueilleurs ont aménagé la rive de l’ancien lac de Flixton dès le début du Mésolithique britannique, autour de 9 000 avant notre ère. Les fouilles ont distingué des traces de constructions sur le sol ferme et trois grandes plateformes de bois en bordure du lac. La tourbe a préservé des bois travaillés qui rendent visible l’ampleur de ces aménagements. On ne restituerait pas le même habitat à partir des seuls objets de pierre.',
+          'Les deux sites invitent à préciser ce que signifie « habiter ». Une halte de traitement du gibier peut faire partie d’un territoire familier, tandis qu’une construction durable peut servir lors de séjours espacés. À Star Carr, aménager la berge témoigne d’un investissement dans le lieu ; cela ne démontre pas à soi seul que les mêmes personnes y vivaient douze mois sur douze. La durée d’une structure et le calendrier de ses occupants sont deux questions distinctes.'
+        ],
+        example: {
+          statement: 'À propos de la rue Henry-Farman, un élève soustrait 7 730 de 8 630 et conclut que le camp a été habité sans interruption pendant 900 ans. Quelle partie de son raisonnement est correcte ?',
+          calculation: '8 630 − 7 730 = 900 ans. Le calcul donne l’écart approximatif entre les bornes publiées ; il ne dénombre ni les visites ni les années effectivement passées sur place.',
+          answer: 'Le calcul est correct, mais la conclusion ne l’est pas. L’interprétation des fouilleurs privilégie des haltes brèves et répétées, pas un séjour continu de neuf siècles.'
+        },
+        exercise: {
+          question: 'Quel indice choisiriez-vous pour étudier la durée des séjours : la solidité d’une plateforme ou plusieurs restes animaux dont la saison de capture peut être établie ? Pourquoi ?',
+          answer: 'Les restes animaux, s’ils sont bien associés à l’occupation, peuvent documenter des saisons de fréquentation. La solidité de la plateforme renseigne surtout sur la construction. Même plusieurs saisons représentées pourraient correspondre à des visites distinctes.'
+        },
+        exercises: [
+          {
+            question: 'Quels sont les deux emplacements aménagés que les fouilles distinguent à Star Carr ?',
+            answer: 'Le terrain ferme, où des traces de constructions ont été reconnues, et la bordure du lac, où se trouvaient des plateformes de bois.'
+          },
+          {
+            question: 'Pourquoi noter les parties du squelette absentes dans un dépôt de gibier ?',
+            answer: 'Une absence répétée peut aider à reconnaître le transport de certaines parties de l’animal ou une étape particulière de son traitement, à condition de tenir compte de la conservation des os.'
+          },
+          {
+            question: 'Quelle différence y a-t-il entre un lieu fréquenté durablement et une résidence permanente ?',
+            answer: 'Un lieu peut rester important pendant des générations grâce à des retours espacés. Une résidence permanente suppose une présence continue, que ces seuls retours ne démontrent pas.'
+          }
+        ],
+        sources: [
+          { title: 'B. Souffi (dir.), Inrap et CNRS Éditions — Le site de la rue Farman à Paris : résultats de la fouille', url: 'https://www.inrap.fr/occupations-mesolithiques-dans-la-moyenne-vallee-de-la-seine-le-site-de-la-rue-17405' },
+          { title: 'N. Milner, C. Conneller et B. Taylor — Star Carr, monographie des fouilles, White Rose University Press', url: 'https://pure.york.ac.uk/portal/en/publications/star-carr/' },
+          { title: 'Projet de recherche de Star Carr — Présentation du site et histoire des fouilles', url: 'https://www.starcarr.com/history.html' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-peche-chasse-et-cueillette',
+      title: 'Reconstituer les repas : les crabes de Beg-er-Vil et les noisettes de Staosnaig',
+      field: 'Alimentation et archéologie des restes animaux et végétaux · Bretagne et Hébrides',
+      summary: 'Comprendre ce qu’un amas coquillier, un fragment de pince ou une coque carbonisée apprend sur l’alimentation, et pourquoi aucun de ces vestiges ne donne directement la composition d’un repas.',
+      lesson: {
+        sections: [
+          'À Beg-er-Vil, sur la presqu’île de Quiberon, un habitat occupé vers 6 200 à 6 000 avant notre ère a livré un amas coquillier. Le nom décrit son aspect le plus visible, mais pas tout son contenu : parmi les coquilles se trouvent des restes de poissons, de crabes, d’oiseaux et de mammifères, ainsi que des silex taillés, des cendres et des pierres altérées par le feu. L’ensemble documente à la fois l’approvisionnement et la vie domestique. Il ne s’agit ni d’un dépôt naturel uniforme ni des restes d’un repas unique.',
+          'Les crabes posent un problème de méthode. Après fragmentation, certaines parties de leurs pinces sont assez petites pour échapper au ramassage à la main ou traverser un tamis à grande maille. À Beg-er-Vil, le tamisage fin et le tri en laboratoire ont permis de mieux reconnaître ces crustacés. Lorsque deux fouilles donnent des proportions différentes de restes marins, il faut donc comparer les méthodes de récupération avant d’attribuer la différence aux goûts des habitants.',
+          'À Staosnaig, sur l’île écossaise de Colonsay, de nombreuses coques de noisettes carbonisées documentent une autre activité : le traitement de fruits sauvages. La découverte compte pour l’histoire de la cueillette parce que les archéologues disposent ici des restes de la plante utilisée, et pas seulement d’une reconstitution de la forêt. Elle ne livre toutefois pas le poids des noisettes effectivement mangées sur place : l’amande consommable et la coque rejetée ne suivent pas le même chemin.',
+          'Pour passer du dépôt à l’alimentation, il faut préciser l’unité que l’on compte. Dix fragments de coquille ne représentent pas nécessairement dix mollusques. Même si le nombre d’animaux peut être estimé, il reste à considérer leur taille et la quantité de chair disponible. Le volume d’un amas renseigne d’abord sur ce qui a été rejeté et conservé ; il n’est pas une mesure directe de la part des coquillages dans les calories consommées.'
+        ],
+        example: {
+          statement: 'Exemple fictif : un lot contient six valves gauches et quatre valves droites complètes, toutes distinctes et appartenant à la même espèce de mollusque bivalve. Combien d’animaux faut-il compter au minimum ?',
+          calculation: 'Chaque animal possède une seule valve gauche et une seule valve droite. Les six valves gauches exigent donc au moins six animaux ; les quatre droites pourraient appartenir à quatre de ces six.',
+          answer: 'Le minimum est de six animaux, et non de dix. Le total réel peut être supérieur si certaines valves droites proviennent d’autres individus.'
+        },
+        exercise: {
+          question: 'Une fouille ancienne signale peu de crabes ; une fouille plus récente en identifie beaucoup dans un dépôt comparable. Quelle vérification faire avant de proposer un changement alimentaire ?',
+          answer: 'Comparer les volumes de sédiment traités, la taille des mailles et le tri des petits fragments. Une meilleure récupération peut accroître le nombre de crabes identifiés sans que les pratiques alimentaires aient changé.'
+        },
+        exercises: [
+          {
+            question: 'Outre les coquilles, quels vestiges de Beg-er-Vil témoignent d’activités domestiques ?',
+            answer: 'Les cendres, les pierres altérées par le feu et les outils taillés témoignent notamment du fonctionnement de foyers et de travaux réalisés dans l’habitat.'
+          },
+          {
+            question: 'En quoi les coques de Staosnaig apportent-elles une information différente de celle du pollen de noisetier ?',
+            answer: 'Le pollen indique la présence du noisetier dans la végétation. La concentration de coques carbonisées dans un contexte archéologique documente le traitement de ses fruits.'
+          },
+          {
+            question: 'Pourquoi la ressource qui laisse le dépôt le plus volumineux n’est-elle pas nécessairement celle qui nourrissait le plus ?',
+            answer: 'Le volume des parties non consommées varie selon les aliments. Une coquille volumineuse peut protéger peu de chair, tandis que des aliments consommés presque entièrement laissent peu de déchets.'
+          }
+        ],
+        sources: [
+          { title: 'G. Marchand et C. Dupont — Domestic life by the ocean: Beg-er-Vil, ca 6200–6000 BC', url: 'https://hal.science/hal-03298594' },
+          { title: 'CReAAH, CNRS — Fouille du site mésolithique de Beg-er-Vil à Quiberon', url: 'https://creaah.cnrs.fr/fouille-du-site-mesolithique-de-beg-er-vil-a-quiberon-2/' },
+          { title: 'C. Dupont et al. — L’importance des crabes marins dans les vestiges alimentaires de Beg-er-Vil', url: 'https://hal.science/hal-04166037/' },
+          { title: 'S. Mithen et al. — Plant Use in the Mesolithic: Evidence from Staosnaig, Isle of Colonsay, Scotland', url: 'https://www.sciencedirect.com/science/article/pii/S0305440399905368' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-sepultures-et-liens-sociaux',
+      title: 'Enterrer les morts : parures, sépultures et liens sociaux à Téviec et Hoëdic',
+      field: 'Archéologie funéraire et parenté · Bretagne à la fin du Mésolithique',
+      summary: 'Partir de la disposition des corps et des objets pour étudier les gestes funéraires, puis confronter les hypothèses sur la parenté aux résultats de l’ADN ancien.',
+      lesson: {
+        sections: [
+          'À Téviec, dans le Morbihan, les recherches de Marthe et Saint-Just Péquart ont mis au jour des tombes au sein d’un espace qui conservait aussi des foyers et des déchets alimentaires. L’îlot actuel était alors rattaché au continent et dominait des marais littoraux. La carte moderne induirait donc deux erreurs : imaginer un cimetière nécessairement insulaire et séparer d’emblée le lieu des morts de celui des activités domestiques.',
+          'Les positions repliées des corps, l’ocre rouge et les parures en coquillages permettent de décrire des gestes précis. Une concentration de coquillages disposés en collier auprès d’un corps n’a pas la même signification archéologique que des coquilles mêlées aux déchets d’un foyer. C’est leur disposition, et non la seule espèce de mollusque, qui aide à reconnaître une parure. On peut établir que les vivants ont préparé et accompagné les défunts sans connaître pour autant le sens qu’ils donnaient à la couleur rouge ou à chaque ornement.',
+          'La présence de plusieurs personnes dans une fosse pose d’abord une question de temps : les corps ont-ils été déposés ensemble ou la tombe a-t-elle été rouverte ? Elle pose ensuite une question de relation : pourquoi ces personnes ont-elles été réunies ? Les observations de fouille et la position des os peuvent éclairer l’ordre des dépôts. Elles ne suffisent pas à identifier des frères et sœurs, des conjoints ou toute autre relation particulière entre les défunts.',
+          'En 2024, Luciana G. Simões et ses collègues ont publié l’analyse des génomes de dix individus provenant de trois sites : Téviec, Hoëdic et Champigny. Pour les groupes bretons étudiés, les chercheurs observent une parenté biologique généralement faible et proposent que des partenaires aient circulé entre groupes de chasseurs-cueilleurs. Ce résultat distingue deux réalités souvent confondues : appartenir à une même communauté et avoir des ancêtres proches en commun. Il n’établit ni une règle de mariage précise ni une organisation valable pour tout le Mésolithique.'
+        ],
+        example: {
+          statement: 'Deux adultes sont inhumés dans une même fosse et portent des parures comparables. Peut-on les présenter au public comme un frère et une sœur ?',
+          calculation: 'La fosse et les parures documentent une association funéraire. L’hypothèse d’une fratrie porte sur une relation biologique précise, que ces observations ne mesurent pas.',
+          answer: 'On peut présenter deux adultes réunis dans une même sépulture. Pour soutenir l’hypothèse d’une fratrie, il faudrait des données de parenté appropriées ; même celles-ci ne diraient pas pourquoi les deux personnes ont été inhumées ensemble.'
+        },
+        exercise: {
+          question: 'Comment transformer l’affirmation « l’ocre rouge exprimait telle croyance » en une description vérifiable d’une sépulture ?',
+          answer: 'Préciser où l’ocre a été relevée, sur quels restes et dans quelle partie de la fosse. Son emplacement peut documenter un geste funéraire ; sa signification religieuse reste une interprétation.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi la situation actuelle de Téviec ne suffit-elle pas à expliquer le choix ancien du lieu ?',
+            answer: 'Le rivage a changé. Au Mésolithique, le site était relié au continent et dominait des marais ; l’accès et le paysage environnant différaient donc de ceux de l’îlot actuel.'
+          },
+          {
+            question: 'Trouver deux squelettes dans une fosse prouve-t-il que les deux personnes sont mortes le même jour ?',
+            answer: 'Non. Il faut examiner l’ordre des dépôts et la possibilité d’une réouverture. Même une inhumation simultanée ne donne pas à elle seule la date exacte de chaque décès.'
+          },
+          {
+            question: 'Pourquoi serait-il incorrect de parler de « dix génomes de Téviec » à propos de l’étude de 2024 ?',
+            answer: 'Les dix individus proviennent au total de trois sites : Téviec, Hoëdic et Champigny. Attribuer tout l’échantillon à Téviec exagérerait les données disponibles pour ce seul lieu.'
+          }
+        ],
+        sources: [
+          { title: 'G. Marchand — La nécropole mésolithique de Téviec', url: 'https://www.bcd.bzh/becedia/fr/la-necropole-mesolithique-de-teviec' },
+          { title: 'B. Boulestin — Les sépultures mésolithiques de Téviec et Hoedic : révisions bioarchéologiques', url: 'https://www.archaeopress.com/Archaeopress/DMS/601E6CCD1E154455AA66ADA6EDB17183/9781784914967-sample.pdf' },
+          { title: 'L. G. Simões et al. — Genomic ancestry and social dynamics of the last hunter-gatherers of Atlantic France, PNAS, 2024', url: 'https://www.pnas.org/doi/pdf/10.1073/pnas.2310545121' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-neolithisation',
+      title: 'La fin du Mésolithique : des transitions différentes selon les régions',
+      field: 'Néolithisation · Façade méditerranéenne, Europe centrale et France atlantique',
+      summary: 'Expliquer pourquoi la première implantation agricole d’une région ne date pas la fin du Mésolithique dans une autre. Distinguer la circulation des objets, les déplacements de populations et les liens de descendance.',
+      lesson: {
+        sections: [
+          'La néolithisation désigne ici l’établissement de sociétés dont une part essentielle de la subsistance repose sur la culture des plantes et l’élevage. Elle ne se reconnaît pas à la disparition du dernier poisson pêché ou du dernier animal sauvage chassé. La question est de savoir comment un groupe assure sa subsistance, non de trouver un aliment réservé à une période. En France actuelle, les recherches distinguent deux grandes voies d’expansion des premières communautés agricoles : le littoral méditerranéen au sud et une voie venue d’Europe centrale au nord.',
+          'À Pont de Roque-Haute, sur la commune de Portiragnes dans l’Hérault, un établissement d’agriculteurs-éleveurs est daté de la première moitié du VIe millénaire avant notre ère. Les décors imprimés de ses poteries présentent des affinités avec des traditions italiennes ; de l’obsidienne taillée a été rapportée à l’île de Palmarola. Les deux indices ne disent pas exactement la même chose. On peut déterminer la provenance d’une roche sans connaître le lieu de naissance de la personne qui l’a utilisée. C’est l’ensemble des vestiges qui conduit les auteurs de la monographie à proposer une origine probable du groupe en Italie centro-méridionale.',
+          'La comparaison avec la Bretagne montre pourquoi une date nationale unique serait trompeuse. Alors que des établissements agricoles existent déjà sur le littoral méditerranéen, Téviec documente encore, vers 5 400 avant notre ère, une communauté qui exploite les ressources sauvages de la côte et de son arrière-pays. Ces sites établissent un décalage entre régions ; ils ne prouvent pas que leurs habitants se soient rencontrés. Pour étudier des contacts, il faut rapprocher des communautés dans l’espace autant que dans le temps.',
+          'L’ADN ancien éclaire un autre aspect de la transition. Dans le nord de la France actuelle, Samantha Brunel et ses collègues ont identifié chez les premiers agriculteurs étudiés une ascendance liée aux populations agricoles d’Anatolie, puis des mélanges avec des populations de chasseurs-cueilleurs. À l’inverse, l’étude de Simões et de ses collègues ne détecte pas d’ascendance issue d’agriculteurs néolithiques chez les chasseurs-cueilleurs de son échantillon. Ces résultats portent sur des personnes, des lieux et des dates différents. Ils sont compatibles avec des histoires régionales distinctes ; aucun ne permet, à lui seul, de conclure à la présence ou à l’absence d’échanges de biens ou de savoirs.'
+        ],
+        example: {
+          statement: 'Une carte scolaire classe tout le territoire français dans le Néolithique dès la première implantation agricole connue dans le Midi. Comment la corriger à partir de Pont de Roque-Haute et de Téviec ?',
+          calculation: 'Placer séparément l’établissement agricole de Pont de Roque-Haute dans la première moitié du VIe millénaire et l’occupation mésolithique de Téviec vers 5 400 avant notre ère. Associer à chaque repère un lieu et les activités qui justifient son attribution.',
+          answer: 'La légende doit distinguer les premières implantations agricoles régionales des occupations de chasseurs-cueilleurs qui se poursuivent ailleurs. Une date de début dans le Midi ne peut pas servir de date de fin pour la Bretagne.'
+        },
+        exercise: {
+          question: 'Quel résultat concerne directement une matière première, et lequel concerne directement des personnes : l’identification d’obsidienne de Palmarola ou la mise en évidence d’ascendances génétiques ?',
+          answer: 'L’obsidienne renseigne sur la provenance et la circulation de la roche. Les génomes renseignent sur la descendance biologique des individus étudiés. Aucun de ces résultats ne suffit, isolément, à restituer le trajet d’une personne ou les circonstances d’une rencontre.'
+        },
+        exercises: [
+          {
+            question: 'Par quelles grandes voies les premières communautés agricoles atteignent-elles différentes parties de la France actuelle ?',
+            answer: 'Par le littoral méditerranéen au sud et, pour le nord, par une voie continentale passant par l’Europe centrale.'
+          },
+          {
+            question: 'Pourquoi la découverte de restes de gibier ne suffit-elle pas à classer un habitat dans le Mésolithique ?',
+            answer: 'Des agriculteurs-éleveurs peuvent aussi chasser. Il faut étudier l’ensemble des ressources, rechercher des indices de culture et d’élevage, puis dater le contexte.'
+          },
+          {
+            question: 'L’absence d’ascendance agricole détectée chez des chasseurs-cueilleurs exclut-elle un échange d’objets avec des agriculteurs ?',
+            answer: 'Non. Un objet peut passer d’un groupe à un autre sans laisser de trace génétique. La circulation des objets et les liens de descendance se vérifient avec des indices différents.'
+          }
+        ],
+        sources: [
+          { title: 'F. Bostyn, Inrap — La néolithisation de la France', url: 'https://www.inrap.fr/la-neolithisation-de-la-france-9086' },
+          { title: 'J. Guilaine, C. Manen et J.-D. Vigne (dir.) — Pont de Roque-Haute : nouveaux regards sur la néolithisation de la France méditerranéenne', url: 'https://archeoaep.fr/?product=pont-de-roque-haute' },
+          { title: 'Archéodyssée, Hérault Méditerranée — Pont-de-Roque-Haute : datations, céramiques et provenance de l’obsidienne', url: 'https://www.archeodyssee-heraultmediterranee.com/sites_archeologiques/pont-de-roque-haute/' },
+          { title: 'G. Marchand — La nécropole mésolithique de Téviec', url: 'https://www.bcd.bzh/becedia/fr/la-necropole-mesolithique-de-teviec' },
+          { title: 'S. Brunel et al. — Ancient genomes from present-day France unveil 7,000 years of its demographic history, PNAS, 2020', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7293694/' },
+          { title: 'L. G. Simões et al. — Genomic ancestry and social dynamics of the last hunter-gatherers of Atlantic France, PNAS, 2024', url: 'https://www.pnas.org/doi/pdf/10.1073/pnas.2310545121' }
+        ]
+      }
+    }
+  ]
+},
+
 ]

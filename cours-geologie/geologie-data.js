@@ -4612,4 +4612,270 @@ sources: [
     }
   ]
 },
+
+{
+  id: 'geologie-radiometrie',
+  title: 'Géologie radiométrie',
+  note: 'Six chapitres pour passer d’une mesure isotopique à une conclusion géologique : comprendre la décroissance radioactive, lire une isochrone, dater des zircons et des éruptions, calibrer un âge au carbone 14 et encadrer l’âge d’un niveau fossilifère. Les jeux de données construits pour les exercices sont distingués des résultats publiés.',
+  chapters: [
+    {
+      id: 'geologie-decroissance-radioactive',
+      title: 'Décroissance radioactive : quel événement date-t-on ?',
+      field: 'Géochronologie · Demi-vie, système fermé et âge de refroidissement',
+      summary: 'Relier la proportion d’isotope parent à une durée, puis déterminer si cette durée remonte à la cristallisation d’un minéral, à son refroidissement ou à un événement ultérieur.',
+      lesson: {
+        sections: [
+          'Deux isotopes d’un même élément ont le même nombre de protons, mais des nombres de neutrons différents. Lorsqu’un isotope radioactif, dit parent, se désintègre, il donne naissance à un noyau fils. On ne peut pas prévoir quand un noyau particulier se désintégrera. En revanche, pour un grand nombre de noyaux parents, la quantité restante suit une loi de décroissance : N(t) = N₀ × exp(−λt). N₀ désigne la quantité initiale, t la durée écoulée et λ la constante de désintégration.',
+          'La demi-vie T est la durée au bout de laquelle il reste la moitié des noyaux parents initiaux : T = ln(2) / λ. À chaque demi-vie, c’est la moitié de la quantité restante qui disparaît, et non la moitié de la quantité de départ. Il reste donc un quart des noyaux après deux demi-vies et un huitième après trois. Pour calculer une durée en années, il faut exprimer λ en années⁻¹.',
+          'Dans une roche, la quantité initiale de parent n’est généralement pas connue. Pour un couple simple où chaque parent désintégré produit un fils stable, on peut la reconstituer si le système est resté fermé : N₀ = P + D*, où P est la quantité de parent encore présente et D* la quantité de fils produite depuis la fermeture. On obtient alors t = ln(1 + D*/P) / λ. La distinction entre fils total et fils radiogénique est décisive : compter comme produit sur place un isotope fils déjà présent au départ conduirait à surestimer l’âge.',
+          'Un système est dit fermé lorsque les échanges avec l’extérieur sont négligeables pour les isotopes considérés. Un cristal peut déjà exister alors que la diffusion laisse encore s’échapper une partie de l’isotope fils. Dans ce cas, l’âge mesuré peut dater le refroidissement plutôt que la cristallisation. La température de fermeture effective dépend notamment de la vitesse de refroidissement et de la distance que les atomes doivent parcourir pour sortir du domaine analysé. Deux minéraux d’une même roche peuvent ainsi enregistrer des étapes différentes de son histoire.'
+        ],
+        example: {
+          statement: 'Dans un modèle fictif, un isotope a une demi-vie de 20 millions d’années. Un minéral fermé contient aujourd’hui trois noyaux fils produits depuis la fermeture pour chaque noyau parent restant. Depuis combien de temps est-il fermé ?',
+          calculation: 'Pour une unité de parent restante, trois unités se sont désintégrées. La fraction de parent conservée est donc 1 / (1 + 3) = 1/4. Il a fallu deux demi-vies pour atteindre cette fraction : 2 × 20 = 40.',
+          answer: 'La fermeture remonte à 40 millions d’années, soit 40 Ma. Le calcul ne démontre pas que le minéral a cristallisé à cette date.'
+        },
+        exercise: {
+          question: 'Un cristal contient autant de noyaux fils que de noyaux parents. Peut-on en conclure qu’une demi-vie s’est écoulée ?',
+          answer: 'Pas à partir de ce seul constat. La conclusion vaut pour le modèle simple si le système est resté fermé et si les noyaux fils comptés ont tous été produits depuis la fermeture. Une composante initiale inconnue empêche cette déduction.'
+        },
+        exercises: [
+          {
+            question: 'Après trois demi-vies, quelle fraction du parent initial s’est désintégrée ?',
+            answer: 'Il reste 1/8 du parent initial ; la fraction désintégrée est donc 7/8, soit 87,5 %.'
+          },
+          {
+            question: 'Si un minéral perd une partie du fils radiogénique sans perdre de parent, dans quel sens son âge apparent varie-t-il ?',
+            answer: 'Il paraît trop jeune : le rapport D*/P diminue et le modèle fermé attribue ce rapport à une durée plus courte.'
+          },
+          {
+            question: 'Deux minéraux d’une même roche donnent des âges distincts. Quelle hypothèse examiner avant de conclure à une erreur de mesure ?',
+            answer: 'Il faut examiner si les deux systèmes isotopiques se sont fermés à des moments différents du refroidissement de la roche.'
+          }
+        ],
+        sources: [
+          { title: 'U.S. Geological Survey — Geologic Time: Radiometric Time Scale', url: 'https://pubs.usgs.gov/gip/geotime/radiometric.html' },
+          { title: 'Pieter Vermeesch, University College London — Isotope Geology, Part I: Radiometric Geochronology', url: 'https://pieter-vermeesch.es.ucl.ac.uk/geotopes/index.html' },
+          { title: 'U.S. Geological Survey — Thermochronology: Applications to Tectonics, Petrology, and Stratigraphy', url: 'https://pubs.usgs.gov/of/1991/0565/report.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-isochrones-rubidium-strontium',
+      title: 'Isochrones rubidium–strontium : déduire un âge de plusieurs minéraux',
+      field: 'Géochimie isotopique · Rapports isotopiques, régression et composition initiale',
+      summary: 'Construire une droite qui permet d’estimer à la fois un âge et la composition initiale du strontium, puis vérifier que les minéraux justifient une interprétation commune.',
+      lesson: {
+        sections: [
+          'Le rubidium 87, noté ⁸⁷Rb, se désintègre en strontium 87, noté ⁸⁷Sr. Or un minéral peut contenir du ⁸⁷Sr dès sa formation. La méthode des isochrones exploite une différence entre minéraux issus d’un même réservoir homogène : ils peuvent partager le même rapport initial ⁸⁷Sr/⁸⁶Sr tout en incorporant des proportions différentes de rubidium et de strontium. Le ⁸⁶Sr, stable et non produit par cette désintégration, sert de référence commune.',
+          'Pour chaque minéral, on porte en abscisse le rapport actuel x = ⁸⁷Rb/⁸⁶Sr et en ordonnée le rapport actuel y = ⁸⁷Sr/⁸⁶Sr. Si les minéraux avaient le même rapport initial, se sont fermés au même moment et sont restés fermés, leurs compositions vérifient y = b + mx. L’ordonnée à l’origine b donne le rapport initial ⁸⁷Sr/⁸⁶Sr. La pente m vaut exp(λt) − 1 : à durée égale, un minéral plus riche en parent par rapport au ⁸⁶Sr a produit davantage de ⁸⁷Sr par unité de ⁸⁶Sr.',
+          'La pente s’estime mieux si les minéraux couvrent une gamme assez large de rapports ⁸⁷Rb/⁸⁶Sr. Les deux axes étant mesurés avec incertitude et partageant un même dénominateur, leurs erreurs peuvent être corrélées. Une régression adaptée en tient compte. Si les points s’écartent de la droite davantage que ne le prévoient les incertitudes annoncées, il faut examiner les données et les minéraux plutôt que publier la pente comme si chacun avait enregistré le même événement.',
+          'Le sens géologique de la droite se teste indépendamment du calcul. Des minéraux prélevés côte à côte ne sont pas nécessairement de la même génération. Inversement, un événement métamorphique peut réhomogénéiser le strontium entre plusieurs minéraux : l’isochrone qui s’établit après leur nouvelle fermeture peut alors dater cet épisode et non la formation initiale de la roche. L’examen des textures aide à choisir entre ces interprétations.'
+        ],
+        example: {
+          statement: 'Dans un jeu fictif sans incertitudes de mesure, trois minéraux donnent les couples (x ; y) suivants : (0,5 ; 0,7075), (1,5 ; 0,7145) et (2,5 ; 0,7215). On adopte pour l’exercice λ ≈ 1,4 × 10⁻¹¹ an⁻¹. Quel âge et quel rapport initial obtient-on ?',
+          calculation: 'La pente vaut (0,7215 − 0,7075) / (2,5 − 0,5) = 0,0070. L’ordonnée à l’origine vaut 0,7075 − 0,0070 × 0,5 = 0,7040. L’âge se calcule par t = ln(1,0070) / λ, soit environ 5,0 × 10⁸ ans avec la constante arrondie.',
+          answer: 'Le modèle donne un âge d’environ 500 Ma et un rapport initial ⁸⁷Sr/⁸⁶Sr de 0,7040, sans unité. On n’a pas supposé que les minéraux étaient initialement dépourvus de ⁸⁷Sr.'
+        },
+        exercise: {
+          question: 'Deux minéraux définissent parfaitement une droite. Pourquoi chercher un troisième minéral ou davantage ?',
+          answer: 'Deux points distincts en abscisse définissent toujours une droite. Des points supplémentaires permettent de vérifier si une relation commune reste compatible avec des mesures indépendantes et leurs incertitudes.'
+        },
+        exercises: [
+          {
+            question: 'Une ordonnée à l’origine de 0,7040 signifie-t-elle que 70,40 % des atomes de strontium étaient du ⁸⁷Sr ?',
+            answer: 'Non. C’est un rapport entre deux isotopes, ⁸⁷Sr et ⁸⁶Sr, et non la proportion de ⁸⁷Sr parmi tous les atomes de strontium.'
+          },
+          {
+            question: 'Pourquoi plusieurs analyses très précises mais presque identiques en abscisse donnent-elles une pente mal contrainte ?',
+            answer: 'L’écart horizontal est trop faible : une petite variation des ordonnées compatible avec les incertitudes peut alors modifier fortement la pente.'
+          },
+          {
+            question: 'Le minéral le plus éloigné de la droite présente une bordure d’altération. Faut-il simplement supprimer son analyse ?',
+            answer: 'Non. Il faut examiner si la mesure porte sur la bordure, sur le cœur préservé ou sur les deux, puis justifier la manière dont l’analyse est utilisée. L’écart peut renseigner sur un échange postérieur.'
+          }
+        ],
+        sources: [
+          { title: 'Pieter Vermeesch, University College London — Simple parent-daughter pairs : méthode Rb–Sr et isochrones', url: 'https://pieter-vermeesch.es.ucl.ac.uk/geotopes/indexch4.html' },
+          { title: 'Oliver Nebel — Rb–Sr Dating', url: 'https://researchmgt.monash.edu/ws/portalfiles/portal/296609599/296609450_oa.pdf' },
+          { title: 'Villa et al. — IUPAC-IUGS recommendation on the half life of ⁸⁷Rb', url: 'https://www.sciencedirect.com/science/article/pii/S0016703715003208' },
+          { title: 'Pieter Vermeesch — Errorchrons and anchored isochrons in IsoplotR', url: 'https://gchron.copernicus.org/articles/6/397/2024/' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-zircons-uranium-plomb',
+      title: 'Zircons et uranium–plomb : de la cristallisation à l’âge maximal d’un dépôt',
+      field: 'Géochronologie U–Pb · Concordia, pertes de plomb et zircons détritiques',
+      summary: 'Comparer deux chronomètres dans un zircon et distinguer l’âge d’un cristal de celui de la cendre ou du grès qui le contient.',
+      lesson: {
+        sections: [
+          'Le zircon incorpore de l’uranium lors de sa croissance et, en général, peu de plomb initial. Deux chaînes de désintégration y fonctionnent en parallèle : l’uranium 238 aboutit au plomb 206 et l’uranium 235 au plomb 207. Les rapports ²⁰⁶Pb radiogénique/²³⁸U et ²⁰⁷Pb radiogénique/²³⁵U donnent donc deux estimations que l’on peut comparer. Même si le plomb initial est peu abondant, il faut en évaluer la contribution avant de traiter le plomb mesuré comme entièrement radiogénique.',
+          'Dans le diagramme classique de Wetherill, la courbe appelée concordia réunit les couples de rapports attendus lorsque les deux chronomètres indiquent le même âge. Un résultat est compatible avec la concordia si son incertitude autorise cet accord. Une perte de plomb peut produire une discordance ; une analyse portant à la fois sur un cœur ancien et une bordure plus jeune peut également mêler deux histoires. Une discordance n’indique donc pas, à elle seule, la cause ni la date de la perturbation.',
+          'La zone prélevée compte autant que le choix du minéral. Une image de cathodoluminescence peut révéler des bandes de croissance et guider des analyses séparées du cœur et de la bordure. Pour certaines mesures de haute précision, l’abrasion chimique vise à retirer préférentiellement les parties endommagées susceptibles d’avoir perdu du plomb. Les expériences de McKanna et de ses collègues montrent toutefois que des effets résiduels peuvent subsister après traitement.',
+          'Dans une cendre volcanique, un zircon magmatique peut avoir cristallisé avant l’éruption. Dans un grès, le décalage peut être beaucoup plus grand : un zircon détritique a été arraché à une roche antérieure, transporté puis déposé avec le sable. L’âge de cristallisation le plus jeune que l’on puisse établir de façon fiable donne alors un âge maximal de dépôt. Choisir mécaniquement la mesure la plus jeune serait risqué : son incertitude ou une perte de plomb pourrait la faire paraître plus jeune que le dépôt lui-même.'
+        ],
+        example: {
+          statement: 'Dans un grès fictif, les zircons détritiques forment trois populations dont les âges de cristallisation sont estimés à 950, 420 et 180 Ma. La population de 180 Ma est confirmée sur plusieurs grains. En négligeant les incertitudes pour cet exercice, quels dépôts restent possibles : 200, 180 ou 160 Ma ?',
+          calculation: 'Un dépôt de 200 Ma aurait précédé de 20 millions d’années la formation des grains de 180 Ma qu’il contient. Un dépôt vers 180 Ma ou plus tard, par exemple à 160 Ma, respecte l’ordre cristallisation puis sédimentation.',
+          answer: '180 Ma est un âge maximal de dépôt. Les valeurs de 180 et de 160 Ma restent compatibles avec cette borne ; les zircons seuls ne permettent pas de choisir entre elles.'
+        },
+        exercise: {
+          question: 'Un zircon d’une cendre donne deux âges U–Pb concordants. Cet accord prouve-t-il que l’éruption a eu lieu à cet âge ?',
+          answer: 'Non. L’accord concerne les deux chronomètres du domaine analysé. Même un âge de cristallisation bien établi peut être antérieur à l’éruption qui a entraîné le cristal.'
+        },
+        exercises: [
+          {
+            question: 'Quel isotope du plomb est le produit final de la chaîne de l’uranium 235 ?',
+            answer: 'Le plomb 207. Le plomb 206 est le produit final de la chaîne de l’uranium 238.'
+          },
+          {
+            question: 'Pourquoi analyser séparément le cœur et la bordure d’un zircon lorsque leur texture diffère ?',
+            answer: 'Ils peuvent correspondre à deux épisodes de croissance. En les mélangeant, on risque d’obtenir des rapports isotopiques qui ne datent correctement ni l’un ni l’autre.'
+          },
+          {
+            question: 'Un zircon de 950 Ma trouvé dans un grès dont le dépôt est daté indépendamment de 160 Ma constitue-t-il une contradiction ?',
+            answer: 'Non. Le cristal peut provenir d’une roche source beaucoup plus ancienne. Il renseigne alors sur l’origine des sédiments et non sur la date précise de leur dépôt.'
+          }
+        ],
+        sources: [
+          { title: 'Pieter Vermeesch, University College London — The U-Pb system', url: 'https://www.homepages.ucl.ac.uk/~ucfbpve/geotopes/indexch5.html' },
+          { title: 'U.S. Geological Survey — Images de cathodoluminescence de zircons de la région de Yellowstone', url: 'https://www.usgs.gov/media/images/cathodoluminescence-images-zircon-mineral-grains-archean-age-rock-found-yellowstone' },
+          { title: 'McKanna, Schoene et Szymanowski — Geochronological and geochemical effects of zircon chemical abrasion', url: 'https://gchron.copernicus.org/articles/6/1/2024/' },
+          { title: 'Pieter Vermeesch — Maximum depositional age estimation revisited', url: 'https://discovery.ucl.ac.uk/id/eprint/10118704/' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-argon-et-eruptions',
+      title: 'Argon et éruptions : dater le refroidissement des minéraux volcaniques',
+      field: 'Géochronologie volcanique · Potassium–argon, argon–argon et chauffage par paliers',
+      summary: 'Comprendre comment un feldspath peut dater une éruption et reconnaître les situations où l’argon conservé dans le cristal raconte une histoire différente.',
+      lesson: {
+        sections: [
+          'Une partie des désintégrations du potassium 40 produit de l’argon 40 ; la voie principale produit du calcium 40. L’argon est un gaz noble : à température élevée, il peut diffuser hors du minéral. Si un feldspath dégazé refroidit rapidement au cours d’une éruption, puis conserve l’argon radiogénique produit depuis, son âge potassium–argon peut approcher l’âge de l’éruption. Si le refroidissement est lent, la fermeture peut au contraire être nettement postérieure à la cristallisation.',
+          'Dans la méthode potassium–argon classique, on détermine la teneur en potassium et la quantité d’argon radiogénique, généralement sur deux portions du prélèvement. La variante ⁴⁰Ar/³⁹Ar permet de relier les deux informations dans une même portion de minéral. Une irradiation produit du ³⁹Ar à partir du ³⁹K ; ce ³⁹Ar sert d’indicateur de la quantité de potassium. Un étalon d’âge connu irradié avec les échantillons permet de calibrer la conversion du rapport isotopique en âge.',
+          'Le chauffage par paliers libère successivement plusieurs fractions de gaz du même échantillon. Pour chaque fraction, on calcule un âge apparent que l’on représente en fonction de la fraction cumulée de ³⁹Ar libérée. Des paliers successifs d’âges compatibles peuvent définir un plateau si les critères retenus sont satisfaits. L’intérêt du spectre est aussi de rendre visibles les désaccords qu’une fusion totale du grain masquerait derrière une seule valeur.',
+          'Deux perturbations ont des effets opposés. Une perte d’argon radiogénique après la fermeture tend à rajeunir l’âge apparent ; de l’argon ancien conservé ou piégé avant l’événement visé peut le vieillir. Dans le tuf de Bishop, en Californie, Andersen et ses collègues ont mis en évidence dans des sanidines, des feldspaths potassiques, de l’argon radiogénique antérieur à l’éruption. La dispersion des âges de cristaux d’une même unité ne se réduit donc pas nécessairement à de l’imprécision instrumentale.'
+        ],
+        example: {
+          statement: 'Dans un exemple fictif, deux sanidines de la même éruption ont la même teneur en potassium. La première a complètement dégazé avant de refroidir ; la seconde a conservé un peu d’argon radiogénique antérieur. Aucune n’a perdu d’argon depuis. Quel résultat attend-on si on les traite comme deux cristaux initialement dégazés ?',
+          calculation: 'Les deux cristaux ont accumulé de l’argon depuis la même éruption, mais le second en contenait déjà au départ. Le calcul attribue à tort cet excédent à des désintégrations survenues après l’éruption.',
+          answer: 'Le second cristal donne un âge apparent trop ancien. Faire la moyenne des deux résultats n’éliminerait pas ce biais.'
+        },
+        exercise: {
+          question: 'Pourquoi le rapport ⁴⁰Ar/³⁹Ar mesuré ne correspond-il pas à la désintégration naturelle du ⁴⁰Ar en ³⁹Ar ?',
+          answer: 'Le parent naturel du chronomètre est le ⁴⁰K. Le ³⁹Ar utilisé comme indicateur du potassium est produit au laboratoire à partir du ³⁹K ; il n’est pas le fils du ⁴⁰Ar.'
+        },
+        exercises: [
+          {
+            question: 'Quel avantage présente une mesure par paliers sur une fusion totale du même grain ?',
+            answer: 'Elle permet de comparer les âges apparents de plusieurs fractions de gaz et de repérer une hétérogénéité que la fusion totale ne distinguerait pas.'
+          },
+          {
+            question: 'Un feldspath s’est entièrement dégazé pendant un réchauffement bien postérieur à sa cristallisation, puis a rapidement refroidi. Quel épisode son âge peut-il enregistrer ?',
+            answer: 'La fermeture consécutive à ce dernier refroidissement, si le feldspath a ensuite conservé l’argon produit. Son âge de cristallisation initial n’est alors pas celui que mesure le système.'
+          },
+          {
+            question: 'Des cristaux volcaniques ont été transportés par une rivière longtemps après l’éruption. Leur âge éruptif date-t-il le dépôt fluvial ?',
+            answer: 'Non. Il date un événement antérieur au transport et fournit seulement un âge maximal pour le dépôt qui contient ces cristaux remaniés.'
+          }
+        ],
+        sources: [
+          { title: 'Kellie Wall, U.S. Geological Survey — Determining volcanic eruption ages with argon geochronology', url: 'https://www.usgs.gov/observatories/yvo/news/going-going-argon-determining-volcanic-eruption-ages-argon-geochronology' },
+          { title: 'U.S. Geological Survey — Argon thermochronology of mineral deposits, Bulletin 2194', url: 'https://pubs.usgs.gov/publication/b2194' },
+          { title: 'Andersen et al. — Incremental heating of Bishop Tuff sanidine reveals preeruptive radiogenic Ar and rapid remobilization from cold storage', url: 'https://pubs.usgs.gov/publication/70259477' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-radiocarbone-et-calibration',
+      title: 'Radiocarbone : choisir le reste à dater et calibrer la mesure',
+      field: 'Géochronologie du Quaternaire · Carbone organique, années BP et âge calendaire',
+      summary: 'Choisir une fraction de carbone liée à l’événement recherché, distinguer âge conventionnel et âge calendaire, et reconnaître les limites imposées par la contamination et le milieu de vie.',
+      lesson: {
+        sections: [
+          'Le carbone 14 atmosphérique entre dans les plantes par la photosynthèse, puis dans les réseaux alimentaires. Lorsqu’un tissu cesse de renouveler son carbone, le ¹⁴C qu’il contient décroît. La mesure se rapporte donc au carbone de la fraction prélevée. Dans un tronc, le bois d’un cerne interne s’est formé avant l’abattage : même une excellente mesure de ce cerne ne donne pas directement la date de chute de l’arbre ni celle de son enfouissement.',
+          'La spectrométrie de masse par accélérateur mesure le ¹⁴C relativement aux isotopes stables du carbone. Avant l’analyse, le laboratoire cherche à isoler la fraction pertinente, par exemple le collagène préservé d’un os, et à retirer le carbone étranger. Vers 50 000 ans, le ¹⁴C résiduel est si faible qu’un faible apport de carbone récent peut rajeunir fortement le résultat. Cette valeur est un ordre de grandeur de portée pratique, non une limite identique pour tous les matériaux et tous les laboratoires.',
+          'Un âge conventionnel en années ¹⁴C BP utilise 1950 comme origine et, par convention historique, une demi-vie de 5 568 ans. La demi-vie physique du ¹⁴C est d’environ 5 730 ans. Il ne suffit pas de remplacer une demi-vie par l’autre pour obtenir un âge calendaire : la teneur de l’atmosphère en ¹⁴C a elle aussi varié. Une courbe de calibration relie les deux échelles grâce à des archives datées indépendamment, notamment des cernes d’arbres.',
+          'Le choix de la courbe dépend de l’origine du carbone. IntCal20 est établie pour le carbone atmosphérique de l’hémisphère Nord ; une coquille marine ne se calibre pas directement comme une graine terrestre. Pour les milieux marins non polaires, Marine20 fournit une référence dont l’écart avec le réservoir local doit être évalué. Les irrégularités d’une courbe peuvent faire correspondre une même mesure à plusieurs intervalles calendaires : on indique alors les intervalles, leurs probabilités et la courbe utilisée, plutôt qu’une année unique.'
+        ],
+        example: {
+          statement: 'Un échantillon terrestre fictif donne une fraction moderne normalisée de 0,25. En négligeant l’incertitude de mesure, quel âge conventionnel obtient-on ? Est-ce déjà un âge calendaire ?',
+          calculation: 'Une fraction de 0,25 correspond à deux divisions par deux. Sur l’échelle conventionnelle du radiocarbone, l’âge est donc 2 × 5 568 = 11 136 années ¹⁴C BP.',
+          answer: 'Le résultat est de 11 136 années ¹⁴C BP, et non de 11 136 années calendaires avant 1950. Pour fournir un intervalle calendaire défendable, il faut notamment l’incertitude de la mesure et la courbe adaptée à l’échantillon.'
+        },
+        exercise: {
+          question: 'Une graine annuelle carbonisée et le cœur d’un vieux tronc ont brûlé dans le même feu. Lequel faut-il privilégier pour approcher la date de l’incendie, si la graine a été récoltée peu avant le feu ?',
+          answer: 'La graine : le carbone qu’elle a fixé est proche de la date de l’incendie. Celui du cœur du tronc peut être antérieur de nombreuses années. La combustion ne remet pas à zéro l’âge radiocarbone du bois.'
+        },
+        exercises: [
+          {
+            question: 'Le repère de 1950 change-t-il lorsqu’une mesure est répétée plusieurs années plus tard ?',
+            answer: 'Non. Pour les âges conventionnels en années ¹⁴C BP, 1950 reste l’origine commune, indépendamment de l’année de mesure.'
+          },
+          {
+            question: 'Pourquoi ne pas appliquer le carbone 14 à un os de dinosaure non avien vieux de plusieurs dizaines de millions d’années ?',
+            answer: 'Cet âge dépasse de très loin la portée du radiocarbone. Un signal mesurable ne fournirait pas un âge fiable du carbone originel de l’animal.'
+          },
+          {
+            question: 'Une coquille marine et une graine terrestre contemporaines donnent des âges conventionnels différents. Une contamination est-elle la seule explication ?',
+            answer: 'Non. Le carbone dissous de l’océan et le carbone atmosphérique peuvent avoir des teneurs différentes en ¹⁴C. Il faut examiner cet effet de réservoir avant d’interpréter l’écart.'
+          }
+        ],
+        sources: [
+          { title: 'CEA — La datation par le carbone 14', url: 'https://www.cea.fr/multimedia/Documents/infographies/Defis-du-CEA-infographie-datation-carbone-14.pdf' },
+          { title: 'Oxford Radiocarbon Accelerator Unit — Methods and Results', url: 'https://www.arch.ox.ac.uk/orau-methods-and-results' },
+          { title: 'Oxford Radiocarbon Accelerator Unit — Radiocarbon Calibration', url: 'https://c14.arch.ox.ac.uk/calibration.html' },
+          { title: 'Reimer et al. — The IntCal20 Northern Hemisphere Radiocarbon Age Calibration Curve', url: 'https://doi.org/10.1017/RDC.2020.41' },
+          { title: 'Heaton et al. — Marine20: The Marine Radiocarbon Age Calibration Curve', url: 'https://doi.org/10.1017/RDC.2020.68' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-encadrement-des-niveaux-fossiliferes',
+      title: 'Encadrement des niveaux fossilifères : des âges mesurés aux bornes stratigraphiques',
+      field: 'Stratigraphie · Superposition, corrélation des cendres et incertitudes',
+      summary: 'Combiner les datations et les observations de terrain pour déterminer ce qui est plus ancien, ce qui est plus récent et ce que les mesures ne permettent pas de trancher.',
+      lesson: {
+        sections: [
+          'Dans une série sédimentaire à l’endroit, les couches inférieures se sont déposées avant celles qui les recouvrent. Si un niveau fossilifère est compris entre deux retombées volcaniques primaires dont les éruptions sont datées, la retombée inférieure donne un âge maximal au dépôt fossilifère et la supérieure un âge minimal. Le sens des bornes se vérifie en racontant la succession : première éruption, dépôt fossilifère, seconde éruption. Plus un âge avant le présent est grand, plus l’événement est ancien.',
+          'Cette déduction porte d’abord sur le dépôt, pas nécessairement sur la mort de l’organisme. Un fossile arraché à une couche plus ancienne puis redéposé peut être plus vieux que la couche qui le contient. La même prudence vaut pour la cendre : des cristaux volcaniques transportés par une rivière n’établissent pas que la rivière a déposé son sédiment le jour de l’éruption. Les contacts entre couches, les indices de transport et la position précise du prélèvement font donc partie de la démonstration.',
+          'Une retombée peut être trop fine au voisinage des fossiles pour y fournir les cristaux nécessaires à la datation. À Omo-Kibish, en Éthiopie, Vidal et ses collègues ont relié géochimiquement le tuf KHS, situé au-dessus du niveau ayant livré Omo I, à une éruption du volcan Shala. Les dépôts de cette éruption prélevés près du volcan ont donné un âge de 233 ± 22 milliers d’années. Selon cette corrélation publiée en 2022, Omo I est antérieur à l’éruption : le nombre date le repère volcanique et fournit une borne minimale au fossile, non une mesure de l’âge de l’os.',
+          'Il faut distinguer l’incertitude de chaque datation de la largeur de l’intervalle entre deux repères. Même si les deux éruptions étaient datées sans erreur, le fossile pourrait se situer n’importe où entre elles en l’absence d’information supplémentaire. La position à mi-hauteur ne suffit pas à imposer l’âge moyen : la vitesse de sédimentation a pu varier et une lacune peut représenter du temps sans épaisseur de sédiment correspondante.'
+        ],
+        example: {
+          statement: 'Dans une coupe fictive non renversée, une piste de pas conservée en place se situe entre deux retombées primaires. L’éruption inférieure est datée de 12,40 Ma et la supérieure de 12,10 Ma. Pour isoler le raisonnement stratigraphique, on néglige ici les incertitudes des deux dates. Que peut-on publier sur l’âge des pas ?',
+          calculation: 'Les pas ont été imprimés après la retombée de 12,40 Ma et avant celle de 12,10 Ma. L’écart entre les deux repères est de 12,40 − 12,10 = 0,30 million d’années, soit 300 000 ans.',
+          answer: 'La piste est comprise entre 12,10 et 12,40 Ma. Les 300 000 ans représentent la largeur de l’encadrement, pas la durée de formation de la piste. Rien ne permet de lui attribuer précisément 12,25 Ma.'
+        },
+        exercise: {
+          question: 'Dans cette même coupe, la couche supérieure est ultérieurement reconnue comme un dépôt fluvial contenant des cendres remaniées. Son âge éruptif de 12,10 Ma fournit-il encore un âge minimal à la piste ?',
+          answer: 'Non. Le dépôt fluvial recouvre bien la piste, mais il peut être postérieur de beaucoup à l’éruption dont proviennent les cendres. On ne sait plus si les pas précèdent cette éruption. La borne maximale de 12,40 Ma reste utilisable si la retombée inférieure est bien primaire.'
+        },
+        exercises: [
+          {
+            question: 'Dans le cas d’Omo I, quelle observation fixe le sens de la borne et quelle analyse lui donne une valeur numérique ?',
+            answer: 'Le tuf KHS recouvre le niveau fossilifère : Omo I lui est donc antérieur. La corrélation géochimique avec Shala permet d’appliquer à ce tuf l’âge mesuré sur les dépôts proches du volcan.'
+          },
+          {
+            question: 'Une coquille remaniée est trouvée dans un dépôt encadré entre 9 et 10 Ma. Peut-on exclure que l’organisme ait vécu il y a 12 Ma ?',
+            answer: 'Non. Les bornes datent le nouveau dépôt. Une coquille provenant d’une couche plus ancienne peut y avoir été incorporée bien après la mort de l’organisme.'
+          },
+          {
+            question: 'Une nouvelle retombée primaire est datée de 12,32 Ma entre la cendre inférieure de l’exemple et la piste. Comment évolue l’encadrement, en négligeant encore les incertitudes ?',
+            answer: 'La piste est postérieure à 12,32 Ma et antérieure à 12,10 Ma. L’encadrement se resserre à 0,22 million d’années, soit 220 000 ans, sans imposer d’âge ponctuel.'
+          }
+        ],
+        sources: [
+          { title: 'U.S. Geological Survey — Fossils, Rocks, and Time: Rocks and Layers', url: 'https://pubs.usgs.gov/gip/fossils/rocks-layers.html' },
+          { title: 'Commission internationale de stratigraphie — International Stratigraphic Guide: Biostratigraphic Units', url: 'https://stratigraphy.org/guide/bio' },
+          { title: 'Vidal et al. — Age of the oldest known Homo sapiens from eastern Africa, Nature, 2022', url: 'https://www.nature.com/articles/s41586-021-04275-8' }
+        ]
+      }
+    }
+  ]
+},
+
+
 ]
