@@ -1,4 +1,4 @@
-
+﻿
 window.courseCatalog = [
   {
     id: 'materiaux-terrestres',
@@ -4343,6 +4343,273 @@ sources: [
   ]
 },
 
+
+
+
+
+{
+  id: 'gravimetrie',
+  sortYear: 1672,
+  title: 'Gravimétrie',
+  note: 'Six chapitres pour passer de la mesure de la pesanteur à l’étude du sous-sol, des altitudes et des réserves d’eau. L’année 1672 sert de repère chronologique : elle renvoie aux observations de Jean Richer à Cayenne, et non à une date unique de naissance de la discipline. Les données numériques des exercices sont pédagogiques ; les études de terrain réelles sont identifiées comme telles.',
+  chapters: [
+    {
+      id: 'gravimetrie-pesanteur',
+      title: 'Du pendule de Cayenne à la mesure de la pesanteur',
+      field: 'Gravimétrie · Fondements physiques, histoire de la mesure et unités',
+      summary: 'Comprendre pourquoi un même pendule ne bat pas partout au même rythme, distinguer la pesanteur de la seule attraction terrestre et exprimer de faibles écarts d’accélération.',
+      lesson: {
+        sections: [
+          'À Cayenne, en 1672, Jean Richer constate qu’il faut raccourcir le pendule qui battait la seconde à Paris pour retrouver la même cadence. Ce qu’il compare directement est une longueur pour une durée donnée. La conclusion sur la pesanteur vient ensuite : à longueur égale, un pendule oscille plus lentement là où la pesanteur est plus faible.',
+          'Pour un pendule simple de longueur L, écarté d’un petit angle, la période d’une oscillation complète vaut approximativement T = 2π√(L/g). La longueur se mesure du point de suspension au centre de la masse supposée ponctuelle. Un pendule qui « bat la seconde » met une seconde pour aller d’une extrémité à l’autre : sa période complète est donc de deux secondes. Confondre le battement avec la période multiplie par quatre la valeur calculée de g.',
+          'La grandeur g est l’intensité de la pesanteur locale. Dans le référentiel lié à la Terre, elle ne se réduit pas à l’attraction gravitationnelle du globe : la rotation terrestre introduit un effet centrifuge, et la Lune et le Soleil produisent notamment des effets de marée. À la surface de l’ellipsoïde de référence, la pesanteur normale est plus faible à l’équateur qu’aux pôles. Sur le terrain s’ajoutent les effets de l’altitude et de la répartition réelle des masses.',
+          'Près de la surface terrestre, g est de l’ordre de 9,8 m/s². Pour décrire de petites différences, les gravimétriciens emploient le gal : 1 Gal = 1 cm/s², 1 mGal = 10⁻⁵ m/s² et 1 µGal = 10⁻⁸ m/s². Une différence de quelques milligals peut ainsi disparaître entièrement si l’on arrondit deux mesures à 9,8 m/s² avant de les soustraire.'
+        ],
+        example: {
+          statement: 'Un pendule simple de longueur 0,9940 m effectue 50 oscillations complètes en 100,0 s, à faible amplitude. Quelle valeur de g ces mesures donnent-elles ?',
+          calculation: 'La période est T = 100,0 / 50 = 2,000 s. En isolant g, on obtient g ≈ 4π²L/T² = 4π² × 0,9940 / 2,000² ≈ 9,81 m/s².',
+          answer: 'La pesanteur estimée vaut environ 9,81 m/s². La précision réelle dépend aussi de la mesure de longueur et de la validité de l’approximation des petites oscillations.'
+        },
+        exercise: {
+          question: 'À Cayenne, pourquoi raccourcir le pendule permet-il de retrouver la cadence de Paris si la pesanteur locale est plus faible ?',
+          answer: 'À période fixée, le rapport L/g doit rester constant. Si g diminue, il faut donc diminuer L dans la même proportion.'
+        },
+        exercises: [
+          {
+            question: 'Une différence de 0,035 mGal représente combien de microgals ?',
+            answer: '35 µGal, car 1 mGal = 1 000 µGal.'
+          },
+          {
+            question: 'Dans le modèle du pendule simple, doubler la masse suspendue sans changer la longueur modifie-t-il la période ?',
+            answer: 'Non. La masse ne figure pas dans la relation entre période, longueur et pesanteur.'
+          },
+          {
+            question: 'Deux stations présentent des valeurs de g différentes. Cela prouve-t-il que leurs sous-sols sont différents ?',
+            answer: 'Non. Il faut notamment examiner la latitude et l’altitude des stations avant d’attribuer l’écart à un contraste de masse dans le sous-sol.'
+          }
+        ],
+        sources: [
+          { title: 'Jean Richer — Observations astronomiques et physiques faites en l’isle de Caïenne, 1679, exemplaire de la BnF', url: 'https://gallica.bnf.fr/ark:/12148/bpt6k1510913c.image' },
+          { title: 'IGN — Glossaire de géodésie : pesanteur', url: 'https://geodesie.ign.fr/glossaire/p' },
+          { title: 'OpenStax, University Physics, volume 1 — Pendulums', url: 'https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums' },
+          { title: 'USGS, G. P. Eaton — Gravimetry : lois physiques et unités', url: 'https://pubs.usgs.gov/twri/twri2-d1/pdf/twri_2-D1_d.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'gravimetrie-instruments-et-leves',
+      title: 'Mesurer sur le terrain : instruments, stations et boucles de contrôle',
+      field: 'Gravimétrie · Mesures absolues et relatives, dérive et contrôle de terrain',
+      summary: 'Choisir entre une mesure de g et une mesure de différence, organiser un levé rattaché à une base et vérifier si la dérive de l’instrument peut expliquer les écarts observés.',
+      lesson: {
+        sections: [
+          'Un gravimètre absolu balistique détermine g en suivant la chute d’un réflecteur dans une enceinte sous vide. Un interféromètre laser mesure son déplacement et une horloge date les observations. On ajuste une trajectoire aux couples distance-temps, puis on répète les chutes. « Absolu » signifie ici que la valeur n’est pas obtenue par différence avec celle d’une autre station ; cela ne dispense ni de corriger les effets connus ni d’estimer une incertitude.',
+          'Un gravimètre relatif à ressort utilise une masse suspendue dont l’équilibre change avec la pesanteur. Une fois le facteur d’échelle établi, l’instrument permet de mesurer la différence entre deux stations. Si g est connu à la base A, on peut en déduire g à la station B. Sans ce rattachement, les différences restent exploitables, mais ajouter une même constante à toutes les valeurs du réseau ne change aucune des différences observées.',
+          'Sur le terrain, on revient régulièrement à une base et on réoccupe certaines stations. La dérive est une évolution de la réponse de l’instrument ; la marée terrestre est, au contraire, une variation physique de la pesanteur. Après correction de la marée, les lectures répétées à la base permettent d’estimer la dérive restante, à condition que la base soit suffisamment stable. Deux lectures encadrantes permettent une interpolation linéaire, mais ne prouvent pas que la dérive a réellement été linéaire.',
+          'Une mesure réutilisable précise le repère occupé, l’heure, la position, la hauteur du capteur par rapport au repère, l’appareil et les corrections appliquées. La hauteur importe parce que g varie verticalement. Dans un réseau comportant plusieurs boucles, on peut ajuster ensemble les différences relatives et les valeurs absolues en tenant compte de leurs incertitudes. Un écart de fermeture sert alors de contrôle : le masquer en arrondissant les lectures ferait perdre une information sur la qualité du levé.'
+        ],
+        example: {
+          statement: 'Après correction de marée, un appareil relatif lit 100,000 mGal à la base à 8 h, 101,230 mGal à B à 9 h et 100,060 mGal à la base à 10 h. Les lectures sont déjà converties en milligals. Que vaut g(B) − g(base) si la dérive est linéaire ?',
+          calculation: 'La base gagne 0,060 mGal en deux heures. À 9 h, sa lecture interpolée est donc 100,030 mGal. La différence corrigée vaut 101,230 − 100,030 = +1,200 mGal.',
+          answer: 'La pesanteur à B dépasse celle de la base de 1,200 mGal dans ce modèle de dérive. Les valeurs voisines de 100 mGal sont des lectures instrumentales, pas la pesanteur absolue.'
+        },
+        exercise: {
+          question: 'Les mesures corrigées donnent A vers B : +1,20 mGal ; B vers C : −0,45 mGal ; C vers A : −0,70 mGal. Quel contrôle peut-on effectuer ?',
+          answer: 'La somme orientée vaut +0,05 mGal au lieu de zéro. C’est l’écart de fermeture. On le compare à l’incertitude attendue de la boucle avant de décider s’il faut reprendre des stations ; il ne désigne pas à lui seul la liaison fautive.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi noter l’heure même si la position du gravimètre est connue au centimètre près ?',
+            answer: 'L’heure permet de calculer la correction de marée et de situer la lecture entre les retours à la base utilisés pour estimer la dérive.'
+          },
+          {
+            question: 'Deux appareils installés sur le même repère ont leurs capteurs à des hauteurs différentes. Que faut-il faire avant une comparaison précise ?',
+            answer: 'Ramener les résultats à une hauteur commune en utilisant un gradient vertical approprié et tenir compte de l’incertitude de ce transfert.'
+          },
+          {
+            question: 'Que gagne-t-on à réoccuper une base au milieu de la journée plutôt que seulement au départ et au retour ?',
+            answer: 'La lecture intermédiaire permet de tester la dérive supposée. Si elle s’écarte nettement de la droite reliant le départ au retour, une seule correction linéaire mérite d’être remise en question.'
+          }
+        ],
+        sources: [
+          { title: 'École et observatoire des sciences de la Terre de Strasbourg — Gravimètre absolu', url: 'https://eost.unistra.fr/observatoire/geodesie-et-gravimetrie/gravimetrie/instruments/gravimetre-absolu/' },
+          { title: 'IGN — Gravimétrie : appareils absolus, appareils relatifs et réseau de référence', url: 'https://geodesie.ign.fr/gravimetrie' },
+          { title: 'USGS, Kennedy, Pool et Carruth — Acquisition, traitement et contrôle des levés gravimétriques', url: 'https://pubs.usgs.gov/publication/tm2D4' },
+          { title: 'Bureau gravimétrique international — Bases de données et métadonnées des stations', url: 'https://bgi.obs-mip.fr/gravity-databases/' }
+        ]
+      }
+    },
+    {
+      id: 'gravimetrie-anomalies-et-corrections',
+      title: 'De la pesanteur observée aux anomalies à l’air libre et de Bouguer',
+      field: 'Gravimétrie · Pesanteur normale, altitude, plateau de Bouguer et relief',
+      summary: 'Construire une anomalie terrestre en distinguant deux effets de signes opposés : l’éloignement en altitude et l’attraction des roches situées sous la station.',
+      lesson: {
+        sections: [
+          'Une anomalie n’est pas une lecture du gravimètre. Dans la réduction terrestre classique étudiée ici, on part d’une pesanteur observée g_obs, rattachée à une référence et corrigée notamment de la marée et de la dérive instrumentale. On la compare à la pesanteur normale γ calculée sur l’ellipsoïde à la latitude de la station. On doit encore tenir compte de l’altitude de la mesure : deux stations à la même latitude ne sont pas nécessairement au même niveau.',
+          'La correction à l’air libre tient compte, au premier ordre, de la décroissance de la pesanteur normale avec l’altitude. Pour une station à l’altitude H au-dessus du niveau de référence, l’expression classique est Δg_AL ≈ g_obs − γ + 0,3086 H, en mGal si H est en mètres et les pesanteurs en mGal. On ajoute le terme pour H positif. Le mot « libre » rappelle que cette étape ne retire pas l’attraction des roches entre le niveau de référence et la station.',
+          'Pour obtenir l’anomalie de Bouguer simple, on représente ces roches par une couche horizontale, uniforme et d’extension latérale infinie. Son attraction verticale vaut 2πGρH, où G est la constante de gravitation et ρ la masse volumique choisie. Pour H positif, cette masse attire le gravimètre vers le bas : on retranche donc son effet. En unités pratiques, Δg_B ≈ Δg_AL − 0,04193 ρH, avec ρ en g/cm³, H en mètres et Δg_B en mGal. La masse volumique est une hypothèse de réduction, non un résultat du levé.',
+          'La topographie réelle n’est pas un plateau. Une vallée voisine contient moins de roche que le plateau supposé : la soustraction précédente a été trop forte. Une crête qui dépasse le plan de la station exerce, pour sa partie située au-dessus, une attraction vers le haut. Ces deux situations expliquent pourquoi, dans la convention plane classique, la correction locale de terrain s’ajoute. En relief marqué, il faut donc connaître la topographie autour de la station, pas seulement l’altitude à laquelle l’appareil a été posé.'
+        ],
+        example: {
+          statement: 'Une station terrestre se trouve à H = 100 m. On dispose de g_obs − γ = −25,00 mGal et on adopte ρ = 2,67 g/cm³. Calculer les anomalies à l’air libre et de Bouguer simple, sans correction de terrain.',
+          calculation: 'À l’air libre : −25,00 + 0,3086 × 100 = +5,86 mGal. L’attraction du plateau vaut environ 0,04193 × 2,67 × 100 = 11,20 mGal. L’anomalie de Bouguer simple vaut donc environ +5,86 − 11,20 = −5,34 mGal.',
+          answer: 'L’anomalie est positive à l’air libre et négative après la réduction de Bouguer simple. Le signe change parce que la seconde grandeur exclut l’attraction du plateau modélisé ; les deux résultats ne se contredisent pas.'
+        },
+        exercise: {
+          question: 'Dans ce même exemple, une modélisation fournit une correction locale de terrain de +0,80 mGal. Que devient la valeur de Bouguer dans l’approximation plane retenue ?',
+          answer: 'Elle devient −5,34 + 0,80 = −4,54 mGal. Le signe positif de la correction ne signifie pas que le relief est partout au-dessus de la station.'
+        },
+        exercises: [
+          {
+            question: 'Une altitude est surestimée de 1 m. Quelle erreur cela introduit-il dans le seul terme à l’air libre utilisé ici ?',
+            answer: 'Le terme ajouté est trop grand d’environ 0,3086 mGal. Ce n’est pas l’erreur totale sur une anomalie de Bouguer, car son terme de plateau dépend lui aussi de l’altitude.'
+          },
+          {
+            question: 'À altitude positive, que devient l’anomalie de Bouguer simple si l’on augmente la masse volumique de réduction sans changer les mesures ?',
+            answer: 'Elle diminue : on soustrait l’attraction d’un plateau supposé plus massif.'
+          },
+          {
+            question: 'Quelles informations vérifier avant de raccorder deux cartes étiquetées « anomalie de Bouguer » ?',
+            answer: 'Vérifier notamment la référence de pesanteur, le champ normal, le référentiel vertical, la masse volumique de réduction et le traitement du relief. Un saut entre les cartes peut provenir de conventions différentes.'
+          }
+        ],
+        sources: [
+          { title: 'Washington University in St. Louis — Gravity Survey Corrections : coefficients, unités et signes', url: 'https://epsc.wustl.edu/~epsc454/gravity/grav-corrections.html' },
+          { title: 'USGS — Geophysical Data Grids for the Conterminous United States : définition des anomalies', url: 'https://pubs.usgs.gov/fs/fs-0078-95/FS078-95.html' },
+          { title: 'University of Nevada, Las Vegas — Variations in Gravity Due to Nearby Topography', url: 'https://pburnley.faculty.unlv.edu/GEOL452_652/gravity/notes/GravityNotes24TopographicEffects.htm' }
+        ]
+      }
+    },
+    {
+      id: 'gravimetrie-modelisation-du-sous-sol',
+      title: 'Interpréter une anomalie : que peut-on savoir de la profondeur d’un bassin ?',
+      field: 'Gravimétrie · Contrastes de masse volumique, modélisation directe et inversion',
+      summary: 'Relier le signal d’un bassin à son remplissage, démontrer pourquoi plusieurs structures peuvent expliquer le même signal et utiliser les forages pour départager des modèles.',
+      lesson: {
+        sections: [
+          'Considérons un bassin dont le remplissage est moins dense que le socle environnant. À volume égal, remplacer du socle par ce remplissage crée un déficit de masse. Sa contribution à la composante verticale de la pesanteur, comptée positivement vers le bas au-dessus du bassin, est négative. C’est la contribution du bassin qui est négative par rapport au modèle sans bassin : l’anomalie totale cartographiée peut aussi contenir le signal de structures plus profondes.',
+          'Dans un calcul direct, on choisit la géométrie du bassin et le contraste de masse volumique, puis on calcule l’anomalie aux emplacements des stations. Dans une inversion, on part des observations et on recherche des paramètres qui les reproduisent dans les limites de leur incertitude. Le résidu, c’est-à-dire la différence entre observation et prédiction, permet de repérer les endroits où le modèle échoue. Un résidu faible établit une compatibilité avec les données, pas l’unicité de la solution.',
+          'Le cas d’une couche horizontale infinie montre exactement où se trouve l’ambiguïté : au-dessus de la couche, le signal dépend du produit du contraste de masse volumique Δρ par l’épaisseur e. Doubler e tout en divisant Δρ par deux conserve ce produit. Un bassin réel a des bords ; la forme du profil apporte donc des informations supplémentaires. Pour autant, l’épaisseur estimée reste sensible au contraste retenu et à la façon dont on sépare le signal du bassin de celui du socle.',
+          'À Frenchman Flat, au Nevada, l’USGS a utilisé les mesures de masse volumique de deux forages pour modéliser un bassin rempli de dépôts sédimentaires et volcaniques. Les données du second forage ont permis de réviser les premiers modèles. Dans le modèle privilégié de l’étude de 2002, la profondeur maximale atteint environ 2 400 m à l’extrémité nord-est du bassin. Ce nombre est une estimation issue de l’inversion contrainte, et non une profondeur mesurée directement par le gravimètre.'
+        ],
+        example: {
+          statement: 'Deux modèles de couche infinie sont proposés : A, épaisseur 400 m et contraste −0,30 g/cm³ ; B, épaisseur 200 m et contraste −0,60 g/cm³. Peut-on les distinguer par leur seule contribution gravimétrique au-dessus de la couche ?',
+          calculation: 'Dans les deux cas, Δρ × e vaut −120 dans les unités choisies. La contribution verticale vaut donc environ 0,04193 × (−120) = −5,03 mGal pour chacun.',
+          answer: 'Non. Les deux couches ont le même déficit de masse par unité de surface. Une mesure indépendante de l’épaisseur ou de la masse volumique permettrait de les départager.'
+        },
+        exercise: {
+          question: 'Un forage atteint le socle à 250 m alors qu’un modèle l’annonçait à 500 m au même endroit. Faut-il écarter les mesures gravimétriques ?',
+          answer: 'Non. Après vérification de la position et de l’identification du socle, il faut imposer cette profondeur locale au modèle et réexaminer le contraste de masse volumique, la géométrie voisine et le signal régional. Le désaccord met en cause l’interprétation, pas nécessairement les observations.'
+        },
+        exercises: [
+          {
+            question: 'Avec la convention Δρ = masse volumique du remplissage moins celle du socle, que vaut Δρ pour 2 300 et 2 700 kg/m³ respectivement ?',
+            answer: 'Δρ = −400 kg/m³, soit −0,40 g/cm³. Le signe décrit un déficit par rapport au socle choisi comme référence.'
+          },
+          {
+            question: 'Une anomalie négative suffit-elle à démontrer la présence d’une cavité ?',
+            answer: 'Non. Un remplissage continu mais moins dense que les roches voisines peut également produire un déficit de masse. La gravimétrie seule ne permet pas d’identifier le matériau manquant ou présent.'
+          },
+          {
+            question: 'Comment présenter honnêtement deux modèles qui s’accordent aussi bien avec les mesures mais donnent des profondeurs différentes ?',
+            answer: 'Présenter les deux profondeurs avec leurs hypothèses de masse volumique et indiquer quelle observation indépendante, par exemple un forage ou un profil sismique, permettrait de les distinguer.'
+          }
+        ],
+        sources: [
+          { title: 'USGS — Preliminary Gravity Inversion Model of Frenchman Flat Basin, Nevada, étude de 2002', url: 'https://www.usgs.gov/publications/preliminary-gravity-inversion-model-frenchman-flat-basin-nevada-test-site-nevada' },
+          { title: 'USGS, G. P. Eaton — Gravimetry : principes et ambiguïté des interprétations', url: 'https://pubs.usgs.gov/twri/twri2-d1/pdf/twri_2-D1_d.pdf' },
+          { title: 'University of Nevada, Las Vegas — The Bouguer Slab Correction : attraction d’une couche uniforme', url: 'https://www.pburnley.faculty.unlv.edu/GEOL452_652/gravity/notes/GravityNotes23SlabCorrections.htm' }
+        ]
+      }
+    },
+    {
+      id: 'gravimetrie-geoide-et-altitudes',
+      title: 'Du champ de pesanteur au géoïde : donner un sens aux altitudes',
+      field: 'Gravimétrie · Potentiel de pesanteur, gradiométrie spatiale et références verticales',
+      summary: 'Distinguer le géoïde de l’ellipsoïde, comprendre ce que mesurait la mission GOCE et utiliser la bonne surface de référence pour convertir une hauteur GNSS.',
+      lesson: {
+        sections: [
+          'L’ellipsoïde est une surface géométrique régulière utilisée pour exprimer les positions. Le géoïde est une surface de même potentiel de pesanteur, choisie pour représenter au mieux le niveau moyen global des mers et prolongée sous les continents. Il ne suit ni les montagnes ni la surface instantanée de l’océan. Dire qu’il est équipotentiel signifie que le potentiel y est constant, non que l’intensité g y est identique en tout point.',
+          'La direction de la pesanteur est perpendiculaire aux surfaces équipotentielles. Mesurer g en une station renseigne sur la variation locale du potentiel, mais ne donne pas directement la hauteur du géoïde en ce point. Pour modéliser cette surface, on combine des informations réparties sur une région et au-delà. Les données satellitaires contraignent les grandes structures du champ ; les observations terrestres ou marines apportent des détails plus locaux, dont le signal s’atténue à l’altitude d’un satellite.',
+          'La mission GOCE de l’Agence spatiale européenne a observé les gradients du champ à l’aide de six accéléromètres disposés par paires selon trois axes perpendiculaires. Deux capteurs séparés d’une distance connue ne subissent pas exactement la même accélération gravitationnelle. Leur différence renseigne sur la variation spatiale du champ. Cette gradiométrie a servi à modéliser le champ terrestre stationnaire et le géoïde ; elle ne consiste pas à mesurer la distance entre le satellite et la surface de la mer.',
+          'Un levé GNSS fournit une hauteur ellipsoïdale h. Pour obtenir une altitude orthométrique H, on utilise l’ondulation N du géoïde, positive lorsque le géoïde est au-dessus de l’ellipsoïde : la relation pratique est H ≈ h − N. Il faut utiliser un modèle compatible avec le référentiel du levé et celui des altitudes visées. Si le système demandé emploie des altitudes normales, la surface correspondante est le quasi-géoïde : on utilise alors l’anomalie de hauteur associée, et non une ondulation N prise dans un modèle quelconque.'
+        ],
+        example: {
+          statement: 'Un point a une hauteur ellipsoïdale h = 142,60 m. Un modèle compatible donne une ondulation N = −18,40 m. Quelle est son altitude orthométrique approchée ?',
+          calculation: 'H ≈ h − N = 142,60 − (−18,40) = 161,00 m.',
+          answer: 'L’altitude orthométrique est d’environ 161,00 m. Le signe se vérifie géométriquement : le géoïde étant ici sous l’ellipsoïde, le point est plus haut au-dessus du géoïde qu’au-dessus de l’ellipsoïde.'
+        },
+        exercise: {
+          question: 'Deux points A et B ont la même hauteur ellipsoïdale. Le modèle donne N(A) = +12 m et N(B) = +15 m. Lequel a la plus grande altitude orthométrique ?',
+          answer: 'A est environ 3 m plus haut que B en altitude orthométrique. À hauteur ellipsoïdale égale, soustraire une ondulation plus grande donne une altitude plus petite.'
+        },
+        exercises: [
+          {
+            question: 'Une carte du géoïde colorée en mètres représente-t-elle une anomalie de pesanteur en milligals ?',
+            answer: 'Non. Elle représente une séparation entre surfaces. Une anomalie de pesanteur est une différence d’accélération ; les deux grandeurs sont liées par le champ de pesanteur, mais ne sont pas interchangeables.'
+          },
+          {
+            question: 'Quelle différence y a-t-il entre le gradient mesuré par GOCE et une variation de g enregistrée pendant plusieurs mois à une station fixe ?',
+            answer: 'Le gradient caractérise une variation dans l’espace. La série de la station caractérise une variation dans le temps. Une différence entre deux positions n’est pas, à elle seule, une évolution temporelle.'
+          },
+          {
+            question: 'Un fichier de stations contient une colonne « altitude » en mètres sans autre précision. Peut-on l’utiliser telle quelle pour une réduction gravimétrique précise ?',
+            answer: 'Non. Il faut connaître le type de hauteur et son référentiel. Une hauteur ellipsoïdale et une altitude rapportée à une surface physique peuvent différer même si elles sont toutes deux exprimées en mètres.'
+          }
+        ],
+        sources: [
+          { title: 'NOAA, National Geodetic Survey — Geoid Surfaces and Theory', url: 'https://www.ngs.noaa.gov/GEOID/PRESENTATIONS/2007_02_24_CCPS/Roman_B_PLSC2007notes.pdf' },
+          { title: 'NOAA, National Geodetic Survey — Geoid Modeling Calculations', url: 'https://www.ngs.noaa.gov/research/geopotential-datums/modeling-calculations.shtml' },
+          { title: 'Agence spatiale européenne — GOCE : instruments et principe du gradiomètre', url: 'https://www.esa.int/Applications/Observing_the_Earth/FutureEO/GOCE/Instruments' },
+          { title: 'IGN — Glossaire de géodésie : altitude normale et altitude orthométrique', url: 'https://geodesie.ign.fr/glossaire' }
+        ]
+      }
+    },
+    {
+      id: 'gravimetrie-variations-temporelles-et-eau',
+      title: 'Suivre l’eau dans le temps : des stations au sol aux satellites GRACE',
+      field: 'Gravimétrie · Redistributions de masse, hydrologie et résolution spatiale',
+      summary: 'Passer d’une variation de pesanteur à un bilan régional de stockage, sans confondre épaisseur d’eau équivalente, stock souterrain et niveau d’une nappe.',
+      lesson: {
+        sections: [
+          'Une campagne répétée au sol compare la pesanteur aux mêmes stations à plusieurs dates. Si de l’eau s’accumule dans le sous-sol, la répartition des masses change et peut modifier g sans que la nature des roches ait changé. Pour isoler un signal hydrologique, il faut notamment contrôler la dérive, les marées et la hauteur de mesure. Si le repère lui-même s’est déplacé verticalement, revenir à la même marque ne suffit pas à reproduire les conditions de la première campagne.',
+          'GRACE, lancée en 2002, puis GRACE Follow-On, lancée en 2018, utilisent chacune deux satellites qui se suivent en orbite. Une concentration de masse modifie d’abord le mouvement du satellite de tête, puis celui du satellite suiveur. Les variations de leur distance, combinées aux positions orbitales et aux mesures d’accélérations non gravitationnelles comme celle due à la traînée atmosphérique, permettent de reconstruire les variations du champ. Les satellites ne sondent donc pas directement les aquifères.',
+          'Sur les continents, les produits hydrologiques mensuels expriment les anomalies de stockage en épaisseur d’eau équivalente par rapport à une période de référence. Une anomalie de −20 mm signifie que le déficit de masse par unité de surface équivaut à une lame d’eau de 20 mm. Elle ne signifie ni qu’il reste 20 mm d’eau dans le sous-sol, ni que le niveau d’une nappe a baissé de 20 mm. Le signal peut inclure l’eau souterraine, l’humidité du sol, la neige et les eaux de surface.',
+          'Deux vérifications conditionnent l’interprétation. La première porte sur l’échelle : les produits GRACE résolvent des structures régionales, typiquement de l’ordre de quelques centaines de kilomètres, même lorsqu’un fichier est distribué sur une grille plus fine. Une partie du signal d’une région voisine peut contribuer au résultat du bassin étudié. La seconde porte sur l’origine de l’eau : pour estimer la part souterraine, on retranche du stockage total les variations des autres compartiments, estimées indépendamment. Leurs incertitudes se transmettent au résultat.'
+        ],
+        example: {
+          statement: 'Entre deux mois, l’épaisseur d’eau équivalente moyenne d’un grand bassin de 500 000 km² diminue de 20 mm. Quel changement de volume d’eau cela représente-t-il, tous compartiments confondus ?',
+          calculation: 'La variation moyenne vaut −0,020 m et la surface vaut 5 × 10¹¹ m². Ainsi, ΔV = −0,020 × 5 × 10¹¹ = −1 × 10¹⁰ m³. Comme 1 km³ = 10⁹ m³, on obtient −10 km³.',
+          answer: 'Le stock total a diminué d’un volume équivalent à 10 km³ d’eau. Le calcul utilise la moyenne sur toute la surface du bassin et ne permet pas, à lui seul, d’attribuer cette perte à un pompage souterrain.'
+        },
+        exercise: {
+          question: 'Sur le même bassin et le même intervalle, le stockage total varie de −20 mm. Des données indépendantes donnent −8 mm pour l’humidité du sol, −3 mm pour la neige et +1 mm pour les eaux de surface. Quelle variation souterraine déduit-on si les autres compartiments sont négligeables ?',
+          answer: 'La somme des contributions non souterraines est −8 − 3 + 1 = −10 mm. La variation souterraine estimée est donc −20 − (−10) = −10 mm d’eau équivalente. C’est un résidu de bilan qui dépend des estimations utilisées, non une mesure directe du niveau de la nappe.'
+        },
+        exercises: [
+          {
+            question: 'Une anomalie mensuelle vaut zéro par rapport à la période de référence. Cela signifie-t-il que le bassin est vide ?',
+            answer: 'Non. Cela signifie que le stockage estimé pour ce mois est égal au stockage moyen de référence, dans les limites des incertitudes. Le stock absolu n’est pas fourni par cette anomalie.'
+          },
+          {
+            question: 'Peut-on attribuer à une parcelle agricole la valeur du pixel GRACE qui la contient ?',
+            answer: 'Non. La maille affichée n’est pas une mesure indépendante à l’échelle de la parcelle. Pour étudier celle-ci, il faut des observations locales adaptées.'
+          },
+          {
+            question: 'Quelle observation permettrait de vérifier qu’une baisse régionale de stockage s’accompagne d’une baisse du niveau d’une nappe particulière ?',
+            answer: 'Des séries de niveaux piézométriques relevées dans des ouvrages représentatifs de cette nappe et aux mêmes dates. Elles renseignent sur les niveaux ; leur conversion en variation de stock exige en plus des propriétés de stockage de l’aquifère.'
+          }
+        ],
+        sources: [
+          { title: 'USGS, Kennedy, Pool et Carruth — Levés microgravimétriques répétés pour le suivi des eaux souterraines', url: 'https://pubs.usgs.gov/publication/tm2D4' },
+          { title: 'NASA et JPL — GRACE Follow-On : principe de mesure et reconstruction mensuelle', url: 'https://gracefo.jpl.nasa.gov/mission/overview/' },
+          { title: 'NASA et JPL, GRACE Tellus — Monthly Mass Grids : définition de l’épaisseur d’eau équivalente', url: 'https://grace.jpl.nasa.gov/data/monthly-mass-grids/' },
+          { title: 'NASA et JPL, GRACE Tellus — Questions sur la résolution et les contributions des régions voisines', url: 'https://grace.jpl.nasa.gov/about/faq/' },
+          { title: 'NASA et JPL — Water Storage : stockage régional et estimation des eaux souterraines', url: 'https://gracefo.jpl.nasa.gov/science/water-storage/' }
+        ]
+      }
+    }
+  ]
+},
 ]
-
-
