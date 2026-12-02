@@ -1,11 +1,4 @@
-﻿// Données du cours d'histoire (histoire-data.js) : x branches , x chapitres.
-// exercices et bloc « RÉFÉRENCES » en bas de chaque leçon.
-// Convention de datation : les dates avant J.-C. sont données avec « vers » dès
-// qu'elles dépendent d'une chronologie discutée par les historiens ; les écarts
-// entre sources sont signalés dans le texte plutôt que tranchés.
-// Rappel : en av. J.-C., plus le nombre est grand, plus l'événement est ancien.
-// ⚠️ Dans cours.js, remplacer : const DISCIPLINE = 'histoire';
-window.courseCatalog = [
+﻿window.courseCatalog = [
 
 // BRANCHE 1 
 
@@ -11898,6 +11891,7 @@ sortYear: -3200,
 
 {
   id: 'histoire-protohistoire',
+  sortyear: '-2000',
   title: 'Protohistoire',
   note: 'Six chapitres pour étudier les sociétés des âges du Bronze et du Fer en Europe occidentale, principalement sur le territoire de la France actuelle, avec une comparaison en Angleterre. Chaque étude de site distingue ce que les archéologues ont découvert, ce qui permet de le dater et ce que l’on peut en déduire sur la vie des habitants. Les limites chronologiques sont des repères régionaux.',
   chapters: [

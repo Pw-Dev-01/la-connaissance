@@ -4993,4 +4993,265 @@ window.courseCatalog = [
     }
   ]
 },
+
+{
+  id: 'paleontologie-paleogeographie',
+  title: 'Paléogéographie',
+  note: 'Six chapitres pour apprendre à reconstruire une géographie disparue : comparer des couches de même âge, replacer les continents, puis retrouver des bassins, des rivages et des passages entre océans. Les études de cas distinguent les observations de terrain des tracés proposés sur les cartes. Ma signifie « millions d’années avant le présent ».',
+  chapters: [
+    {
+      id: 'paleontologie-correlation-stratigraphique',
+      title: 'Comparer des paysages de même âge',
+      field: 'Stratigraphie · Corrélation des couches et résolution temporelle des cartes',
+      summary: 'Choisir les couches à reporter sur une carte sans confondre ressemblance des roches, présence des mêmes fossiles et simultanéité des dépôts.',
+      lesson: {
+        sections: [
+          'Une carte paléogéographique pose une question de temps avant de poser une question de lieu. Pour dessiner une plage et la mer qui la bordait, il faut comparer le sable de cette plage avec la vase qui se déposait au large au même moment. Si le rivage s’est déplacé, une autre plage a pu laisser un sable presque identique bien plus tard. Relier les deux sables sur la seule foi de leur aspect reviendrait à dessiner ensemble deux rivages successifs.',
+          'La lithostratigraphie distingue les ensembles de couches par les caractères de leurs roches. La biostratigraphie les distingue par leur contenu fossile. Une biozone peut ainsi être reconnue grâce à une association d’espèces, même lorsque la nature de la roche change d’une coupe à l’autre. Sa résolution a toutefois une limite : deux dépôts attribués à la même biozone ne se sont pas nécessairement formés au même instant. De plus, une espèce peut manquer localement parce que le milieu ne lui convenait pas.',
+          'La base du Turonien fournit un repère concret. Dans la coupe de référence située à l’ouest de Pueblo, au Colorado, elle est fixée à la base du banc 86 du membre de Bridge Creek. Ce point coïncide avec la première présence observée de l’ammonite Watinoceras devonense dans la coupe. Le point dans la roche définit la limite internationale ; le fossile aide à la reconnaître ailleurs. La première ammonite recueillie dans une autre coupe n’y désigne donc pas automatiquement la limite exacte.',
+          'Avant de porter un gisement sur une carte, on vérifie la position des spécimens dans les couches. Un fossile arraché à un dépôt ancien puis incorporé dans un sédiment plus jeune est dit remanié : il renseigne sur le dépôt qui a été érodé, mais ne suffit pas à dater celui qui le contient désormais. Une carte exploitable indique donc l’intervalle retenu et distingue les localités bien datées de celles dont l’âge reste compatible avec plusieurs intervalles.'
+        ],
+        example: {
+          statement: 'À Pueblo, la première présence observée de Watinoceras devonense se trouve à la base du banc 86. Le foraminifère Helvetoglobotruncana helvetica apparaît dans le banc 89. Peut-on placer la base du Turonien indifféremment sur l’un ou l’autre fossile ?',
+          calculation: 'On replace les deux observations dans la coupe de référence. Le banc 89 est au-dessus du banc 86 : le premier foraminifère observé constitue ici un repère distinct, postérieur au point qui définit la limite.',
+          answer: 'Non. À Pueblo, la limite est à la base du banc 86. Placer cette limite au premier Helvetoglobotruncana helvetica la déplacerait vers un niveau plus jeune.'
+        },
+        exercise: {
+          question: 'Deux coupes distantes montrent chacune un grès posé sur une argile. Quelle vérification faut-il faire avant de relier les deux contacts sur une carte de même âge ?',
+          answer: 'Il faut dater ou corréler les contacts à l’aide de repères indépendants de la seule nature des roches. Si le milieu sableux a gagné progressivement la région, le contact peut être plus jeune dans une coupe que dans l’autre.'
+        },
+        exercises: [
+          {
+            question: 'Que signifie « diachrone » pour la base d’une formation ?',
+            answer: 'Cela signifie que cette base n’a pas le même âge partout. Le caractère rocheux qui permet de la reconnaître est apparu à des moments différents selon les lieux.'
+          },
+          {
+            question: 'Un fossile caractéristique d’une biozone est absent d’une coupe. Peut-on en conclure que tout l’intervalle de temps correspondant y manque ?',
+            answer: 'Non. Le milieu pouvait être défavorable à cet organisme, ses restes ont pu ne pas se conserver ou l’échantillonnage a pu les manquer. Il faut rechercher d’autres repères avant de conclure à une lacune.'
+          },
+          {
+            question: 'Pourquoi conserver sur la carte l’intervalle d’âge d’un gisement plutôt que lui attribuer systématiquement un âge unique ?',
+            answer: 'Parce qu’un âge unique donnerait une précision que les observations ne justifient pas. L’intervalle permet de voir quels paysages ont pu coexister sans affirmer qu’ils étaient nécessairement contemporains.'
+          }
+        ],
+        sources: [
+          { title: 'Commission internationale de stratigraphie — International Stratigraphic Guide : Biostratigraphic Units', url: 'https://stratigraphy.org/guide/bio' },
+          { title: 'Commission internationale de stratigraphie — Relations entre unités lithostratigraphiques, biostratigraphiques et chronostratigraphiques', url: 'https://stratigraphy.org/guide/rel' },
+          { title: 'Sous-commission internationale de stratigraphie du Crétacé — Coupe et point de référence de la base du Turonien', url: 'https://cretaceous.stratigraphy.org/gssps/turonian' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-paleolatitudes',
+      title: 'Retrouver la latitude ancienne d’un continent',
+      field: 'Paléomagnétisme · Aimantation des roches et position des continents',
+      summary: 'Déduire une latitude ancienne de la direction du champ magnétique enregistrée par les roches et reconnaître ce que la mesure ne permet pas de localiser.',
+      lesson: {
+        sections: [
+          'Lorsqu’une coulée de lave refroidit, certains de ses minéraux peuvent conserver une aimantation orientée selon le champ magnétique terrestre de l’époque. On prélève donc des échantillons en repérant leur orientation sur le terrain : une direction mesurée au laboratoire sur un bloc dont on ignore le haut et le nord ne suffit pas à replacer le site. Plusieurs coulées d’âges proches mais distincts permettent de mieux représenter le champ moyen qu’une seule coulée, qui n’enregistre qu’un épisode.',
+          'L’inclinaison est l’angle que fait la direction du champ avec l’horizontale. Pour relier cet angle à une latitude, on modélise le champ moyen par un dipôle placé au centre de la Terre et aligné sur son axe de rotation. Dans ce modèle, le champ est horizontal à l’équateur et vertical aux pôles. Il présente la même inclinaison tout le long d’un parallèle : la mesure renseigne donc sur la latitude ancienne du site, mais ne livre pas sa longitude absolue.',
+          'La date utile est celle de l’acquisition de l’aimantation, qui peut être postérieure à la formation de la roche. Une modification minéralogique peut notamment créer une nouvelle aimantation. Dans certains sédiments, l’enregistrement ou la compaction peut aussi rendre l’inclinaison trop faible. Domeier et ses collègues ont étudié ce dernier problème en comparant des données sédimentaires de Laurentia à celles de roches magmatiques du Permien moyen de l’Illinois. Une inclinaison trop faible en valeur absolue placerait le site trop près de l’équateur.',
+          'Pour passer du site au continent, il faut encore établir à quel bloc tectonique appartient le site et si ce bloc a basculé ou tourné depuis l’aimantation. On peut alors confronter sa latitude reconstruite à la position relative des plaques obtenue, par exemple, à partir des anomalies magnétiques océaniques. Ces deux informations répondent à des questions différentes : à quelle distance de l’équateur se trouvait le site, et comment sa plaque était-elle placée par rapport à sa voisine ?'
+        ],
+        example: {
+          statement: 'Dans un exemple théorique, une série de coulées donne une inclinaison moyenne de +45°, après prise en compte du basculement et de la polarité. Quelle latitude nord obtient-on avec le modèle du dipôle axial géocentrique ?',
+          calculation: 'La relation est tan(I) = 2 × tan(λ), où I est l’inclinaison et λ la latitude. Comme tan(45°) = 1, on obtient tan(λ) = 0,5, puis λ = arctan(0,5) ≈ 26,6°.',
+          answer: 'La latitude estimée est d’environ 26,6° N, et non de 45° N. La valeur de 45° mesure la pente du champ magnétique ; elle ne constitue pas une coordonnée géographique.'
+        },
+        exercise: {
+          question: 'Deux reconstructions placent un gisement à la même latitude ancienne, mais à des longitudes différentes. La seule inclinaison paléomagnétique du gisement permet-elle de les départager ?',
+          answer: 'Non. Dans le modèle du dipôle axial, déplacer le gisement le long d’un même parallèle ne change pas l’inclinaison attendue. Il faut une contrainte indépendante sur la position du bloc.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi dix prélèvements dans une seule coulée ne remplacent-ils pas dix coulées ayant refroidi à des moments différents ?',
+            answer: 'Les dix prélèvements contrôlent la cohérence de la mesure dans une coulée, mais ils enregistrent essentiellement le même épisode du champ. Plusieurs coulées peuvent échantillonner sa variation au cours du temps.'
+          },
+          {
+            question: 'Un sédiment déposé à haute latitude conserve une inclinaison anormalement faible en valeur absolue. Dans quel sens la latitude calculée sera-t-elle biaisée ?',
+            answer: 'Elle sera trop proche de l’équateur, car le modèle associe les faibles inclinaisons aux basses latitudes.'
+          },
+          {
+            question: 'Une roche ancienne a été entièrement réaimantée bien après sa formation. À quel événement se rapporte la direction que l’on mesure ?',
+            answer: 'À la réaimantation. Sans vestige identifiable de la direction initiale, cette mesure ne restitue pas la latitude du site au moment de la formation de la roche.'
+          }
+        ],
+        sources: [
+          { title: 'Lisa Tauxe et collaborateurs — Essentials of Paleomagnetism, édition numérique', url: 'https://earthref.org/MagIC/books/Tauxe/Essentials/' },
+          { title: 'Van Hinsbergen et collaborateurs — A Paleolatitude Calculator for Paleoclimate Studies', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4462584/' },
+          { title: 'Domeier, Van der Voo et Denny — Étude du biais d’inclinaison dans les données permiennes et triasiques de Laurentia', url: 'https://pubs.usgs.gov/publication/70034241' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-gondwana',
+      title: 'Reconstituer le Gondwana à partir des fossiles',
+      field: 'Paléobiogéographie · Bassins aquatiques et flores du Gondwana au Permien',
+      summary: 'Comparer les gisements de mésosaures et les flores à Glossopteris pour distinguer la continuité d’un bassin, l’étendue d’une flore et la position des continents.',
+      lesson: {
+        sections: [
+          'Au Permien inférieur, les mésosaures, des reptiles adaptés à la vie aquatique, peuplaient une partie du Gondwana. Leurs fossiles se rencontrent aujourd’hui en Afrique australe et en Amérique du Sud. Pour comprendre cette répartition, on ne compare pas seulement deux silhouettes de reptiles : on examine aussi l’âge des couches, les sédiments et les organismes associés. Les formations de Mangrullo en Uruguay, d’Irati au Brésil et de Whitehill en Afrique australe permettent ainsi d’étudier des milieux qui étaient voisins avant l’ouverture de l’Atlantique Sud.',
+          'L’argument ne suppose pas que les mésosaures vivaient exclusivement en eau douce. Dans la formation de Mangrullo, Piñeiro et ses collègues ont proposé que le bassin ait connu des épisodes d’isolement et d’hypersalinité, au cours desquels l’eau était plus salée que l’eau de mer ordinaire. Leur interprétation repose à la fois sur les fossiles, les minéraux et les sédiments. Elle concerne certaines conditions du bassin : elle ne permet pas d’attribuer une salinité unique à tous les gisements de mésosaures.',
+          'Les flores à Glossopteris apportent un témoignage terrestre. Ces plantes à graines étaient largement répandues sur le Gondwana au Permien. Dans la région du glacier Beardmore, en Antarctique, des tourbes fossilisées du Permien supérieur ont même conservé des organes reproducteurs avec leurs ovules. Cette observation documente une végétation locale avec bien plus de précision qu’une feuille isolée. En revanche, retrouver le même type de plante en deux régions ne mesure pas la distance qui les séparait.',
+          'Les deux dossiers n’ont ni la même échelle ni exactement le même âge. Les mésosaures et leurs roches encaissantes renseignent sur les connexions entre certains milieux aquatiques du Permien inférieur. Les plantes de Beardmore décrivent une flore antarctique du Permien supérieur. Une carte de synthèse peut comparer leurs répartitions, à condition de distinguer les intervalles : superposer tous les fossiles sous la seule étiquette « Permien » fabriquerait un paysage dont la simultanéité n’est pas établie.'
+        ],
+        example: {
+          statement: 'Un atlas dessine un grand lac d’eau douce entre le Brésil et l’Afrique australe en reliant tous les gisements de mésosaures. Quelle partie du dessin est étayée et laquelle demande d’autres preuves ?',
+          calculation: 'Les gisements et les ressemblances entre couches soutiennent un rapprochement des bassins. Le caractère exclusivement lacustre, la salinité uniforme et le contour précis du rivage sont trois propositions supplémentaires ; les seuls points fossilifères ne permettent pas de les vérifier.',
+          answer: 'Le rapprochement des régions est étayé. Il faut en revanche reconstruire les limites et les conditions du bassin à partir des sédiments de chaque secteur, sans imposer partout un lac d’eau douce.'
+        },
+        exercise: {
+          question: 'Pourquoi une feuille de Glossopteris et un squelette de mésosaure ne doivent-ils pas être utilisés comme deux preuves interchangeables ?',
+          answer: 'La feuille renseigne sur une flore terrestre et le squelette sur un animal aquatique. Il faut en outre vérifier l’âge de chaque gisement. Ces indices peuvent se compléter sans témoigner du même habitat ni du même moment.'
+        },
+        exercises: [
+          {
+            question: 'Quel apport particulier ont les organes à ovules découverts dans la région du glacier Beardmore ?',
+            answer: 'Ils documentent l’anatomie reproductrice des plantes à graines présentes dans cette région de l’Antarctique au Permien supérieur, au-delà de ce que permet la forme des feuilles.'
+          },
+          {
+            question: 'La limite des gisements connus d’un animal aquatique correspond-elle nécessairement au rivage de son bassin ?',
+            answer: 'Non. La limite peut aussi marquer la fin des affleurements accessibles ou des conditions favorables à la conservation. Pour localiser un rivage, il faut rechercher le passage entre dépôts aquatiques et dépôts littoraux ou continentaux.'
+          },
+          {
+            question: 'Quelle information manque à deux listes de fossiles semblables pour établir que leurs organismes ont pu vivre dans un bassin connecté ?',
+            answer: 'Il faut au minimum vérifier que les niveaux se recouvrent en âge et que les milieux étaient compatibles. La ressemblance des listes ne démontre pas à elle seule une communication directe.'
+          }
+        ],
+        sources: [
+          { title: 'Piñeiro et collaborateurs — Milieux de dépôt et conservation des mésosaures de la formation de Mangrullo', url: 'https://www.app.pan.pl/archive/published/app57/app20100113.pdf' },
+          { title: 'Taylor, Taylor et Ryberg — Organes reproducteurs des glossoptéridales du Permien supérieur de la région de Beardmore', url: 'https://pubs.usgs.gov/of/2007/1047/srp/srp082/of2007-1047srp082.pdf' },
+          { title: 'U.S. Geological Survey — Répartition des fossiles et reconstitution du Gondwana', url: 'https://www.usgs.gov/educational-resources/plate-tectonics' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-atlantique-sud',
+      title: 'Suivre l’ouverture de l’Atlantique Sud',
+      field: 'Tectonique des plaques · Rupture continentale et expansion océanique au Crétacé',
+      summary: 'Distinguer l’étirement d’un continent de la formation d’un plancher océanique, puis utiliser les repères magnétiques pour comparer plusieurs reconstructions.',
+      lesson: {
+        sections: [
+          'Séparer l’Afrique de l’Amérique du Sud sur une carte ne consiste pas à écarter deux côtes rigides. Avant qu’un plancher océanique se forme, la lithosphère continentale s’étire : des failles se développent et des bassins s’ouvrent dans la zone déformée, appelée rift. Les marges situées aujourd’hui de part et d’autre de l’océan gardent les traces de cet étirement. Reconstituer leur position avant la rupture exige donc de tenir compte de la déformation, et pas seulement d’emboîter les rivages actuels.',
+          'Après la rupture, de la croûte océanique se forme à la dorsale. En refroidissant, ses roches enregistrent la polarité du champ magnétique. Comme cette polarité s’est inversée à plusieurs reprises, les levés en mer révèlent des suites de bandes magnétiques que l’on peut comparer à une chronologie des inversions. C’est la succession des bandes, et non une anomalie isolée, qui permet d’identifier un intervalle et de rechercher son équivalent sur l’autre flanc de l’océan.',
+          'L’âge de « l’ouverture » dépend de ce que l’on date et du secteur choisi. Dans leur modèle de 2013, Heine, Zoethout et Müller placent la rupture finale vers 113 Ma dans le secteur Santos–Benguela et vers 103 Ma entre la ride du Ghana et la marge de Piauí–Ceará. Ces valeurs sont des résultats de reconstruction. Elles ne signifient ni que l’étirement a commencé à 113 Ma ni que toutes les marges de l’Atlantique Sud se sont séparées entre ces deux dates.',
+          'Un modèle doit aussi expliquer les observations acquises après sa publication. En 2016, Bird et Hall ont identifié, au nord de la zone de fracture de Rio Grande, des anomalies qu’ils attribuent à plusieurs intervalles magnétiques du Crétacé inférieur. Leur interprétation implique une expansion plus ancienne dans ce secteur que ne le prévoyaient certaines reconstructions. Pour comparer les scénarios, il faut donc localiser les profils discutés et vérifier quelles bandes chaque équipe estime avoir reconnues.'
+        ],
+        example: {
+          statement: 'Sur un profil pédagogique pris dans la direction de l’expansion, deux limites magnétiques sont distantes de 120 km sur un même flanc de la dorsale. Leurs âges diffèrent de 6 millions d’années. Quelle vitesse moyenne mesure-t-on ?',
+          calculation: '120 km divisés par 6 millions d’années donnent 20 km par million d’années. Comme 1 km par million d’années vaut 0,1 cm par an, la vitesse obtenue est de 2 cm par an.',
+          answer: 'Le plancher de ce flanc s’est écarté de l’axe à une vitesse moyenne de 2 cm par an. Une ouverture totale de 4 cm par an demanderait une hypothèse supplémentaire : une expansion de même vitesse sur l’autre flanc.'
+        },
+        exercise: {
+          question: 'Une faille d’extension continentale est plus ancienne que le plus vieux plancher océanique reconnu à proximité. Ces deux âges sont-ils contradictoires ?',
+          answer: 'Non. Une faille peut enregistrer l’étirement du continent avant sa rupture. Le plancher océanique enregistre une étape ultérieure ; de plus, son plus ancien témoin identifié n’est pas nécessairement le premier plancher formé.'
+        },
+        exercises: [
+          {
+            question: 'Que désignent deux marges « conjuguées » ?',
+            answer: 'Les deux marges issues de la séparation d’une même région continentale, aujourd’hui situées de part et d’autre du bassin océanique.'
+          },
+          {
+            question: 'Dans le modèle de Heine et de ses collègues, quel secteur connaît la rupture finale la plus ancienne : Santos–Benguela ou Ghana–Piauí–Ceará ?',
+            answer: 'Santos–Benguela, vers 113 Ma, soit environ 10 millions d’années avant la rupture proposée pour le secteur équatorial vers 103 Ma.'
+          },
+          {
+            question: 'Pourquoi une longue période sans inversion du champ complique-t-elle la datation du plancher par les bandes magnétiques ?',
+            answer: 'Elle fournit peu de changements de polarité à reconnaître à l’intérieur de l’intervalle. L’expansion peut se poursuivre sans produire une succession de limites magnétiques distinctives permettant de la dater finement.'
+          }
+        ],
+        sources: [
+          { title: 'Heine, Zoethout et Müller — Kinematics of the South Atlantic rift', url: 'https://se.copernicus.org/articles/4/215/2013/' },
+          { title: 'Bird et Hall — Early seafloor spreading in the South Atlantic : anomalies au nord de la zone de fracture de Rio Grande', url: 'https://academic.oup.com/gji/article/206/2/835/2605992' },
+          { title: 'U.S. Geological Survey — Magnetic stripes and isotopic clocks', url: 'https://pubs.usgs.gov/gip/dynamic/stripes.html' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-rivages-cretaces',
+      title: 'Cartographier les rivages d’une mer disparue',
+      field: 'Sédimentologie · Mer intérieure occidentale d’Amérique du Nord au Crétacé supérieur',
+      summary: 'Passer de fossiles marins trouvés au Kansas à une carte de la mer intérieure, sans confondre présence de la mer, profondeur de l’eau et position du rivage.',
+      lesson: {
+        sections: [
+          'Au Crétacé supérieur, une mer a recouvert une partie de l’intérieur de l’Amérique du Nord. Au Kansas, Donald Hattin a décrit dans le Greenhorn Limestone des bivalves inocérames largement répartis et, dans certains bancs, des ammonites conservées sous forme de moules. Ces observations permettent de reconnaître des dépôts marins là où s’étendent aujourd’hui les Grandes Plaines. Elles ne placent pas le rivage au lieu de découverte : un fond marin peut être éloigné de la côte.',
+          'Pour retrouver la côte, on compare les faciès, c’est-à-dire les caractères des dépôts qui renseignent sur leur milieu de formation. Pour un intervalle donné, des dépôts de plaine côtière où s’accumulait la tourbe, des sables littoraux et des couches à faune marine permettent de délimiter des domaines différents. Roberts et Kirschbaum ont appliqué ce raisonnement à six intervalles du Crétacé supérieur. En cartographiant séparément les épaisseurs et les milieux, ils distinguent les zones d’accumulation des sédiments de celles où se trouvaient les rivages.',
+          'Une transgression est un déplacement du rivage vers les terres ; une régression est un déplacement vers le bassin. Ces mots décrivent d’abord le sens du mouvement, pas sa cause. Un affaissement régional du sol peut favoriser une transgression sans hausse équivalente du niveau moyen des océans. À l’inverse, si des sédiments comblent le bord du bassin assez vite, le rivage peut avancer vers la mer sans baisse mondiale du niveau marin.',
+          'Le Kansas montre pourquoi il faut dater les faciès avant de les relier. Hattin a établi que le contact entre le Graneros Shale et le Greenhorn Limestone devient plus jeune vers le nord-est dans la région étudiée. Tracer ce contact comme une ligne de même âge mêlerait donc plusieurs moments. Des bancs repères suivis entre les coupes permettent de comparer les dépôts contemporains de part et d’autre de cette limite mobile.'
+        ],
+        example: {
+          statement: 'Dans une reconstitution simplifiée, deux sites appartiennent au même intervalle bien daté. À l’ouest, un sol à racines en place témoigne d’une plaine émergée ; à l’est, un fond marin porte des bivalves en position de vie. Où placer le rivage ?',
+          calculation: 'On reporte les deux observations sur une coupe ouest–est. Elles imposent un passage entre terre et mer, mais ne précisent ni sa position exacte, ni la forme de la côte, ni le nombre de chenaux ou de baies entre les sites.',
+          answer: 'On représente une zone de passage possible entre les sites, plutôt qu’un trait certain situé à mi-distance. Des dépôts littoraux contemporains observés dans un site intermédiaire permettraient de resserrer cette zone.'
+        },
+        exercise: {
+          question: 'Une carte d’épaisseur montre que les couches d’un intervalle sont deux fois plus épaisses dans un secteur que dans un autre. Peut-on en déduire que l’eau y était deux fois plus profonde ?',
+          answer: 'Non. L’épaisseur mesure les sédiments accumulés et conservés, pas la hauteur d’eau au-dessus du fond. Un bassin qui s’affaisse et se remplit rapidement peut conserver une série épaisse sans avoir été très profond.'
+        },
+        exercises: [
+          {
+            question: 'Qu’établit un assemblage de bivalves marins en position de vie que n’établit pas aussi sûrement une coquille isolée et roulée ?',
+            answer: 'Il indique que ces organismes vivaient sur ce fond. La coquille roulée a pu être transportée ou remaniée et renseigne moins directement sur le milieu du dépôt final.'
+          },
+          {
+            question: 'Comment distinguer une transgression régionale du déplacement local d’un chenal à partir des couches ?',
+            answer: 'On recherche, sur plusieurs coupes corrélées, un déplacement cohérent des faciès littoraux vers les terres. Une succession isolée peut enregistrer le déplacement du chenal sans migration générale de la côte.'
+          },
+          {
+            question: 'Quelle erreur ferait-on en prenant partout la base du Greenhorn Limestone comme repère de temps ?',
+            answer: 'On traiterait comme simultané un contact dont l’âge varie latéralement. Dans le secteur étudié par Hattin, on comparerait notamment des dépôts plus jeunes au nord-est à des dépôts plus anciens ailleurs.'
+          }
+        ],
+        sources: [
+          { title: 'Hattin — Stratigraphy and Depositional Environment of Greenhorn Limestone (Upper Cretaceous) of Kansas', url: 'https://www.kgs.ku.edu/Publications/Bulletins/209/' },
+          { title: 'Roberts et Kirschbaum — Paléogéographie, répartition des charbons et accumulation sédimentaire dans la mer intérieure occidentale', url: 'https://pubs.usgs.gov/pp/1561/report.pdf' },
+          { title: 'Hattin et Siemers — Upper Cretaceous Stratigraphy and Depositional Environments of Western Kansas', url: 'https://www.kgs.ku.edu/Publications/Bulletins/GB3/' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-isthme-panama',
+      title: 'Dater la fermeture du passage de Panama',
+      field: 'Paléoocéanographie et biogéographie · Amérique centrale au Miocène et au Pliocène',
+      summary: 'Distinguer l’émersion de terres, la restriction des échanges océaniques et l’établissement d’un passage terrestre continu entre les Amériques.',
+      lesson: {
+        sections: [
+          'À quelle date les deux Amériques ont-elles été reliées ? La réponse dépend de ce que l’on cherche sur la carte. Une île émergée peut fournir des sédiments aux bassins voisins sans constituer un pont continental. Un seuil sous-marin peut interrompre un courant profond tout en laissant passer des eaux de surface. Un isthme continu exige encore autre chose : un trajet terrestre entre les deux continents. Ces trois configurations ne se reconnaissent pas avec les mêmes indices.',
+          'Montes et ses collègues ont étudié des zircons détritiques, des grains minéraux arrachés à une roche puis redéposés dans des sédiments. Ils attribuent à l’arc de Panama une population de zircons trouvée dans le nord de la Colombie dans des couches du Miocène moyen, vers 15 à 13 Ma. Ils en déduisent une fermeture ancienne du passage centraméricain. L’âge mesuré dans un zircon date sa cristallisation, non la fermeture d’un détroit : l’argument dépend aussi de l’identification de la région source et de la reconstitution du trajet des sédiments.',
+          'Les microfossiles marins permettent de poser une autre question : les eaux des Caraïbes et celles du Pacifique oriental se mélangeaient-elles encore à grande échelle ? Farmer et ses collègues ont comparé des indicateurs isotopiques conservés par des foraminifères planctoniques. Ils interprètent les différences chimiques persistantes après environ 4,1 Ma comme le signe que les grands échanges entre bassins avaient cessé. Ce résultat ne démontre pas, à lui seul, que le dernier chenal peu profond était déjà émergé.',
+          'En confrontant roches, fossiles et données moléculaires, O’Dea et ses collègues situent la formation de l’isthme au sens strict vers 2,8 Ma et contestent que les indices miocènes établissent un pont terrestre continu. Les fossiles continentaux restent précieux, mais ils répondent d’abord à une question de présence : un animal a atteint une région au plus tard à l’âge du dépôt qui conserve ses restes. Une seule découverte ne révèle ni l’itinéraire suivi ni la continuité du passage pour les autres espèces.'
+        ],
+        example: {
+          statement: 'Au Costa Rica, des restes de paresseux terrestres du Miocène supérieur de San Gerardo de Limoncito ont été réattribués au genre Zacatzontli par Valerio et ses collègues. Le genre était déjà connu au Mexique. Que faut-il modifier sur la carte ?',
+          calculation: 'On ajoute la localité costaricienne à la répartition documentée de Zacatzontli pour cet intervalle. La révision porte sur l’identité du fossile ; elle ne fournit pas une nouvelle observation du relief ou de la continuité des terres entre le Panama et l’Amérique du Sud.',
+          answer: 'La carte des gisements connus du genre change. On ne peut pas, sur cette seule base, remplacer un détroit par un pont terrestre continu sur la carte géographique.'
+        },
+        exercise: {
+          question: 'Une étude situe la fin des grands échanges d’eau vers 4,1 Ma ; une autre place l’isthme au sens strict vers 2,8 Ma. Ces valeurs sont-elles nécessairement incompatibles ?',
+          answer: 'Non. Un passage assez étroit ou peu profond pour ne plus permettre de grands échanges entre bassins peut encore contenir de l’eau. Il faut comparer les événements définis par les auteurs avant de comparer leurs dates.'
+        },
+        exercises: [
+          {
+            question: 'Que date directement une analyse uranium-plomb effectuée sur un zircon détritique dans cette étude de provenance ?',
+            answer: 'Elle renseigne sur l’âge de cristallisation du zircon. Pour reconstituer son transport, il faut aussi connaître l’âge de la couche qui l’a reçu et identifier une source compatible.'
+          },
+          {
+            question: 'Pourquoi une différence chimique durable entre deux bassins est-elle plus informative sur les échanges d’eau que sur la forme exacte d’une côte ?',
+            answer: 'Elle renseigne sur le mélange des masses d’eau. Plusieurs géométries de seuils et de chenaux peuvent limiter ce mélange ; le signal chimique ne dessine pas leurs contours.'
+          },
+          {
+            question: 'Quels éléments cartographier séparément pour présenter le débat sur Panama sans le réduire à une seule date ?',
+            answer: 'Les terres dont l’émersion est attestée, les trajets proposés pour les sédiments, les indices d’échanges marins et les gisements d’animaux terrestres. Chaque élément doit garder son intervalle d’âge et une légende indiquant s’il est observé ou déduit.'
+          }
+        ],
+        sources: [
+          { title: 'Montes et collaborateurs — Middle Miocene closure of the Central American Seaway', url: 'https://repository.si.edu/items/81162a97-fb17-4213-9706-0d550837fcf3' },
+          { title: 'Farmer et collaborateurs — Reconstruction de la diminution de profondeur du passage centraméricain par les isotopes des foraminifères', url: 'https://repository.library.noaa.gov/view/noaa/71099' },
+          { title: 'O’Dea et collaborateurs — Formation of the Isthmus of Panama', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4988774/' },
+          { title: 'Valerio et collaborateurs — Révision des paresseux fossiles du Miocène supérieur de San Gerardo de Limoncito, Costa Rica', url: 'https://doi.org/10.15517/rgac.v66i0.48587' }
+        ]
+      }
+    }
+  ]
+},
 ]
