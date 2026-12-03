@@ -9,7 +9,7 @@
 window.courseCatalog = [
   {
     id: 'moteur-energetique',
-    title: 'Le moteur énergétique',
+    title: 'Moteur énergétique: Le bilan radiatif et l\'effet de serre',
     note: 'L\'énergie qui entre et celle qui sort : le bilan radiatif et l\'effet de serre qui fixent la température de la planète.',
     chapters: [
       {
@@ -187,7 +187,7 @@ window.courseCatalog = [
   },
   {
     id: 'circulation-generale',
-    title: 'La circulation générale',
+    title: 'Circulation générale: Cellules, vents, jets et oscillations',
     note: 'Comment l\'atmosphère et l\'océan évacuent la chaleur des tropiques vers les pôles : cellules, vents, jets et oscillations.',
     chapters: [
       {
@@ -427,7 +427,7 @@ window.courseCatalog = [
   },
   {
     id: 'oceans-et-variabilite',
-    title: 'L\'océan et la variabilité du climat',
+    title: 'Océan et la variabilité du climat',
     note: 'Le grand réservoir : circulation thermohaline, remontées d\'eaux froides, El Niño et les autres oscillations qui font varier le climat d\'une année à l\'autre.',
     chapters: [
       {
@@ -1198,7 +1198,7 @@ window.courseCatalog = [
 
 {
     id: 'atmosphere',
-    title: 'L’atmosphère',
+    title: 'Atmosphère: Rayonnement et interactions avec le climat ',
     note: 'L’enveloppe gazeuse de la Terre : composition, structure verticale, circulation, cycle de l’eau, rayonnement et interactions avec le climat.',
     chapters: [
       {
@@ -1370,7 +1370,7 @@ window.courseCatalog = [
 
 {
   id: 'effet-radiatif',
-  title: "L'effet radiatif",
+  title: "Effet radiatif: Le bilan radiatif terrestre",
   note: "Quatre chapitres pour comprendre le rayonnement thermique, le bilan radiatif terrestre, l'effet de serre et le forçage radiatif. Les valeurs globales sont des moyennes ou des ordres de grandeur dépendant de la période et de la méthode d'estimation.",
   chapters: [
     {
@@ -1579,7 +1579,7 @@ window.courseCatalog = [
 
 {
   id: 'forçage-radiatif',
-  title: 'Le forçage radiatif',
+  title: 'Forçage radiatif: Ses mécanismes atmosphériques',
   note: "Quatre chapitres consacrés aux fondements physiques du forçage radiatif, à ses mécanismes atmosphériques, aux principaux agents naturels et anthropiques et à ses conséquences sur le système climatique. Les valeurs numériques sont précisées comme des estimations lorsqu'elles dépendent de la période de référence, des observations ou des méthodes d'évaluation.",
   chapters: [
     {
@@ -1794,7 +1794,7 @@ window.courseCatalog = [
 
   {
     id: 'cycle-carbone',
-    title: 'Le cycle du carbone et les gaz à effet de serre',
+    title: 'Cycle du carbone et les gaz à effet de serre',
     note: 'Six chapitres sur les réservoirs et les unités du carbone, le cycle rapide, le cycle lent, l’effet de serre, les principaux gaz à effet de serre et la perturbation d’origine humaine. Les valeurs chiffrées sont des estimations issues de synthèses scientifiques (IPCC AR6, Global Carbon Budget 2025, budgets mondiaux du méthane et du protoxyde d’azote) ; elles comportent des incertitudes et sont révisées régulièrement.',
     chapters: [
       {
@@ -2088,7 +2088,7 @@ window.courseCatalog = [
 
 {
   id: 'aerosols-atmosphere',
-  title: 'Les aérosols atmosphériques et leur influence sur le bilan énergétique terrestre',
+  title: 'Aérosols atmosphériques et leur influence sur le bilan énergétique terrestre',
   note: 'Quatre chapitres présentent la nature et les sources des aérosols, leurs interactions directes avec le rayonnement, leurs interactions avec les nuages et les méthodes utilisées pour quantifier leur influence climatique. Les effets dépendent notamment de la composition, de la taille, de l’altitude, de l’humidité, de la surface sous-jacente et de la présence de nuages ; il faut distinguer les effets locaux des estimations moyennes à l’échelle mondiale.',
   chapters: [
     {
@@ -2304,7 +2304,7 @@ window.courseCatalog = [
 
 {
 id: 'climats-passes',
-title: 'La reconstitution des climats passés grâce aux archives naturelles',
+title: 'Reconstitution des climats passés grâce aux archives naturelles',
 note: 'Six chapitres présentent les principales archives naturelles utilisées en paléoclimatologie, les méthodes de datation et d’interprétation, les reconstitutions de température et de précipitations, les changements océaniques et glaciaires, ainsi que les limites des données indirectes. Les archives ne mesurent généralement pas directement une variable climatique : elles fournissent des indicateurs dont la relation au climat doit être établie, calibrée et évaluée avec leurs incertitudes.',
 chapters: [
 {
@@ -2958,7 +2958,7 @@ url: 'https://www.usgs.gov/programs/climate-research-and-development-program/sci
 
 {
   id: 'pression-atmospherique',
-  title: 'La pression atmosphérique : du poids de l’air aux anticyclones et aux tempêtes',
+  title: 'Pression atmosphérique : du poids de l’air aux anticyclones et aux tempêtes',
   note: 'Six chapitres sur la définition et les unités, l’histoire et la mesure, la variation avec l’altitude, la réduction au niveau de la mer et les cartes, le lien avec les vents et le temps, puis les phénomènes extrêmes. Les valeurs numériques de l’atmosphère standard sont des références : la pression réelle varie en permanence selon le lieu et la situation météorologique.',
   chapters: [
     {
@@ -3234,7 +3234,7 @@ url: 'https://www.usgs.gov/programs/climate-research-and-development-program/sci
 
 {
   id: 'satellites-météorologiques',
-  title: 'Les satellites météorologiques : observer l’atmosphère depuis l’espace',
+  title: 'Satellites météorologiques : observer l’atmosphère depuis l’espace',
   note: 'Six chapitres approfondis consacrés à l’histoire de la météorologie spatiale, aux orbites, aux instruments, aux mesures atmosphériques, au traitement des données, à leur assimilation dans les modèles de prévision et à leurs applications climatiques. Les valeurs orbitales et les performances instrumentales sont des ordres de grandeur ou des spécifications propres aux missions citées ; elles ne doivent pas être généralisées à tous les satellites.',
   chapters: [
     {
@@ -3504,7 +3504,7 @@ url: 'https://www.usgs.gov/programs/climate-research-and-development-program/sci
 
 {
   id: 'climat-polaire',
-  title: 'Le climat polaire : fonctionnement de l’Arctique et de l’Antarctique',
+  title: 'Climat polaire : fonctionnement de l’Arctique et de l’Antarctique',
   note: 'Six chapitres approfondis consacrés aux caractéristiques géographiques et climatiques des régions polaires, au rayonnement solaire, aux saisons, à la dynamique atmosphérique, aux précipitations, à la cryosphère, aux océans polaires et aux changements climatiques. Une distinction systématique est établie entre l’Arctique, océan entouré de continents, et l’Antarctique, continent entouré par l’océan Austral. Les évolutions climatiques sont présentées en tenant compte des observations, des mécanismes physiques et des incertitudes scientifiques.',
   chapters: [
     {
@@ -4007,7 +4007,7 @@ url: 'https://www.usgs.gov/programs/climate-research-and-development-program/sci
 
 {
   id: 'vortex-polaire',
-  title: 'Le vortex polaire : formation, dynamique atmosphérique, effets météorologiques et ozone',
+  title: 'Vortex polaire : formation, dynamique atmosphérique, effets météorologiques et ozone',
   note: 'Cinq chapitres sur les vortex polaires troposphérique et stratosphérique, leur cycle saisonnier, les ondes planétaires, les réchauffements stratosphériques soudains, leurs liens possibles avec la météo et leur rôle dans la chimie de l’ozone. Les altitudes et critères indiqués sont des repères scientifiques : ils dépendent du niveau atmosphérique, de la saison et de la définition employée.',
   chapters: [
     {

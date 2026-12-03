@@ -3211,7 +3211,7 @@ window.courseCatalog = [
     },
     {
       id: 'evolution-paleontologie-xixe',
-      title: 'Seconde moitié du XIXe siècle : évolution, fossiles et grandes expéditions',
+      title: 'Seconde moitié du XIXe siècle : ESvolution, fossiles et grandes expéditions',
       field: 'Histoire de la paléontologie · Environ 1850–1900',
       summary: 'Analyser l’influence de la théorie de l’évolution, l’essor des collections de musées, les grandes campagnes de fouilles et les débats sur les liens de parenté entre organismes fossiles.',
       lesson: {

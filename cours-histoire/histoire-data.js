@@ -12151,4 +12151,262 @@ sortYear: -3200,
 },
 
 
+
+{
+  id: 'histoire-mesolithique',
+  sortYear: -9600,
+  title: 'Mésolithique: Adaptation aux nouveaux environnements',
+  note: 'Six chapitres sur les chasseurs, pêcheurs et cueilleurs d’Europe occidentale après la dernière glaciation. Le repère de 9 600 avant notre ère correspond au début conventionnel du Mésolithique dans la chronologie de l’Inrap pour la France. La fin de la période varie selon les régions, car les premières sociétés agricoles ne s’y installent pas toutes au même moment.',
+  chapters: [
+    {
+      id: 'histoire-mesolithique-forets-holocene',
+      title: 'Après les glaces : retrouver les paysages du début de l’Holocène',
+      field: 'Préhistoire · Europe occidentale · À partir de 9 600 avant notre ère environ',
+      summary: 'Distinguer une époque climatique d’une période archéologique et comprendre comment les pollens permettent de suivre l’expansion des forêts sans confondre végétation régionale et paysage d’un campement.',
+      lesson: {
+        sections: [
+          'L’Holocène et le Mésolithique ne désignent pas la même chose. L’Holocène est l’époque géologique qui succède au Pléistocène et dans laquelle nous vivons. Le Mésolithique désigne, dans la chronologie de l’Europe occidentale, des sociétés qui vivent principalement de chasse, de pêche et de cueillette après la dernière glaciation. La distinction compte : le passage à un climat plus tempéré modifie les ressources disponibles, mais il ne transforme pas pour autant les chasseurs-cueilleurs en agriculteurs.',
+          'Sur le territoire de la France actuelle, les bouleaux et les pins prennent rapidement de l’importance à la fin des temps glaciaires. Le noisetier et le chêne s’étendent ensuite. Cette succession ne signifie pas qu’une forêt uniforme recouvre chaque vallée. Les études de la rue Henry-Farman, à Paris, en donnent un contre-exemple précis : à l’emplacement où des chasseurs-cueilleurs ont fait halte près de la Seine, les chercheurs restituent une prairie à végétation basse. Un paysage peut donc se boiser à l’échelle régionale tout en conservant des espaces ouverts fréquentés par les humains.',
+          'Pour suivre ces changements, les palynologues étudient notamment les grains de pollen conservés dans les sédiments des lacs et des tourbières. Ils identifient et comptent les grains de plusieurs couches successives, puis comparent les proportions obtenues. Une hausse de la part du pollen de noisetier renseigne sur l’évolution de la végétation autour du lieu de dépôt. Comme le vent et l’eau transportent le pollen, cette hausse ne donne ni le nombre exact de noisetiers au bord d’un campement ni la quantité de noisettes que ses occupants auraient consommée.'
+        ],
+        example: {
+          statement: 'Dans un exemple fictif, deux couches successives d’une tourbière livrent chacune 200 grains de pollen identifiés. La couche ancienne contient 20 grains de noisetier et la couche récente en contient 60. Que montre la comparaison ?',
+          calculation: 'Dans la couche ancienne, 20 sur 200 représentent 10 %. Dans la couche récente, 60 sur 200 représentent 30 %. La part du noisetier dans le comptage augmente donc de 20 points de pourcentage.',
+          answer: 'Le pollen de noisetier est proportionnellement plus abondant dans le dépôt récent. Cela appuie l’hypothèse d’une progression du noisetier, sans démontrer que le nombre d’arbres a triplé ni que la consommation de noisettes a augmenté.'
+        },
+        exercise: {
+          question: 'Une reconstitution régionale montre une progression des forêts, tandis qu’une fouille de la vallée de la Seine restitue une prairie. Faut-il écarter l’un des deux résultats ?',
+          answer: 'Non. La reconstitution régionale décrit une tendance sur un vaste territoire ; la fouille décrit le milieu d’un emplacement précis. Une prairie de fond de vallée peut subsister dans une région qui se boise.'
+        },
+        exercises: [
+          {
+            question: 'Quel terme désigne une époque géologique : Holocène ou Mésolithique ?',
+            answer: 'Holocène. Le Mésolithique est une période définie par les archéologues à partir des sociétés et de leurs vestiges.'
+          },
+          {
+            question: 'Pourquoi comparer le pollen de plusieurs couches plutôt que celui d’une seule ?',
+            answer: 'Une couche renseigne sur un état de la végétation. Des couches successives permettent de repérer dans quel ordre les assemblages végétaux se modifient.'
+          },
+          {
+            question: 'Pour étudier la cueillette, quel indice rechercher en complément du pollen de noisetier ?',
+            answer: 'Des fragments de coques de noisettes dans un contexte associé aux activités humaines, par exemple un dépôt de déchets alimentaires. Ils relient plus directement le fruit au lieu fréquenté que ne le fait le pollen.'
+          }
+        ],
+        sources: [
+          { title: 'Inrap — Le Mésolithique', url: 'https://www.inrap.fr/le-mesolithique-10205' },
+          { title: 'Inrap — La fin des temps glaciaires', url: 'https://www.inrap.fr/magazine/sur-les-traces-des-premiers-parisiens/decouvrir-le-mesolithique/la-fin-des-temps-glaciaires' },
+          { title: 'Inrap — La palynologie', url: 'https://www.inrap.fr/magazine/les-sciences-de-larcheologie/les-disciplines-de-larcheologie/la-palynologie' },
+          { title: 'Bénédicte Souffi (dir.) — Occupations mésolithiques dans la moyenne vallée de la Seine : le site de la rue Farman à Paris', url: 'https://www.inrap.fr/occupations-mesolithiques-dans-la-moyenne-vallee-de-la-seine-le-site-de-la-rue-17405' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-star-carr',
+      title: 'Star Carr : habiter et aménager la rive d’un lac',
+      field: 'Préhistoire · Yorkshire du Nord, Angleterre · Mésolithique ancien, autour de 9 000 avant notre ère',
+      summary: 'Étudier les constructions en bois de Star Carr pour comprendre comment des chasseurs-cueilleurs pouvaient aménager durablement une rive sans nécessairement y résider toute l’année.',
+      lesson: {
+        sections: [
+          'À Star Carr, les chasseurs-cueilleurs occupent le bord du lac de Flixton, aujourd’hui comblé. La fouille distingue deux espaces : sur le terrain sec, des vestiges de constructions interprétées comme des habitations ; sur l’ancienne rive, trois grandes plateformes en bois. Cette répartition change la manière de lire le site. Les pièces de bois ne sont pas seulement des objets abandonnés près de l’eau : une partie d’entre elles appartient à des aménagements qui ont modifié la rive elle-même.',
+          'La tourbe gorgée d’eau a conservé des matériaux qui disparaissent souvent ailleurs. Les chercheurs ont ainsi pu étudier, à côté des silex, du bois travaillé, des objets en os et des bois de cervidés façonnés. Parmi les découvertes figurent des parties de crânes de cerfs portant encore leurs bois et présentant des perforations. Leur préparation est observable ; leur interprétation comme coiffes et les circonstances dans lesquelles elles auraient été portées relèvent d’un autre degré de certitude. Une photographie de l’objet ne permet pas, à elle seule, de trancher entre un usage de chasse et un usage cérémoniel.',
+          'La durée d’utilisation d’un lieu n’est pas la durée de séjour d’une personne. À Star Carr, les traces d’activité s’étendent sur plusieurs siècles. En comparant leur chronologie aux archives climatiques locales, une équipe a montré que la fréquentation s’était poursuivie malgré des épisodes de refroidissement rapide. Les transformations de la zone humide elle-même éclairent mieux certaines variations d’activité que ces seuls épisodes climatiques. Le résultat est propre à ce lieu : il montre qu’un refroidissement n’entraîne pas nécessairement l’abandon d’un habitat.'
+        ],
+        example: {
+          statement: 'Une restitution de Star Carr montre des plateformes au bord de l’eau et des habitations en retrait. Sa légende affirme que les mêmes familles vivaient là toute l’année. Quelle partie de cette légende doit être corrigée ?',
+          calculation: 'La position des vestiges renseigne sur l’organisation de l’espace. Pour établir une résidence annuelle, il faudrait en plus des indices de présence aux différentes saisons et pouvoir les rattacher à une même phase d’occupation.',
+          answer: 'On peut représenter une rive aménagée et des constructions sur le terrain sec. En revanche, ni leur disposition ni la longue histoire du site ne suffisent à démontrer la présence continue des mêmes familles.'
+        },
+        exercise: {
+          question: 'Deux sites livrent des silex, mais seul celui de Star Carr livre aussi de grandes pièces de bois. Peut-on conclure que les occupants de l’autre site ne travaillaient pas le bois ?',
+          answer: 'Non. Avant de comparer les techniques, il faut comparer les conditions de conservation. Un sol où le bois s’est décomposé peut ne laisser subsister qu’une partie de l’équipement employé.'
+        },
+        exercises: [
+          {
+            question: 'Quel élément établit que les occupants ne se contentaient pas de prélever des ressources sur la rive ?',
+            answer: 'Les plateformes en bois : elles montrent que les occupants ont aussi construit et aménagé cet espace.'
+          },
+          {
+            question: 'Sur un fragment de crâne de cerf travaillé, qu’est-ce qui constitue une observation plutôt qu’une hypothèse ?',
+            answer: 'Les perforations et les surfaces travaillées sont observables. L’usage précis de l’objet pendant une chasse ou une cérémonie est une interprétation.'
+          },
+          {
+            question: 'Pourquoi comparer l’occupation de Star Carr avec des archives climatiques locales ?',
+            answer: 'Pour vérifier si les changements de température ressentis dans cette région coïncident réellement avec une interruption ou une transformation des activités sur le site.'
+          }
+        ],
+        sources: [
+          { title: 'Nicky Milner, Chantal Conneller et Barry Taylor — Star Carr, volumes 1 et 2, White Rose University Press, 2018', url: 'https://pure.york.ac.uk/portal/en/publications/star-carr/' },
+          { title: 'Projet archéologique de Star Carr — Le site, ses objets et l’histoire des fouilles', url: 'https://www.starcarr.com/history.html' },
+          { title: 'York Museums Trust — Star Carr: New Archaeological Archives Project', url: 'https://www.yorkmuseumstrust.org.uk/blog/star-carr-new-archaeological-archives-project/' },
+          { title: 'Simon Blockley et al. — The resilience of postglacial hunter-gatherers to abrupt climate change, 2018', url: 'https://www.nature.com/articles/s41559-018-0508-4' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-haltes-de-la-seine',
+      title: 'Au bord de la Seine : lire les gestes derrière les outils de pierre',
+      field: 'Préhistoire · Rue Henry-Farman, Paris · Occupations datées entre 8 630 et 7 730 avant notre ère environ',
+      summary: 'Reconstituer les activités d’une halte à partir des microlithes, des déchets de taille, des traces d’usure et des parties de carcasses retrouvées.',
+      lesson: {
+        sections: [
+          'Rue Henry-Farman, les alluvions de la Seine ont recouvert et protégé plusieurs concentrations de vestiges. Trois datations sur des ossements non brûlés situent les occupations étudiées entre environ 8 630 et 7 730 avant notre ère. Cette fourchette encadre des passages humains ; elle ne signifie pas que les lieux sont restés habités sans interruption pendant neuf siècles. Pour reconnaître la nature des séjours, les chercheurs examinent ce qui a été apporté, travaillé et laissé sur place.',
+          'Parmi les silex figurent de petites armatures, appelées microlithes, ainsi que des déchets issus de leur fabrication. Une armature est ici la partie en pierre d’un équipement de chasse dont le support en bois peut avoir disparu. L’intérêt des déchets est de localiser un geste : une pièce achevée peut avoir été apportée de loin, tandis qu’un ensemble de résidus de taille correspondant à la production des armatures indique qu’une partie du travail a eu lieu à la halte. Des galets de silex disponibles sur place ont servi de matière première.',
+          'La tracéologie étudie les marques que l’usage laisse sur les outils. Les chercheurs les comparent aux traces produites au cours d’expériences où la matière travaillée et le geste sont connus. À la rue Farman, ce travail a mis en évidence non seulement le traitement du gibier et des peaux, mais aussi celui de végétaux et de matières animales dures. Les ossements apportent un contrôle indépendant : certaines parties des carcasses manquent fréquemment. La combinaison de ces indices conduit les fouilleurs à interpréter le lieu comme une succession de haltes brèves, plutôt que comme un habitat permanent.'
+        ],
+        example: {
+          statement: 'Dans une concentration, la fouille livre une petite armature terminée, de nombreux déchets de sa catégorie et des outils portant des traces de travail des peaux. Que peut-on ajouter à la légende « objets de chasse » ?',
+          calculation: 'L’armature seule renseigne sur un équipement. Les déchets renseignent sur le lieu de fabrication. Les traces d’usure révèlent une autre activité que la seule préparation de cet équipement.',
+          answer: 'La halte a servi à travailler la pierre et à traiter des peaux. Il serait en revanche excessif d’en conclure que l’animal a nécessairement été abattu à l’emplacement exact où les outils ont été retrouvés.'
+        },
+        exercise: {
+          question: 'Comment vérifier l’hypothèse selon laquelle un bord de silex a servi à gratter une peau ?',
+          answer: 'On examine les traces du bord utilisé, puis on les compare à celles d’outils expérimentaux employés sur de la peau et sur d’autres matières. La comparaison teste l’hypothèse au lieu de déduire la fonction de la seule forme du silex.'
+        },
+        exercises: [
+          {
+            question: 'Quel rôle les alluvions ont-elles joué après les passages humains ?',
+            answer: 'En recouvrant les niveaux archéologiques, les sédiments déposés par le fleuve ont contribué à leur conservation.'
+          },
+          {
+            question: 'Pourquoi six concentrations de vestiges ne signifient-elles pas nécessairement six habitations contemporaines ?',
+            answer: 'Une concentration indique une répartition d’objets dans l’espace. Elle peut résulter d’une zone de travail ou d’un passage distinct ; elle ne constitue ni un plan de maison ni une preuve de simultanéité.'
+          },
+          {
+            question: 'Quelle est la différence entre dater un ossement et mesurer la durée d’une halte ?',
+            answer: 'La datation situe l’ossement dans le temps avec une marge d’incertitude. La durée de la halte s’évalue à l’aide d’autres indices, notamment les aménagements, la répartition des déchets et les activités représentées.'
+          }
+        ],
+        sources: [
+          { title: 'Bénédicte Souffi (dir.) — Occupations mésolithiques dans la moyenne vallée de la Seine : le site de la rue Farman à Paris, Inrap et CNRS Éditions, 2023', url: 'https://www.inrap.fr/occupations-mesolithiques-dans-la-moyenne-vallee-de-la-seine-le-site-de-la-rue-17405' },
+          { title: 'Inrap — Une fouille préventive capitale : les concentrations de vestiges de la rue Henry-Farman', url: 'https://www.inrap.fr/magazine/sur-les-traces-des-premiers-parisiens/de-la-prehistoire-paris/une-fouille-preventive-capitale' },
+          { title: 'Inrap — Faire parler les traces : la méthode tracéologique', url: 'https://www.inrap.fr/magazine/sur-les-traces-des-premiers-parisiens/larcheologie-une-demarche-des-specialites/faire-parler-les' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-doggerland',
+      title: 'Doggerland : quand un territoire devient fond marin',
+      field: 'Préhistoire · Bassin de la mer du Nord · Début de l’Holocène et tsunami de Storegga vers 6 200 avant notre ère',
+      summary: 'Reconstituer un territoire submergé et distinguer deux phénomènes dont les conséquences ne se lisent pas à la même échelle : la montée durable du niveau marin et le passage d’un tsunami.',
+      lesson: {
+        sections: [
+          'Le nom de Doggerland désigne des terres aujourd’hui sous la mer du Nord qui reliaient autrefois la Grande-Bretagne au continent européen. À mesure que le niveau marin remontait après la glaciation, les surfaces émergées diminuaient et les rivages changeaient de position. Pour étudier les espaces accessibles aux chasseurs-cueilleurs, une carte actuelle ne suffit donc pas : elle représente par de l’eau d’anciens terrains parcourus par des cours d’eau. Elle masque aussi une partie des lieux où l’on pourrait chercher les traces de ces populations.',
+          'Comment retrouver une vallée sans pouvoir en suivre les berges à pied ? La prospection sismique permet de reconnaître sous le fond marin des formes enfouies, dont d’anciens chenaux. Des carottages prélèvent ensuite une colonne de sédiments dans un secteur précis. La première méthode restitue la forme d’un paysage ; la seconde permet d’examiner la succession des dépôts. Dans le sud de la mer du Nord, des chercheurs ont ainsi étudié une couche contenant notamment des pierres et des coquilles brisées, intercalée entre des sédiments déposés dans un estuaire.',
+          'Vers 6 200 avant notre ère, le glissement sous-marin de Storegga, au large de la Norvège, a déclenché un tsunami. La datation et la composition de la couche étudiée permettent aux chercheurs de la rattacher à cet événement. Le tsunami a pu bouleverser brutalement certaines portions du littoral, mais il ne faut pas lui attribuer à lui seul la disparition de tout le Doggerland. Une vague atteint différemment une vallée basse et un relief plus élevé ; surtout, son passage ne se confond pas avec la hausse durable du niveau marin, engagée avant elle.'
+        ],
+        example: {
+          statement: 'Une exposition propose ce titre : « Vers 6 200 avant notre ère, une vague efface le Doggerland en un jour ». Quelle formulation respecterait mieux les résultats des recherches ?',
+          calculation: 'La couche attribuée au tsunami documente un événement bref à l’endroit du prélèvement. La disparition des terres émergées est une transformation plus longue, que l’on doit reconstituer à l’échelle de tout le bassin.',
+          answer: '« Un tsunami frappe des rivages du Doggerland déjà transformés par la montée des eaux. » Cette formulation conserve l’événement attesté sans lui attribuer une submersion définitive et simultanée de tout le territoire.'
+        },
+        exercise: {
+          question: 'Pourquoi la découverte d’un dépôt de tsunami dans un ancien estuaire ne suffit-elle pas à établir qu’un campement y a été détruit ?',
+          answer: 'Le dépôt indique que l’eau a atteint cet endroit. Pour documenter la destruction d’un campement, il faudrait également y identifier des vestiges d’occupation contemporains et montrer leur relation avec le dépôt.'
+        },
+        exercises: [
+          {
+            question: 'Quelle méthode choisir pour suivre le tracé d’un chenal enfoui sous le fond marin ?',
+            answer: 'La prospection sismique, qui permet de cartographier les formes enfouies. Un carottage ciblé pourra ensuite renseigner sur les matériaux qui remplissent le chenal.'
+          },
+          {
+            question: 'Pourquoi la présence de coquilles brisées ne suffit-elle pas, isolément, à identifier le tsunami de Storegga ?',
+            answer: 'Des coquilles peuvent être brisées et déplacées dans plusieurs circonstances. L’attribution repose sur des indices concordants, dont la position de la couche, sa composition et sa datation.'
+          },
+          {
+            question: 'Quel biais introduirait une carte des habitats mésolithiques limitée aux terres actuellement émergées ?',
+            answer: 'Elle laisserait hors de son champ d’étude des portions du territoire alors accessibles. Une zone sans site sur cette carte pourrait simplement se trouver aujourd’hui sous la mer.'
+          }
+        ],
+        sources: [
+          { title: 'Vincent Gaffney et al. — Multi-Proxy Characterisation of the Storegga Tsunami and Its Impact on the Early Holocene Landscapes of the Southern North Sea, 2020', url: 'https://www.mdpi.com/2076-3263/10/7/270' },
+          { title: 'James Walker et al. — A great wave: the Storegga tsunami and the end of Doggerland?, Antiquity, 2020', url: 'https://doi.org/10.15184/aqy.2020.49' },
+          { title: 'Université de Bradford — Doggerland tsunami : les indices recueillis par carottage en mer du Nord', url: 'https://www.bradford.ac.uk/news/archive/2020/doggerland-tsunami.php' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-beg-er-vil',
+      title: 'Beg-er-Vil : retrouver les repas et les saisons d’un habitat côtier',
+      field: 'Préhistoire · Quiberon, Morbihan · Vers 6 200 à 6 000 avant notre ère',
+      summary: 'Interroger un amas coquillier breton : quels aliments ses occupants se procuraient-ils en mer et à terre, et jusqu’où ces restes permettent-ils de reconstituer leur calendrier ?',
+      lesson: {
+        sections: [
+          'À Beg-er-Vil, à Quiberon, un amas coquillier s’est formé au voisinage de foyers et de fosses. Le terme décrit ce qui frappe d’abord à la fouille : l’abondance des coquilles. Il ne décrit pas tout le dépôt. Entre les coquilles, les chercheurs ont retrouvé des arêtes de poissons, des restes de crabes, des os de mammifères, des charbons et de la terre brûlée. Le rapprochement avec les foyers et les espaces de rejet permet de restituer un lieu de vie où l’on apportait et transformait des ressources de la côte comme de l’intérieur des terres.',
+          'La finesse du tamisage change le récit que l’on peut faire de ces repas. Si la fouille recueille surtout les gros os et les coquilles entières, de menus fragments de crustacés restent inaperçus. Le tamisage du sédiment suivi du tri en laboratoire a permis de mieux apprécier la place des crabes. Même avec une collecte soigneuse, il reste une différence entre compter des fragments et compter des animaux : plusieurs morceaux peuvent provenir d’un seul crabe. Pour la même raison, un décompte brut ne donne pas la part de chaque aliment dans les repas.',
+          'La terre ferme apparaît aussi dans des vestiges discrets : des fragments de coques de noisettes et des pépins de poire sauvage. Les chercheurs y reconnaissent des indices de cueillette automnale. En les confrontant aux périodes de capture des animaux, ils examinent la possibilité d’une fréquentation du site à plusieurs saisons. Il faut néanmoins séparer saison de récolte, moment de consommation et durée du séjour : une noisette peut être conservée, et des déchets issus de visites distinctes peuvent se retrouver dans un même ensemble archéologique.'
+        ],
+        example: {
+          statement: 'Deux équipes étudient des volumes égaux de sédiment d’un même dépôt. La première ne prélève que les vestiges visibles à l’œil nu ; la seconde tamise finement et trie les refus en laboratoire. Seule la seconde identifie de nombreux fragments de crabes. Que faut-il comparer en premier ?',
+          calculation: 'Les deux inventaires n’ont pas été obtenus avec la même méthode. Les petits restes ont davantage de chances d’être recueillis dans le lot tamisé ; leur écart de fréquence peut donc résulter du prélèvement.',
+          answer: 'Il faut d’abord comparer les méthodes de collecte, non les habitudes alimentaires. Pour tester une différence entre deux zones du site, il faudrait notamment les échantillonner et les tamiser de manière comparable.'
+        },
+        exercise: {
+          question: 'Quelle conclusion peut-on tirer de la présence de restes de poires sauvages et de noisettes dans un habitat appelé « côtier » ?',
+          answer: 'Ses occupants se procuraient aussi des ressources végétales terrestres. Le mot « côtier » situe le lieu ; il ne signifie pas que tous les aliments provenaient de la mer.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi étudier les espaces situés en bordure de l’amas coquillier ?',
+            answer: 'Les foyers, les fosses et leur position par rapport aux rejets renseignent sur l’organisation de l’habitat, que la seule liste des espèces ne permet pas de restituer.'
+          },
+          {
+            question: 'Cent fragments de crabe représentent-ils nécessairement cent captures ?',
+            answer: 'Non. Plusieurs fragments peuvent appartenir à un même animal. Il faut identifier les parties anatomiques avant de proposer un nombre minimal d’individus.'
+          },
+          {
+            question: 'Des ressources de plusieurs saisons prouvent-elles qu’une même famille est restée sans interruption à Beg-er-Vil ?',
+            answer: 'Non. Elles permettent de discuter le calendrier des activités, mais des séjours répétés ou la conservation de certains aliments peuvent produire une partie des mêmes indices.'
+          }
+        ],
+        sources: [
+          { title: 'Grégor Marchand et Catherine Dupont — Domestic life by the ocean: Beg-er-Vil, ca 6200–6000 BC, 2021', url: 'https://hal.science/hal-03298594' },
+          { title: 'Catherine Dupont et al. — A Question of Size! The Importance of Marine Crabs in Food Remains from Mesolithic Fisher-Hunter-Gatherers at Beg-er-Vil, 2023', url: 'https://hal.science/hal-04166037/' },
+          { title: 'Grégor Marchand, Catherine Dupont et Marylise Onfray — Mobilité et cycles environnementaux à Beg-er-Vil, Bulletin de la Société préhistorique française, 2024', url: 'https://hal.science/hal-04887143v1/file/03-MARCHAND%20DUPONT%20ONFRAY.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mesolithique-sepultures-et-neolithisation',
+      title: 'Téviec et Hoëdic : liens entre communautés au temps des premiers agriculteurs',
+      field: 'Préhistoire · Bretagne méridionale et France métropolitaine · Fin du Mésolithique et néolithisation régionale',
+      summary: 'Croiser les sépultures, l’ADN ancien et les chronologies régionales pour distinguer trois questions : qui était enterré ensemble, qui était apparenté et qui vivait déjà de l’agriculture ?',
+      lesson: {
+        sections: [
+          'À Téviec et à Hoëdic, sur le littoral du Morbihan, certaines tombes contiennent plusieurs personnes. Des perles en coquillage, des objets en os et des pièces en silex accompagnent des défunts. Leur emplacement compte autant que leur présence : une parure associée au corps et un objet trouvé dans la terre de remplissage ne documentent pas nécessairement le même geste. Le réexamen des photographies et des relevés de fouille permet ainsi de préciser des pratiques funéraires sans attribuer automatiquement un rang, un métier ou un lien familial à chaque personne.',
+          'Une étude publiée en 2024 a analysé les génomes de dix personnes provenant de Téviec, de Hoëdic et de Champigny. En rapprochant parenté biologique, datations et données alimentaires, les chercheurs proposent que les groupes bretons étudiés aient entretenu des liens avec d’autres groupes de chasseurs-cueilleurs, au sein desquels se formaient des couples. Le partage d’une tombe ne suffit donc pas à dessiner un arbre généalogique. Réciproquement, l’absence de parenté biologique proche n’enlève rien à la réalité du geste social : des vivants ont choisi de réunir ces morts.',
+          'Pendant ce temps, la néolithisation suit des calendriers distincts. L’Inrap situe de premières implantations agricoles dans le sud de la France entre environ 5 900 et 5 600 avant notre ère, par la voie méditerranéenne, et l’arrivée du courant danubien en Alsace vers 5 500 avant notre ère. Le développement de la culture des céréales et de l’élevage dans une région ne date donc pas la fin de la pêche et de la cueillette dans une autre. Dans les génomes des chasseurs-cueilleurs analysés en 2024, les chercheurs n’ont pas détecté d’ascendance attribuable aux premiers agriculteurs. Ce résultat porte sur les personnes étudiées : il n’exclut ni une rencontre ni un échange matériel qui n’aurait pas laissé de trace génétique.'
+        ],
+        example: {
+          statement: 'À Hoëdic, la tombe J contenait un adulte et un enfant. Un cartel propose : « Un parent enterré avec son enfant. » Cette formulation découle-t-elle de la seule fouille ?',
+          calculation: 'La fouille établit l’association des deux défunts dans une tombe et l’étude des os permet de distinguer leurs classes d’âge. Une relation biologique de parent à enfant est une hypothèse supplémentaire, testable séparément.',
+          answer: 'Sans donnée de parenté, le cartel devrait indiquer : « Un adulte et un enfant réunis dans la même tombe. » Cette phrase décrit le geste funéraire sans décider à la place des données de la nature de leur lien.'
+        },
+        exercise: {
+          question: 'Pourquoi une absence d’ascendance agricole détectable ne démontre-t-elle pas une absence de contacts entre chasseurs-cueilleurs et agriculteurs ?',
+          answer: 'Une analyse génétique renseigne sur les ancêtres biologiques des personnes échantillonnées. Une rencontre, la circulation d’un objet ou la transmission d’un savoir peuvent avoir lieu sans laisser de descendance identifiable dans cet échantillon.'
+        },
+        exercises: [
+          {
+            question: 'Quel intérêt y a-t-il à reprendre les archives d’une fouille funéraire ancienne ?',
+            answer: 'Les photographies et les relevés conservent des informations de position perdues lors du prélèvement. Leur réexamen peut modifier l’interprétation des relations entre les corps, les objets et les dépôts successifs.'
+          },
+          {
+            question: 'Quels sont les deux grands axes d’arrivée des premières sociétés agricoles évoqués pour la France ?',
+            answer: 'Un axe méditerranéen atteint le sud de la France ; un axe passant par l’Europe centrale, dit danubien, atteint notamment l’Alsace.'
+          },
+          {
+            question: 'Comment légender une carte montrant à la fois des communautés agricoles et des chasseurs-cueilleurs à une même époque ?',
+            answer: 'Il faut préciser la date, la région et le type de vestiges de chaque site. Le chevauchement chronologique montre que plusieurs modes de vie existaient alors ; il ne prouve pas, à lui seul, un contact direct entre deux sites.'
+          }
+        ],
+        sources: [
+          { title: 'Bruno Boulestin — Les sépultures mésolithiques de Téviec et Hoedic : révisions bioarchéologiques, 2016', url: 'https://www.archaeopress.com/Archaeopress/Products/9781784914967' },
+          { title: 'Éva David et al. — From the use of things to the status of the dead: Téviec and Hoëdic (Brittany), 2018', url: 'https://hal.science/hal-03885017' },
+          { title: 'Luciana G. Simões et al. — Genomic ancestry and social dynamics of the last hunter-gatherers of Atlantic France, PNAS, 2024', url: 'https://doi.org/10.1073/pnas.2310545121' },
+          { title: 'Inrap — Introduction au Néolithique : chronologie et voies de diffusion', url: 'https://multimedia.inrap.fr/archeologie-preventive/periode/7/Neolithique' }
+        ]
+      }
+    }
+  ]
+},
 ]
