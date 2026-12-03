@@ -12409,4 +12409,263 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-paleolithique',
+  sortYear: -3300000,
+  title: 'Paléolithique: Les premiers outils en pierre',
+  note: 'Six chapitres suivent les pierres depuis le lieu où elles ont été ramassées jusqu’aux traces laissées par leur utilisation. Le parcours commence à Lomekwi 3, au Kenya, il y a environ 3,3 millions d’années, et se termine au Levant, vers 780 000 ans avant le présent. Le premier repère sert au classement chronologique : il ne fixe ni la date d’invention du premier outil ni un début universel du Paléolithique.',
+  chapters: [
+    {
+      id: 'histoire-lomekwi',
+      title: 'Lomekwi 3 : reconnaître et dater une pierre travaillée',
+      field: 'Archéologie préhistorique · Ouest du lac Turkana, Kenya · Vers 3,3 millions d’années avant le présent',
+      summary: 'Comprendre comment les archéologues distinguent une pierre taillée d’une pierre naturellement cassée, puis comment ils attribuent un âge à la découverte.',
+      lesson: {
+        sections: [
+          'À Lomekwi 3, l’équipe de Sonia Harmand a décrit de gros blocs de roche volcanique, des éclats détachés et des pierres portant des marques de percussion. Un bord coupant ne suffit pas à reconnaître un outil : une cassure naturelle peut aussi produire une arête vive. Les chercheurs examinent donc plusieurs indices ensemble, notamment la répétition des impacts et la disposition des surfaces laissées par les fragments détachés.',
+          'Un nucléus est un bloc dont on a détaché des éclats. À Lomekwi 3, un éclat ramassé en surface a pu être replacé sur un nucléus trouvé dans la couche archéologique. Les surfaces de fracture s’ajustent : ces deux pièces faisaient partie du même bloc. Ce raccord relie un objet sorti de son contexte à une pièce trouvée en place, sans autoriser à attribuer automatiquement la même provenance à toutes les pierres de surface.',
+          'Pour estimer l’âge du niveau archéologique, les géologues ont combiné la datation de dépôts volcaniques et l’étude de la polarité magnétique enregistrée dans les sédiments. La position du niveau dans cette succession conduit à un âge d’environ 3,3 millions d’années. On date ainsi le contexte d’enfouissement des outils, non la formation de la roche volcanique dont ils sont faits : la roche existait déjà lorsque les blocs ont été travaillés.',
+          'Les auteurs ont proposé le terme « Lomekwien » pour cet assemblage, qui associe enlèvement d’éclats et activités de percussion. Le nom désigne des caractères techniques, pas une espèce. Des fossiles d’hominines sont connus dans la région, mais aucun ne permet de désigner avec certitude le fabricant des outils. La découverte établit l’ancienneté de ces gestes sans révéler qui les a inventés ni où ils ont été exécutés pour la toute première fois.'
+        ],
+        example: {
+          statement: 'À Lomekwi 3, un éclat trouvé en surface s’ajuste exactement sur un nucléus dégagé dans la couche. Que démontre ce raccord ?',
+          calculation: 'La surface de fracture de l’éclat correspond à celle du nucléus. Cette correspondance physique relie les deux objets plus précisément que leur seule ressemblance de couleur ou de forme.',
+          answer: 'L’éclat provient de ce nucléus. Le raccord ne donne pas à lui seul un âge numérique : celui-ci dépend de la datation du contexte géologique.'
+        },
+        exercise: {
+          question: 'Pourquoi l’âge de formation d’un bloc volcanique ne donne-t-il pas directement l’âge de sa taille ?',
+          answer: 'La formation de la roche et le détachement de l’éclat sont deux événements distincts. Un bloc peut avoir existé très longtemps avant d’être ramassé et travaillé.'
+        },
+        exercises: [
+          {
+            question: 'Qu’est-ce qu’une pièce trouvée « en place » ?',
+            answer: 'C’est une pièce dont la position dans le dépôt a été observée et enregistrée pendant la fouille, contrairement à un objet simplement ramassé en surface.'
+          },
+          {
+            question: 'Quels indices sont plus instructifs qu’un bord coupant isolé ?',
+            answer: 'La disposition de plusieurs enlèvements, les marques de percussion et, lorsqu’il existe, le raccord entre un éclat et son nucléus.'
+          },
+          {
+            question: 'Quelle différence y a-t-il entre « cette technique existait il y a 3,3 millions d’années » et « elle a été inventée à cette date » ?',
+            answer: 'La première proposition s’appuie sur des vestiges datés. La seconde suppose en plus que personne n’avait pratiqué cette technique auparavant, ce que ces vestiges ne démontrent pas.'
+          }
+        ],
+        sources: [
+          { title: 'Harmand et al. (2015), Nature — 3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya', url: 'https://www.nature.com/articles/nature14464' },
+          { title: 'CNRS Sciences humaines et sociales — La Mission préhistorique au Kenya et les recherches sur la rive ouest du lac Turkana', url: 'https://www.inshs.cnrs.fr/fr/cnrsinfo/archeologie-des-origines-sur-la-rive-ouest-du-lac-turkana-au-kenya-la-mission' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-oldowayen',
+      title: 'Nyayanga et Gona : les outils oldowayens et leurs usages',
+      field: 'Technologie et traces d’usage · Kenya et Éthiopie · Environ 3 à 2,5 millions d’années avant le présent',
+      summary: 'Identifier le rôle du percuteur, du nucléus et de l’éclat, puis confronter ces objets aux traces conservées sur les os et sur les outils.',
+      lesson: {
+        sections: [
+          'L’Oldowayen doit son nom aux gorges d’Olduvai, en Tanzanie. Pourtant, les sites qui donnent leur nom aux traditions archéologiques ne sont pas nécessairement les plus anciens. À Gona, en Éthiopie, des assemblages oldowayens sont datés d’environ 2,6 à 2,5 millions d’années. À Nyayanga, dans le sud-ouest du Kenya, Thomas Plummer et ses collègues ont publié des découvertes situées dans un intervalle d’environ 3 à 2,6 millions d’années. Il s’agit d’une fourchette de datation, pas de la durée d’occupation du site.',
+          'Trois objets permettent de lire le geste de débitage. Le percuteur est la pierre qui porte le coup. Le nucléus est le bloc dont une partie se détache. L’éclat est cette partie détachée : son bord frais peut servir à couper sans avoir été retaillé. Un petit éclat peut donc être le produit recherché, tandis que le gros bloc, plus visible à la fouille, conserve les marques de sa fabrication. Posséder un bord utilisable ne signifie toutefois pas que chaque éclat a servi.',
+          'À Nyayanga, les chercheurs ont relevé une incision sur un fragment de côte d’hippopotame et plusieurs marques de découpe sur le tibia d’un autre individu. Ces traces renseignent sur le traitement des carcasses. L’examen de l’usure des pierres apporte un autre type d’indice : il indique que les utilisateurs ne faisaient pas que couper des tissus animaux, mais travaillaient aussi des végétaux par percussion. Les deux observations documentent des gestes différents qui seraient difficiles à reconnaître à partir de la seule forme des pierres.',
+          'Deux molaires attribuées au genre Paranthropus ont également été découvertes à Nyayanga. Elles établissent la présence de cet hominine sur le site, pas la propriété des outils. De même, une incision sur un os permet de soutenir qu’une carcasse a été découpée, mais ne dit pas comment l’animal est mort. Dans les deux cas, il faut distinguer le geste ou la présence dont on conserve une trace de l’événement antérieur que l’on voudrait reconstituer.'
+        ],
+        example: {
+          statement: 'Une vitrine présente une côte d’hippopotame portant une marque de découpe et une molaire de Paranthropus provenant de Nyayanga. Peut-on écrire : « Paranthropus a chassé cet hippopotame » ?',
+          calculation: 'La marque renseigne sur une intervention après la mort de l’animal. La molaire renseigne sur la présence d’un hominine. Aucun de ces indices ne documente la mise à mort ni ne relie un individu précis au geste de découpe.',
+          answer: 'Non. Une légende justifiée serait : « Des hippopotames ont été découpés à Nyayanga ; des restes de Paranthropus sont aussi connus sur ce site. »'
+        },
+        exercise: {
+          question: 'Pourquoi un petit éclat sans retouche ne doit-il pas être classé d’emblée parmi les déchets inutiles ?',
+          answer: 'Son détachement peut produire directement un tranchant utilisable. Pour déterminer si ce bord a effectivement servi, on recherche notamment des traces d’usage.'
+        },
+        exercises: [
+          {
+            question: 'Lequel des trois éléments, percuteur, nucléus ou éclat, reçoit le coup et fournit le fragment détaché ?',
+            answer: 'Le nucléus. Le percuteur porte le coup et l’éclat est le fragment qui se détache.'
+          },
+          {
+            question: 'Pourquoi le nom « Oldowayen » ne situe-t-il pas l’invention de cette technique à Olduvai ?',
+            answer: 'Il désigne une tradition nommée d’après un lieu de référence. D’autres sites, notamment Gona et Nyayanga, ont livré des assemblages plus anciens que ceux qui ont donné leur nom à la tradition.'
+          },
+          {
+            question: 'Une fourchette de 3 à 2,6 millions d’années prouve-t-elle une occupation continue pendant 400 000 ans ?',
+            answer: 'Non. Elle situe les dépôts dans le temps. Elle ne renseigne pas, à elle seule, sur la fréquence des visites ni sur la durée de chacune.'
+          }
+        ],
+        sources: [
+          { title: 'Plummer et al. (2023), Science — Expanded geographic distribution and dietary strategies of the earliest Oldowan hominins and Paranthropus', url: 'https://doi.org/10.1126/science.abo7452' },
+          { title: 'Semaw et al. (1997), Nature — 2.5-million-year-old stone tools from Gona, Ethiopia', url: 'https://www.nature.com/articles/385333a0' },
+          { title: 'Smithsonian National Museum of Natural History — Les outils, les ossements et les molaires de Nyayanga', url: 'https://www.si.edu/newsdesk/releases/29-million-year-old-butchery-site-reopens-case-who-made-first-stone-tools' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-lokalalei',
+      title: 'Lokalalei 2C : retrouver l’ordre des gestes par remontage',
+      field: 'Archéologie des techniques · Ouest du lac Turkana, Kenya · Vers 2,3 millions d’années avant le présent',
+      summary: 'Reconstituer la succession des enlèvements sur un même bloc et comprendre ce qu’elle révèle de la maîtrise technique des tailleurs.',
+      lesson: {
+        sections: [
+          'À Lokalalei 2C, Hélène Roche et son équipe ont décrit près de 3 000 vestiges archéologiques et reconstitué plus de 60 ensembles de pierres qui se raccordent. La qualité de conservation change ici les questions que l’on peut poser. Avec un éclat isolé, on décrit surtout une forme ; avec plusieurs éclats issus du même galet, on peut étudier comment la forme de ce galet a changé au fil du travail.',
+          'Le remontage consiste à rapprocher des pièces dont les surfaces s’ajustent, puis à vérifier leur place dans le bloc initial. Les marques restées sur la pierre renseignent aussi sur l’ordre des gestes. Si un enlèvement interrompt la marque laissée par un autre, il lui est postérieur. Il devient ainsi possible d’établir qu’un éclat a précédé un autre sans savoir si quelques secondes ou un intervalle plus long les séparent.',
+          'Anne Delagnes et Hélène Roche ont montré que certaines séries de Lokalalei 2C témoignent d’une production prolongée d’éclats à partir d’un même galet. Après chaque enlèvement, le tailleur travaillait un volume différent : une surface disponible au début pouvait disparaître, tandis qu’une nouvelle surface devenait exploitable. La régularité des séries indique une maîtrise de ces changements, que le simple comptage des outils finis ne ferait pas apparaître.',
+          'Les séries de Lokalalei 2C diffèrent de celles du site voisin de Lokalalei 1. Une même appellation archéologique ne signifie donc pas que tous les groupes travaillaient la pierre de façon identique. Un remontage peut montrer qu’une suite de gestes était maîtrisée ; il ne permet pas de voir si le tailleur avait appris par imitation, par explication ou par essais successifs.'
+        ],
+        example: {
+          statement: 'Sur un nucléus, la marque de l’enlèvement B coupe le bord de la marque A. Quel éclat a été détaché le premier ?',
+          calculation: 'Pour que B puisse entamer la surface laissée par A, cette surface devait déjà exister au moment où B a été détaché.',
+          answer: 'L’éclat A a été détaché avant l’éclat B. C’est un ordre relatif, pas une mesure du temps écoulé entre les deux gestes.'
+        },
+        exercise: {
+          question: 'Deux éclats ont la même couleur et proviennent du même carré de fouille. Que faudrait-il observer pour démontrer qu’ils appartiennent à un même remontage ?',
+          answer: 'Il faut vérifier un ajustement précis de leurs surfaces, directement entre eux ou par l’intermédiaire d’autres pièces du même bloc. La couleur et la proximité ne suffisent pas.'
+        },
+        exercises: [
+          {
+            question: 'Qu’appelle-t-on un « négatif d’enlèvement » ?',
+            answer: 'C’est la surface de fracture qui reste sur la pierre après le détachement d’un éclat.'
+          },
+          {
+            question: 'Pourquoi plusieurs éclats remontés renseignent-ils mieux sur le travail du tailleur qu’un seul bel objet ?',
+            answer: 'Ils montrent les états successifs d’un même bloc et permettent d’étudier les choix faits à mesure que son volume changeait.'
+          },
+          {
+            question: 'Une série ordonnée d’enlèvements démontre-t-elle que le tailleur recevait des instructions orales ?',
+            answer: 'Non. La série renseigne sur l’exécution d’une technique ; elle ne conserve aucune trace directe des paroles ou de la méthode d’apprentissage.'
+          }
+        ],
+        sources: [
+          { title: 'Roche et al. (1999), Nature — Early hominid stone tool production and technical skill 2.34 Myr ago in West Turkana, Kenya', url: 'https://www.nature.com/articles/19959' },
+          { title: 'Delagnes et Roche (2005), Journal of Human Evolution — Late Pliocene hominid knapping skills: the case of Lokalalei 2C, West Turkana, Kenya', url: 'https://hal.science/hal-04380382' },
+          { title: 'Smithsonian Human Origins Program — Oldowan Tools from Lokalalei, Kenya : observation d’un nucléus et d’un éclat', url: 'https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools/oldowan-tools-lokalalei-kenya' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-kanjera',
+      title: 'Kanjera South : choisir une roche et la transporter',
+      field: 'Matières premières et mobilité · Péninsule de Homa, Kenya · Vers 2 millions d’années avant le présent',
+      summary: 'Retrouver les sources possibles des pierres taillées et distinguer la distance de transport estimée de l’itinéraire réellement parcouru.',
+      lesson: {
+        sections: [
+          'À Kanjera South, les archéologues ont posé une question qui précède la fabrication de l’outil : où le tailleur s’était-il procuré sa pierre ? Pour y répondre, David Braun et ses collègues ont comparé les vestiges aux roches disponibles dans la région. Leur inventaire comprend les affleurements, où la roche est en place, mais aussi les dépôts de galets. Cette distinction est essentielle : un cours d’eau peut déplacer une pierre avant qu’un hominine ne la ramasse.',
+          'L’équipe a notamment utilisé la fluorescence des rayons X pour comparer la composition chimique des objets à celle d’échantillons géologiques de référence. Une correspondance aide à repérer une provenance compatible. Pour passer de cette correspondance à une estimation du transport, il faut encore rechercher où des blocs ou des galets de cette roche étaient accessibles. La distance jusqu’à un affleurement connu n’est pas forcément la distance parcourue si des galets identiques existaient plus près.',
+          'Dans leur synthèse sur Kanjera South, Thomas Plummer et Laura Bishop estiment qu’environ 30 % de l’assemblage lithique correspond à des matériaux transportés sur au moins 10 kilomètres. Ils relèvent aussi que certaines roches non locales, dures et aptes à fournir des éclats, ont été exploitées plus intensément. Ces résultats indiquent une sélection : l’ensemble abandonné sur le site ne reproduit pas simplement la composition des pierres disponibles à proximité immédiate.',
+          'Un éclat de roche lointaine n’a pas nécessairement voyagé sous forme d’éclat. Un galet peut avoir été transporté entier, puis débité à destination ; un nucléus entamé peut aussi avoir été déplacé. La provenance renseigne sur le déplacement de la matière. Pour déterminer sous quelle forme elle est arrivée, on examine les pièces présentes, les étapes de débitage qu’elles représentent et les éventuels raccords entre elles.'
+        ],
+        example: {
+          statement: 'Dans un cas fictif, la roche d’un outil correspond à un affleurement situé à 18 kilomètres. Des galets de même composition étaient aussi accessibles à 4 kilomètres. Peut-on affirmer que le bloc a été porté sur 18 kilomètres ?',
+          calculation: 'Les analyses sont compatibles avec les deux lieux de collecte. Si le bloc a été ramassé parmi les galets, son déplacement antérieur depuis l’affleurement a pu être naturel.',
+          answer: 'Non. Les 18 kilomètres séparent le site de l’affleurement, mais ils ne mesurent pas le trajet effectué par le porteur.'
+        },
+        exercise: {
+          question: 'À Kanjera South, que signifie l’expression « au moins 10 kilomètres » ?',
+          answer: 'Il s’agit d’une estimation minimale pour une partie des matériaux, compte tenu des sources identifiées. Ce n’est ni la distance parcourue par chaque outil ni la longueur exacte d’un trajet individuel.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi recueillir des échantillons géologiques en dehors de la fouille ?',
+            answer: 'Ils fournissent les références auxquelles comparer les pierres archéologiques pour distinguer des matériaux locaux de ceux qui ont pu être apportés.'
+          },
+          {
+            question: 'Que mesure la fluorescence des rayons X dans cette enquête : l’âge de la taille ou la composition de la pierre ?',
+            answer: 'Elle renseigne sur la composition en éléments chimiques. Cette composition sert à comparer les provenances possibles, pas à dater la taille.'
+          },
+          {
+            question: 'Trois éclats d’une même roche non locale prouvent-ils trois voyages ?',
+            answer: 'Non. Un seul bloc transporté jusqu’au site a pu fournir les trois éclats. Le nombre de pièces ne donne pas le nombre de déplacements.'
+          }
+        ],
+        sources: [
+          { title: 'Braun et al. (2008), Journal of Archaeological Science — Oldowan behavior and raw material transport: perspectives from the Kanjera Formation', url: 'https://doi.org/10.1016/j.jas.2008.03.004' },
+          { title: 'Plummer et Bishop (2016), Journal of Anthropological Sciences — Oldowan hominin behavior and ecology at Kanjera South, Kenya', url: 'https://academicworks.cuny.edu/qc_pubs/279/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-acheuleen',
+      title: 'Kokiselei et Konso : comprendre le façonnage des bifaces',
+      field: 'Acheuléen ancien · Nord du Kenya et sud de l’Éthiopie · Vers 1,76 à 1,75 million d’années avant le présent',
+      summary: 'Distinguer la production d’éclats du façonnage d’un outil et comprendre pourquoi les premiers bifaces ne marquent pas la disparition de l’Oldowayen.',
+      lesson: {
+        sections: [
+          'Un tailleur peut enlever de la matière pour obtenir un éclat ou pour modifier la pièce qu’il garde en main. Dans le premier cas, on parle de débitage ; dans le second, de façonnage. Un biface est un outil façonné sur ses deux faces : les enlèvements modifient le volume de la pièce et dessinent ses bords. Un nucléus portant des enlèvements sur deux faces n’est donc pas automatiquement un biface. Il faut examiner comment ces enlèvements s’organisent et ce qu’ils ont produit.',
+          'À Kokiselei 4, à l’ouest du lac Turkana, Christopher Lepre et ses collègues ont publié un assemblage acheuléen daté d’environ 1,76 million d’années. À Konso, dans le sud de l’Éthiopie, l’équipe de Yonas Beyene a décrit un ensemble d’âge comparable, vers 1,75 million d’années. Les âges sont suffisamment proches, au regard de la précision des datations, pour que les auteurs de l’étude de Konso ne les considèrent pas comme chronologiquement distincts.',
+          'À Konso, plusieurs grands outils ont été façonnés à partir de grands éclats. Un même objet peut ainsi changer de rôle au cours de sa fabrication : il est d’abord l’éclat obtenu par débitage d’un bloc, puis le support transformé par façonnage. Les pièces anciennes comprennent des pics ainsi que des outils travaillés sur une ou deux faces. On décrirait donc mal l’assemblage en ne retenant que l’image d’un biface régulier et symétrique.',
+          'Dans le complexe de Kokiselei, les chercheurs signalent à la fois des vestiges oldowayens et acheuléens. Les deux traditions ne forment pas deux cases successives qui s’excluraient partout : la production d’éclats conserve son intérêt lorsque le façonnage de grands outils est attesté. Cette coexistence à l’échelle d’un complexe de sites ne démontre toutefois pas que les mêmes individus aient fabriqué toutes les pièces.'
+        ],
+        example: {
+          statement: 'À Konso, un grand éclat a été détaché d’un bloc, puis ses deux faces ont été travaillées pour lui donner la forme d’un biface. Faut-il décrire du débitage ou du façonnage ?',
+          calculation: 'Il faut distinguer deux moments : le premier enlèvement produit le support ; les enlèvements suivants transforment ce support en outil.',
+          answer: 'Les deux termes conviennent, mais à des étapes différentes : débitage du grand éclat, puis façonnage du biface.'
+        },
+        exercise: {
+          question: 'Pourquoi l’écart entre 1,76 et 1,75 million d’années ne suffit-il pas à désigner le lieu d’invention de l’Acheuléen ?',
+          answer: 'Les deux nombres sont des estimations dont la précision ne permet pas ici d’établir une priorité certaine. Même un site démontré plus ancien qu’un autre ne serait pas nécessairement le lieu de la première invention.'
+        },
+        exercises: [
+          {
+            question: 'Quel critère distingue un biface d’un bloc portant quelques fractures sur deux côtés ?',
+            answer: 'Les enlèvements du biface contribuent au façonnage organisé du volume et des bords de l’outil. Le simple nombre de faces marquées ne suffit pas.'
+          },
+          {
+            question: 'Quel site se trouve en Éthiopie : Kokiselei 4 ou Konso ?',
+            answer: 'Konso se trouve dans le sud de l’Éthiopie. Kokiselei 4 se trouve au Kenya, à l’ouest du lac Turkana.'
+          },
+          {
+            question: 'Trouver des éclats près d’un biface est-il contradictoire ?',
+            answer: 'Non. Des éclats peuvent être recherchés pour eux-mêmes, servir de supports ou résulter du façonnage. Leur présence est compatible avec celle d’un biface.'
+          }
+        ],
+        sources: [
+          { title: 'Lepre et al. (2011), Nature — An earlier origin for the Acheulian', url: 'https://www.nature.com/articles/nature10372' },
+          { title: 'Beyene et al. (2013), PNAS — The characteristics and chronology of the earliest Acheulean at Konso, Ethiopia', url: 'https://doi.org/10.1073/pnas.1221285110' },
+          { title: 'Smithsonian Human Origins Program — Early Stone Age Tools : nucléus, éclats et grands outils façonnés', url: 'https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-gesher',
+      title: 'Gesher Benot Ya’aqov : retrouver les végétaux travaillés sur la pierre',
+      field: 'Archéobotanique et outils de percussion · Vallée de la Houla, Levant · Vers 780 000 ans avant le présent',
+      summary: 'Croiser la forme des outils, les restes de fruits et les grains d’amidon pour identifier des activités alimentaires que les seuls tranchants ne révèlent pas.',
+      lesson: {
+        sections: [
+          'À Gesher Benot Ya’aqov, sur les rives d’un ancien lac, des dépôts gorgés d’eau ont conservé des restes végétaux en même temps que des outils de pierre. Cette conservation rend possible une comparaison rarement accessible : on peut étudier à la fois la surface utilisée pour frapper et une partie des matières qui ont pu être travaillées. Un percuteur ou une enclume, même dépourvus de tranchant, deviennent alors aussi instructifs qu’un biface.',
+          'Naama Goren-Inbar et ses collègues ont décrit, dans plusieurs couches, les restes de sept espèces de fruits à coque ainsi que des pierres portant de petites dépressions, ou cupules. Leur hypothèse est que certaines pierres ont servi à casser des coques. Elle s’appuie sur la présence des fruits et sur la ressemblance entre ces cupules et les marques produites par des percussions répétées. Une cupule isolée ne permettrait pas de nommer la matière frappée.',
+          'Une autre enquête, publiée par Hadar Ahituv et ses collègues en 2025, a porté sur les grains d’amidon conservés sur des percuteurs et des enclumes en basalte. Leur observation au microscope et leur comparaison avec des plantes de référence ont permis de proposer plusieurs origines, notamment des glands, des graines de légumineuses et des rhizomes de nénuphar jaune. Le résidu prélevé sur l’outil apporte une information que ne donne pas un fruit trouvé à proximité : il relie de la matière végétale à une surface de travail.',
+          'Les deux études ne répondent pas exactement à la même question. Les fruits conservés documentent des ressources présentes sur les anciennes rives ; les cupules renseignent sur la percussion ; les amidons contribuent à identifier des plantes traitées. Pris ensemble, ces indices montrent que l’étude des premiers outils ne se limite ni aux pierres taillées ni à la découpe de viande. Ils ne donnent cependant pas le poids des aliments préparés, la fréquence des repas ou la part des végétaux dans la ration quotidienne.'
+        ],
+        example: {
+          statement: 'Deux étiquettes sont proposées pour une enclume en basalte : « Des végétaux riches en amidon ont été travaillés sur cet outil » et « Les végétaux formaient la majorité des repas ». Laquelle correspond au type de preuve disponible ?',
+          calculation: 'Des résidus identifiables sur une surface de percussion renseignent sur une matière traitée. Pour calculer la part de cette matière dans l’alimentation, il faudrait aussi connaître les quantités consommées et les aliments qui n’ont pas laissé de traces comparables.',
+          answer: 'La première étiquette est justifiée. La seconde transforme un indice d’activité en estimation du régime alimentaire sans disposer des données nécessaires.'
+        },
+        exercise: {
+          question: 'Pourquoi une coque trouvée près d’une pierre et un grain d’amidon extrait de cette pierre ne constituent-ils pas le même indice ?',
+          answer: 'La coque atteste la présence du fruit dans le dépôt. Le grain extrait de la surface de travail établit un lien plus étroit entre la pierre et une matière végétale, sous réserve de vérifier son origine et d’écarter une contamination.'
+        },
+        exercises: [
+          {
+            question: 'Qu’est-ce qu’une enclume dans un outillage de percussion ?',
+            answer: 'C’est le support qui reçoit les chocs transmis à travers la matière travaillée, par opposition au percuteur mobile qui porte les coups.'
+          },
+          {
+            question: 'Quel organe du nénuphar jaune figure parmi les matières proposées dans l’étude des amidons ?',
+            answer: 'Le rhizome, une tige qui se développe dans le substrat. Il ne s’agit ni de la fleur ni d’une graine.'
+          },
+          {
+            question: 'La rareté des restes végétaux sur un autre site suffit-elle à conclure que ses occupants mangeaient peu de plantes ?',
+            answer: 'Non. Il faut d’abord examiner les conditions de conservation et les méthodes de recherche employées. Une plante consommée peut ne laisser aucun reste identifiable à la fouille.'
+          }
+        ],
+        sources: [
+          { title: 'Goren-Inbar et al. (2002), PNAS — Nuts, nut cracking, and pitted stones at Gesher Benot Ya’aqov, Israel', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC122386/' },
+          { title: 'Ahituv et al. (2025), PNAS — Starch-rich plant foods 780,000 y ago: Evidence from Acheulian percussive stone tools', url: 'https://doi.org/10.1073/pnas.2418661121' },
+          { title: 'Université de Leyde — Les grains d’amidon et les conditions de conservation à Gesher Benot Ya’aqov', url: 'https://www.universiteitleiden.nl/en/news/2025/01/leiden-archaeologists-uncover-earliest-evidence-of-plant-food-processing' }
+        ]
+      }
+    }
+  ]
+},
 ]
