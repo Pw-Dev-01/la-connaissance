@@ -13409,4 +13409,278 @@
     }
   ]
 },
+
+{
+  id: 'effet-tunnel',
+  title: 'Effet tunnel : sa probabilité en fonction de l’énergie',
+  note: 'Six chapitres sur la barrière de potentiel, le calcul de la transmission, sa dépendance à l’énergie, à la largeur et à la masse, la fusion stellaire et les applications. Les équations sont écrites en texte (Unicode). Les valeurs numériques sont des ordres de grandeur calculés pour des modèles simplifiés (barrière rectangulaire, charges ponctuelles).',
+  chapters: [
+    {
+      id: 'effet-limite-classique',
+      title: 'Limite classique : une particule face à une barrière de potentiel',
+      field: 'Physique · Mécanique classique et mécanique quantique',
+      summary: 'Comprendre pourquoi la physique classique interdit la traversée d’une barrière trop haute, et comment la fonction d’onde quantique n’est pas nulle dans cette zone.',
+      lesson: {
+        sections: [
+          'En mécanique classique, l’énergie mécanique d’une particule se conserve : E = p²/(2m) + V(x). L’énergie cinétique p²/(2m) ne pouvant pas être négative, la particule ne peut se trouver qu’aux endroits où V(x) ≤ E. Si elle rencontre une barrière de hauteur V₀ > E, elle s’arrête au point de rebroussement et repart en sens inverse : la transmission est strictement nulle. C’est le cas d’une bille qui n’a pas assez de vitesse pour franchir une colline.',
+          'La mécanique quantique décrit une particule par une fonction d’onde ψ(x). Louis de Broglie a proposé en 1924 qu’une particule de quantité de mouvement p possède une longueur d’onde λ = h/p. Max Born a interprété en 1926 la quantité |ψ(x)|² comme une densité de probabilité de présence. Pour une particule non relativiste d’énergie E dans une région où V est constant, l’équation de Schrödinger stationnaire s’écrit : −(ħ²/2m) d²ψ/dx² + V ψ = E ψ, avec ħ = h/(2π).',
+          'Dans une région où E > V, les solutions sont des ondes oscillantes e^(±ikx) avec k = √(2m(E − V))/ħ. Dans une région où E < V, l’équation devient d²ψ/dx² = κ² ψ avec κ = √(2m(V − E))/ħ. Les solutions sont des exponentielles réelles e^(+κx) et e^(−κx) : la fonction d’onde ne s’annule pas brutalement, elle décroît de manière exponentielle. La longueur 1/κ donne l’échelle de cette décroissance.',
+          'Si la barrière a une épaisseur finie, la fonction d’onde peut conserver une amplitude non nulle à sa sortie. Une onde se propage alors de l’autre côté : c’est l’effet tunnel. Il ne viole pas la conservation de l’énergie, car l’énergie totale E reste bien définie. Dans un état stationnaire, l’énergie cinétique et l’énergie potentielle ne sont pas définies séparément (les opérateurs correspondants ne commutent pas) : on ne peut donc pas attribuer à la particule une « énergie cinétique négative » dans la barrière.',
+          'Cet effet n’est notable que lorsque la longueur 1/κ n’est pas très petite devant l’épaisseur de la barrière. Pour des objets macroscopiques, masse et épaisseur sont tellement grandes que la probabilité est pratiquement nulle (voir le chapitre sur la masse et la largeur). Pour un électron, un proton ou une particule alpha à l’échelle du nanomètre ou du femtomètre, elle devient mesurable.'
+        ],
+        example: {
+          statement: 'Quelle est la longueur d’onde de de Broglie d’un électron d’énergie cinétique 1 eV, puis 100 eV ?',
+          calculation: 'λ = h/p = h/√(2mE). Pour un électron, λ ≈ 1,226 nm / √(E en eV). Pour E = 1 eV : λ ≈ 1,23 nm. Pour E = 100 eV : λ ≈ 1,226/10 ≈ 0,123 nm.',
+          answer: 'λ ≈ 1,23 nm à 1 eV et λ ≈ 0,123 nm à 100 eV. Ces longueurs sont comparables aux distances atomiques, d’où l’importance des effets ondulatoires pour un électron dans la matière.'
+        },
+        exercise: {
+          question: 'Pourquoi la transmission est-elle nulle en physique classique lorsque E < V₀ ?',
+          answer: 'Parce que l’énergie cinétique serait négative dans la région où V > E, ce qui est impossible : la particule est réfléchie au point de rebroussement.'
+        },
+        exercises: [
+          {
+            question: 'Que représente |ψ(x)|² ?',
+            answer: 'Une densité de probabilité de présence de la particule au point x (interprétation de Born).'
+          },
+          {
+            question: 'Quelle est la forme de la fonction d’onde dans une zone où E < V ?',
+            answer: 'Une combinaison d’exponentielles réelles e^(+κx) et e^(−κx), avec κ = √(2m(V − E))/ħ.'
+          },
+          {
+            question: 'L’effet tunnel viole-t-il la conservation de l’énergie ?',
+            answer: 'Non. L’énergie totale E de la particule est conservée ; seules l’énergie cinétique et l’énergie potentielle ne sont pas définies séparément dans un état stationnaire.'
+          }
+        ],
+        sources: [
+          { title: 'Wikipedia — Quantum tunnelling', url: 'https://en.wikipedia.org/wiki/Quantum_tunnelling' },
+          { title: 'OpenStax — University Physics Volume 3, Quantum tunneling of particles through potential barriers', url: 'https://openstax.org/books/university-physics-volume-3/pages/7-7-quantum-tunneling-of-particles-through-potential-barriers' },
+          { title: 'HyperPhysics — Barrier penetration', url: 'http://hyperphysics.phy-astr.gsu.edu/hbase/quantum/barr.html' }
+        ]
+      }
+    },
+    {
+      id: 'effet-barriere-rectangulaire',
+      title: 'La barrière rectangulaire : calcul exact de la transmission',
+      field: 'Physique · Mécanique quantique, équation de Schrödinger stationnaire',
+      summary: 'Établir la probabilité de transmission T d’une particule d’énergie E < V₀ à travers une barrière de largeur a, puis en tirer une formule approchée.',
+      lesson: {
+        sections: [
+          'Le modèle standard est une barrière rectangulaire : V(x) = 0 pour x < 0 et x > a, et V(x) = V₀ pour 0 < x < a. Une particule de masse m et d’énergie E < V₀ arrive de la gauche. On pose k = √(2mE)/ħ à l’extérieur et κ = √(2m(V₀ − E))/ħ à l’intérieur. La fonction d’onde est ψ = e^(ikx) + r e^(−ikx) à gauche, ψ = C e^(κx) + D e^(−κx) dans la barrière, et ψ = t e^(ikx) à droite.',
+          'Les constantes r, C, D et t se déterminent en imposant que ψ et sa dérivée dψ/dx soient continues en x = 0 et x = a (le potentiel étant fini). Le coefficient de transmission T est le rapport du courant de probabilité transmis au courant incident : T = |t|². Le coefficient de réflexion est R = |r|², et la conservation de la probabilité impose R + T = 1.',
+          'Le calcul donne, pour E < V₀ : T = 1 / [ 1 + V₀² sinh²(κa) / (4E(V₀ − E)) ]. Vérification : si a → 0, sinh(κa) → 0 et T → 1 (pas de barrière, tout passe). Si a augmente, sinh(κa) croît exponentiellement et T décroît.',
+          'Lorsque κa ≫ 1 (barrière « épaisse » à l’échelle de la décroissance), sinh²(κa) ≈ e^(2κa)/4 et la formule devient : T ≈ [16 E (V₀ − E) / V₀²] · e^(−2κa). Le terme exponentiel e^(−2κa) domine : c’est lui qui fixe l’ordre de grandeur de la probabilité. Le préfacteur 16E(V₀ − E)/V₀² est compris entre 0 et 4 (maximum 4 pour E = V₀/2).',
+          'La probabilité T est une probabilité par particule incidente. Elle ne décrit pas une fraction d’énergie perdue : la particule transmise a la même énergie E qu’avant la barrière, seule son amplitude est diminuée. Ces formules supposent une barrière idéalisée, un potentiel constant et une particule non relativiste ; pour une barrière réelle, on utilise l’approximation WKB (chapitre suivant).'
+        ],
+        example: {
+          statement: 'Un électron d’énergie E = 5 eV rencontre une barrière rectangulaire de hauteur V₀ = 10 eV et de largeur a = 0,5 nm. Calculer T.',
+          calculation: 'Pour un électron, ħ²/(2mₑ) ≈ 0,0381 eV·nm². κ = √((V₀ − E)/0,0381) = √(5/0,0381) ≈ 11,46 nm⁻¹, donc κa ≈ 5,73 et 2κa ≈ 11,46. Formule approchée : T ≈ [16 × 5 × 5 / 100] × e^(−11,46) = 4 × 1,05×10⁻⁵ ≈ 4,2×10⁻⁵. Formule exacte : V₀²/(4E(V₀ − E)) = 100/100 = 1 et sinh²(5,73) ≈ 2,4×10⁴, donc T = 1/(1 + 2,4×10⁴) ≈ 4,2×10⁻⁵.',
+          answer: 'T ≈ 4×10⁻⁵ : environ 4 électrons sur 100 000 traversent la barrière. Les formules exacte et approchée concordent, car κa ≈ 5,7 est grand devant 1.'
+        },
+        exercise: {
+          question: 'Que devient T lorsque la largeur a tend vers 0 ? Est-ce cohérent ?',
+          answer: 'T tend vers 1, car sinh(κa) tend vers 0. C’est cohérent : sans barrière, la particule est entièrement transmise.'
+        },
+        exercises: [
+          {
+            question: 'Quelle relation lie les coefficients R et T ?',
+            answer: 'R + T = 1 (conservation de la probabilité).'
+          },
+          {
+            question: 'Quel terme domine la formule approchée de T lorsque κa ≫ 1 ?',
+            answer: 'Le terme exponentiel e^(−2κa).'
+          },
+          {
+            question: 'Pour quelle énergie le préfacteur 16E(V₀ − E)/V₀² est-il maximal, et quelle est sa valeur ?',
+            answer: 'Pour E = V₀/2, où il vaut 4.'
+          }
+        ],
+        sources: [
+          { title: 'Wikipedia — Rectangular potential barrier', url: 'https://en.wikipedia.org/wiki/Rectangular_potential_barrier' },
+          { title: 'OpenStax — University Physics Volume 3, Quantum tunneling of particles through potential barriers', url: 'https://openstax.org/books/university-physics-volume-3/pages/7-7-quantum-tunneling-of-particles-through-potential-barriers' },
+          { title: 'HyperPhysics — Barrier penetration', url: 'http://hyperphysics.phy-astr.gsu.edu/hbase/quantum/barr.html' },
+          { title: 'NIST — Fundamental Physical Constants (CODATA)', url: 'https://physics.nist.gov/cuu/Constants/' }
+        ]
+      }
+    },
+    {
+      id: 'effet-dependance-energie',
+      title: 'Probabilité de transmission en fonction de l’énergie',
+      field: 'Physique · Transmission T(E) pour E < V₀, E = V₀ et E > V₀',
+      summary: 'Étudier comment T varie avec l’énergie E de la particule, y compris au-dessus de la barrière, où des réflexions et des résonances apparaissent.',
+      lesson: {
+        sections: [
+          'Pour E < V₀, T augmente avec E. Deux effets se combinent : (1) κ = √(2m(V₀ − E))/ħ diminue quand E augmente, donc l’exponentielle e^(−2κa) augmente fortement ; (2) le préfacteur 16E(V₀ − E)/V₀² varie lentement. En ordre de grandeur, d(ln T)/dE ≈ 2am/(ħ²κ) : la sensibilité à l’énergie est exponentielle. Pour la barrière de l’exemple précédent (électron, V₀ = 10 eV, a = 0,5 nm, E = 5 eV), elle vaut environ 1,1 par eV, soit un facteur ≈ 3 sur T pour chaque eV supplémentaire.',
+          'Valeurs exactes de T pour un électron, V₀ = 10 eV et a = 0,5 nm : E = 1 eV : 3,0×10⁻⁷ ; E = 2 eV : 1,3×10⁻⁶ ; E = 5 eV : 4,2×10⁻⁵ ; E = 8 eV : 1,8×10⁻³ ; E = 9 eV : 8,6×10⁻³ ; E = 9,9 eV : 4,6×10⁻². La probabilité varie de plus de cinq ordres de grandeur entre 1 eV et 9,9 eV.',
+          'À E = V₀ exactement, la limite de la formule donne T = 1 / [1 + m V₀ a²/(2ħ²)]. Pour l’électron de l’exemple, T ≈ 0,057. La transmission est donc continue en E = V₀ et ne saute pas de 0 à 1 comme le prévoirait la physique classique.',
+          'Pour E > V₀, la particule est classiquement toujours transmise (T = 1). En mécanique quantique, T = 1 / [1 + V₀² sin²(q a) / (4E(E − V₀))] avec q = √(2m(E − V₀))/ħ. Il y a donc une réflexion partielle, même au-dessus de la barrière. T atteint 1 (résonance de transmission) lorsque q a = nπ, c’est-à-dire lorsque la largeur de la barrière contient un nombre entier de demi-longueurs d’onde. Pour l’exemple : E = 11 eV : T ≈ 0,59 ; E = 12 eV : T ≈ 0,82 ; E = 15 eV : T ≈ 0,92.',
+          'Il faut distinguer deux notions. Pour une énergie E donnée, T(E) est fixée par la forme de la barrière : la température n’y intervient pas. Dans un ensemble de particules à la température T (gaz, plasma), c’est la distribution des énergies qui change : en chauffant, on augmente la proportion de particules d’énergie élevée, pour lesquelles T(E) est plus grande. Le taux de transmission global résulte donc du produit de T(E) par la distribution des énergies, intégré sur E. Ce point est repris au chapitre sur la fusion stellaire.'
+        ],
+        example: {
+          statement: 'Pour la barrière électron, V₀ = 10 eV, a = 0,5 nm, de combien T est-elle multipliée en passant de E = 5 eV à E = 8 eV ?',
+          calculation: 'Valeurs exactes : T(5 eV) ≈ 4,2×10⁻⁵ et T(8 eV) ≈ 1,8×10⁻³. Rapport : 1,8×10⁻³ / 4,2×10⁻⁵ ≈ 43.',
+          answer: 'T est multipliée par environ 43 pour une hausse de 3 eV seulement (60 % de plus en énergie), ce qui illustre la sensibilité exponentielle à l’énergie.'
+        },
+        exercise: {
+          question: 'Pourquoi observe-t-on une réflexion partielle d’une particule dont l’énergie dépasse la hauteur de la barrière ?',
+          answer: 'Parce que le comportement ondulatoire provoque des réflexions aux deux bords de la barrière, qui interfèrent. La transmission n’atteint 1 qu’aux résonances q a = nπ.'
+        },
+        exercises: [
+          {
+            question: 'T augmente-t-elle ou diminue-t-elle avec E pour E < V₀ ?',
+            answer: 'Elle augmente, très rapidement (exponentiellement) car κ diminue.'
+          },
+          {
+            question: 'Quelle est la condition de résonance de transmission pour E > V₀ ?',
+            answer: 'q a = nπ, avec q = √(2m(E − V₀))/ħ et n entier.'
+          },
+          {
+            question: 'La température modifie-t-elle T(E) pour une énergie E fixée ?',
+            answer: 'Non. Elle modifie la distribution des énergies des particules, donc le nombre de particules d’énergie élevée.'
+          }
+        ],
+        sources: [
+          { title: 'Wikipedia — Rectangular potential barrier', url: 'https://en.wikipedia.org/wiki/Rectangular_potential_barrier' },
+          { title: 'HyperPhysics — Barrier penetration', url: 'http://hyperphysics.phy-astr.gsu.edu/hbase/quantum/barr.html' },
+          { title: 'OpenStax — University Physics Volume 3, Quantum tunneling of particles through potential barriers', url: 'https://openstax.org/books/university-physics-volume-3/pages/7-7-quantum-tunneling-of-particles-through-potential-barriers' }
+        ]
+      }
+    },
+    {
+      id: 'effet-largeur-masse',
+      title: 'Influence de la largeur, de la masse et de la forme de la barrière (WKB)',
+      field: 'Physique · Sensibilité exponentielle et approximation WKB',
+      summary: 'Comprendre pourquoi l’effet tunnel est mesurable pour un électron mais négligeable pour un objet macroscopique, et généraliser le calcul aux barrières non rectangulaires.',
+      lesson: {
+        sections: [
+          'Dans la formule approchée T ≈ [16E(V₀ − E)/V₀²] · e^(−2κa), l’exposant 2κa = 2a√(2m(V₀ − E))/ħ est proportionnel à la largeur a et à la racine carrée de la masse m. Doubler la largeur multiplie l’exposant par 2, donc élève T (à un préfacteur près) au carré. Pour l’exemple de l’électron (V₀ − E = 5 eV), passer de a = 0,5 nm à a = 1 nm fait passer T de 4,2×10⁻⁵ à 4,5×10⁻¹⁰ ; avec a = 0,25 nm, T ≈ 1,3×10⁻².',
+          'L’effet de la masse est tout aussi net. Un proton est environ 1836 fois plus massif qu’un électron, donc κ est multiplié par √1836 ≈ 43. Pour la même barrière (V₀ − E = 5 eV, a = 0,5 nm), l’exposant 2κa passe de 11,5 à environ 491 : T ≈ 10⁻²¹³. L’effet tunnel d’un proton à travers une telle barrière est donc totalement négligeable, alors qu’il est observable pour un électron. Pour un objet macroscopique, l’exposant est encore incomparablement plus grand.',
+          'Pour une barrière dont le potentiel V(x) varie avec x (par exemple la barrière coulombienne entre deux noyaux), on utilise l’approximation WKB (Wentzel, Kramers, Brillouin, 1926) : T ≈ exp[ −2 ∫ √(2m(V(x) − E)) / ħ dx ], l’intégrale étant calculée entre les deux points de rebroussement x₁ et x₂ où V(x) = E. Elle est valable lorsque V varie lentement à l’échelle de la longueur d’onde et que l’exposant est grand (T ≪ 1). Pour une barrière rectangulaire, elle redonne e^(−2κa).',
+          'Pour la barrière de Coulomb entre deux noyaux de charges Z₁e et Z₂e, l’intégrale WKB peut se calculer pour une énergie E faible devant la hauteur de la barrière. Le résultat est le facteur de Gamow : T ≈ exp(−2πη), où η = Z₁Z₂ α c / v est le paramètre de Sommerfeld, α ≈ 1/137 la constante de structure fine et v la vitesse relative. Avec E = ½ m_r v² (m_r : masse réduite), on obtient T ≈ exp(−√(E_G/E)) avec E_G = 2 m_r c² (π α Z₁Z₂)², appelée énergie de Gamow.',
+          'Limites de ces modèles : une barrière réelle n’est pas rectangulaire ; les électrons interagissent entre eux ; WKB est moins précise près des points de rebroussement ; et les valeurs numériques dépendent fortement des paramètres (un écart de 10 % sur κa change T d’un facteur important). Ces résultats doivent être lus comme des ordres de grandeur, pas comme des prévisions exactes.'
+        ],
+        example: {
+          statement: 'Un proton (m ≈ 1836 mₑ) et un électron rencontrent la même barrière rectangulaire (V₀ − E = 5 eV, a = 0,5 nm). Comparer leurs exposants 2κa.',
+          calculation: 'Électron : 2κa ≈ 11,46. Proton : κ est multiplié par √1836,15 ≈ 42,85, donc 2κa ≈ 11,46 × 42,85 ≈ 491. T_proton ≈ e^(−491) ≈ 10^(−213) (valeur exacte de la formule : 2,6×10⁻²¹³).',
+          answer: 'L’exposant du proton est ≈ 43 fois plus grand. T ≈ 10⁻²¹³ pour le proton contre ≈ 4×10⁻⁵ pour l’électron : l’effet tunnel du proton est inobservable ici.'
+        },
+        exercise: {
+          question: 'Comment T varie-t-elle approximativement si l’on double la largeur a de la barrière ?',
+          answer: 'L’exposant 2κa double : T est environ élevée au carré (à un préfacteur près), donc elle chute de manière drastique.'
+        },
+        exercises: [
+          {
+            question: 'Que représentent les points de rebroussement dans l’intégrale WKB ?',
+            answer: 'Les positions x₁ et x₂ où V(x) = E, qui délimitent la zone classiquement interdite.'
+          },
+          {
+            question: 'Comment s’écrit l’énergie de Gamow ?',
+            answer: 'E_G = 2 m_r c² (π α Z₁Z₂)², avec m_r la masse réduite des deux noyaux.'
+          },
+          {
+            question: 'Pourquoi l’effet tunnel est-il négligeable pour un objet macroscopique ?',
+            answer: 'Parce que l’exposant 2κa est proportionnel à √m et à a ; pour une grande masse et une grande largeur il devient gigantesque et T est pratiquement nulle.'
+          }
+        ],
+        sources: [
+          { title: 'Wikipedia — Gamow factor', url: 'https://en.wikipedia.org/wiki/Gamow_factor' },
+          { title: 'Wikipedia — Quantum tunnelling', url: 'https://en.wikipedia.org/wiki/Quantum_tunnelling' },
+          { title: 'HyperPhysics — Barrier penetration', url: 'http://hyperphysics.phy-astr.gsu.edu/hbase/quantum/barr.html' },
+          { title: 'NIST — Fundamental Physical Constants (CODATA)', url: 'https://physics.nist.gov/cuu/Constants/' }
+        ]
+      }
+    },
+    {
+      id: 'effet-fusion-stellaire',
+      title: 'Fusion stellaire : pic de Gamow, température et effet tunnel',
+      field: 'Physique · Astrophysique nucléaire, fusion de l’hydrogène',
+      summary: 'Montrer que l’effet tunnel permet la fusion dans le Soleil avec une température environ 700 fois inférieure à celle de la barrière de Coulomb, et expliquer le rôle de la queue de Maxwell-Boltzmann.',
+      lesson: {
+        sections: [
+          'Deux protons se repoussent par la force de Coulomb. La hauteur de la barrière à une distance r est V ≈ e²/(4πε₀ r) ≈ 1,44 MeV·fm / r. Pour r ≈ 1,4 fm, V est de l’ordre de 1 MeV (la valeur dépend du rayon choisi). À l’énergie E = kT, cela correspondrait classiquement à T ≈ 1 MeV / k ≈ 1,2×10¹⁰ K. Or le cœur du Soleil est à environ 1,5×10⁷ K (kT ≈ 1,35 keV pour 1,57×10⁷ K), soit un facteur ≈ 740 en dessous. Dans les années 1920, ce désaccord était un obstacle à l’idée, avancée par Eddington en 1920, que les étoiles tirent leur énergie de la fusion de l’hydrogène.',
+          'La solution est l’effet tunnel. Après les travaux de Gamow (1928) puis de Condon et Gurney (1928) sur la radioactivité alpha, Atkinson et Houtermans (1929) ont appliqué le raisonnement aux réactions nucléaires dans les étoiles. Ils ont montré que la fusion est possible à des énergies très inférieures à la hauteur de la barrière coulombienne.',
+          'Le taux de réaction par paire de particules est proportionnel à l’intégrale du produit de deux fonctions : la distribution de Maxwell-Boltzmann (≈ e^(−E/kT), qui décroît avec E) et la probabilité de tunnel (≈ e^(−√(E_G/E)), qui croît avec E). Leur produit présente un maximum étroit : le pic de Gamow, situé à E₀ = (E_G (kT)²/4)^(1/3). Pour la réaction p + p, E_G = 2 m_r c² (π α)² ≈ 493 keV (avec m_r = mₚ/2).',
+          'Application au Soleil (kT ≈ 1,353 keV) : E₀ = (493 × 1,353² / 4)^(1/3) ≈ 6,1 keV, soit environ 4,5 kT, ce qui correspond à une température équivalente d’environ 7×10⁷ K. La probabilité de tunnel à E₀ est exp(−√(493/6,09)) ≈ e^(−9) ≈ 1,2×10⁻⁴, alors qu’à l’énergie E = kT elle serait de l’ordre de 5×10⁻⁹. Les protons qui fusionnent sont donc ceux de la queue de Maxwell-Boltzmann, rares mais plus énergétiques ; c’est le compromis entre leur faible nombre et leur probabilité de tunnel plus grande qui fixe le pic.',
+          'Rôle de la température. Le taux de réaction varie comme e^(−τ) avec τ = 3 (E_G / (4kT))^(1/3). Pour le Soleil, τ ≈ 13,5. Si T double, τ tombe à ≈ 10,7 et le taux est multiplié par e^(2,8) ≈ 16. Localement, le taux suit une loi de puissance T^ν avec ν = (τ − 2)/3, soit ν ≈ 3,8 (environ 4) pour pp dans le Soleil. Pour les réactions du cycle CNO ou de l’hélium, Z₁Z₂ est plus grand, donc E_G et τ sont plus grands et ν est beaucoup plus élevé (environ 16 à 20 pour le CNO, selon la température). C’est pourquoi les étoiles plus chaudes brûlent leur combustible beaucoup plus vite.',
+          'Point d’attention : la fusion p + p est aussi limitée par l’interaction faible (un proton doit se transformer en neutron), ce qui rend la réaction extrêmement rare à chaque rencontre. L’effet tunnel est nécessaire mais ne suffit pas à expliquer la lenteur de la combustion du Soleil (de l’ordre de 10 milliards d’années). Les calculs ci-dessus utilisent des charges ponctuelles et ignorent l’écrantage par le plasma ; ce sont des ordres de grandeur.'
+        ],
+        example: {
+          statement: 'Calculer l’énergie du pic de Gamow pour p + p dans le cœur du Soleil (T = 1,57×10⁷ K), avec E_G = 493 keV.',
+          calculation: 'kT = 8,617×10⁻⁵ eV/K × 1,57×10⁷ K ≈ 1,353 keV. E₀ = (E_G (kT)²/4)^(1/3) = (493 × 1,830 / 4)^(1/3) = (225,6)^(1/3) ≈ 6,09 keV. Rapport E₀/kT ≈ 4,5.',
+          answer: 'E₀ ≈ 6,1 keV, soit ≈ 4,5 kT. Les réactions se font surtout avec des protons ayant environ 4,5 fois l’énergie thermique moyenne.'
+        },
+        exercise: {
+          question: 'Pourquoi la fusion solaire n’exige-t-elle pas une température de 10¹⁰ K ?',
+          answer: 'Parce que l’effet tunnel permet de franchir la barrière coulombienne avec des énergies de quelques keV. La queue de la distribution de Maxwell-Boltzmann fournit assez de protons à ces énergies.'
+        },
+        exercises: [
+          {
+            question: 'Quelle énergie de Gamow obtient-on pour p + p ?',
+            answer: 'E_G = 2 m_r c² (π α)² ≈ 493 keV.'
+          },
+          {
+            question: 'Que devient le taux de fusion pp si la température double (τ passe de 13,5 à 10,7) ?',
+            answer: 'Il est multiplié par e^(13,5 − 10,7) ≈ e^(2,8) ≈ 16.'
+          },
+          {
+            question: 'Quelle est la différence entre la probabilité de tunnel à énergie fixée et le taux de fusion global ?',
+            answer: 'La première dépend seulement de E et de la barrière. Le second combine cette probabilité avec le nombre de particules à chaque énergie, qui dépend de la température.'
+          }
+        ],
+        sources: [
+          { title: 'Wikipedia — Gamow factor', url: 'https://en.wikipedia.org/wiki/Gamow_factor' },
+          { title: 'Wikipedia — Proton–proton chain', url: 'https://en.wikipedia.org/wiki/Proton%E2%80%93proton_chain' },
+          { title: 'Wikipedia — Quantum tunnelling', url: 'https://en.wikipedia.org/wiki/Quantum_tunnelling' },
+          { title: 'NIST — Fundamental Physical Constants (CODATA)', url: 'https://physics.nist.gov/cuu/Constants/' }
+        ]
+      }
+    },
+    {
+      id: 'effet-applications',
+      title: 'Applications : radioactivité alpha, microscope à effet tunnel, électronique',
+      field: 'Physique · Physique nucléaire, physique des solides, nanotechnologies',
+      summary: 'Voir comment la dépendance exponentielle de la probabilité de tunnel explique la radioactivité alpha, le microscope à effet tunnel et plusieurs composants électroniques.',
+      lesson: {
+        sections: [
+          'Radioactivité alpha. En 1928, Gamow, puis Condon et Gurney indépendamment, ont expliqué la désintégration alpha par effet tunnel : la particule alpha, déjà formée dans le noyau, traverse la barrière coulombienne. Le taux de désintégration dépend très fortement de l’énergie Q de l’alpha, ce que traduit la loi empirique de Geiger-Nuttall (1911) : ln λ varie à peu près linéairement avec Q^(−1/2), à Z fixé.',
+          'Illustration : le thorium 232 émet des alphas d’environ 4,0 MeV avec une demi-vie d’environ 1,4×10¹⁰ ans ; le polonium 212 émet des alphas d’environ 8,8 MeV avec une demi-vie d’environ 3×10⁻⁷ s (299 ns). L’énergie ne varie que d’un facteur ≈ 2, alors que les demi-vies diffèrent d’environ 24 ordres de grandeur. Il s’agit de noyaux différents (Z et rayon distincts), donc la comparaison est qualitative, mais elle montre bien la sensibilité exponentielle de T à l’énergie.',
+          'Microscope à effet tunnel (STM). Inventé en 1981 par Gerd Binnig et Heinrich Rohrer (Nobel de physique 1986, partagé avec Ernst Ruska), il approche une pointe métallique à moins d’un nanomètre d’une surface conductrice. Une faible tension fait passer un courant par effet tunnel à travers le vide. Ce courant varie comme I ∝ e^(−2κz), avec κ = √(2mφ)/ħ, où φ est le travail de sortie (quelques eV) et z la distance pointe-surface.',
+          'Pour φ ≈ 4 à 5 eV, κ ≈ 1,0 à 1,1 Å⁻¹, et le courant varie d’environ un ordre de grandeur (un facteur 8 à 10) quand la distance change de 1 Å. Cette sensibilité permet de détecter des variations de hauteur très inférieures au diamètre d’un atome et d’imager des surfaces à l’échelle atomique.',
+          'Électronique. La diode tunnel, due à Leo Esaki, exploite l’effet tunnel entre bandes d’une jonction semi-conductrice très dopée (Nobel de physique 1973, partagé avec Ivar Giaever et Brian Josephson, pour leurs travaux sur le tunnel dans les semi-conducteurs, les supraconducteurs et les jonctions supraconductrices). Les mémoires flash utilisent le tunnel de Fowler-Nordheim pour faire passer des électrons à travers une fine couche isolante lors de l’écriture ou de l’effacement. À l’inverse, dans les transistors miniaturisés, l’effet tunnel à travers l’isolant de grille est une source de courants de fuite indésirables.',
+          'Ces applications reposent toutes sur le même principe : la probabilité de transmission dépend exponentiellement de la largeur, de la masse et de (V₀ − E). Un petit changement de géométrie ou d’énergie produit un changement considérable du courant ou du taux de désintégration, d’où la précision des mesures en STM et la difficulté de contrôler les fuites en microélectronique.'
+        ],
+        example: {
+          statement: 'Dans un STM, φ = 4 eV. De quel facteur le courant tunnel est-il divisé si la pointe s’éloigne de 1 Å ? On donne ħ²/(2mₑ) ≈ 3,81 eV·Å².',
+          calculation: 'κ = √(φ / 3,81) = √(4/3,81) ≈ 1,025 Å⁻¹. I(z + 1 Å)/I(z) = e^(−2κ × 1) = e^(−2,05) ≈ 0,129, soit un facteur 1/0,129 ≈ 7,8.',
+          answer: 'Le courant est divisé par environ 8 pour 1 Å d’éloignement : c’est cette sensibilité qui donne au STM sa résolution verticale sub-atomique.'
+        },
+        exercise: {
+          question: 'Pourquoi la désintégration alpha est-elle un phénomène de tunnel ?',
+          answer: 'Parce que l’énergie de l’alpha (quelques MeV) est inférieure à la hauteur de la barrière coulombienne qu’elle devrait franchir. Classiquement elle resterait piégée dans le noyau, mais elle traverse la barrière avec une probabilité faible et très sensible à son énergie.'
+        },
+        exercises: [
+          {
+            question: 'Quelle est la loi empirique qui relie le taux de désintégration alpha à l’énergie ?',
+            answer: 'La loi de Geiger-Nuttall (1911) : ln λ varie à peu près linéairement avec Q^(−1/2) à Z fixé.'
+          },
+          {
+            question: 'Quels chercheurs ont inventé le microscope à effet tunnel et quand ?',
+            answer: 'Gerd Binnig et Heinrich Rohrer, en 1981 (Nobel de physique 1986).'
+          },
+          {
+            question: 'Citer un exemple où l’effet tunnel est utile et un exemple où il est nuisible en électronique.',
+            answer: 'Utile : diode tunnel, mémoire flash (tunnel de Fowler-Nordheim). Nuisible : courants de fuite à travers l’isolant de grille des transistors très miniaturisés.'
+          }
+        ],
+        sources: [
+          { title: 'Wikipedia — Alpha decay', url: 'https://en.wikipedia.org/wiki/Alpha_decay' },
+          { title: 'Wikipedia — Scanning tunneling microscope', url: 'https://en.wikipedia.org/wiki/Scanning_tunneling_microscope' },
+          { title: 'Nobel Prize — The Nobel Prize in Physics 1986', url: 'https://www.nobelprize.org/prizes/physics/1986/summary/' },
+          { title: 'Nobel Prize — The Nobel Prize in Physics 1973', url: 'https://www.nobelprize.org/prizes/physics/1973/summary/' },
+          { title: 'Wikipedia — Quantum tunnelling', url: 'https://en.wikipedia.org/wiki/Quantum_tunnelling' }
+        ]
+      }
+    }
+  ]
+},
+
 ]
