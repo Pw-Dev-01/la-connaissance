@@ -8931,6 +8931,336 @@ window.courseCatalog = [
   ]
 },
 
+{
+  id: 'mongolie',
+  title: 'Mongolie : Le gigantisme sauvage',
+  note: 'Six chapitres de géographie physique et humaine consacrés à l’immensité du territoire mongol, aux reliefs et aux climats continentaux, aux ressources en eau, aux milieux naturels, au pastoralisme et aux transformations contemporaines. Les chiffres sont associés à leur source et à leur date lorsque celles-ci sont disponibles ; les données nationales peuvent varier selon les méthodes de mesure.',
+  chapters: [
+    {
+      id: 'mongolie-territoire-reliefs',
+      title: 'Un territoire immense au cœur de l’Asie',
+      field: 'Géographie physique · Localisation, frontières et grands ensembles de relief',
+      summary: 'Situer la Mongolie entre la Russie et la Chine, comprendre son enclavement et lire l’organisation de ses montagnes, plateaux, bassins et grandes plaines.',
+      lesson: {
+        sections: [
+          'La Mongolie est un État d’Asie centrale et orientale, entièrement enclavé entre la Fédération de Russie au nord et la Chine au sud. Elle ne possède aucun accès direct à une mer ouverte, ce qui contribue à son éloignement des grandes influences océaniques et complique certains échanges. Le National Digital Atlas of Mongolia indique une superficie de 1 564 116 km² et une frontière terrestre totale de 8 252,6 km. La frontière avec la Chine représente 4 709,6 km et celle avec la Russie 3 543 km. Ces valeurs décrivent un territoire très étendu, mais faiblement peuplé à l’échelle de sa superficie. L’enclavement ne signifie pas isolement absolu : les routes, les chemins de fer et les postes frontaliers relient le pays à ses deux voisins, qui jouent un rôle majeur dans ses échanges.',
+          'Le relief mongol est loin de se réduire à une plaine uniforme. L’ouest est dominé par l’Altaï mongol, prolongé vers le sud-est par le Gobi-Altaï. Ces ensembles montagneux comprennent des sommets élevés, des vallées et des bassins intramontagnards. Le point culminant national est le pic Khüiten, dans le massif de l’Altaï, à 4 374 m selon l’Atlas numérique national. Au centre se trouvent notamment les monts Khangai, tandis que les monts Khövsgöl occupent le nord et les monts Khentii le nord-est. Ces reliefs organisent les précipitations, les écoulements, les sols et la répartition des formations végétales. Ils constituent aussi des barrières et des couloirs naturels qui influencent les déplacements humains et animaux.',
+          'À l’est, le paysage s’ouvre sur de vastes steppes et des plaines ondulées, notamment dans la région de Dornod. Au sud, le Gobi est un vaste ensemble aride composé de plateaux, de montagnes basses, de dépressions, de plaines caillouteuses et de secteurs sableux. Il ne faut donc pas le représenter comme une mer continue de dunes : les dunes n’en sont qu’un élément parmi d’autres. L’altitude moyenne nationale est élevée, autour de 1 580 m selon l’Atlas numérique national, et plus de 80 % du territoire se situe au-dessus de 1 000 m. L’association de l’altitude, de l’éloignement des océans et de la latitude explique une partie des contrastes climatiques du pays.',
+          'La position de transition entre la taïga sibérienne au nord et les régions désertiques d’Asie centrale au sud donne à la Mongolie une grande diversité de paysages sur un même territoire. Du nord au sud, on passe progressivement de milieux froids et relativement humides à des steppes sèches et à des espaces désertiques. D’ouest en est, l’altitude et la structure des reliefs changent également. Cette diversité explique pourquoi une description générale du climat ou de la végétation mongole doit toujours être nuancée selon les régions et l’altitude.'
+        ],
+        example: {
+          statement: 'L’Atlas numérique national indique une superficie de 1 564 116 km². Quelle est la conséquence géographique essentielle de l’absence de littoral ?',
+          calculation: 'Un État enclavé ne possède pas de côte maritime ouverte. Pour accéder aux ports maritimes, ses marchandises doivent donc transiter par le territoire d’États voisins.',
+          answer: 'La Mongolie dépend de corridors de transport terrestres et de la coopération avec ses voisins pour accéder aux ports et aux marchés maritimes. Cela constitue une contrainte géographique, sans empêcher les échanges internationaux.'
+        },
+        exercise: {
+          question: 'Pourquoi est-il inexact de présenter la Mongolie comme un pays entièrement plat et couvert de dunes ?',
+          answer: 'Parce que le territoire comprend de hauts massifs montagneux, des plateaux, des bassins, des plaines herbeuses, des steppes et des secteurs désertiques. Les dunes ne représentent qu’une partie des paysages du Gobi.'
+        },
+        exercises: [
+          {
+            question: 'Quels sont les deux pays qui entourent la Mongolie ?',
+            answer: 'La Russie au nord et la Chine au sud.'
+          },
+          {
+            question: 'Quel est le point culminant de la Mongolie selon le National Digital Atlas of Mongolia ?',
+            answer: 'Le pic Khüiten, dans l’Altaï mongol, à 4 374 m.'
+          },
+          {
+            question: 'Quel grand ensemble naturel occupe une partie importante du sud du pays ?',
+            answer: 'Le Gobi, qui associe déserts, steppes arides, plateaux, dépressions et montagnes basses.'
+          }
+        ],
+        sources: [
+          {
+            title: 'National Digital Atlas of Mongolia — Geographical Location, Physical Geography',
+            url: 'https://www.mongolianatlas.ac.mn/en/atlas/general'
+          },
+          {
+            title: 'National Digital Atlas of Mongolia — Natural Resources',
+            url: 'https://www.mongolianatlas.ac.mn/en/atlas/nature'
+          },
+          {
+            title: 'FAO — General Introduction to Mongolia',
+            url: 'https://www.fao.org/4/w8302e/w8302e03.htm'
+          }
+        ]
+      }
+    },
+    {
+      id: 'mongolie-climat-continental',
+      title: 'Un climat continental aux contrastes extrêmes',
+      field: 'Géographie climatique · Continentalité, températures, précipitations et changement climatique',
+      summary: 'Expliquer les amplitudes thermiques, la faiblesse et l’inégale répartition des précipitations, ainsi que les évolutions climatiques observées.',
+      lesson: {
+        sections: [
+          'La Mongolie possède un climat fortement continental. Son éloignement des océans limite l’apport régulateur de l’humidité maritime : les hivers sont très froids, les étés peuvent être chauds et les écarts de température entre saisons sont importants. L’altitude élevée renforce le froid dans de nombreuses régions. Les conditions ne sont toutefois pas identiques partout : les vallées et les bassins peuvent connaître des inversions thermiques, les montagnes modifient les précipitations et le sud désertique présente des caractéristiques différentes du nord forestier. Il faut donc distinguer les tendances nationales des situations locales.',
+          'La quatrième communication nationale de la Mongolie à la Convention-cadre des Nations unies sur les changements climatiques, publiée en avril 2024, décrit de forts contrastes saisonniers. Elle indique pour les saisons des plages de températures moyennes très différentes selon les régions et les altitudes. Le document rapporte également un minimum absolu de température de −55,3 °C enregistré à Zuun gobi, dans la province d’Uvs, le 31 décembre 1976. Il s’agit d’un record observé dans une station et non d’une température habituelle de l’ensemble du pays. Les valeurs extrêmes doivent toujours être replacées dans leur contexte géographique et statistique.',
+          'Les précipitations sont généralement faibles et leur répartition est très inégale. Les régions montagneuses du nord et de l’ouest reçoivent davantage d’humidité que les régions méridionales du Gobi. La majeure partie des précipitations tombe pendant la saison chaude, ce qui concentre la croissance des plantes et la recharge de nombreux cours d’eau sur une période relativement courte. Cette saisonnalité rend les écosystèmes pastoraux sensibles à la succession des conditions météorologiques : un été sec peut réduire la disponibilité de l’herbe et du fourrage pour l’hiver. Les moyennes annuelles ne suffisent donc pas à décrire les risques ; la date des pluies, leur intensité et leur répartition locale comptent également.',
+          'Le réchauffement climatique est documenté dans la communication nationale de 2024. Sur la période 1940–2022, le rapport estime que la température hivernale moyenne a augmenté d’environ 3,2 °C et la température estivale d’environ 1,6 °C. Ces valeurs correspondent à des tendances calculées sur une période et selon une méthode données ; elles ne signifient pas que chaque hiver ou chaque été est systématiquement plus chaud que le précédent. Le réchauffement modifie aussi les sols gelés, les glaciers, la disponibilité de l’eau et les conditions des pâturages. Il peut aggraver certains risques, notamment lorsqu’il se combine à des sécheresses, à une forte pression pastorale ou à une mauvaise préparation des troupeaux.'
+        ],
+        example: {
+          statement: 'Le rapport national de 2024 estime une hausse de 3,2 °C de la température hivernale moyenne entre 1940 et 2022. Comment interpréter correctement ce chiffre ?',
+          calculation: 'Il s’agit d’une variation de moyenne calculée sur une longue période, et non d’une hausse annuelle constante ni d’une prévision pour une localité particulière.',
+          answer: 'Ce chiffre indique une tendance au réchauffement des hivers à l’échelle de la Mongolie sur la période étudiée. Il ne permet pas, à lui seul, de prévoir la température d’un hiver donné.'
+        },
+        exercise: {
+          question: 'Pourquoi le climat continental mongol peut-il produire à la fois des hivers très froids et des étés chauds ?',
+          answer: 'L’éloignement des océans réduit leur effet modérateur. La forte continentalité favorise de grandes amplitudes saisonnières, auxquelles s’ajoutent les effets de l’altitude et du relief.'
+        },
+        exercises: [
+          {
+            question: 'Quel facteur géographique majeur explique la forte continentalité de la Mongolie ?',
+            answer: 'Son éloignement des océans et l’absence de littoral.'
+          },
+          {
+            question: 'Quel organisme international reçoit la quatrième communication nationale mongole publiée en 2024 ?',
+            answer: 'La Convention-cadre des Nations unies sur les changements climatiques (CCNUCC / UNFCCC).'
+          },
+          {
+            question: 'Pourquoi une moyenne nationale des précipitations peut-elle masquer des différences importantes ?',
+            answer: 'Parce que les montagnes du nord et de l’ouest sont généralement plus humides que les régions arides du sud, et que les pluies sont saisonnières.'
+          }
+        ],
+        sources: [
+          {
+            title: 'UNFCCC — Fourth National Communication of Mongolia (2024)',
+            url: 'https://unfccc.int/sites/default/files/resource/MONGOLIA%20FOURTH%20NC%202024.pdf'
+          },
+          {
+            title: 'National Digital Atlas of Mongolia — Geographical Location, Physical Geography',
+            url: 'https://www.mongolianatlas.ac.mn/en/atlas/general'
+          },
+          {
+            title: 'FAO — General Introduction to Mongolia',
+            url: 'https://www.fao.org/4/w8302e/w8302e03.htm'
+          }
+        ]
+      }
+    },
+    {
+      id: 'mongolie-eaux-hydrologie',
+      title: 'L’eau : une ressource rare et inégalement répartie',
+      field: 'Géographie hydrologique · Bassins versants, lacs, fleuves, glaciers et eaux souterraines',
+      summary: 'Comprendre les trois grands bassins de drainage, le rôle des lacs et des glaciers et les tensions liées à la disponibilité de l’eau.',
+      lesson: {
+        sections: [
+          'La Mongolie est un pays relativement pauvre en eau disponible dans de nombreuses régions, malgré la présence de grands lacs et de cours d’eau. Les ressources sont très inégalement réparties : les montagnes et les régions septentrionales et occidentales concentrent une part importante des eaux de surface, tandis que le centre, le sud et le sud-est sont plus arides. La quatrième communication nationale de la Mongolie (2024) rappelle que les précipitations constituent la source de renouvellement des eaux de surface et des eaux souterraines. Dans un climat sec, une évaporation élevée et des pluies irrégulières rendent les ressources particulièrement vulnérables aux variations climatiques.',
+          'Le réseau hydrographique mongol appartient à trois grands ensembles de drainage. Au nord, certains cours d’eau rejoignent le bassin de l’océan Arctique par le système de la Selenga et du lac Baïkal. À l’est et au nord-est, des cours d’eau s’inscrivent dans le bassin du Pacifique, notamment par les systèmes de l’Amour et de l’Argoun. Une grande partie du territoire appartient toutefois à des bassins endoréiques d’Asie centrale : les eaux s’écoulent vers des lacs ou des dépressions intérieures sans rejoindre l’océan. La communication nationale de 2024 estime que 68 % du territoire relève du bassin de drainage intérieur d’Asie centrale, contre 20,5 % pour le bassin arctique et 11,5 % pour le bassin pacifique.',
+          'Les grands cours d’eau comprennent notamment la Selenga, l’Orkhon, la Tuul, la Kherlen et l’Onon. Les lacs Khövsgöl, Uvs, Khyargas et Buir constituent d’autres éléments importants du paysage hydrologique. Le lac Khövsgöl, au nord, est un grand réservoir d’eau douce et un milieu écologique remarquable. Selon l’UNESCO, 96 rivières et ruisseaux se jettent dans ce lac et un seul cours d’eau, l’Eg, en sort. Ce fonctionnement contribue à un renouvellement relativement lent de ses eaux. Il illustre le rôle des lacs dans les équilibres hydrologiques et écologiques du pays.',
+          'Les glaciers et le pergélisol des montagnes participent au fonctionnement hydrologique, notamment en stockant temporairement de l’eau sous forme solide ou dans des sols gelés. Leur évolution peut modifier les débits saisonniers et la disponibilité de l’eau en aval. Les eaux souterraines jouent également un rôle essentiel pour l’alimentation humaine, les activités minières et l’abreuvement du bétail, surtout dans les régions où les eaux de surface sont rares ou saisonnières. L’OCDE souligne en 2025 le poids important des eaux souterraines dans les usages, alors qu’elles ne représentent qu’une faible part du stock total estimé. Cela rend nécessaire une gestion prudente des prélèvements, de la qualité de l’eau et des besoins concurrents des villes, des activités économiques et des éleveurs.'
+        ],
+        example: {
+          statement: 'La communication nationale de 2024 attribue 68 % du territoire mongol au bassin de drainage intérieur d’Asie centrale. Que signifie « bassin endoréique » ?',
+          calculation: 'Dans un bassin endoréique, les eaux de surface ne s’écoulent pas vers un océan. Elles peuvent rejoindre un lac, une zone humide ou une dépression où elles s’évaporent ou s’infiltrent.',
+          answer: 'Une grande partie des eaux de cette zone reste à l’intérieur du continent. C’est pourquoi les lacs et les dépressions intérieures sont des éléments majeurs de la géographie de l’eau en Mongolie.'
+        },
+        exercise: {
+          question: 'Pourquoi la présence de grands lacs ne signifie-t-elle pas que l’eau est abondante partout en Mongolie ?',
+          answer: 'Les ressources sont spatialement concentrées, les précipitations sont faibles dans plusieurs régions et les distances entre les points d’eau sont importantes. La disponibilité locale dépend aussi de la saison, de la qualité et des usages.'
+        },
+        exercises: [
+          {
+            question: 'Quels sont les trois grands ensembles de drainage de la Mongolie ?',
+            answer: 'Le bassin de l’océan Arctique, le bassin de l’océan Pacifique et le bassin intérieur d’Asie centrale.'
+          },
+          {
+            question: 'Qu’est-ce qu’un bassin endoréique ?',
+            answer: 'Un bassin dont les eaux ne rejoignent pas directement l’océan et s’accumulent dans des lacs ou des dépressions intérieures.'
+          },
+          {
+            question: 'Quel cours d’eau sort du lac Khövsgöl selon l’UNESCO ?',
+            answer: 'La rivière Eg.'
+          }
+        ],
+        sources: [
+          {
+            title: 'OECD — Water Demand Management in Mongolia (2025), section on water resources',
+            url: 'https://www.oecd.org/en/publications/2025/04/water-demand-management-in-mongolia_1f3ff26f/full-report/water-as-a-key-factor-for-resilient-economic-growth_85bc1f8c.html'
+          },
+          {
+            title: 'UNFCCC — Fourth National Communication of Mongolia (2024)',
+            url: 'https://unfccc.int/sites/default/files/resource/MONGOLIA%20FOURTH%20NC%202024.pdf'
+          },
+          {
+            title: 'UNESCO — Khuvsgul Lake Biosphere Reserve',
+            url: 'https://www.unesco.org/en/mab/khuvsgul-lake'
+          },
+          {
+            title: 'National Digital Atlas of Mongolia — Natural Resources',
+            url: 'https://www.mongolianatlas.ac.mn/en/atlas/nature'
+          }
+        ]
+      }
+    },
+    {
+      id: 'mongolie-ecosystemes-biodiversite',
+      title: 'Des taïgas aux déserts : une mosaïque d’écosystèmes',
+      field: 'Biogéographie · Taïga, forêt-steppe, steppes, milieux arides et biodiversité',
+      summary: 'Étudier la succession des milieux naturels du nord au sud, les espèces emblématiques et les enjeux de conservation.',
+      lesson: {
+        sections: [
+          'La diversité écologique de la Mongolie résulte de la combinaison de la latitude, de l’altitude, du relief et de la disponibilité en eau. Au nord, les secteurs montagneux et les zones proches de la Sibérie accueillent des forêts boréales ou taïgas, des prairies de vallées et des milieux humides. Plus au sud, les formations forestières deviennent moins continues et la forêt-steppe fait la transition vers les steppes ouvertes. Dans les régions plus sèches, la végétation se raréfie et se compose d’espèces adaptées au manque d’eau, aux sols pauvres et aux fortes variations thermiques. Ces ensembles ne forment pas des bandes parfaitement régulières : l’exposition des versants, l’altitude et les conditions locales créent de nombreuses mosaïques.',
+          'Les steppes constituent l’un des paysages les plus caractéristiques du pays. Elles sont dominées par des graminées et des plantes herbacées adaptées à un climat marqué par une saison de croissance courte et des précipitations limitées. Elles fournissent des habitats à de grands herbivores et représentent la base écologique du pastoralisme. Le Gobi, de son côté, comprend des déserts froids et des steppes désertiques où les plantes sont souvent espacées. Les zones de sources, les lits de rivières et les oasis locales y prennent une importance disproportionnée pour la faune et les activités humaines, car ils concentrent l’eau et la végétation.',
+          'La faune mongole comprend des espèces emblématiques des montagnes, des steppes et des milieux désertiques. Le léopard des neiges fréquente les reliefs montagneux ; la gazelle de Mongolie est associée aux grandes steppes ; le chameau sauvage de Bactriane est lié aux milieux désertiques d’Asie centrale. Le cheval de Przewalski, autrefois disparu à l’état sauvage, a fait l’objet de programmes de réintroduction. Les espèces ne sont pas réparties uniformément : leur présence dépend des habitats, de la disponibilité des proies et de l’eau, des perturbations et de la continuité des espaces naturels. Les déplacements saisonniers de certains animaux rendent les corridors écologiques particulièrement importants.',
+          'Les espaces protégés et les reconnaissances internationales contribuent à préserver ces milieux. L’UNESCO répertorie notamment le bassin de l’Uvs Nuur et les paysages de Dauria parmi les biens naturels du patrimoine mondial. Le programme Man and the Biosphere décrit également la réserve de biosphère du lac Khövsgöl, qui associe taïga, montagnes, prairies humides et forêts-steppes. La conservation ne consiste pas seulement à protéger des espèces isolées : elle doit maintenir les habitats, les cycles hydrologiques, les déplacements de la faune et les usages locaux compatibles avec la durabilité des milieux.'
+        ],
+        example: {
+          statement: 'Pourquoi le nord de la Mongolie présente-t-il généralement des paysages plus forestiers que le sud du Gobi ?',
+          calculation: 'La comparaison géographique met en relation latitude, précipitations, températures et altitude. Les régions septentrionales sont en général plus fraîches et plus humides que les régions méridionales arides.',
+          answer: 'Les conditions plus humides du nord permettent le développement de la taïga et de la forêt-steppe, tandis que le déficit hydrique du sud favorise les steppes sèches et les formations désertiques.'
+        },
+        exercise: {
+          question: 'Pourquoi la protection des corridors écologiques est-elle importante dans les steppes mongoles ?',
+          answer: 'Parce que plusieurs espèces se déplacent sur de vastes distances. La fragmentation des habitats peut interrompre leurs déplacements, isoler les populations et limiter l’accès aux ressources saisonnières.'
+        },
+        exercises: [
+          {
+            question: 'Quel type de forêt caractérise notamment le nord montagneux de la Mongolie ?',
+            answer: 'La taïga, ou forêt boréale.'
+          },
+          {
+            question: 'Quelle espèce emblématique est associée aux hautes montagnes d’Asie centrale ?',
+            answer: 'Le léopard des neiges.'
+          },
+          {
+            question: 'Citez un bien naturel mongol inscrit au patrimoine mondial de l’UNESCO.',
+            answer: 'Le bassin de l’Uvs Nuur ou les paysages de Dauria.'
+          }
+        ],
+        sources: [
+          {
+            title: 'UNESCO — Khuvsgul Lake Biosphere Reserve',
+            url: 'https://www.unesco.org/en/mab/khuvsgul-lake'
+          },
+          {
+            title: 'UNESCO — Mongolia, World Heritage Convention',
+            url: 'https://whc.unesco.org/en/statesparties/mn'
+          },
+          {
+            title: 'UNESCO — Khomyn Tal Biosphere Reserve',
+            url: 'https://www.unesco.org/en/mab/khomyn-tal'
+          },
+          {
+            title: 'National Digital Atlas of Mongolia — Natural Resources',
+            url: 'https://www.mongolianatlas.ac.mn/en/atlas/nature'
+          }
+        ]
+      }
+    },
+    {
+      id: 'mongolie-pastoralisme-nomadisme',
+      title: 'Le pastoralisme nomade, une adaptation aux milieux',
+      field: 'Géographie humaine · Élevage extensif, mobilité saisonnière et organisation des territoires ruraux',
+      summary: 'Comprendre les liens entre les contraintes naturelles, la mobilité des troupeaux, les pratiques d’élevage et les transformations du mode de vie pastoral.',
+      lesson: {
+        sections: [
+          'Le pastoralisme occupe une place historique et économique majeure dans les campagnes mongoles. Il repose sur l’élevage extensif de plusieurs espèces complémentaires : moutons, chèvres, chevaux, bovins, yaks dans les régions adaptées et chameaux dans les espaces arides. Cette diversité permet de valoriser des milieux très différents et de répartir les risques. Les troupeaux fournissent notamment viande, lait, cachemire, laine, peaux et moyens de transport ou de travail. Le pastoralisme est étroitement lié aux caractéristiques du milieu : la disponibilité de l’herbe et de l’eau varie selon les saisons, les altitudes et les régions.',
+          'La mobilité saisonnière est une stratégie d’adaptation à cette variabilité. Les familles d’éleveurs déplacent leurs campements et leurs troupeaux entre des pâturages utilisés à différentes périodes de l’année. Ces déplacements ne sont pas aléatoires : ils dépendent des ressources fourragères, des points d’eau, de la neige, des conditions météorologiques, des droits d’usage et des réseaux sociaux locaux. Les parcours peuvent varier selon les régions et les familles ; il serait donc inexact de présenter un calendrier unique applicable à toute la Mongolie. La mobilité permet de limiter localement la pression sur les pâturages, à condition que les itinéraires et les ressources restent accessibles.',
+          'Le cheptel et la pression pastorale ont évolué avec les transformations économiques et sociales. La quatrième communication nationale de la Mongolie à la CCNUCC décrit un suivi de l’état des pâturages fondé sur 1 519 sites de surveillance. Pour l’évaluation de 2020, le rapport indique que les espèces végétales dominantes avaient changé par rapport au niveau de référence dans près de 70 % des surfaces étudiées. Dans l’échantillon évalué, 31,1 % des pâturages étaient classés comme non dégradés, tandis que d’autres catégories allaient de la dégradation légère à très sévère. Ces résultats concernent le dispositif et la méthode de suivi cités dans le rapport ; ils ne doivent pas être transformés en une mesure intemporelle de chaque pâturage du pays.',
+          'Le dzud est un risque climatique et pastoral majeur. Ce terme désigne des conditions hivernales difficiles qui peuvent empêcher les animaux d’accéder à la nourriture, notamment lorsque le froid, la neige, la glace ou les conséquences d’une sécheresse estivale se combinent. Les épisodes de dzud peuvent provoquer des pertes importantes de bétail et fragiliser les revenus des ménages. La vulnérabilité dépend de plusieurs facteurs : état des pâturages avant l’hiver, réserves de fourrage, mobilité, accès aux services vétérinaires, capacité financière et qualité des infrastructures. Le pastoralisme contemporain associe ainsi des savoirs locaux, des moyens de transport modernes, des télécommunications et des politiques publiques de gestion des risques.'
+        ],
+        example: {
+          statement: 'Pourquoi la mobilité saisonnière des troupeaux est-elle une stratégie adaptée aux steppes mongoles ?',
+          calculation: 'La ressource fourragère varie dans l’espace et dans le temps. En changeant de pâturage selon les saisons, les éleveurs peuvent rechercher de meilleures ressources et éviter de concentrer durablement les animaux sur une même zone.',
+          answer: 'La mobilité permet d’ajuster l’utilisation des pâturages à leur disponibilité saisonnière. Elle contribue à la résilience du système pastoral, mais dépend de l’accès aux parcours et d’une gestion collective des ressources.'
+        },
+        exercise: {
+          question: 'Pourquoi la dégradation des pâturages ne peut-elle pas être expliquée par un seul facteur ?',
+          answer: 'Elle dépend de l’interaction entre la pression du cheptel, les sécheresses, les changements climatiques, les pratiques de gestion, l’accès à l’eau et les caractéristiques écologiques locales.'
+        },
+        exercises: [
+          {
+            question: 'Citez quatre espèces domestiques élevées dans le pastoralisme mongol.',
+            answer: 'Les moutons, les chèvres, les chevaux et les bovins ; les yaks et les chameaux sont également élevés dans les régions adaptées.'
+          },
+          {
+            question: 'Que désigne le terme dzud ?',
+            answer: 'Un épisode hivernal particulièrement difficile pour les troupeaux, lié à des conditions météorologiques et à l’accès limité à la nourriture.'
+          },
+          {
+            question: 'Combien de sites de suivi des pâturages sont mentionnés dans la quatrième communication nationale ?',
+            answer: '1 519 sites de surveillance.'
+          }
+        ],
+        sources: [
+          {
+            title: 'UNFCCC — Fourth National Communication of Mongolia (2024), pasture and soil section',
+            url: 'https://unfccc.int/sites/default/files/resource/MONGOLIA%20FOURTH%20NC%202024.pdf'
+          },
+          {
+            title: 'World Bank — Mongolia: country context and development agenda',
+            url: 'https://consultations.worldbank.org/content/dam/sites/consultations/doc/migration/Mongolia-CPF-Concept-Note-for-consultations-eng-FINAL.pdf'
+          },
+          {
+            title: 'United Nations — World Social Report 2021, rural communities in Mongolia',
+            url: 'https://desapublications.un.org/file/534/download'
+          },
+          {
+            title: 'FAO Mongolia — Our Office',
+            url: 'https://www.fao.org/mongolia/our-office/en'
+          }
+        ]
+      }
+    },
+    {
+      id: 'mongolie-populations-transformations',
+      title: 'Peuplement, villes et pressions sur les territoires',
+      field: 'Géographie humaine et environnementale · Densités, urbanisation, ressources et aménagement',
+      summary: 'Analyser la faible densité de population, la concentration urbaine, le poids d’Oulan-Bator et les défis de durabilité des territoires.',
+      lesson: {
+        sections: [
+          'La Mongolie présente une très faible densité de population en raison de l’immensité de son territoire et de conditions naturelles parfois contraignantes. Les populations sont réparties entre la capitale, quelques villes importantes, les centres de districts et de vastes espaces ruraux. Les données démographiques évoluent avec les recensements et les estimations : il faut donc toujours préciser leur date. Un rapport de la Banque mondiale publié en 2022 décrit une urbanisation rapide et une forte concentration de la population et des activités à Oulan-Bator. Cette concentration s’explique par l’attraction des emplois, des établissements d’enseignement, des services de santé, des administrations et des infrastructures.',
+          'Oulan-Bator concentre une part majeure des fonctions politiques, économiques et culturelles du pays. Cette primauté urbaine crée des avantages d’agglomération, mais aussi des difficultés d’aménagement. Le rapport de la Banque mondiale consacré à l’avenir urbain durable de la Mongolie analyse notamment les différences d’accès aux emplois, aux transports et aux équipements entre les quartiers centraux et les quartiers de ger, où de nombreuses familles vivent dans des habitations traditionnelles ou des logements associés à cet habitat. L’étalement urbain, les besoins en chauffage, la qualité de l’air, les déplacements et l’accès aux réseaux constituent des enjeux majeurs de planification.',
+          'Les villes secondaires, notamment Erdenet et Darkhan, jouent un rôle important dans l’organisation du territoire, mais leur poids démographique et économique reste très inférieur à celui de la capitale. Les distances, le climat et la faible densité rendent coûteuse la construction et l’entretien des routes, des réseaux d’eau, de l’électricité et des services publics. Dans les régions rurales, les populations pastorales peuvent être éloignées des écoles, des établissements de santé et des marchés. Les technologies de communication, les systèmes solaires autonomes et les services mobiles contribuent à réduire certains obstacles, sans supprimer les contraintes liées à l’éloignement.',
+          'L’économie mongole est fortement liée à l’exploitation des ressources minérales, à l’élevage et aux échanges avec les pays voisins. Les activités minières peuvent soutenir les exportations et les recettes publiques, mais elles exercent aussi des pressions sur les ressources en eau, les sols, les paysages et les infrastructures. Les conflits d’usage peuvent opposer besoins des villes, élevage, industrie et conservation. Les enjeux de durabilité consistent à mieux encadrer les prélèvements d’eau, limiter les pollutions, préserver les pâturages, planifier les villes et maintenir la connectivité des habitats. Il n’existe pas de solution unique : les choix doivent être adaptés aux caractéristiques physiques et sociales de chaque région.'
+        ],
+        example: {
+          statement: 'Pourquoi la concentration des habitants et des activités à Oulan-Bator pose-t-elle un défi d’aménagement ?',
+          calculation: 'Une forte concentration accroît la demande en logements, transports, énergie, eau, services publics et gestion des déchets. Si les infrastructures ne progressent pas au même rythme, des inégalités d’accès et des nuisances apparaissent.',
+          answer: 'La croissance urbaine nécessite une planification coordonnée du logement, des transports, de l’énergie et des services. Le rapport de la Banque mondiale souligne notamment les écarts d’accès aux équipements entre quartiers consolidés et quartiers de ger.'
+        },
+        exercise: {
+          question: 'Comment l’enclavement et la faible densité de population influencent-ils l’organisation des réseaux de transport et de services ?',
+          answer: 'Les grandes distances et le faible nombre d’usagers par zone augmentent souvent le coût par habitant des infrastructures. Les réseaux doivent relier des centres éloignés et s’adapter à des conditions climatiques difficiles.'
+        },
+        exercises: [
+          {
+            question: 'Quelle ville domine le réseau urbain mongol ?',
+            answer: 'Oulan-Bator, capitale politique et principal centre économique et démographique.'
+          },
+          {
+            question: 'Citez deux défis urbains analysés par la Banque mondiale à Oulan-Bator.',
+            answer: 'Les inégalités d’accès aux équipements et aux emplois, les besoins de transport, l’étalement urbain ou la résilience climatique.'
+          },
+          {
+            question: 'Pourquoi les activités minières peuvent-elles créer des tensions territoriales ?',
+            answer: 'Elles peuvent entrer en concurrence avec d’autres usages de l’eau et des sols, transformer les paysages et exercer des pressions sur les écosystèmes.'
+          }
+        ],
+        sources: [
+          {
+            title: 'World Bank — Sustainable Urban Future: How Mongolia’s Cities Can Become Low-Carbon, Resilient, and Inclusive (2022)',
+            url: 'https://documents1.worldbank.org/curated/en/099102324135018598/pdf/P16706314aafbf0e21abb21427ad30a17c5.pdf'
+          },
+          {
+            title: 'World Bank — Mongolia country context and development agenda',
+            url: 'https://consultations.worldbank.org/content/dam/sites/consultations/doc/migration/Mongolia-CPF-Concept-Note-for-consultations-eng-FINAL.pdf'
+          },
+          {
+            title: 'FAO Mongolia — Our Office',
+            url: 'https://www.fao.org/mongolia/our-office/en'
+          },
+          {
+            title: 'OECD — Water Demand Management in Mongolia (2025)',
+            url: 'https://www.oecd.org/en/publications/2025/04/water-demand-management-in-mongolia_1f3ff26f/full-report/water-as-a-key-factor-for-resilient-economic-growth_85bc1f8c.html'
+          }
+        ]
+      }
+    }
+  ]
+},
+
 
 ]
 
