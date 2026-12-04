@@ -3901,7 +3901,7 @@ sources: [
       }
     },
     {
-      id: 'roches-magmatiques',
+      id: 'etudes-roches-magmatiques',
       title: 'Les roches magmatiques : magma, volcanisme et cristallisation',
       field: 'Pétrologie magmatique · Roches ignées plutoniques et volcaniques',
       summary: 'Étudier l’origine des magmas, les mécanismes de fusion et de cristallisation, les textures et les critères de classification des roches magmatiques.',
@@ -4238,7 +4238,7 @@ sources: [
       }
     },
     {
-      id: 'roches-metamorphiques',
+      id: 'cycle-roches-metamorphiques',
       title: 'Les roches métamorphiques : pression, température et recristallisation',
       field: 'Géologie · Pétrologie métamorphique · Tectonique',
       summary: 'Étudier les transformations à l’état solide, les contextes de métamorphisme, les textures foliées ou non foliées et les assemblages minéralogiques.',
@@ -4342,10 +4342,6 @@ sources: [
     }
   ]
 },
-
-
-
-
 
 {
   id: 'gravimetrie',
@@ -4878,4 +4874,260 @@ sources: [
 },
 
 
+
+{
+  id: 'petrographie',
+  title: 'Pétrographie: L’étude des roches',
+  note: 'Six chapitres pour apprendre à décrire une roche, à reconnaître ses constituants au microscope, à distinguer les roches magmatiques, sédimentaires et métamorphiques, puis à reconstituer un ordre de formation. Les exercices distinguent ce que montre un échantillon de ce que seul son contexte permet de conclure.',
+  chapters: [
+    {
+      id: 'petrographie-description',
+      title: 'Décrire une roche : de l’affleurement à l’échantillon',
+      field: 'Pétrographie · Échelles d’observation et critères de description',
+      summary: 'Rédiger une description qu’un autre observateur puisse vérifier, puis choisir le nom de roche le plus précis que les observations autorisent.',
+      lesson: {
+        sections: [
+          'À l’affleurement, commencer par les relations qui disparaîtront au prélèvement : une bande se prolonge-t-elle sur plusieurs mètres ? Coupe-t-elle les couches voisines ou leur est-elle parallèle ? Sur un croquis, placer le prélèvement, tracer les limites visibles et indiquer une échelle. Un fragment détaché peut conserver les deux bords d’une bande sans montrer ce qu’elle recoupe. Le croquis et l’échantillon répondent alors à deux questions différentes.',
+          'Sur l’échantillon, décrire séparément les constituants et leur agencement. Préciser si les éléments visibles sont des cristaux, des fragments de roche ou des grains encore indéterminés ; mesurer leurs dimensions et examiner leurs contacts. Des grains arrondis liés par une matière interstitielle et une mosaïque de cristaux jointifs peuvent présenter la même couleur d’ensemble. Un dessin de quelques contacts est alors plus instructif qu’une photographie sans échelle.',
+          'Pour nommer la roche, retenir les critères réellement observés. La classification du British Geological Survey privilégie les caractères descriptifs accessibles sur échantillon ou en lame mince. Ainsi, « roche à rubans clairs et sombres » reste une description valable même si l’origine des rubans est inconnue. Écrire « alternance de dépôts » introduit une hypothèse supplémentaire : il faut alors rechercher des caractères de dépôt plutôt que prendre le mot « ruban » pour une preuve.'
+        ],
+        example: {
+          statement: 'Une bande blanche de 4 mm traverse deux lits sombres. Sur la cassure, on distingue des cristaux dans la bande, mais aucun minéral n’a été identifié. Que noter sur la fiche ?',
+          calculation: 'Séparer la mesure, la géométrie et l’identification : la largeur, le recoupement et les cristaux sont observés ; la nature du minéral ne l’est pas.',
+          answer: '« Bande blanche cristalline, large de 4 mm sur la surface observée, recoupant deux lits sombres ; minéral non identifié. » La nommer d’emblée « veine de quartz » ajouterait une identification non vérifiée.'
+        },
+        exercise: {
+          question: 'Un échantillon présente une surface externe brune et une cassure grise. Quelle description conserve le mieux l’information ?',
+          answer: 'Noter les deux couleurs en indiquant la surface concernée. Pour déterminer l’origine du contraste, examiner la transition entre la bordure et le cœur plutôt que déduire une composition de la seule teinte brune.'
+        },
+        exercises: [
+          {
+            question: 'Que manque-t-il à la mention « gros grains » pour comparer deux prélèvements ?',
+            answer: 'Une dimension mesurée et son unité, par exemple « grains visibles de 2 à 5 mm sur la cassure ».'
+          },
+          {
+            question: 'Quelle différence y a-t-il entre « grains jointifs » et « grains de quartz » ?',
+            answer: 'Le premier terme décrit les contacts entre les grains ; le second identifie leur nature minérale. Une observation des contacts ne suffit pas à établir cette identification.'
+          },
+          {
+            question: 'Une photographie rapprochée montre une limite nette entre deux roches. Quel renseignement complémentaire rechercher sur le terrain ?',
+            answer: 'Suivre la limite pour voir si elle coupe une structure identifiable, lui reste parallèle ou disparaît sous la couverture. Une limite nette, à elle seule, ne donne pas un ordre de formation.'
+          }
+        ],
+        sources: [
+          { title: 'British Geological Survey — The BGS Rock Classification Scheme', url: 'https://www.bgs.ac.uk/technologies/bgs-rock-classification-scheme/' },
+          { title: 'British Geological Survey — Rocks under the microscope activity', url: 'https://www.bgs.ac.uk/discovering-geology/maps-and-resources/rocks-under-the-microscope-activity/' }
+        ]
+      }
+    },
+    {
+      id: 'petrographie-microscopie',
+      title: 'Lire une lame mince : lumière polarisée et identification des grains',
+      field: 'Pétrographie · Microscopie optique en lumière transmise',
+      summary: 'Suivre le même grain dans deux modes d’éclairage et pendant une rotation pour distinguer couleur, relief, teintes d’interférence et extinction.',
+      lesson: {
+        sections: [
+          'En lumière polarisée non analysée (LPNA), un polariseur se trouve entre la source lumineuse et la lame. Repérer un grain à l’aide de ses voisins, puis noter sa couleur, ses contours, ses éventuelles traces de clivage et son relief. Le relief désigne ici le contraste optique qui rend le contour plus ou moins marqué ; il ne mesure pas une hauteur sur la lame. Faire tourner la platine permet de rechercher un pléochroïsme, c’est-à-dire une variation de la couleur ou de son intensité selon l’orientation.',
+          'En lumière polarisée analysée (LPA), l’analyseur est croisé avec le polariseur. Revenir au même grain : les teintes d’interférence visibles dans une section biréfringente ne sont pas la couleur observée en LPNA. Pendant la rotation, une telle section s’assombrit jusqu’à l’extinction dans certaines orientations, puis s’éclaire de nouveau. Un cliché pris à l’extinction peut donc donner une impression trompeuse : il faut observer ce qui se passe avant et après cette position.',
+          'La lame du grès SW7 de Saltwells illustre l’intérêt de changer d’éclairage. En LPNA, certains éléments arrondis semblent être des grains simples. En LPA, leur contour externe reste visible, mais leur intérieur se résout en plusieurs cristaux. Le fragment transporté était donc déjà constitué de plusieurs grains minéraux. Compter chaque cristal interne comme un grain de sable distinct ferait perdre une information sur la roche dont provenait le fragment.'
+        ],
+        example: {
+          statement: 'Un grain laisse passer la lumière en LPNA. Il est noir sur une première vue en LPA, puis s’éclaire lorsque la platine tourne. Était-il opaque ?',
+          calculation: 'Comparer le comportement dans les deux modes : le grain transmet la lumière en LPNA et son obscurité en LPA dépend de son orientation.',
+          answer: 'Non. La première vue en LPA a saisi le grain à l’extinction. Cette observation renseigne sur son comportement optique, mais ne suffit pas à identifier l’espèce minérale.'
+        },
+        exercise: {
+          question: 'Comment vérifier qu’une plage brune qui pâlit pendant la rotation présente un pléochroïsme plutôt qu’un simple changement de champ ?',
+          answer: 'Travailler en LPNA, maintenir le même grain dans le champ grâce à des repères de contour, conserver le même éclairage et vérifier que la teinte initiale revient lorsque le grain retrouve son orientation de départ.'
+        },
+        exercises: [
+          {
+            question: 'Deux grains sont incolores en LPNA. Faut-il les attribuer au même minéral ?',
+            answer: 'Non. Comparer notamment leur relief, leurs clivages éventuels et leur comportement en LPA. « Incolore » est un caractère partagé, pas une identification.'
+          },
+          {
+            question: 'Quel contour tracer pour mesurer un fragment de roche polycristallin dans un grès ?',
+            answer: 'Son contour externe, qui délimite le fragment transporté. Les joints entre ses cristaux internes répondent à une autre question.'
+          },
+          {
+            question: 'Pourquoi photographier le même champ en LPNA et en LPA ?',
+            answer: 'Pour attribuer les observations complémentaires aux mêmes grains : par exemple, relier un contour arrondi visible en LPNA à une mosaïque de cristaux révélée en LPA.'
+          }
+        ],
+        sources: [
+          { title: 'The Open University, Virtual Microscope — Features', url: 'https://www.virtualmicroscope.org/teaching-resources/manual-of-minerals/features' },
+          { title: 'The Open University, Virtual Microscope — User guide', url: 'https://www.virtualmicroscope.org/about/user-guide' },
+          { title: 'Virtual Microscope, collection de Saltwells — SW7, Bedded sandstone', url: 'https://www.virtualmicroscope.org/content/sw7-bedded-sandstone' }
+        ]
+      }
+    },
+    {
+      id: 'petrographie-roches-magmatiques',
+      title: 'Roches magmatiques : distinguer composition et histoire de cristallisation',
+      field: 'Pétrographie · Minéraux, verre et textures magmatiques',
+      summary: 'Comprendre pourquoi deux roches de composition voisine peuvent porter des noms différents et reconnaître les transformations postérieures à leur solidification.',
+      lesson: {
+        sections: [
+          'Pour décrire une roche magmatique, poser deux questions distinctes : de quoi est-elle constituée et comment ses constituants sont-ils agencés ? Dans une roche grenue, les cristaux sont discernables à l’œil nu et forment une mosaïque. Cette texture est fréquente dans les roches plutoniques, où le refroidissement laisse du temps à la croissance cristalline. Elle ne suffit pas à nommer la roche : un granite et un gabbro peuvent tous deux être grenus, mais leurs assemblages minéraux diffèrent.',
+          'Un gabbro et un basalte peuvent, à l’inverse, avoir des compositions globales voisines. Le gabbro est plutonique ; dans un basalte volcanique, la pâte est souvent trop fine pour que tous ses minéraux soient reconnus à l’œil nu. Une pâte fine n’est pas nécessairement du verre : elle peut contenir de très petits cristaux. Si des cristaux nettement plus grands se détachent sur cette pâte, la texture est dite porphyrique. Ce contraste renseigne sur l’histoire de la cristallisation, sans en donner à lui seul la durée.',
+          'Dans le basalte vésiculaire de Creag Brimishgan, sur l’île de Mull, des bulles de gaz ont laissé des cavités dans la lave. Ces cavités ont ensuite été remplies par des minéraux secondaires. Leur forme conserve donc la trace d’un événement que leur contenu actuel ne représente pas : le contour correspond à une ancienne bulle, tandis que le remplissage appartient à une transformation ultérieure. Il faut séparer ces minéraux secondaires des cristaux issus du magma.'
+        ],
+        example: {
+          statement: 'Deux roches ont une composition globale basaltique. A, prélevée dans une coulée, possède une pâte fine ; B, provenant d’un massif plutonique, est constituée de cristaux jointifs de plagioclase et de pyroxène visibles à l’œil nu. Quels noms sont cohérents ?',
+          calculation: 'La composition rapproche les deux échantillons. Le contexte de mise en place et la texture permettent ensuite de distinguer le terme volcanique du terme plutonique.',
+          answer: 'A correspond à un basalte et B à un gabbro. Ce n’est pas la couleur qui les distingue ici, mais la combinaison de la composition, de la texture et du contexte.'
+        },
+        exercise: {
+          question: 'Dans le basalte de Mull, pourquoi ne pas utiliser le remplissage des anciennes bulles pour décrire directement la composition du magma ?',
+          answer: 'Le remplissage s’est formé après les cavités et contient des minéraux secondaires. Il documente la transformation de la roche plutôt que la seule cristallisation initiale.'
+        },
+        exercises: [
+          {
+            question: 'Une roche grenue peut-elle être nommée granite sur ce seul critère ?',
+            answer: 'Non. Il faut aussi identifier ses minéraux et examiner leurs proportions ; la texture grenue existe dans plusieurs familles de roches magmatiques.'
+          },
+          {
+            question: 'Que signifie précisément « texture porphyrique » ?',
+            answer: 'Des cristaux nettement plus grands que les constituants de la pâte, appelés phénocristaux, se distinguent dans celle-ci.'
+          },
+          {
+            question: 'Une pâte sans cristaux visibles à la loupe est-elle nécessairement vitreuse ?',
+            answer: 'Non. Des cristaux peuvent être trop petits pour être distingués à la loupe. Il faut examiner la pâte à une échelle plus fine avant de conclure.'
+          }
+        ],
+        sources: [
+          { title: 'U.S. Geological Survey — What are igneous rocks?', url: 'https://www.usgs.gov/faqs/what-are-igneous-rocks' },
+          { title: 'U.S. Geological Survey — Components of Igneous Rocks', url: 'https://www.usgs.gov/media/images/components-igneous-rocks' },
+          { title: 'The Open University, Virtual Microscope — Textures', url: 'https://www.virtualmicroscope.org/teaching-resources/manual-of-minerals/textures' },
+          { title: 'Virtual Microscope — Vesicular basalt, Isle of Mull', url: 'https://www.virtualmicroscope.org/content/vesicular-basalt-isle-mull' }
+        ]
+      }
+    },
+    {
+      id: 'petrographie-roches-sedimentaires',
+      title: 'Roches sédimentaires : distinguer les grains, le dépôt et le ciment',
+      field: 'Pétrographie · Granulométrie, structures sédimentaires et diagenèse',
+      summary: 'Lire un grès à trois échelles : les grains renseignent sur les matériaux transportés, les lits sur leur dépôt et les espaces intergranulaires sur les transformations ultérieures.',
+      lesson: {
+        sections: [
+          'Dans une roche détritique, décrire la taille des fragments, leur tri et leur émoussé sans confondre ces trois caractères. Le tri mesure à quel point les tailles se ressemblent ; l’émoussé concerne l’adoucissement des arêtes. Un sable peut donc être bien trié tout en conservant des grains anguleux. Identifier ensuite ce qui a été transporté : un grain de quartz isolé et un débris de roche composé de plusieurs cristaux peuvent avoir exactement la même taille.',
+          'Examiner ensuite ce qui occupe les intervalles entre les grains. La matrice détritique est un matériau plus fin associé aux grains du dépôt ; un ciment est une matière minérale précipitée dans les espaces disponibles. La compaction rapproche les grains, tandis que la cimentation peut les lier et combler une partie des pores. Ces changements relèvent de la diagenèse, c’est-à-dire des transformations subies par le sédiment après son dépôt. Une matière sombre entre deux grains ne devient pas un ciment par sa seule position : il faut examiner sa texture.',
+          'Le grès SW7 de Saltwells montre comment départager les échelles de preuve. La lame révèle des grains de quartz et des fragments de roches, mais l’interprétation d’un dépôt en chenal fluvial s’appuie sur les structures de l’affleurement. La bande centrale enrichie en matière sombre pose une autre question. La fiche envisage soit une concentration initiale de constituants riches en fer, soit une précipitation liée à des fluides postérieurs. L’environnement de dépôt peut donc être documenté alors que l’origine d’une bande reste discutée.'
+        ],
+        example: {
+          statement: 'Dans un grès, les grains de sable ont presque tous la même taille, leurs arêtes sont encore vives et des cristaux de calcite occupent des pores en formant des ponts entre les grains. Comment décrire ces caractères ?',
+          calculation: 'Attribuer chaque indice à son objet : la dispersion des tailles décrit le tri, les arêtes décrivent l’émoussé, et les ponts cristallins dans les pores renseignent sur la cimentation.',
+          answer: 'Grès à grains bien triés et anguleux, liés par un ciment de calcite. La présence de ce ciment ne signifie pas que les grains de sable transportés étaient eux-mêmes calcaires.'
+        },
+        exercise: {
+          question: 'Dans SW7, pourquoi l’expression « dépôt de chenal » ne découle-t-elle pas de la seule présence de quartz arrondis ?',
+          answer: 'De tels grains ne sont pas propres aux chenaux. L’interprétation publiée utilise les structures sédimentaires observées à l’affleurement ; la lame précise surtout la nature et l’organisation des constituants.'
+        },
+        exercises: [
+          {
+            question: 'Un sable composé de grains arrondis de tailles très différentes est-il bien trié ?',
+            answer: 'Non. L’arrondi décrit la forme des grains, tandis que la forte dispersion de leurs tailles indique un mauvais tri.'
+          },
+          {
+            question: 'Quel est le plus ancien : un grain détritique ou le ciment qui tapisse sa surface après le dépôt ?',
+            answer: 'Le grain. Sa surface existait déjà lorsque le ciment a commencé à y précipiter.'
+          },
+          {
+            question: 'Comment décrire la bande sombre de SW7 sans éliminer prématurément une hypothèse ?',
+            answer: 'Noter sa position dans le lit et la répartition de la matière sombre entre les grains. Présenter séparément les deux origines discutées : concentration initiale ou précipitation postérieure.'
+          }
+        ],
+        sources: [
+          { title: 'British Geological Survey — Rock Classification Scheme, Volume 3: Sedimentary', url: 'https://www.bgs.ac.uk/download/bgs-rock-classification-scheme-sedimentary/' },
+          { title: 'British Geological Survey — Rocks under the microscope activity', url: 'https://www.bgs.ac.uk/discovering-geology/maps-and-resources/rocks-under-the-microscope-activity/' },
+          { title: 'Virtual Microscope, collection de Saltwells — SW7, Bedded sandstone', url: 'https://www.virtualmicroscope.org/content/sw7-bedded-sandstone' },
+          { title: 'Historical Geology — Using primary sedimentary structures to interpret ancient environments', url: 'https://opengeology.org/historicalgeology/pss/' }
+        ]
+      }
+    },
+    {
+      id: 'petrographie-roches-metamorphiques',
+      title: 'Roches métamorphiques : lire une foliation et situer la croissance des minéraux',
+      field: 'Pétrographie · Recristallisation, schistosité et porphyroblastes',
+      summary: 'Reconnaître une transformation à l’état solide et utiliser les relations entre cristaux et foliation pour comparer des épisodes de croissance et de déformation.',
+      lesson: {
+        sections: [
+          'Le métamorphisme transforme une roche préexistante, appelée protolithe, par des réactions et des réorganisations à l’état solide. Une variation de température ou de pression peut modifier les minéraux stables ; des fluides peuvent également participer aux réactions. La transformation ne produit pas nécessairement une nouvelle espèce minérale : un calcaire riche en calcite peut donner un marbre où la calcite recristallisée domine encore. C’est alors l’agencement des cristaux, et non la seule présence de calcite, qui permet de reconnaître le changement.',
+          'Une foliation est une organisation planaire de la roche. Dans un micaschiste, les feuillets de mica orientés rendent cette organisation visible ; on parle de schistosité. Rechercher quels minéraux dessinent les plans et comment ceux-ci se comportent au contact d’un gros cristal. Un porphyroblaste est un cristal métamorphique qui a grandi jusqu’à dépasser nettement la taille des grains voisins. Sa taille le rend facile à repérer, mais ne dit pas s’il a grandi avant, pendant ou après la mise en place de la schistosité.',
+          'Deux échantillons irlandais montrent pourquoi il faut examiner chaque relation localement. Dans le micaschiste M10 de Galway, la schistosité contourne les grenats, tandis que des cristaux de staurotide traversent la schistosité déjà développée. La fiche interprète le grenat comme plus précoce que la staurotide. Dans M08, à Sligo, les grenats ont au contraire grandi sur une schistosité déjà finement plissée. Le nom « grenat » ne fixe donc pas sa place dans une chronologie de déformation.'
+        ],
+        example: {
+          statement: 'Dans la lame M08 de Sligo, la croissance d’un grenat englobe une schistosité qui était déjà finement plissée. Quel événement peut-on placer avant cette croissance ?',
+          calculation: 'La structure englobée devait exister au moment où le cristal l’a incorporée. La relation porte sur ce plissement précis, pas sur toutes les déformations de la région.',
+          answer: 'La formation de la schistosité et son plissement fin précèdent la croissance qui les a englobés. Cette relation ne donne ni un âge en années ni la température exacte de croissance du grenat.'
+        },
+        exercise: {
+          question: 'Pourquoi la présence de grenat ne permet-elle pas, à elle seule, de transférer la chronologie de Galway à l’échantillon de Sligo ?',
+          answer: 'L’espèce minérale est la même, mais ses relations avec la schistosité diffèrent. La chronologie repose sur les structures que le cristal englobe, traverse ou autour desquelles la roche s’est déformée.'
+        },
+        exercises: [
+          {
+            question: 'Une roche métamorphique doit-elle avoir entièrement fondu ?',
+            answer: 'Non. Les réactions métamorphiques et la recristallisation se produisent à l’état solide. Il faut distinguer ces transformations de la cristallisation d’un liquide.'
+          },
+          {
+            question: 'Quel indice établit la schistosité d’un micaschiste : l’abondance des micas ou leur orientation ?',
+            answer: 'C’est leur orientation préférentielle selon des plans qui matérialise la schistosité. Leur abondance seule ne définit pas une structure planaire.'
+          },
+          {
+            question: 'Pourquoi un marbre et son protolithe calcaire peuvent-ils contenir le même minéral dominant ?',
+            answer: 'La calcite peut recristalliser sans être remplacée par une autre espèce. La taille, la forme et les contacts des nouveaux cristaux peuvent changer alors que la calcite reste dominante.'
+          }
+        ],
+        sources: [
+          { title: 'An Introduction to Geology — Chapter 6: Metamorphic Rocks', url: 'https://opengeology.org/textbook/6-metamorphic-rocks/' },
+          { title: 'The Open University, Virtual Microscope — Textures', url: 'https://www.virtualmicroscope.org/teaching-resources/manual-of-minerals/textures' },
+          { title: 'Irish Universities GeoLab — M10, Garnet-Mica Schist, Galway', url: 'https://www.virtualmicroscope.org/content/m10-garnet-mica-schist-galway' },
+          { title: 'Irish Universities GeoLab — M08, Garnet-Mica Schist, Sligo', url: 'https://www.virtualmicroscope.org/content/m08-garnet-mica-schist-sligo' }
+        ]
+      }
+    },
+    {
+      id: 'petrographie-chronologie',
+      title: 'Reconstituer une histoire rocheuse sans inventer les étapes manquantes',
+      field: 'Pétrographie · Recoupement, inclusion et chronologie relative',
+      summary: 'Combiner les observations de terrain et de lame mince pour ordonner les événements démontrés et reconnaître ceux dont l’ordre reste indéterminé.',
+      lesson: {
+        sections: [
+          'Une chronologie relative compare deux événements sans mesurer le temps qui les sépare. Pour appliquer le principe de recoupement, nommer ce qui coupe et ce qui est coupé : si une veine interrompt une foliation que l’on retrouve sur ses deux bords, cette foliation existait avant la veine. Si une faille décale ensuite la veine, le déplacement observé est postérieur à celle-ci. La nuance compte : le décalage date un mouvement de la faille, pas nécessairement sa toute première apparition.',
+          'Le principe d’inclusion répond à une autre question. Un galet de granite incorporé dans un conglomérat implique qu’un granite existait avant le dépôt qui a accueilli ce galet. Il ne prouve pas que le massif granitique le plus proche en soit la source. De même, la superposition ne peut servir à ordonner des lits d’après leur altitude actuelle que si leur succession n’a pas été renversée. Dans une série déformée, rechercher des structures sédimentaires qui permettent de reconnaître le sommet initial des couches.',
+          'Pour construire une synthèse, inscrire chaque événement sur une ligne et ne relier deux lignes que si une observation justifie leur ordre. Une foliation recoupée par deux veines est plus ancienne que chacune d’elles. Si les veines ne se rencontrent pas dans la partie exposée et qu’aucun autre repère ne les relie, deux ordres restent possibles. Le résultat le plus précis est alors une chronologie partielle, accompagnée d’une observation à rechercher : par exemple, un affleurement où les veines se croisent.'
+        ],
+        example: {
+          statement: 'Dans un affleurement fictif, une foliation F est recoupée par une veine blanche B et par une veine sombre S. Une faille décale B. Ni le contact entre B et S ni celui entre S et la faille ne sont exposés. Quel ordre peut-on défendre ?',
+          calculation: 'Les recoupements imposent F avant B et F avant S. Le décalage impose B avant le déplacement observé. Aucun de ces indices ne compare directement S à B ou au déplacement.',
+          answer: 'La succession F → B → déplacement est établie, ainsi que F → S. En revanche, S peut être antérieure ou postérieure à B et sa position par rapport au déplacement reste inconnue.'
+        },
+        exercise: {
+          question: 'Un nouvel affleurement montre que S coupe B et que le même déplacement de faille décale aussi S. Comment la chronologie précédente change-t-elle ?',
+          answer: 'Les nouvelles relations lèvent les deux incertitudes : F → B → S → déplacement observé. L’ordre est établi pour ces quatre événements, mais leurs âges numériques et leurs durées restent inconnus.'
+        },
+        exercises: [
+          {
+            question: 'Deux veines blanches situées sur des affleurements distincts ont-elles nécessairement le même âge ?',
+            answer: 'Non. Une ressemblance de couleur ne démontre ni leur continuité ni leur simultanéité.'
+          },
+          {
+            question: 'Que prouve un galet de granite dans un conglomérat, même si sa provenance exacte est inconnue ?',
+            answer: 'Le granite dont est issu le galet existait avant l’incorporation du galet dans le dépôt. La relation ne désigne pas à elle seule le massif source.'
+          },
+          {
+            question: 'Pourquoi « aucun recoupement observé » ne signifie-t-il pas « formation simultanée » ?',
+            answer: 'L’absence de contact visible ne compare pas les événements. Elle laisse leur ordre indéterminé ; elle ne constitue pas une preuve de simultanéité.'
+          }
+        ],
+        sources: [
+          { title: 'An Introduction to Geology — Chapter 7: Geologic Time', url: 'https://opengeology.org/textbook/7-geologic-time/' },
+          { title: 'Historical Geology — Geologic Time', url: 'https://opengeology.org/historicalgeology/geologic-time/' },
+          { title: 'Historical Geology — Way-up structures', url: 'https://opengeology.org/historicalgeology/tools-of-historical-geology/way-up-structures/' }
+        ]
+      }
+    }
+  ]
+},
 ]
