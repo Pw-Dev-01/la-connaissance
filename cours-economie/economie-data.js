@@ -1,4 +1,4 @@
-window.courseCatalog = [
+﻿window.courseCatalog = [
   {
     id: 'economie',
     title: 'Économie',
@@ -5032,4 +5032,269 @@ window.courseCatalog = [
   ]
 },
 
+
+
+{
+  id: 'phases-economiques',
+  title: 'Les grandes phases économiques de l’histoire',
+  note: 'Six chapitres suivent trois questions : qui organise la production, comment les biens circulent-ils et à qui revient la richesse créée ? Les périodes se chevauchent : une plantation sucrière à Cuba et une filature mécanisée en Angleterre peuvent fonctionner au même moment. Les dates et les statistiques historiques sont rattachées à leur territoire ; les chiffres inventés pour les exercices sont signalés comme fictifs.',
+  chapters: [
+    {
+      id: 'phases-economies-agraires',
+      title: 'Produire, conserver et répartir : les économies agraires',
+      field: 'Mésopotamie méridionale · Fin du IVe et début du IIIe millénaire avant notre ère',
+      summary: 'Lire une tablette de comptes pour comprendre comment une ville agricole organise la distribution des ressources, sans confondre les opérations enregistrées avec toute la vie économique.',
+      lesson: {
+        sections: [
+          'Une récolte doit répondre à plusieurs besoins qui ne se présentent pas au même moment : nourrir les habitants, garder des semences pour la prochaine campagne et constituer une réserve. La quantité récoltée ne se confond donc pas avec la quantité disponible pour d’autres usages. Ce partage éclaire une question centrale des économies agraires : comment nourrir aussi les personnes dont le travail principal n’est pas de cultiver ?',
+          'À la fin du IVe millénaire avant notre ère, Uruk est un grand centre urbain du sud de la Mésopotamie. Une liste ancienne y distingue notamment des fonctions liées aux labours et à l’élevage ainsi que des métiers comme ceux de potier et de métallurgiste. Ces distinctions témoignent d’une division du travail. Elles ne disent toutefois pas combien de personnes exerçaient chaque métier : une liste de fonctions n’est pas un recensement.',
+          'Des tablettes d’argile associent des signes désignant des produits à des marques numériques. Le Metropolitan Museum of Art conserve ainsi un compte portant sur du malt et des produits céréaliers, qu’il interprète comme la trace probable d’une distribution par un grand temple. Noter la nature du bien et sa quantité permet de distinguer, par exemple, deux livraisons de même volume mais de contenu différent. L’attribution au temple reste une interprétation ; elle n’a pas le même degré de certitude que la présence des signes sur l’objet.',
+          'Recevoir une ration et acheter du grain sont deux opérations distinctes. Dans le premier cas, l’information décisive peut être la quantité attribuée ; dans le second, il faut aussi connaître la contrepartie de l’échange. Un compte de distribution renseigne donc sur une façon de répartir les ressources. L’absence de prix sur ce document ne démontre ni l’absence d’échanges ailleurs dans la ville ni le contrôle de toute la production par une seule institution.'
+        ],
+        example: {
+          statement: 'Exemple fictif : un grenier contient 120 mesures de grain après la récolte. Il faut en réserver 25 pour les semences, 15 comme réserve de précaution et 60 pour les distributions déjà prévues. Combien peut-on encore attribuer sans toucher à ces trois affectations ?',
+          calculation: 'Les affectations représentent 25 + 15 + 60 = 100 mesures. La quantité non affectée est donc de 120 − 100 = 20 mesures.',
+          answer: 'Il reste 20 mesures à attribuer. Les 120 mesures sont bien présentes au départ, mais les distribuer toutes immédiatement compromettrait notamment les prochaines semailles.'
+        },
+        exercise: {
+          question: 'Une tablette enregistre des quantités de grain remises à plusieurs destinataires. Un élève y voit la preuve que le grain était gratuit dans toute la ville. Quelle conclusion le document autorise-t-il réellement ?',
+          answer: 'Il atteste les quantités enregistrées dans cette opération. Sans information sur les contreparties, les autres fournisseurs et les autres transactions, on ne peut conclure ni à la gratuité générale ni à l’existence d’un prix unique.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence y a-t-il entre un stock de grain et une récolte annuelle ?',
+            answer: 'Le stock est la quantité présente à une date donnée. La récolte annuelle est une quantité produite pendant une période. Une partie du stock peut provenir d’une récolte antérieure.'
+          },
+          {
+            question: 'Pourquoi des semences mises de côté ne sont-elles pas un simple excédent de consommation ?',
+            answer: 'Elles ont déjà un usage productif : être semées. Les consommer aujourd’hui réduit, toutes choses égales par ailleurs, la quantité disponible pour la prochaine campagne.'
+          },
+          {
+            question: 'Que faudrait-il connaître, en plus d’une liste de métiers, pour mesurer la part des potiers dans la population active d’Uruk ?',
+            answer: 'Il faudrait connaître le nombre de potiers et l’effectif total des personnes actives sur un même territoire et à une même date. La présence d’un nom de métier ne fournit aucun de ces deux effectifs.'
+          }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — The Origins of Writing', url: 'https://www.metmuseum.org/en/essays/the-origins-of-writing' },
+          { title: 'Metropolitan Museum of Art — Tablette de compte concernant le malt et des produits céréaliers', url: 'https://www.metmuseum.org/art/collection/search/327385' },
+          { title: 'Metropolitan Museum of Art — Tablette de distribution datée d’environ 3100 à 2900 avant notre ère', url: 'https://www.metmuseum.org/art/collection/search/327384' }
+        ]
+      }
+    },
+    {
+      id: 'phases-reseaux-marchands',
+      title: 'Relier les marchés : caravanes, ports et intermédiaires',
+      field: 'Eurasie et océan Indien · De l’Antiquité au XVIe siècle',
+      summary: 'Suivre une marchandise à travers plusieurs marchés pour distinguer son origine, son itinéraire, son prix de revente et le revenu de ses intermédiaires.',
+      lesson: {
+        sections: [
+          'L’expression « routes de la soie » désigne un ensemble de liaisons terrestres et maritimes, non une voie unique parcourue de bout en bout. Le corridor de Chang’an aux monts Tian Shan en constitue une partie bien documentée : il se forme entre le IIe siècle avant notre ère et le Ier siècle de notre ère et reste utilisé jusqu’au XVIe siècle. Ces bornes concernent ce corridor précis, et non toutes les liaisons commerciales de l’Eurasie.',
+          'Un marchand n’a pas besoin de connaître le producteur initial ni le consommateur final pour relier deux marchés. Il peut acheter un lot à une étape, le transporter et le revendre à un intermédiaire qui prend le relais. Le prix de revente doit alors être distingué du gain du marchand : l’écart avec le prix d’achat sert aussi à couvrir le transport, la conservation et les pertes éventuelles. Une forte différence de prix entre deux lieux n’est donc pas nécessairement un bénéfice élevé.',
+          'Kilwa Kisiwani, sur la côte de l’actuelle Tanzanie, permet d’observer le réseau depuis un port africain. Du XIIIe au XVIe siècle, ses marchands échangent notamment de l’or, des perles, des céramiques persanes et de la porcelaine chinoise. La variété des provenances éclaire la fonction économique du port : y réunir des marchandises que leurs producteurs n’ont pas besoin de livrer eux-mêmes à chaque acheteur.',
+          'Comment interpréter une porcelaine chinoise identifiée à Kilwa ? Si sa provenance et son contexte archéologique sont établis, elle atteste que l’objet a circulé entre son lieu de fabrication et la côte africaine. Elle ne révèle à elle seule ni le nombre d’escales, ni l’identité des marchands, ni la fréquence des traversées. Pour départager plusieurs itinéraires possibles, il faut chercher des indices intermédiaires plutôt que tracer une ligne directe sur une carte.'
+        ],
+        example: {
+          statement: 'Exemple fictif : un marchand achète 20 pièces de céramique pour 100 unités monétaires au total. Le transport coûte 20 unités. Deux pièces se brisent sans valeur de récupération ; les 18 autres sont revendues 8 unités chacune. Quel est le résultat du lot, hors autres frais ?',
+          calculation: 'Recette : 18 × 8 = 144. Coût du lot, transport compris : 100 + 20 = 120. Résultat : 144 − 120 = 24 unités.',
+          answer: 'Le gain est de 24 unités. Il ne faut pas soustraire une seconde fois le prix d’achat des pièces brisées : il figure déjà dans les 100 unités payées pour le lot entier.'
+        },
+        exercise: {
+          question: 'Deux ports ont livré des fragments de céramique issus du même centre de production. Cela suffit-il pour affirmer que ces ports commerçaient directement entre eux ?',
+          answer: 'Non. Ils ont pu être approvisionnés séparément par un troisième port. Un document de transport mentionnant un départ de l’un vers l’autre constituerait un indice plus direct.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi une carte des routes de la soie doit-elle représenter un réseau plutôt qu’une flèche unique ?',
+            answer: 'Plusieurs itinéraires, embranchements et relais reliaient les marchés. Les biens pouvaient changer de transporteur et de destination en cours de route.'
+          },
+          {
+            question: 'Dans l’exemple du lot de céramique, vendre les 18 pièces restantes à 6 unités chacune permettrait-il de couvrir les coûts ?',
+            answer: 'Non. La recette serait de 108 unités pour un coût de 120, soit une perte de 12 unités.'
+          },
+          {
+            question: 'Quelle distinction permet d’expliquer la présence de porcelaine chinoise sur un marché africain sans supposer qu’elle y était fabriquée ?',
+            answer: 'Le lieu de production, le lieu de revente et le lieu d’utilisation sont trois informations différentes. Un port peut être un marché ou un relais sans être le centre de fabrication.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO — About the Silk Roads', url: 'https://www.unesco.org/en/silk-roads/about-silk-roads' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Corridor de Chang’an-Tian Shan', url: 'https://whc.unesco.org/en/list/1442' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Kilwa Kisiwani et Songo Mnara', url: 'https://whc.unesco.org/en/list/144' }
+        ]
+      }
+    },
+    {
+      id: 'phases-economies-atlantiques',
+      title: 'Produire pour l’Atlantique : colonies, plantations et esclavage',
+      field: 'Afrique atlantique, Amériques et Europe · XVIe au XIXe siècle',
+      summary: 'Étudier le sucre comme produit colonial pour comprendre le lien entre spécialisation commerciale, travail contraint et répartition des revenus.',
+      lesson: {
+        sections: [
+          'Le sucre permet de relier deux histoires qu’un relevé de prix séparerait : celle d’une marchandise vendue sur des marchés éloignés et celle des personnes contraintes de la produire. À Salvador de Bahia, au Brésil, le commerce de personnes réduites en esclavage alimente dès le XVIe siècle les plantations de canne. Étudier seulement le sucre qui quitte le port ferait disparaître du récit les conditions dans lesquelles il a été produit.',
+          'À Cuba, dans la vallée de los Ingenios près de Trinidad, les vestiges des plantations et des moulins montrent que la production sucrière des XVIIIe et XIXe siècles ne se réduit pas à une culture agricole. Il faut aussi transformer la canne avant de commercialiser le sucre. Les champs et les installations de transformation forment ainsi un même ensemble productif. Sa capacité à livrer du sucre dépend à la fois des récoltes, des équipements et du travail imposé aux personnes asservies.',
+          'La base de recherche SlaveVoyages distingue les traversées transatlantiques des déplacements forcés à l’intérieur des Amériques. Un port de débarquement après la traversée de l’Atlantique n’est donc pas nécessairement le dernier lieu où une personne a été conduite. De même, compter des voyages documentés, compter les personnes embarquées et estimer l’ampleur totale de la traite sont trois opérations différentes : elles n’ont ni la même unité ni les mêmes exigences de preuve.',
+          'Un livre de comptes de plantation adopte le point de vue de celui qui le tient. Il peut renseigner sur des ventes, des achats ou des dépenses sans mesurer les violences subies, la privation de liberté et la séparation des familles. Un bénéfice comptable pour le propriétaire n’est donc pas un bénéfice pour la société. Croiser les registres de plantation avec les archives de navigation et d’autres documents sur la vie des personnes asservies permet de poser des questions auxquelles les comptes seuls ne peuvent répondre.'
+        ],
+        example: {
+          statement: 'Exemple fictif : une archive portuaire indique la vente de 100 caisses de sucre à 12 unités monétaires chacune. Peut-on en déduire le bénéfice du propriétaire et le revenu des personnes ayant produit le sucre ?',
+          calculation: 'La seule grandeur directement calculable est la recette brute : 100 × 12 = 1 200 unités. Aucun coût ni versement aux personnes ayant travaillé ne figure dans l’énoncé.',
+          answer: 'La recette est de 1 200 unités. Ni le bénéfice du propriétaire ni le revenu des travailleurs ne peuvent en être déduits. Le montant de la vente ne mesure pas non plus le coût humain du travail contraint.'
+        },
+        exercise: {
+          question: 'Pourquoi la base des voyages transatlantiques et celle des voyages à l’intérieur des Amériques peuvent-elles toutes deux être pertinentes pour retracer le parcours d’une même personne ?',
+          answer: 'Une personne débarquée après une traversée transatlantique pouvait ensuite être déplacée de force par mer vers un autre territoire américain. Relier deux trajets à une personne précise exige toutefois des preuves ; la simple concordance des ports ne suffit pas.'
+        },
+        exercises: [
+          {
+            question: 'Que montrent les moulins de la vallée de los Ingenios que ne montrerait pas, à lui seul, un inventaire des terres cultivées ?',
+            answer: 'Ils attestent la présence sur place d’équipements de transformation. L’ensemble associait donc culture de la canne et fabrication du sucre.'
+          },
+          {
+            question: 'Pourquoi le nombre de navires ne suffit-il pas pour calculer le nombre de personnes déportées ?',
+            answer: 'Un navire peut effectuer plusieurs voyages et les effectifs embarqués varient selon les traversées. Il faut identifier les voyages, puis documenter ou estimer les effectifs correspondants.'
+          },
+          {
+            question: 'Un registre indique qu’une plantation vend plus de sucre qu’auparavant. Que manque-t-il pour conclure que les conditions de vie des personnes asservies se sont améliorées ?',
+            answer: 'Le volume vendu ne renseigne directement ni sur la charge de travail, ni sur l’alimentation, ni sur la santé, ni sur les violences subies. Il faudrait des sources portant sur ces conditions elles-mêmes.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — Centre historique de Salvador de Bahia', url: 'https://whc.unesco.org/en/list/309' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Trinidad et la vallée de los Ingenios', url: 'https://whc.unesco.org/en/list/460' },
+          { title: 'SlaveVoyages — Bases de recherche sur les traites transatlantique et intra-américaine', url: 'https://www.slavevoyages.org/' },
+          { title: 'UNESCO, Mémoire du monde — Archives sur les personnes asservies dans les Caraïbes', url: 'https://www.unesco.org/en/memory-world/lac/documentary-heritage-enslaved-peoples-caribbean-xvii-xix-centuries' }
+        ]
+      }
+    },
+    {
+      id: 'phases-industrialisation',
+      title: 'Mécaniser la production : l’usine et les gains de productivité',
+      field: 'Grande-Bretagne et diffusion de l’industrialisation · XVIIIe et XIXe siècles',
+      summary: 'Partir d’une filature anglaise pour distinguer trois transformations : utiliser une nouvelle force motrice, organiser le travail en usine et produire davantage par heure travaillée.',
+      lesson: {
+        sections: [
+          'À Cromford, en Angleterre, la filature de coton construite par Richard Arkwright en 1771 utilise la force de l’eau. Ce cas corrige une confusion fréquente : les premières usines textiles ne dépendent pas toutes de la vapeur. Ici, la proximité de l’eau détermine l’emplacement de l’installation parce qu’elle permet d’actionner les machines. Le cours d’eau fait donc partie de l’explication économique du site, au même titre que le bâtiment et les machines qu’il abrite.',
+          'La filature transforme aussi l’organisation du travail. Réunir des machines autour d’une même source d’énergie suppose de coordonner leur fonctionnement et de disposer de travailleurs sur place. Dans la vallée de la Derwent, les logements ouvriers conservés à proximité des usines témoignent de cette réorganisation. La mécanisation désigne l’usage des machines ; le système de l’usine désigne aussi la manière de réunir en un lieu les équipements, la force motrice et la main-d’œuvre.',
+          'Pour mesurer un changement de productivité, il faut comparer la production à une ressource utilisée. Dans une filature produisant un fil de qualité comparable, on peut diviser les kilogrammes obtenus par le nombre total d’heures travaillées. Une usine qui double sa production en doublant ses heures ne gagne rien en productivité horaire. Inversement, produire autant en moins d’heures constitue un gain, même si le tonnage annuel n’augmente pas.',
+          'Les progrès de la filature, de la vapeur puis du chemin de fer ne sont pas un événement unique qui aurait transformé toutes les activités à la même date. La Banque d’Angleterre souligne le caractère inégal de la croissance entre pays et entre individus. Même lorsqu’un gain de productivité est bien mesuré dans une usine, il reste à établir qui en bénéficie : une baisse du prix du fil, une hausse des salaires et une hausse des profits sont des effets distincts.'
+        ],
+        example: {
+          statement: 'Exemple fictif : avant une réorganisation, une filature produit 240 kg de fil en 120 heures de travail cumulées. Ensuite, elle en produit 360 kg en 150 heures, à qualité identique. Production et productivité ont-elles augmenté au même rythme ?',
+          calculation: 'La production augmente de (360 − 240) / 240 = 50 %. La productivité passe de 240 / 120 = 2 à 360 / 150 = 2,4 kg par heure, soit une hausse de (2,4 − 2) / 2 = 20 %.',
+          answer: 'Non. La production augmente de 50 %, mais la productivité horaire de 20 %. Une partie de la hausse de la production provient du fait que davantage d’heures ont été travaillées.'
+        },
+        exercise: {
+          question: 'Une filature produit davantage de fil par heure après avoir installé une machine. Peut-on attribuer tout le gain à cette seule machine ?',
+          answer: 'Pas sans examiner ce qui a changé en même temps : qualité du coton, formation des travailleurs, organisation des tâches ou qualité du fil. Le rapport entre production et heures mesure un résultat ; il n’isole pas automatiquement sa cause.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi Cromford est-il un contre-exemple à l’affirmation selon laquelle toute usine mécanisée nécessite une machine à vapeur ?',
+            answer: 'La filature construite en 1771 utilisait l’énergie hydraulique pour entraîner ses machines. Mécanisation et utilisation de la vapeur ne sont donc pas synonymes.'
+          },
+          {
+            question: 'Une filature produit 300 kg en 100 heures, puis 330 kg en 110 heures. Que devient sa productivité horaire ?',
+            answer: 'Elle reste à 3 kg par heure. La production et les heures travaillées ont augmenté dans la même proportion.'
+          },
+          {
+            question: 'Quelle information supplémentaire faut-il pour savoir si le pouvoir d’achat du salaire horaire a progressé ?',
+            answer: 'Il faut comparer l’évolution du salaire par heure à celle des prix des biens et services consommés. La seule quantité de fil produite par heure ne donne aucune de ces deux évolutions.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — Usines de la vallée de la Derwent', url: 'https://whc.unesco.org/en/list/1030' },
+          { title: 'ICOMOS — Évaluation du site de la vallée de la Derwent et description des filatures de Cromford', url: 'https://whc.unesco.org/document/151576' },
+          { title: 'Banque d’Angleterre — How has growth changed over time?', url: 'https://www.bankofengland.co.uk/explainers/how-has-growth-changed-over-time' }
+        ]
+      }
+    },
+    {
+      id: 'phases-depression-reconstruction',
+      title: 'De la Grande Dépression à la croissance d’après-guerre',
+      field: 'États-Unis, coopération monétaire internationale et France · De 1929 au milieu des années 1970',
+      summary: 'Distinguer le krach boursier, la crise bancaire et la dépression, puis comprendre ce que les institutions de Bretton Woods et les chiffres de croissance français permettent d’expliquer.',
+      lesson: {
+        sections: [
+          'Aux États-Unis, le krach boursier de 1929, les paniques bancaires régionales de 1930 et 1931 et la crise bancaire nationale qui culmine en mars 1933 sont des événements liés, mais distincts. Une baisse du cours des actions réduit la valeur des titres ; une panique bancaire se manifeste lorsque de nombreux déposants cherchent à retirer leur argent ; une dépression touche durablement la production et l’emploi. Résumer la Grande Dépression à une journée en bourse efface les mécanismes qui ont prolongé la contraction.',
+          'Une banque ne conserve pas sous forme immédiatement disponible la totalité des sommes déposées : une partie finance des prêts remboursables plus tard. En cas de retraits simultanés, elle peut manquer de liquidités, même si certains de ses prêts seront finalement remboursés. Si plusieurs banques cessent de prêter ou ferment, une entreprise peut à son tour manquer des fonds nécessaires pour acheter ses fournitures ou payer ses salariés. C’est une voie de transmission entre difficultés bancaires et activité productive, non une explication unique de la Dépression.',
+          'En juillet 1944, avant la fin de la Seconde Guerre mondiale, les délégations réunies à Bretton Woods dessinent un cadre de coopération pour l’après-guerre. Elles prévoient deux institutions aux fonctions distinctes : le Fonds monétaire international pour la coopération monétaire et la stabilité des changes, et la Banque internationale pour la reconstruction et le développement pour le financement de la reconstruction puis du développement. Un pays confronté à une difficulté de paiements extérieurs et un pays cherchant à financer un ouvrage durable ne posent pas le même problème.',
+          'Pour la France, l’Insee évalue à 5,3 % par an en moyenne la croissance du produit intérieur brut en volume entre 1949 et 1974. « En volume » signifie que l’on cherche à mesurer la variation de la production en neutralisant l’effet des prix. Ce chiffre donne un contenu précis à l’expression « Trente Glorieuses », mais il ne s’agit ni du taux de chaque année, ni de la hausse du revenu de chaque ménage, ni d’une moyenne mondiale. À partir du milieu des années 1970, le rythme de croissance français ralentit nettement.'
+        ],
+        example: {
+          statement: 'Exemple fictif : sur une année, le PIB en valeur passe de 100 à 110 milliards d’unités monétaires. Dans le même temps, l’indice des prix du PIB passe de 100 à 104. La production a-t-elle augmenté de 10 % en volume ?',
+          calculation: 'Le coefficient de croissance en valeur est 1,10. Pour retirer l’effet des prix, on le divise par 1,04 : 1,10 / 1,04 ≈ 1,0577.',
+          answer: 'La croissance en volume est d’environ 5,8 %. Les 10 % correspondent à la croissance en valeur. Soustraire simplement les deux pourcentages donnerait une approximation, pas le calcul exact.'
+        },
+        exercise: {
+          question: 'Une chronologie relie directement le krach de 1929 à la création du FMI. Quels éléments faut-il ajouter pour ne pas donner l’impression d’une réponse immédiate à un événement unique ?',
+          answer: 'Il faut notamment rétablir les paniques bancaires de 1930 à 1933 et situer Bretton Woods en juillet 1944, pendant la Seconde Guerre mondiale. La conférence prépare l’ordre monétaire de l’après-guerre ; le FMI n’est pas une mesure d’urgence prise lors du krach.'
+        },
+        exercises: [
+          {
+            question: 'Une banque possède des créances qui seront remboursées dans six mois mais ne peut satisfaire tous les retraits du jour. Quel problème l’énoncé établit-il ?',
+            answer: 'Un problème de liquidité immédiate. Il ne suffit pas à établir une insolvabilité, qui supposerait que la valeur totale des actifs ne permette pas de couvrir les engagements.'
+          },
+          {
+            question: 'À Bretton Woods, quelle institution est destinée à financer la reconstruction et le développement ?',
+            answer: 'La Banque internationale pour la reconstruction et le développement, ou BIRD. Son rôle se distingue de la mission de coopération monétaire confiée au FMI.'
+          },
+          {
+            question: 'Pourquoi le taux français de 5,3 % ne permet-il pas de conclure que le revenu de chaque ménage a augmenté d’autant chaque année ?',
+            answer: 'Il s’agit d’une moyenne sur plusieurs années concernant la production de toute l’économie. Elle ne décrit ni les fluctuations annuelles, ni l’évolution de la population, ni la répartition des revenus entre ménages.'
+          }
+        ],
+        sources: [
+          { title: 'Federal Reserve History — The Great Depression', url: 'https://www.federalreservehistory.org/essays/great-depression' },
+          { title: 'Federal Reserve History — Banking Panics of 1930-31', url: 'https://www.federalreservehistory.org/essays/banking-panics-1930-31' },
+          { title: 'Fonds monétaire international — Bretton Woods et la création des deux institutions', url: 'https://www.imf.org/external/np/exr/center/mm/eng/cc_sub_4.htm' },
+          { title: 'Insee — Avant et après les chocs pétroliers : l’économie française de 1949 à 2012', url: 'https://www.insee.fr/fr/statistiques/1374366?sommaire=1374377' },
+          { title: 'Insee — Synthèse chiffrée sur la croissance française avant et après les chocs pétroliers', url: 'https://www.insee.fr/fr/statistiques/fichier/2127894/CP_V4_web.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'phases-services-chaines-mondiales',
+      title: 'Des chocs pétroliers aux chaînes de valeur mondiales',
+      field: 'France et économie mondiale · Des années 1970 aux années 2010',
+      summary: 'Distinguer un choc sur les coûts, une transformation de la structure productive et une nouvelle organisation du commerce, puis mesurer ce qu’un pays ajoute réellement à un produit exporté.',
+      lesson: {
+        sections: [
+          'Pour une entreprise qui utilise du pétrole, la hausse de son prix augmente le coût de production si la quantité consommée et les autres prix restent inchangés. L’entreprise peut absorber une partie du surcoût dans sa marge, relever son prix ou chercher à réduire sa consommation d’énergie. L’effet n’est donc pas identique pour une activité très consommatrice de combustible et pour une autre qui en utilise peu. En France, les chocs pétroliers des années 1970 marquent une rupture dans la croissance d’après-guerre, sans expliquer à eux seuls toutes les transformations ultérieures.',
+          'Sur la période 1949-2012 étudiée par l’Insee, la place des services dans l’économie française augmente tandis que le poids relatif de l’agriculture, puis de l’industrie, diminue. Pour interpréter cette tertiarisation, il faut préciser ce que l’on mesure : emplois, heures travaillées ou valeur ajoutée. Il faut aussi distinguer part et niveau. Si les services progressent plus vite que l’industrie, la part industrielle peut diminuer alors même que les usines produisent davantage.',
+          'Une chaîne de valeur devient internationale lorsque des étapes d’une même production se répartissent entre plusieurs pays. La différence avec le simple commerce d’un produit fini est importante : une entreprise peut importer une pièce précisément pour fabriquer un bien qu’elle exportera ensuite. Selon le Rapport sur le développement dans le monde 2020 de la Banque mondiale, l’essor de ces chaînes a fortement contribué à l’expansion du commerce après 1990. Le rapport constate que leur expansion a marqué le pas après la crise financière de 2008 ; cela ne signifie pas que les chaînes existantes ont disparu.',
+          'Lorsqu’une pièce franchit une frontière puis la franchit de nouveau incorporée à un produit fini, sa valeur se retrouve dans plusieurs flux commerciaux bruts. Pour attribuer la production à chaque étape, on calcule plutôt la valeur ajoutée : valeur de la production moins valeur des biens et services consommés pour la réaliser. Cette mesure n’est pas le bénéfice de l’entreprise : elle comprend notamment de quoi rémunérer le travail. Elle permet de répondre à une question que le seul pays de dernière expédition laisse ouverte : où la valeur du produit a-t-elle été créée ?'
+        ],
+        example: {
+          statement: 'Exemple fictif : le pays A fabrique un composant d’une valeur de 60 unités, sans consommation intermédiaire dans ce modèle. Il le vend au pays B, qui l’assemble sans autre achat intermédiaire et exporte le produit fini vers C pour 100 unités. Que mesurent les deux passages en douane ?',
+          calculation: 'Les exportations brutes cumulées de A et B valent 60 + 100 = 160. La valeur ajoutée est de 60 en A et de 100 − 60 = 40 en B, soit 100 au total.',
+          answer: 'Les douanes enregistrent bien 160 unités de flux : chaque vente internationale est comptée à sa valeur complète. Mais le produit final vaut 100 unités. Les 60 unités du composant figurent déjà dans les 100 unités exportées par B.'
+        },
+        exercise: {
+          question: 'Un pays exporte un appareil assemblé sur son territoire pour 500 unités. Un article lui attribue donc 500 unités de valeur ajoutée. Quelle donnée faut-il rechercher avant de retenir cette conclusion ?',
+          answer: 'Il faut connaître la valeur d’origine étrangère incorporée à l’appareil, y compris dans les pièces achetées à des fournisseurs nationaux qui ont eux-mêmes importé des composants. Le lieu de l’assemblage final ne détermine pas l’origine de toute la valeur.'
+        },
+        exercises: [
+          {
+            question: 'Dans un exemple fictif mesuré à prix constants et additifs, la production industrielle passe de 100 à 110 et la production totale de 400 à 500. L’industrie recule-t-elle ?',
+            answer: 'Sa production augmente de 10 %, mais sa part passe de 100 / 400 = 25 % à 110 / 500 = 22 %. Elle recule en proportion, pas en niveau.'
+          },
+          {
+            question: 'Dans l’exemple des pays A, B et C, les 40 unités de valeur ajoutée en B sont-elles nécessairement un bénéfice de 40 pour l’assembleur ?',
+            answer: 'Non. La valeur ajoutée sert notamment à rémunérer le travail. Pour connaître le bénéfice, il faut aussi connaître les charges qui ne sont pas des consommations intermédiaires, dont les salaires.'
+          },
+          {
+            question: 'Quel point commun et quelle différence y a-t-il entre une porcelaine revendue dans plusieurs ports et un appareil assemblé à partir de pièces importées ?',
+            answer: 'Dans les deux cas, le dernier lieu d’expédition ne raconte pas toute l’histoire du bien. Mais une porcelaine peut être revendue sans transformation, tandis que l’appareil illustre une répartition internationale des étapes de fabrication. Une succession de ventes n’est pas, à elle seule, une succession d’opérations industrielles.'
+          }
+        ],
+        sources: [
+          { title: 'Insee — Avant et après les chocs pétroliers : l’économie française de 1949 à 2012', url: 'https://www.insee.fr/fr/statistiques/1374366?sommaire=1374377' },
+          { title: 'Insee — Prix du pétrole : nature des chocs et effets sur l’économie', url: 'https://www.insee.fr/fr/statistiques/1381067' },
+          { title: 'Banque mondiale — World Development Report 2020: Trading for Development in the Age of Global Value Chains', url: 'https://www.worldbank.org/en/publication/wdr2020' },
+          { title: 'Banque mondiale, World Integrated Trade Solution — Indicateurs de chaînes de valeur et de commerce en valeur ajoutée', url: 'https://wits.worldbank.org/gvc/global-value-chains.html' }
+        ]
+      }
+    }
+  ]
+},
 ]
