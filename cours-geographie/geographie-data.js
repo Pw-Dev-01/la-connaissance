@@ -1,10 +1,11 @@
-window.courseCatalog = [
+﻿window.courseCatalog = [
   // BRANCHE UNIQUE : LES GRANDS FLEUVES
   {
     id: 'grands-fleuves',
     title: 'Les grands fleuves du monde : caractéristiques, fonctionnement et impacts sur les sociétés humaines',
     note: 'Dix chapitres consacrés à dix grands systèmes fluviaux du monde. Chaque chapitre étudie la localisation du fleuve, son bassin versant, son régime hydrologique, ses milieux naturels, les activités humaines liées à ses eaux et les enjeux de gestion. Les longueurs et les superficies de bassins peuvent varier selon les méthodes de mesure et les limites retenues.',
     chapters: [
+
 
       // CHAPITRE 1 : AMAZONe
       {
@@ -51,6 +52,7 @@ window.courseCatalog = [
         }
       },
 
+
       // CHAPITRE 2 : NIL
       {
         id: 'nil',
@@ -95,6 +97,7 @@ window.courseCatalog = [
           ]
         }
       },
+
 
       // CHAPITRE 3 : YANGTSE
       {
@@ -141,6 +144,7 @@ window.courseCatalog = [
         }
       },
 
+
       // CHAPITRE 4 : MISSISSIPPI-MISSOURI
       {
         id: 'mississippi-missouri',
@@ -185,6 +189,7 @@ window.courseCatalog = [
           ]
         }
       },
+
 
       // CHAPITRE 5 : CONGO
       {
@@ -231,6 +236,7 @@ window.courseCatalog = [
         }
       },
 
+
       // CHAPITRE 6 : GANGE
       {
         id: 'gange',
@@ -275,6 +281,7 @@ window.courseCatalog = [
           ]
         }
       },
+
 
       // CHAPITRE 7 : MEKONG
       {
@@ -321,6 +328,7 @@ window.courseCatalog = [
         }
       },
 
+
       // CHAPITRE 8 : DANUBE
       {
         id: 'danube',
@@ -366,6 +374,7 @@ window.courseCatalog = [
         }
       },
 
+
       // CHAPITRE 9 : VOLGA
       {
         id: 'volga',
@@ -410,6 +419,7 @@ window.courseCatalog = [
           ]
         }
       },
+
 
       // CHAPITRE 10 : PARANA
       {
@@ -457,6 +467,7 @@ window.courseCatalog = [
       }
     ]
   },
+
 
  {
   id: 'grandes-montagnes',
@@ -1172,6 +1183,7 @@ window.courseCatalog = [
     }
   ]
 },
+
 
 {
   id: 'grands-lacs',
@@ -1898,6 +1910,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'regions-polaires',
   title: 'Les régions polaires : géographie, climats, glaces et écosystèmes de l’Arctique et de l’Antarctique',
@@ -2016,6 +2029,7 @@ window.courseCatalog = [
     }
   ]
 },
+
 
 {
   id: 'zone-desertique',
@@ -2656,6 +2670,7 @@ window.courseCatalog = [
   ]
 },
 
+
  {
   id: 'oceans-mers',
   title: 'Les océans et les mers depuis leur formation',
@@ -3223,6 +3238,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'grandes-forets',
   sortYear: false,
@@ -3534,6 +3550,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'continents-actuels',
   title: 'Les cinq continents et leurs caractéristiques géographiques',
@@ -3781,6 +3798,8 @@ window.courseCatalog = [
     }
   ]
 },
+
+
 
 
 {
@@ -4064,6 +4083,8 @@ window.courseCatalog = [
 },
 
 
+
+
 {
   id: 'nord-canadien',
   title: 'Grand nord canadien',
@@ -4344,6 +4365,8 @@ window.courseCatalog = [
 },
 
 
+
+
 {
   id: 'japon',
   title: 'Japon',
@@ -4620,6 +4643,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'vietnam',
   title: 'Vietnam',
@@ -4895,6 +4919,7 @@ window.courseCatalog = [
     }
   ]
 },
+
 
  
 {
@@ -5249,6 +5274,8 @@ window.courseCatalog = [
 },
 
 
+
+
 {
   id: 'mongolie',
   title: 'Mongolie : territoires, milieux naturels, sociétés et développement',
@@ -5522,6 +5549,8 @@ window.courseCatalog = [
     }
   ]
 },
+
+
 
 
 {
@@ -5827,6 +5856,9 @@ window.courseCatalog = [
     }
   ]
 },
+
+
+
 
 
 
@@ -6199,6 +6231,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'cordillere-andes',
   sortYear: false,
@@ -6500,6 +6533,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'armenie',
   sortYear: false,
@@ -6800,6 +6834,7 @@ window.courseCatalog = [
     }
   ]
 },
+
 
 {
   id: 'alpes',
@@ -7121,6 +7156,8 @@ window.courseCatalog = [
     }
   ]
 },
+
+
 
 
 {
@@ -8932,5 +8969,275 @@ window.courseCatalog = [
 },
 
 
-]
+{
+  id: 'islande',
+  title: 'Islande : île volcanique, paysages minéraux',
+  note: 'Six chapitres de géographie physique consacrés au cadre tectonique, au volcanisme, aux roches et aux reliefs, aux glaciers, aux eaux, au climat et aux milieux naturels islandais. Les chiffres de superficie glaciaire sont datés, car les glaciers évoluent. Les phénomènes volcaniques et glaciaires sont décrits à partir de sources institutionnelles et scientifiques.',
+  chapters: [
+    {
+      id: 'islande-cadre-tectonique',
+      title: 'Une île au cœur de la dorsale médio-atlantique',
+      field: 'Géographie physique · Tectonique des plaques et formation de l’Islande',
+      summary: 'Expliquer pourquoi l’Islande est l’un des rares endroits où une dorsale océanique active est visible à l’air libre, et comment cette situation structure son relief.',
+      lesson: {
+        sections: [
+          'L’Islande se situe dans l’Atlantique Nord, à proximité du cercle polaire arctique. Son originalité géologique tient à sa position sur la dorsale médio-atlantique, une limite divergente où la plaque nord-américaine et la plaque eurasienne s’écartent. La plupart des dorsales océaniques se trouvent sous la mer ; en Islande, une partie de cette zone de divergence traverse les terres émergées. L’île permet donc d’observer directement des formes associées à l’ouverture progressive d’un domaine océanique. La limite n’est pas une ligne unique et simple : elle se répartit en zones de rift, fractures, failles et systèmes volcaniques dont la localisation et l’activité varient au cours du temps.',
+          'L’écartement des plaques favorise la remontée de matériaux chauds du manteau et la production de magma par décompression. En se refroidissant, ce magma construit de nouvelles roches, principalement basaltiques, et participe à l’édification du plancher volcanique islandais. La présence d’un point chaud, ou panache mantellique, sous la région islandaise est également retenue dans les modèles géologiques pour expliquer l’apport thermique et magmatique particulièrement important. Le fonctionnement de l’île résulte donc de la combinaison d’une dorsale active et d’une alimentation mantellique renforcée ; il serait inexact de réduire le volcanisme islandais à une seule de ces causes.',
+          'Les zones volcaniques actives traversent principalement l’île du sud-ouest au nord-est, avec plusieurs segments et zones de transfert. Les failles normales et les fissures témoignent de l’extension de la croûte. Dans certains secteurs, le sol peut se déformer lors de mouvements magmatiques ou tectoniques. Les séismes sont associés à ces réajustements, mais leur présence ne signifie pas automatiquement qu’une éruption est imminente. La répartition des reliefs, des volcans et des champs géothermiques s’explique ainsi par une dynamique profonde qui continue de transformer l’île.',
+          'La croûte islandaise est jeune à l’échelle géologique. Selon l’Institut des sciences naturelles d’Islande, les roches de socle les plus anciennes actuellement visibles à la surface ont environ 16 millions d’années. Cette ancienneté reste faible comparée à celle de nombreux ensembles continentaux. L’île n’est pas un fragment ancien de continent : elle s’est construite par accumulation de produits volcaniques au voisinage d’une limite de plaques. Cette construction progressive explique la grande place des roches magmatiques et la jeunesse de nombreux paysages.'
+        ],
+        example: {
+          statement: 'L’Islande est traversée par une limite divergente entre les plaques nord-américaine et eurasienne. Quel processus tectonique caractérise cette limite ?',
+          calculation: 'Une limite divergente correspond à un écartement de plaques. La remontée du manteau et la fusion partielle par décompression peuvent produire du magma qui se solidifie et forme de la nouvelle croûte.',
+          answer: 'Les plaques s’écartent. Le magma issu du manteau peut remonter, puis se refroidir et contribuer à former de nouvelles roches dans la zone de rift.'
+        },
+        exercise: {
+          question: 'Pourquoi la position de l’Islande sur la dorsale médio-atlantique est-elle essentielle pour comprendre sa géographie ?',
+          answer: 'Parce que cette limite divergente explique l’extension de la croûte, la présence de fissures et de zones volcaniques, ainsi que la construction continue d’une grande partie du relief islandais.'
+        },
+        exercises: [
+          {
+            question: 'Quelles sont les deux grandes plaques tectoniques qui s’écartent au niveau de l’Islande ?',
+            answer: 'La plaque nord-américaine et la plaque eurasienne.'
+          },
+          {
+            question: 'Une dorsale médio-océanique est-elle une limite convergente ou divergente ?',
+            answer: 'Une limite divergente : les plaques s’éloignent l’une de l’autre.'
+          },
+          {
+            question: 'La seule présence d’un séisme permet-elle d’affirmer qu’une éruption va se produire ?',
+            answer: 'Non. Un séisme peut être lié à différents mouvements tectoniques ou magmatiques ; son interprétation exige d’autres observations et une analyse scientifique.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO — Vatnajökull National Park: Dynamic Nature of Fire and Ice', url: 'https://whc.unesco.org/en/list/1604/' },
+          { title: 'Natural Science Institute of Iceland — Geomorphology', url: 'https://www.natt.is/en/geology/geomorphology' },
+          { title: 'Natural Science Institute of Iceland — Geology', url: 'https://www.natt.is/en/geology' },
+          { title: 'Natural Science Institute of Iceland — Geological maps', url: 'https://www.natt.is/en/resources/geospatial-data/geological-maps' }
+        ]
+      }
+    },
+    {
+      id: 'islande-volcanisme',
+      title: 'Le volcanisme islandais et la construction des paysages',
+      field: 'Géographie physique · Volcanisme, éruptions et formes volcaniques',
+      summary: 'Comprendre la diversité des systèmes volcaniques, des coulées basaltiques, des cratères, des fissures et des éruptions sous-glaciaires.',
+      lesson: {
+        sections: [
+          'Le volcanisme islandais est lié à la dorsale médio-atlantique et à l’apport mantellique associé au point chaud. L’Institut des sciences naturelles d’Islande recense environ 41 systèmes volcaniques considérés comme actifs, en incluant les systèmes sous-marins. Ce nombre dépend de la définition et de la délimitation retenues pour un système volcanique ; il ne signifie pas que 41 volcans sont en éruption simultanément. Un système comprend généralement un volcan central et un ensemble de fissures éruptives, parfois accompagné d’un champ géothermique. Les éruptions peuvent se produire au niveau du volcan central ou le long des fissures.',
+          'Le basalte est la roche volcanique dominante. Un magma basaltique est généralement relativement fluide : sur la terre ferme, il peut s’écouler et former des coulées étendues, des champs de lave et des édifices volcaniques aux pentes souvent faibles. Les éruptions fissurales peuvent produire de longues rangées de cratères et de vastes nappes de lave. D’autres magmas, notamment rhyolitiques, sont plus riches en silice et plus visqueux ; selon leur teneur en gaz et les conditions de mise en place, ils peuvent être associés à des éruptions plus explosives et à la formation de dépôts fragmentaires.',
+          'L’eau modifie fortement le style éruptif. Lorsqu’un magma entre en contact avec de l’eau, notamment sous un glacier ou dans un milieu marin, la vaporisation rapide de l’eau peut fragmenter le magma et produire des cendres et autres matériaux pyroclastiques. Les éruptions sous-glaciaires peuvent construire des reliefs particuliers, comme des crêtes de hyaloclastite et des montagnes tabulaires appelées tuyas lorsque leur morphologie résulte d’une éruption sous une épaisse couverture de glace. Ces formes renseignent sur l’interaction entre activité volcanique et glaciation passée.',
+          'Surtsey, au sud de l’Islande, illustre la naissance d’une île volcanique lors d’une éruption sous-marine commencée en 1963. L’éruption a d’abord été fortement influencée par l’interaction entre le magma et l’eau de mer, puis les conditions ont évolué à mesure que l’édifice émergé se développait. Surtsey constitue également un laboratoire naturel pour étudier la colonisation d’un milieu nouvellement formé par les organismes vivants. Cet exemple rappelle que le volcanisme ne construit pas seulement des reliefs : il crée aussi de nouveaux substrats et de nouveaux milieux écologiques.',
+          'Le volcanisme présente des risques pour les sociétés et les infrastructures. Les dangers varient selon le type d’éruption et le contexte : coulées de lave, retombées de cendres, émissions de gaz, perturbations des transports, ou fonte de glace pouvant provoquer des crues glaciaires soudaines. Il faut distinguer l’aléa, qui correspond à un phénomène potentiellement dangereux, de l’exposition et de la vulnérabilité des populations et des équipements. La surveillance scientifique repose notamment sur les observations sismiques, géodésiques, géochimiques et satellitaires ; aucune observation isolée ne permet de prévoir avec certitude le déroulement d’une éruption.'
+        ],
+        example: {
+          statement: 'Deux éruptions se produisent dans des contextes différents : l’une sur un terrain sec, l’autre sous un glacier. Pourquoi leurs produits peuvent-ils être différents ?',
+          calculation: 'Sur terrain sec, une lave basaltique fluide peut s’écouler et se solidifier en coulée. Sous un glacier, l’eau issue de la glace peut entrer en contact avec le magma et favoriser sa fragmentation.',
+          answer: 'Le contexte sous-glaciaire favorise les interactions entre magma et eau, susceptibles de produire des matériaux fragmentés et des roches comme la hyaloclastite. Sur terrain sec, une lave basaltique peut plus facilement former une coulée.'
+        },
+        exercise: {
+          question: 'Comment l’interaction entre un volcan et un glacier peut-elle modifier à la fois le relief et les risques naturels ?',
+          answer: 'Elle peut produire des roches et des reliefs glaciovolcaniques, tandis que la chaleur de l’éruption peut faire fondre de la glace et provoquer une crue glaciaire soudaine appelée jökulhlaup.'
+        },
+        exercises: [
+          {
+            question: 'Quelle roche volcanique domine largement le socle islandais ?',
+            answer: 'Le basalte.'
+          },
+          {
+            question: 'Qu’appelle-t-on un système volcanique ?',
+            answer: 'Un ensemble de structures volcaniques généralement associées à une même organisation magmatique, comprenant souvent un volcan central et des fissures éruptives.'
+          },
+          {
+            question: 'Pourquoi une éruption sous-glaciaire peut-elle provoquer une crue soudaine ?',
+            answer: 'La chaleur volcanique peut faire fondre rapidement de la glace ; l’eau accumulée sous le glacier peut ensuite être libérée brutalement.'
+          }
+        ],
+        sources: [
+          { title: 'Natural Science Institute of Iceland — Volcanic activity', url: 'https://www.natt.is/en/geology/volcanic-activity' },
+          { title: 'Vatnajökull National Park — Geology', url: 'https://www.vatnajokulsthjodgardur.is/en/nature--history/geology' },
+          { title: 'UNESCO — Vatnajökull National Park: Dynamic Nature of Fire and Ice', url: 'https://whc.unesco.org/en/list/1604/' },
+          { title: 'Natural Science Institute of Iceland — Rocks', url: 'https://www.natt.is/en/geology/bedrock/rocks' }
+        ]
+      }
+    },
+    {
+      id: 'islande-roches-reliefs',
+      title: 'Les roches, les sols et les grands reliefs minéraux',
+      field: 'Géographie physique · Géologie, lithologie et géomorphologie',
+      summary: 'Identifier les principales roches islandaises et expliquer la formation des champs de lave, plateaux, montagnes de tuf, dépôts et plaines sableuses.',
+      lesson: {
+        sections: [
+          'Le socle islandais est constitué principalement de roches magmatiques, c’est-à-dire de roches issues du refroidissement d’un magma. Les roches volcaniques, formées en surface, dominent les affleurements. Le basalte est particulièrement répandu ; on trouve également des roches plus riches en silice, comme la rhyolite, ainsi que des roches plutoniques formées en profondeur, par exemple le gabbro. Les roches sédimentaires ne représentent qu’une part minoritaire du volume de l’île, estimée par l’Institut des sciences naturelles d’Islande à environ 8 à 10 %. Les roches et leurs minéraux permettent de reconstituer les conditions de formation et l’histoire des systèmes volcaniques.',
+          'Les champs de lave constituent l’un des paysages les plus caractéristiques. Une coulée se refroidit en surface et peut former une croûte solide tandis que la lave continue parfois à circuler en dessous. Après refroidissement, le terrain peut être rugueux, fracturé, crevassé ou localement couvert de débris. La végétation colonise progressivement ces surfaces, mais son installation dépend de l’âge de la lave, de l’humidité, du climat, de la stabilité du substrat et des apports de matière organique. Les mousses et les lichens jouent souvent un rôle pionnier dans certains milieux, sans que toutes les coulées présentent le même degré de colonisation.',
+          'Les paysages minéraux ne sont pas uniquement volcaniques. Les glaciers arrachent, transportent et déposent des matériaux, produisant des moraines, des vallées remodelées, des lacs de marge glaciaire et des plaines d’épandage. Les rivières transportent ensuite sables et graviers et peuvent inciser des gorges ou déplacer leurs chenaux. Les vents peuvent remobiliser les particules fines dans les espaces ouverts. Les dépôts superficiels islandais comprennent notamment des tills glaciaires, des sédiments fluviatiles, des matériaux de pente et des dépôts associés aux crues glaciaires.',
+          'Les sandurs sont de vastes plaines d’épandage constituées de sédiments transportés par les eaux glaciaires. Ils se développent notamment en aval des glaciers et peuvent être remodelés par les crues issues de vidanges de lacs sous-glaciaires ou de fortes fontes. Leur surface est souvent parcourue par des chenaux multiples qui se divisent et se rejoignent. Les dépôts peuvent être renouvelés ou déplacés au cours des épisodes de crue, ce qui rend ces plaines particulièrement dynamiques. Le Skeiðarársandur, au sud du Vatnajökull, est un exemple important de paysage façonné par les eaux glaciaires.',
+          'Les sols islandais sont souvent influencés par les matériaux volcaniques, notamment les cendres. Leur développement dépend de la nature des dépôts, du climat, de la végétation et des processus d’érosion. Dans certains secteurs, les sols peuvent être fragiles et sensibles à l’érosion éolienne ou hydrique, en particulier lorsque la couverture végétale est faible. Il serait toutefois inexact de décrire toute l’Islande comme un désert minéral : les paysages varient fortement entre hauts plateaux, vallées, zones côtières, champs de lave, prairies et secteurs humides.'
+        ],
+        example: {
+          statement: 'Une plaine située en aval d’un glacier contient des sables et des graviers déposés par des eaux de fonte. Quel type de paysage peut-elle former ?',
+          calculation: 'Les eaux glaciaires transportent des sédiments, puis les déposent lorsque leur vitesse et leur capacité de transport diminuent. Des chenaux peuvent se déplacer et se ramifier sur la plaine.',
+          answer: 'Il s’agit d’un sandur, une plaine d’épandage proglaciaire construite par les eaux de fonte et parfois remodelée par des crues glaciaires.'
+        },
+        exercise: {
+          question: 'Pourquoi les paysages islandais ne peuvent-ils pas être expliqués uniquement par le volcanisme ?',
+          answer: 'Parce que les glaciers, les rivières, les vagues, le gel et le vent érodent, transportent et déposent également des matériaux. Le relief résulte de l’action combinée de ces processus.'
+        },
+        exercises: [
+          {
+            question: 'Quelle est la roche volcanique la plus répandue en Islande ?',
+            answer: 'Le basalte.'
+          },
+          {
+            question: 'Qu’est-ce qu’une moraine ?',
+            answer: 'Un dépôt de matériaux transportés puis abandonnés par un glacier.'
+          },
+          {
+            question: 'Comment se forme un sandur ?',
+            answer: 'Par le dépôt de sédiments transportés par les eaux de fonte glaciaire, souvent dans un réseau de chenaux changeants.'
+          }
+        ],
+        sources: [
+          { title: 'Natural Science Institute of Iceland — Rocks', url: 'https://www.natt.is/en/geology/bedrock/rocks' },
+          { title: 'Natural Science Institute of Iceland — Surficial deposits', url: 'https://www.natt.is/en/geology/surficial-deposits' },
+          { title: 'Natural Science Institute of Iceland — Geomorphology', url: 'https://www.natt.is/en/geology/geomorphology' },
+          { title: 'International Union of Geological Sciences — Vatnajökull Geoheritage Site', url: 'https://iugs-geoheritage.org/geoheritage_sites/vatnajokull/' }
+        ]
+      }
+    },
+    {
+      id: 'islande-glaciers',
+      title: 'Les glaciers et les paysages façonnés par la glace',
+      field: 'Géographie physique · Glaciologie et géomorphologie glaciaire',
+      summary: 'Étudier les calottes glaciaires, les langues glaciaires, les lagunes, les traces d’érosion et le recul contemporain des glaciers islandais.',
+      lesson: {
+        sections: [
+          'Les glaciers couvrent une part importante du territoire islandais. Selon l’Institut des sciences naturelles d’Islande, ils occupaient environ 10 % de la superficie du pays dans les données de référence présentées sur son site. Vatnajökull est la plus grande calotte glaciaire d’Islande ; sa superficie était d’environ 7 600 km² en 2023. Cette valeur est datée et ne doit pas être présentée comme une mesure permanente. D’autres grandes calottes sont Langjökull, Hofsjökull et Mýrdalsjökull. Une calotte glaciaire est une masse de glace qui recouvre une vaste surface terrestre et alimente des glaciers émissaires s’écoulant vers les marges.',
+          'Un glacier se forme lorsque l’accumulation de neige sur plusieurs saisons dépasse durablement les pertes par fonte, sublimation et vêlage. Sous son propre poids, la glace se déforme et s’écoule. Les langues glaciaires qui descendent des calottes peuvent creuser et élargir les vallées, polir le substrat rocheux et transporter des blocs, des graviers et des sables. Les débris transportés puis déposés forment notamment des moraines latérales et frontales. Les stries glaciaires laissées sur la roche indiquent la direction du déplacement de la glace, sous réserve d’une interprétation géomorphologique correcte.',
+          'Les marges glaciaires sont des espaces où les transformations sont particulièrement visibles. Le retrait d’un glacier peut libérer des dépressions qui se remplissent d’eau et deviennent des lacs proglaciaires. Des sédiments s’accumulent en avant du front glaciaire, tandis que les cours d’eau modifient les plaines d’épandage. La lagune de Jökulsárlón est associée au front de Breiðamerkurjökull, une langue issue de Vatnajökull. Ces paysages évoluent avec les variations de la glace, des apports sédimentaires et du niveau des eaux.',
+          'Les glaciers islandais ont connu des variations au cours des périodes froides et chaudes du passé. Depuis la fin du Petit Âge glaciaire, la tendance générale est au recul de nombreux glaciers, avec une accélération marquée dans le contexte du réchauffement climatique récent. Le parc national de Vatnajökull documente l’amincissement et le recul des langues glaciaires méridionales. Les conséquences comprennent la transformation des paysages, la modification des débits des rivières, l’apparition de nouveaux lacs et une contribution à l’élévation du niveau marin. L’évolution n’est toutefois pas identique pour tous les glaciers et toutes les années.',
+          'La glace interagit étroitement avec le volcanisme. Une éruption sous un glacier peut faire fondre rapidement de grandes quantités de glace et produire de l’eau qui s’accumule sous la calotte. Lorsqu’elle est libérée brutalement, cette eau peut provoquer un jökulhlaup, une crue glaciaire soudaine. Ces événements peuvent transporter d’importantes quantités de sédiments et remodeler les plaines et les vallées. Le terme désigne un phénomène hydrologique et géomorphologique, pas exclusivement une crue provoquée par une éruption : certaines vidanges de lacs glaciaires peuvent aussi produire des jökulhlaups.'
+        ],
+        example: {
+          statement: 'Une langue glaciaire recule et laisse derrière elle une dépression qui se remplit d’eau. Quel type de lac peut se former ?',
+          calculation: 'Le retrait du front glaciaire expose une dépression ou un bassin pouvant retenir l’eau de fonte et les précipitations. Le lac ainsi formé est situé en avant du glacier ou à proximité de sa marge.',
+          answer: 'Un lac proglaciaire, c’est-à-dire un lac associé à la marge d’un glacier.'
+        },
+        exercise: {
+          question: 'Cite deux conséquences géographiques possibles du recul des glaciers islandais.',
+          answer: 'Le recul peut favoriser l’extension de lacs proglaciaires et transformer les réseaux de rivières et les plaines sédimentaires. Il contribue également à l’élévation du niveau marin par la perte de glace continentale.'
+        },
+        exercises: [
+          {
+            question: 'Quelle était la superficie approximative de Vatnajökull en 2023 selon l’Institut des sciences naturelles d’Islande ?',
+            answer: 'Environ 7 600 km² en 2023. Cette donnée est datée et évolutive.'
+          },
+          {
+            question: 'Comment appelle-t-on un dépôt de débris abandonné par un glacier ?',
+            answer: 'Une moraine.'
+          },
+          {
+            question: 'Qu’est-ce qu’un jökulhlaup ?',
+            answer: 'Une crue glaciaire soudaine, souvent liée à la libération rapide d’eau accumulée sous ou près d’un glacier.'
+          }
+        ],
+        sources: [
+          { title: 'Natural Science Institute of Iceland — Glaciers', url: 'https://www.natt.is/en/geology/water/glaciers' },
+          { title: 'Vatnajökull National Park — Glaciology', url: 'https://www.vatnajokulsthjodgardur.is/en/melting-glaciers/glaciology' },
+          { title: 'Vatnajökull National Park — Vatnajökull ice cap', url: 'https://www.vatnajokulsthjodgardur.is/en/melting-glaciers/vatnajokullglacier' },
+          { title: 'UNESCO — Vatnajökull National Park: Dynamic Nature of Fire and Ice', url: 'https://whc.unesco.org/en/list/1604/' }
+        ]
+      }
+    },
+    {
+      id: 'islande-eaux-geothermie',
+      title: 'Les eaux, les rivières et l’énergie géothermique',
+      field: 'Géographie physique · Hydrologie, eaux souterraines et géothermie',
+      summary: 'Montrer comment les précipitations, les glaciers, la perméabilité des roches et la chaleur interne organisent les ressources en eau et les paysages hydrothermaux.',
+      lesson: {
+        sections: [
+          'L’eau est omniprésente dans les paysages islandais sous forme de précipitations, de neige, de glace, de rivières, de lacs, de sources et d’eaux souterraines. Les grands cours d’eau sont souvent alimentés par la fonte nivale et glaciaire, mais les précipitations et les eaux souterraines contribuent également à leur régime. Les rivières transportent des sédiments, creusent des vallées et des gorges, construisent des plaines alluviales et alimentent de nombreuses cascades. Leur débit varie selon les saisons, les conditions météorologiques et la présence de glaciers dans leur bassin versant.',
+          'La circulation de l’eau dépend fortement de la nature et de l’âge des roches. Dans les terrains volcaniques récents, les fractures et les cavités peuvent rendre le sous-sol très perméable : une partie des précipitations s’infiltre alors rapidement. Dans des roches plus anciennes ou moins perméables, l’écoulement de surface peut être plus important. L’Institut des sciences naturelles d’Islande souligne que les eaux souterraines constituent la principale origine de l’eau potable, à hauteur d’environ 96 % selon les données présentées par l’institut. Cette proportion décrit l’approvisionnement en eau potable, et non la part de toutes les eaux circulant dans les milieux naturels.',
+          'La géothermie résulte du transfert de chaleur depuis des roches chaudes, des intrusions magmatiques ou des zones où le gradient thermique est élevé vers les eaux souterraines. L’eau chauffée peut remonter et apparaître sous forme de sources chaudes, de fumerolles, de mares de boue ou de geysers. Les champs géothermiques de haute température sont généralement associés aux zones volcaniques actives ; les champs de basse température peuvent se trouver hors de ces zones, dans des secteurs où les eaux circulent au contact de roches encore chaudes en profondeur. Les manifestations visibles varient selon la température, la composition chimique des fluides, la pression et la structure des roches.',
+          'Le mot geyser vient du nom de Geysir, dans la région de Haukadalur. Un geyser est une source chaude capable d’éruptions intermittentes, lorsque l’eau souterraine chauffée et pressurisée est expulsée par un conduit. Tous les bassins géothermaux ne sont pas des geysers : une source chaude peut s’écouler de façon continue, tandis qu’une fumerolle émet principalement de la vapeur et des gaz. Les dépôts minéraux visibles autour des sources proviennent de substances dissoutes qui précipitent lorsque les eaux se refroidissent ou changent de pression.',
+          'La géothermie est une ressource énergétique importante en Islande, notamment pour le chauffage et certaines productions électriques. Elle ne doit cependant pas être confondue avec une énergie sans impact. Les installations doivent tenir compte des caractéristiques des réservoirs, de la gestion des fluides, des émissions éventuelles de gaz et de la protection des milieux géothermaux. Les sources chaudes et les terrains hydrothermaux sont aussi des milieux naturels fragiles, dont les communautés biologiques et les formations minérales peuvent être perturbées par les aménagements.'
+        ],
+        example: {
+          statement: 'Dans une zone volcanique, l’eau de pluie s’infiltre dans des fractures, se réchauffe au contact de roches chaudes, puis remonte à la surface. Quel phénomène observe-t-on ?',
+          calculation: 'L’eau circule dans les fractures, reçoit de la chaleur en profondeur, puis remonte sous l’effet de différences de densité et de pression. À la surface, elle peut alimenter une source chaude ou un autre phénomène hydrothermal.',
+          answer: 'Il s’agit d’une manifestation géothermale, par exemple une source chaude si l’eau ressort en surface.'
+        },
+        exercise: {
+          question: 'Pourquoi la géologie influence-t-elle la répartition des eaux de surface et des eaux souterraines en Islande ?',
+          answer: 'Parce que la perméabilité des roches varie. Les fractures des terrains volcaniques récents favorisent l’infiltration, tandis que des terrains moins perméables favorisent davantage le ruissellement de surface.'
+        },
+        exercises: [
+          {
+            question: 'Quelle est la principale origine de l’eau potable en Islande selon l’Institut des sciences naturelles d’Islande ?',
+            answer: 'Les eaux souterraines, qui représentent environ 96 % de l’approvisionnement en eau potable selon les données de l’institut.'
+          },
+          {
+            question: 'Quelle différence existe-t-il entre une source chaude et un geyser ?',
+            answer: 'Une source chaude évacue de l’eau chauffée, souvent de manière relativement continue ; un geyser connaît des expulsions intermittentes et parfois puissantes.'
+          },
+          {
+            question: 'Pourquoi les champs géothermiques de haute température sont-ils souvent localisés dans les zones volcaniques actives ?',
+            answer: 'Parce que ces zones sont associées à des intrusions magmatiques et à des roches chaudes qui fournissent l’énergie thermique aux fluides souterrains.'
+          }
+        ],
+        sources: [
+          { title: 'Natural Science Institute of Iceland — Water', url: 'https://www.natt.is/en/geology/water' },
+          { title: 'Natural Science Institute of Iceland — Geothermal heat', url: 'https://www.natt.is/en/geology/water/geothermal-heat' },
+          { title: 'Natural Science Institute of Iceland — Freshwater habitat types', url: 'https://www.natt.is/en/flora-funga/habitat-types/freshwater-habitat-types' },
+          { title: 'Natural Science Institute of Iceland — Volcanic activity', url: 'https://www.natt.is/en/geology/volcanic-activity' }
+        ]
+      }
+    },
+    {
+      id: 'islande-climat-milieux',
+      title: 'Le climat, les écosystèmes et les paysages vivants',
+      field: 'Géographie physique · Climatologie, biogéographie et milieux naturels',
+      summary: 'Comprendre les contrastes climatiques de l’île, le rôle de l’océan Atlantique Nord, les milieux végétaux et les effets du changement climatique.',
+      lesson: {
+        sections: [
+          'Malgré sa latitude élevée, l’Islande possède un climat océanique relativement doux pour une région située près du cercle polaire arctique. Les eaux et les circulations atmosphériques de l’Atlantique Nord modèrent les températures, en particulier sur les littoraux. Cette influence ne signifie pas que le climat est uniforme ou toujours clément : les changements de temps sont fréquents, les vents peuvent être forts et les tempêtes affectent régulièrement l’île. Les contrastes entre les côtes et les hautes terres sont importants, car l’altitude, l’exposition aux vents et la distance à la mer modifient les températures et les précipitations.',
+          'Les précipitations sont inégalement réparties. Les régions méridionales et occidentales reçoivent généralement davantage de précipitations que certaines régions septentrionales, en raison de la circulation des masses d’air et du relief. Les montagnes provoquent des effets orographiques : l’air humide forcé de s’élever se refroidit et peut produire des précipitations plus abondantes sur les versants exposés. Les hautes terres et les secteurs englacés peuvent recevoir des quantités importantes de précipitations, dont une partie s’accumule sous forme de neige. Les chiffres climatiques doivent toujours être associés à une période de référence, car les normales et les tendances évoluent.',
+          'Les conditions climatiques et la jeunesse des sols influencent la répartition de la végétation. Les paysages comprennent des prairies, des landes, des zones humides, des formations de bouleaux, des mousses et des lichens, ainsi que de vastes espaces peu végétalisés dans les hautes terres et les terrains récemment remaniés. La végétation dépend de la température, de l’humidité, du vent, de la nature du sol et de la durée de la saison de croissance. Dans certains secteurs, les plantes colonisent progressivement les dépôts volcaniques ou glaciaires ; ailleurs, l’érosion, le froid et les conditions édaphiques limitent leur développement.',
+          'Les milieux aquatiques et littoraux complètent cette diversité. Les lacs, rivières, sources et zones humides abritent des communautés adaptées aux variations de température, de lumière et de nutriments. Les eaux souterraines des terrains volcaniques peuvent aussi héberger des organismes spécialisés. Les côtes sont soumises à l’action des vagues, aux apports sédimentaires et aux variations saisonnières des conditions marines. L’Islande ne constitue donc pas un milieu naturel unique : elle rassemble des écosystèmes terrestres, d’eau douce, glaciaires et marins qui répondent à des contraintes différentes.',
+          'Le changement climatique transforme déjà les milieux islandais. Le recul et l’amincissement des glaciers modifient les paysages, les débits hydrologiques et les habitats. La hausse des températures peut également déplacer les limites de répartition de certaines espèces et modifier les saisons biologiques. Les effets ne sont pas identiques partout : ils dépendent des conditions locales, des espèces concernées et des interactions entre climat, sols, eau et usages humains. L’étude de l’Islande permet ainsi d’observer les liens entre climat, cryosphère, hydrologie, biodiversité et activités humaines dans un environnement particulièrement sensible aux changements environnementaux.'
+        ],
+        example: {
+          statement: 'Deux versants d’une même région sont soumis à des vents humides dominants. L’un est exposé au vent et l’autre se trouve à l’abri. Pourquoi leurs précipitations peuvent-elles différer ?',
+          calculation: 'L’air humide s’élève sur le versant exposé, se refroidit et peut condenser sa vapeur d’eau. Après avoir franchi le relief, l’air descendant est généralement plus sec.',
+          answer: 'Le versant exposé peut recevoir davantage de précipitations par effet orographique, tandis que le versant sous le vent peut se trouver dans une zone d’abri pluviométrique.'
+        },
+        exercise: {
+          question: 'Pourquoi le climat islandais ne peut-il pas être décrit uniquement comme un climat polaire ?',
+          answer: 'Parce que l’influence de l’Atlantique Nord adoucit les températures littorales. Le climat reste frais, humide et changeant, avec de forts contrastes entre côtes et hautes terres.'
+        },
+        exercises: [
+          {
+            question: 'Quel rôle joue l’Atlantique Nord dans le climat islandais ?',
+            answer: 'Il contribue à modérer les températures, notamment sur les côtes, tout en étant associé à un temps souvent variable et venteux.'
+          },
+          {
+            question: 'Qu’est-ce qu’un effet orographique sur les précipitations ?',
+            answer: 'L’augmentation possible des précipitations lorsqu’une masse d’air humide est forcée de s’élever le long d’un relief et se refroidit.'
+          },
+          {
+            question: 'Donne deux conséquences possibles du réchauffement climatique sur les milieux islandais.',
+            answer: 'Le recul des glaciers et la modification des habitats ou de la répartition de certaines espèces.'
+          }
+        ],
+        sources: [
+          { title: 'Icelandic Meteorological Office — Icelandic climate', url: 'https://en.vedur.is/weather/climate_in_iceland/' },
+          { title: 'Icelandic Meteorological Office — Climate report', url: 'https://en.vedur.is/climatology/iceland/climate-report/' },
+          { title: 'Natural Science Institute of Iceland — Geomorphology', url: 'https://www.natt.is/en/geology/geomorphology' },
+          { title: 'UNESCO — Vatnajökull National Park: Dynamic Nature of Fire and Ice', url: 'https://whc.unesco.org/en/list/1604/' }
+        ]
+      }
+    }
+  ]
+},
 
+]
