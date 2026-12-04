@@ -5244,4 +5244,258 @@ window.courseCatalog = [
   ]
 },
 
+
+{
+  id: 'paleoanthropologie-prepaleolithique',
+  sortYear: -7000000,
+  title: 'Paléoanthropologie pré-paléolithique : Les premières traces des hominidés',
+  note: 'Six chapitres suivent les indices de la lignée humaine en Afrique, de Toumaï, vers 7 millions d’années, aux pierres travaillées de Lomekwi 3, vers 3,3 millions d’années. « Hominidés » désigne la famille des grands singes, humains compris ; « hominines » désigne ici les membres de la lignée humaine depuis sa séparation de celle des chimpanzés et des bonobos. Les âges sont exprimés en millions d’années avant le présent (Ma). Le repère de 7 Ma sert au classement : il ne date pas précisément cette séparation. « Pré-paléolithique » délimite le sujet du cours, non une période qui se terminerait partout au même moment.',
+  chapters: [
+    {
+      id: 'paleoanthropologie-sahelanthropus',
+      title: 'Toumaï : ce que révèle un crâne du Tchad',
+      field: 'Miocène supérieur · Toros-Menalla, Tchad · Vers 7 Ma',
+      summary: 'Distinguer trois questions à propos de Sahelanthropus tchadensis : où vivait-il, comment se déplaçait-il et quelle place peut-on lui proposer dans la lignée humaine ?',
+      lesson: {
+        sections: [
+          'En 2002, Michel Brunet et ses collègues décrivent Sahelanthropus tchadensis à partir de fossiles de Toros-Menalla, dont le crâne surnommé Toumaï et des fragments de mandibules. Le lieu compte autant que l’âge : à quelque 2 500 km du rift est-africain, cette découverte documente en Afrique centrale un grand singe du Miocène supérieur proposé comme hominine. Elle étend la carte des découvertes ; elle ne désigne pas le Tchad comme lieu d’origine de toute la lignée.',
+          'Pour étudier le port de tête, on examine notamment le foramen magnum, l’ouverture à la base du crâne par laquelle la moelle épinière rejoint l’encéphale. Sa position et son orientation renseignent sur la manière dont la tête pouvait reposer sur la colonne. Chez Toumaï, la reconstruction de la base du crâne a fourni un argument en faveur d’un port de tête compatible avec la bipédie. Elle ne montre toutefois ni le mouvement du genou ni la façon dont le pied prenait appui.',
+          'Des chercheurs ont donc examiné d’autres pièces de Toros-Menalla : un fémur incomplet et deux ulnas, des os de l’avant-bras. En 2022, Daver et ses collègues ont interprété le fémur comme un indice de bipédie habituelle et les ulnas comme des indices de déplacements dans les arbres. Une nouvelle analyse du fémur publiée en 2026 renforce l’interprétation bipède. Ces os sont attribués à Sahelanthropus, mais ils ne forment pas un squelette articulé avec Toumaï : on ne peut pas les présenter comme les membres de cet individu précis.'
+        ],
+        example: {
+          statement: 'Une légende de musée indique : « Le fémur de Toumaï prouve que cet individu marchait toujours sur deux jambes. » Quels mots faut-il corriger ?',
+          calculation: '« De Toumaï » suppose une association individuelle non établie. « Toujours » transforme des indices de locomotion habituelle en affirmation de bipédie exclusive.',
+          answer: 'Une légende plus fidèle serait : « Ce fémur de Toros-Menalla, attribué à Sahelanthropus tchadensis, présente des caractères interprétés comme des adaptations à la bipédie. »'
+        },
+        exercise: {
+          question: 'Pourquoi le fémur et la base du crâne apportent-ils des arguments complémentaires plutôt que deux observations identiques ?',
+          answer: 'La base du crâne renseigne sur le port de tête ; le fémur participe au soutien et au déplacement du corps par le membre inférieur. Les deux indices portent sur des parties différentes du mouvement.'
+        },
+        exercises: [
+          {
+            question: 'Que change la découverte de Toros-Menalla sur une carte qui ne montrerait que les sites du rift est-africain ?',
+            answer: 'Elle oblige à y ajouter un site d’Afrique centrale pour étudier les candidats anciens à la lignée humaine.'
+          },
+          {
+            question: 'Des indices de grimpe contredisent-ils nécessairement ceux d’une bipédie habituelle ?',
+            answer: 'Non. Un même animal peut recourir régulièrement à la bipédie au sol et se déplacer autrement dans les arbres.'
+          },
+          {
+            question: 'L’âge approximatif de Toumaï donne-t-il la date exacte de séparation des lignées humaine et chimpanzée ?',
+            answer: 'Non. Dater un fossile situe un individu dans le temps ; cela ne date pas directement la divergence de deux lignées.'
+          }
+        ],
+        sources: [
+          { title: 'Brunet et al. (2002), Nature — A new hominid from the Upper Miocene of Chad, Central Africa', url: 'https://www.nature.com/articles/nature00879' },
+          { title: 'Daver et al. (2022), Nature — Postcranial evidence of late Miocene hominin bipedalism in Chad', url: 'https://www.nature.com/articles/s41586-022-04901-z' },
+          { title: 'Williams et al. (2026), Science Advances — Earliest evidence of hominin bipedalism in Sahelanthropus tchadensis', url: 'https://doi.org/10.1126/sciadv.adv0130' }
+        ]
+      }
+    },
+    {
+      id: 'paleoanthropologie-orrorin',
+      title: 'Orrorin : lire les indices de bipédie dans la hanche',
+      field: 'Miocène supérieur · Formation de Lukeino, Kenya · Vers 6 Ma',
+      summary: 'Comprendre comment l’extrémité supérieure d’un fémur permet de tester une hypothèse sur la marche sans disposer du squelette entier.',
+      lesson: {
+        sections: [
+          'Dans la formation de Lukeino, au Kenya, des fragments de fémurs ont été attribués à Orrorin tugenensis. Leur intérêt tient à la région anatomique conservée. La tête du fémur s’articule avec le bassin ; le col la relie au corps de l’os. Lorsqu’un individu marche et qu’un seul pied soutient le corps, la charge passe du bassin au membre inférieur par cette articulation. La forme de l’extrémité supérieure du fémur offre donc un moyen d’étudier la façon dont la hanche supportait le poids.',
+          'L’étude de Richmond et Jungers compare la géométrie du fémur d’Orrorin à celle de grands singes, d’australopithèques et de représentants du genre Homo. Dans cette comparaison, le fossile ressemble davantage aux fémurs d’Australopithecus et de Paranthropus qu’à ceux des humains actuels. Ce résultat soutient la bipédie : il n’est pas nécessaire qu’une hanche soit identique à la nôtre pour avoir permis la marche sur deux jambes.',
+          'Une ressemblance fonctionnelle et une parenté directe sont deux propositions différentes. Des espèces peuvent partager une organisation de la hanche héritée d’un ancêtre plus ancien. Pour départager plusieurs hypothèses de parenté, il faut donc chercher d’autres caractères que ceux qui répondent à la même contrainte mécanique. Le fémur d’Orrorin éclaire l’histoire de la bipédie sans établir, à lui seul, qu’Orrorin serait plus proche d’Homo que des australopithèques.'
+        ],
+        example: {
+          statement: 'Un élève écarte la bipédie chez Orrorin parce que son fémur ne ressemble pas exactement à celui d’un humain actuel. Quel groupe de comparaison a-t-il oublié ?',
+          calculation: 'Il faut aussi comparer Orrorin à des hominines fossiles bipèdes. Sans eux, on risque de confondre une forme particulière de bipédie, la nôtre, avec toutes les formes possibles.',
+          answer: 'Les australopithèques fournissent la comparaison décisive : leur morphologie fémorale permet de reconnaître une organisation compatible avec la bipédie, distincte de celle de l’humain actuel.'
+        },
+        exercise: {
+          question: 'Si seule la partie supérieure du fémur est conservée, pourquoi peut-on discuter du fonctionnement de la hanche, mais non décrire avec la même précision le déroulement du pied ?',
+          answer: 'Le fragment conserve une partie de l’articulation de la hanche. Il ne conserve ni les articulations du pied ni une empreinte enregistrant leur action sur le sol.'
+        },
+        exercises: [
+          {
+            question: 'À quelle formation géologique sont rattachés les fémurs d’Orrorin étudiés ici ?',
+            answer: 'À la formation de Lukeino, au Kenya, vers 6 Ma.'
+          },
+          {
+            question: 'Quelle distinction anatomique faut-il faire entre la tête et le col du fémur ?',
+            answer: 'La tête est la surface qui s’articule avec le bassin ; le col relie cette tête au reste du fémur.'
+          },
+          {
+            question: 'Quelle découverte renseignerait plus directement sur la succession des appuis au sol : un nouveau fragment de hanche ou une piste de pas bien conservée ?',
+            answer: 'Une piste de pas enregistrerait la succession des appuis lors d’un déplacement. Le fragment de hanche renseignerait plutôt sur les possibilités mécaniques de l’articulation.'
+          }
+        ],
+        sources: [
+          { title: 'Pickford et al. (2002), Comptes Rendus Palevol — Bipedalism in Orrorin tugenensis revealed by its femora', url: 'https://www.sciencedirect.com/science/article/pii/S1631068302000283' },
+          { title: 'Richmond et Jungers (2008), Science — Orrorin tugenensis Femoral Morphology and the Evolution of Hominin Bipedalism', url: 'https://doi.org/10.1126/science.1154197' }
+        ]
+      }
+    },
+    {
+      id: 'paleoanthropologie-ardipithecus-kadabba',
+      title: 'Ardipithecus kadabba : comment des dents changent un classement',
+      field: 'Miocène supérieur · Moyenne vallée de l’Awash, Éthiopie · De 5,8 à 5,2 Ma environ',
+      summary: 'Suivre une révision scientifique : des fossiles initialement décrits comme une sous-espèce reçoivent un nom d’espèce après la découverte de nouvelles dents.',
+      lesson: {
+        sections: [
+          'En 2001, Yohannes Haile-Selassie décrit des fossiles de la moyenne vallée de l’Awash sous le nom Ardipithecus ramidus kadabba. Ce nom à trois termes exprime le classement alors proposé : kadabba serait une sous-espèce de ramidus. Les vestiges proviennent de plusieurs lieux et niveaux compris entre environ 5,8 et 5,2 Ma. Cet intervalle situe les découvertes disponibles ; il ne mesure ni la durée de vie d’un individu ni, à lui seul, toute la durée d’existence de l’espèce.',
+          'De nouvelles dents permettent de poser une question précise : comment la canine supérieure rencontrait-elle la prémolaire inférieure opposée ? Lors des contacts répétés entre deux dents, certaines surfaces de leur couronne s’usent. La position de ces facettes complète ce que montre la forme de la dent intacte. En 2004, Haile-Selassie, Suwa et White s’appuient sur la morphologie et l’usure pour distinguer ces fossiles d’Ardipithecus ramidus au rang d’espèce, sous le nom Ardipithecus kadabba.',
+          'Une phalange d’orteil d’environ 5,2 Ma soulève une autre question. Sa surface articulaire a été interprétée comme compatible avec un mouvement de l’orteil lors de la marche bipède. Mais cet os isolé ne conserve pas le pied entier et n’a pas été trouvé articulé aux fossiles dentaires. Il faut donc distinguer la comparaison dentaire qui motive le classement et l’argument locomoteur tiré de la phalange : une découverte peut renforcer le premier sans trancher le second.'
+        ],
+        example: {
+          statement: 'Deux étiquettes portent les noms « Ardipithecus ramidus kadabba, 2001 » et « Ardipithecus kadabba, 2004 ». Décrivent-elles une transformation biologique survenue en trois ans ?',
+          calculation: 'Les années sont celles des publications. La différence à expliquer concerne le rang taxonomique attribué par les chercheurs, et non l’âge géologique des fossiles.',
+          answer: 'Non. Entre les deux publications, de nouvelles dents ont conduit à proposer le rang d’espèce pour kadabba. Ce qui a changé est le classement scientifique.'
+        },
+        exercise: {
+          question: 'Pourquoi noter l’emplacement d’une facette d’usure plutôt que d’écrire simplement « dent usée » ?',
+          answer: 'Son emplacement aide à reconstituer le contact avec la dent opposée. Une description générale de l’usure ne permet pas de comparer aussi précisément le fonctionnement de la dentition.'
+        },
+        exercises: [
+          {
+            question: 'Quel repère est le plus ancien : 5,8 Ma ou 5,2 Ma ?',
+            answer: '5,8 Ma, puisque ces âges comptent le temps écoulé avant le présent.'
+          },
+          {
+            question: 'Quel nouveau matériel a motivé la révision publiée en 2004 ?',
+            answer: 'Des dents de la moyenne vallée de l’Awash, dont la forme et les facettes d’usure ont pu être comparées à celles d’Ardipithecus ramidus.'
+          },
+          {
+            question: 'Peut-on attribuer à un même individu toutes les pièces réunies sous le nom Ardipithecus kadabba ?',
+            answer: 'Non. Ce nom regroupe des spécimens attribués à la même espèce ; il ne signifie pas que les pièces forment un squelette individuel.'
+          }
+        ],
+        sources: [
+          { title: 'Haile-Selassie (2001), Nature — Late Miocene hominids from the Middle Awash, Ethiopia', url: 'https://www.nature.com/articles/35084063' },
+          { title: 'Haile-Selassie, Suwa et White (2004), Science — Late Miocene Teeth from Middle Awash, Ethiopia, and Early Hominid Dental Evolution', url: 'https://doi.org/10.1126/science.1092978' },
+          { title: 'Haile-Selassie et WoldeGabriel, dir. (2009), University of California Press — Ardipithecus kadabba: Late Miocene Evidence from the Middle Awash, Ethiopia', url: 'https://academic.oup.com/california-scholarship-online/book/14623' }
+        ]
+      }
+    },
+    {
+      id: 'paleoanthropologie-ardipithecus-ramidus',
+      title: 'Ardi : un pied capable de saisir et un bassin adapté à la marche',
+      field: 'Pliocène · Aramis, Éthiopie · Vers 4,4 Ma',
+      summary: 'Croiser les indices du pied, du bassin et du milieu pour comprendre pourquoi marcher au sol et se déplacer dans les arbres ne sont pas deux modes de vie incompatibles.',
+      lesson: {
+        sections: [
+          'À Aramis, le squelette partiel surnommé Ardi conserve, chez un même individu attribué à Ardipithecus ramidus, des éléments du crâne, du bassin, des membres, des mains et des pieds. Cette association permet une comparaison impossible avec des os isolés : les caractères du pied ont coexisté avec ceux du bassin. Le squelette reste incomplet ; la reconstruction des pièces endommagées doit être distinguée de ce que l’on voit directement sur les fragments.',
+          'Le gros orteil, ou hallux, s’écarte des autres orteils, une disposition favorable à la saisie d’un support. Pourtant, l’analyse du reste du pied ne le réduit pas à un organe de préhension. Lovejoy et ses collègues interprètent sa partie latérale comme capable de contribuer à la propulsion au sol. Rapprochés de la morphologie du bassin, ces caractères soutiennent une combinaison de bipédie terrestre et de déplacements arboricoles. Le gros orteil d’Ardi ne jouait donc pas nécessairement le même rôle que le nôtre à la fin du pas.',
+          'Pour restituer le milieu, l’équipe d’Aramis a étudié les restes animaux et végétaux ainsi que la composition isotopique de sols anciens et de dents. Elle en tire l’image d’un paysage comportant un couvert boisé important. Ce résultat intéresse l’étude de la bipédie : une anatomie compatible avec la marche debout est documentée dans un tel contexte. Il ne suffit toutefois pas à démontrer que la bipédie est née dans ce milieu précis ni à calculer le temps qu’Ardi passait dans les arbres.'
+        ],
+        example: {
+          statement: 'Deux dessins représentent Ardi : dans le premier, son gros orteil saisit une branche ; dans le second, l’individu prend appui au sol sur ses pieds. Faut-il nécessairement écarter l’un des dessins ?',
+          calculation: 'La capacité de préhension du gros orteil répond à la question de la saisie. Les caractères du bassin et du reste du pied apportent des informations distinctes sur l’appui terrestre.',
+          answer: 'Non. Les deux dessins peuvent illustrer des capacités compatibles, à condition de les présenter comme des reconstitutions et non comme deux comportements directement observés.'
+        },
+        exercise: {
+          question: 'Pourquoi l’association du bassin et du pied chez Ardi apporte-t-elle une information supplémentaire par rapport à deux os isolés du même âge ?',
+          answer: 'Elle établit que les deux ensembles de caractères étaient présents chez le même individu. Avec des os isolés, cette association anatomique resterait à justifier.'
+        },
+        exercises: [
+          {
+            question: 'Quel terme anatomique désigne le gros orteil ?',
+            answer: 'L’hallux.'
+          },
+          {
+            question: 'Quelles données, indépendantes de la forme du bassin, appuient la restitution du paysage d’Aramis ?',
+            answer: 'Les fossiles animaux et végétaux ainsi que les signatures isotopiques mesurées dans les sols anciens et les dents.'
+          },
+          {
+            question: 'Que faudrait-il corriger dans la phrase « Un gros orteil préhensile interdit toute bipédie » ?',
+            answer: 'La phrase fait dépendre toute la locomotion d’un seul caractère. Il faut aussi examiner le reste du pied et la façon dont le bassin soutient le corps.'
+          }
+        ],
+        sources: [
+          { title: 'White et al. (2009), Science — Ardipithecus ramidus and the Paleobiology of Early Hominids', url: 'https://doi.org/10.1126/science.1175802' },
+          { title: 'Lovejoy et al. (2009), Science — Combining Prehension and Propulsion: The Foot of Ardipithecus ramidus', url: 'https://doi.org/10.1126/science.1175832' },
+          { title: 'Gen Suwa, Musée universitaire de l’Université de Tokyo — The foot of Ardipithecus ramidus', url: 'https://www.um.u-tokyo.ac.jp/UMUTopenlab/en/library/b_48.html' }
+        ]
+      }
+    },
+    {
+      id: 'paleoanthropologie-australopitheques',
+      title: 'Les premiers australopithèques : deux espèces se sont-elles croisées dans le temps ?',
+      field: 'Pliocène · Woranso-Mille et Belohdelie, Éthiopie · Repères vers 3,9 et 3,8 Ma',
+      summary: 'Mettre à l’épreuve un scénario de remplacement entre Australopithecus anamensis et Australopithecus afarensis en confrontant deux fossiles et leurs âges.',
+      lesson: {
+        sections: [
+          'Le crâne MRD-VP-1/1, ou MRD, provient de Woranso-Mille, dans la région de l’Afar. Son contexte géologique lui donne un âge d’environ 3,8 Ma. En 2019, Haile-Selassie et ses collègues l’attribuent à Australopithecus anamensis, notamment d’après la canine et la mâchoire supérieure. L’intérêt du spécimen est de conserver aussi une grande partie de la face et de la boîte crânienne : des caractères auparavant difficiles à relier peuvent être étudiés ensemble.',
+          'Cette découverte donne un nouveau point de comparaison pour le frontal de Belohdelie, un fragment éthiopien plus ancien, daté d’environ 3,9 Ma. Le frontal est l’os qui forme notamment le front. En comparant sa morphologie à celle de MRD et d’autres australopithèques, les auteurs rattachent le fragment de Belohdelie à Australopithecus afarensis. Le résultat paraît paradoxal seulement si l’on suppose d’avance un remplacement complet : un fossile attribué à afarensis serait plus ancien qu’un fossile attribué à anamensis.',
+          'Si les deux attributions sont correctes, les intervalles d’existence des espèces se sont chevauchés. Cela fragilise le modèle selon lequel toute la population d’anamensis se serait transformée en afarensis avant de disparaître. Une autre possibilité est qu’une nouvelle lignée se soit différenciée alors que des populations de la lignée antérieure subsistaient. Les deux fossiles permettent de tester ces scénarios ; ils ne prouvent ni une rencontre entre les individus ni la filiation directe de leurs populations.'
+        ],
+        example: {
+          statement: 'Si afarensis est attesté vers 3,9 Ma et anamensis encore présent vers 3,8 Ma, quel écart sépare ces deux repères ?',
+          calculation: '3,9 − 3,8 = 0,1 Ma, soit environ 100 000 ans. Le fossile attribué à afarensis est ici le plus ancien des deux.',
+          answer: 'L’écart est d’environ 100 000 ans. Il illustre le chevauchement proposé, sans en mesurer la durée totale : aucun des deux fossiles ne date à lui seul l’apparition ou la disparition d’une espèce.'
+        },
+        exercise: {
+          question: 'Si le frontal de Belohdelie ne pouvait plus être attribué avec confiance à afarensis, quelle partie de l’argument faudrait-il revoir ?',
+          answer: 'Il faudrait revoir l’usage de ce fragment pour attester afarensis vers 3,9 Ma. Cela ne modifierait pas automatiquement l’âge géologique de MRD : la datation et l’identification sont deux résultats distincts.'
+        },
+        exercises: [
+          {
+            question: 'À quelle espèce les auteurs de la description attribuent-ils MRD ?',
+            answer: 'À Australopithecus anamensis.'
+          },
+          {
+            question: 'Deux espèces dont les périodes d’existence se chevauchent doivent-elles avoir vécu au même endroit ?',
+            answer: 'Non. Pour établir une présence locale commune, il faut aussi des indices géographiques et stratigraphiques compatibles.'
+          },
+          {
+            question: 'Le maintien d’une population ancestrale exclut-il qu’une autre population ait donné naissance à une nouvelle espèce ?',
+            answer: 'Non. Une divergence peut concerner une partie des populations sans entraîner la disparition immédiate de toutes les autres.'
+          }
+        ],
+        sources: [
+          { title: 'Haile-Selassie et al. (2019), Nature — A 3.8-million-year-old hominin cranium from Woranso-Mille, Ethiopia', url: 'https://www.nature.com/articles/s41586-019-1513-8' },
+          { title: 'Saylor et al. (2019), Nature — Age and context of mid-Pliocene hominin cranium from Woranso-Mille, Ethiopia', url: 'https://www.nature.com/articles/s41586-019-1514-7' }
+        ]
+      }
+    },
+    {
+      id: 'paleoanthropologie-empreintes-et-outils',
+      title: 'De Laetoli à Lomekwi : reconnaître un geste sans connaître son auteur',
+      field: 'Pliocène · Laetoli, Tanzanie, vers 3,66 Ma · Lomekwi 3, Kenya, vers 3,3 Ma',
+      summary: 'Comparer deux traces de comportement : une piste qui enregistre des pas et un assemblage de pierres qui conserve les effets de percussions.',
+      lesson: {
+        sections: [
+          'À Laetoli, dans le nord de la Tanzanie, des hominines ont laissé des pistes dans des cendres volcaniques humides, il y a environ 3,66 Ma. Au site G, l’alternance des empreintes enregistre une marche bipède : à la différence d’un fémur, qui renseigne sur les possibilités de mouvement, la piste conserve la trace d’un déplacement effectivement accompli. L’attribution fréquente de ces pas à Australopithecus afarensis est une proposition sur l’identité des marcheurs, distincte du constat de bipédie.',
+          'Toutes les empreintes de Laetoli ne doivent pas être traitées comme une seule piste. En 2021, McNutt et ses collègues ont réexaminé celles du site A, dont l’origine avait été discutée. Leurs comparaisons les conduisent à proposer un marcheur hominine bipède dont les appuis diffèrent de ceux du site G. C’est un argument en faveur d’une diversité de locomotion. En revanche, une différence entre pistes ne fournit pas à elle seule le nom des espèces qui les ont laissées.',
+          'À Lomekwi 3, à l’ouest du lac Turkana, ce sont les pierres qui portent la trace d’une action. Dans un niveau daté d’environ 3,3 Ma, Harmand et ses collègues décrivent notamment des blocs portant des négatifs d’enlèvement, c’est-à-dire les surfaces laissées par le détachement d’éclats. L’association des blocs, des éclats et des marques de percussion permet d’argumenter en faveur de gestes de frappe et de débitage. La conclusion porte sur l’assemblage et son contexte, pas simplement sur la présence d’une pierre au bord tranchant.',
+          'Laetoli et Lomekwi donnent deux repères de nature différente. Le premier montre des individus en déplacement ; le second documente un travail de la pierre sans identifier son auteur à l’espèce. Rien ne permet de relier directement les marcheurs tanzaniens aux tailleurs kényans. Lomekwi marque ici le passage à une question archéologique : quels gestes ont produit ces objets ? Ce repère ne fixe ni l’invention de tout outil ni le début simultané du Paléolithique dans toutes les régions.'
+        ],
+        example: {
+          statement: 'Une frise relie Laetoli, vers 3,66 Ma, à Lomekwi 3, vers 3,3 Ma, par une flèche intitulée « ces marcheurs inventent la taille ». Quelle partie de la frise peut-on conserver ?',
+          calculation: '3,66 − 3,3 = 0,36 Ma, soit un ordre de grandeur de 360 000 ans. Ce calcul classe les sites ; il ne relie pas biologiquement leurs occupants.',
+          answer: 'On peut conserver les deux lieux, les âges approximatifs et leur ordre. Il faut remplacer la flèche de filiation par deux légendes indépendantes : « marche bipède attestée » et « travail de la pierre documenté ».'
+        },
+        exercise: {
+          question: 'Un éclat isolé au bord vif et un ensemble de blocs et d’éclats découverts en place ont-ils la même valeur pour démontrer une activité de taille ?',
+          answer: 'Non. Le bord vif décrit une forme, mais n’en donne pas la cause. Dans un ensemble en place, on peut confronter les surfaces d’enlèvement, les marques de frappe et la répartition des pièces pour tester une explication technique.'
+        },
+        exercises: [
+          {
+            question: 'Que conserve une piste que ne conserve pas un os isolé du pied ?',
+            answer: 'La succession des contacts avec le sol au cours d’un déplacement précis.'
+          },
+          {
+            question: 'Dans le vocabulaire de la taille, qu’est-ce qu’un négatif d’enlèvement ?',
+            answer: 'La surface restée sur le bloc après le détachement d’un éclat.'
+          },
+          {
+            question: 'Quelle affirmation est justifiée à Lomekwi 3 : « des hominines ont travaillé la pierre » ou « on connaît l’espèce qui a travaillé la pierre » ?',
+            answer: 'L’assemblage étaye la première affirmation. Il ne contient pas de preuve permettant d’identifier avec certitude l’espèce qui a produit les pièces.'
+          }
+        ],
+        sources: [
+          { title: 'Masao et al. (2016), eLife — New footprints from Laetoli (Tanzania) provide evidence for marked body size variation in early hominins', url: 'https://doi.org/10.7554/eLife.19568' },
+          { title: 'McNutt et al. (2021), Nature — Footprint evidence of early hominin locomotor diversity at Laetoli, Tanzania', url: 'https://www.nature.com/articles/s41586-021-04187-7' },
+          { title: 'Harmand et al. (2015), Nature — 3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya', url: 'https://www.nature.com/articles/nature14464' }
+        ]
+      }
+    }
+  ]
+},
 ]
