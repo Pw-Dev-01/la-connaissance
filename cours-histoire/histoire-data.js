@@ -13174,4 +13174,257 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-langues-anciennes',
+  sortYear: -3300,
+  title: 'Langues anciennes: Aux origines du langage',
+  note: 'Six chapitres pour distinguer trois questions : depuis quand les humains utilisent-ils le langage, que disent les plus anciens écrits conservés et comment parvient-on à les lire ? Le repère de tri, vers 3300 av. J.-C., correspond aux premières tablettes comptables étudiées ici, en Mésopotamie du Sud. Il ne date ni la naissance du langage ni celle d’une première langue humaine.',
+  chapters: [
+    {
+      id: 'histoire-langage-avant-ecriture',
+      title: 'Avant l’écriture : que peut-on savoir de la parole ?',
+      field: 'Préhistoire · Archéologie des comportements symboliques',
+      summary: 'Apprendre à distinguer ce qu’un objet conserve, ce que son contexte permet de déduire et ce qu’il ne révèle pas sur la langue de ses utilisateurs.',
+      lesson: {
+        sections: [
+          'Une parole prononcée ne laisse pas de fossile. Une parure, en revanche, peut subsister longtemps après la disparition des personnes qui l’ont fabriquée et portée. Cette différence détermine ce que l’archéologie peut établir : elle étudie des gestes, des choix de matériaux et des associations d’objets, mais elle ne dispose pas, pour les périodes sans écriture, de phrases dont elle pourrait relever les mots ou analyser la grammaire.',
+          'Le programme Human Origins du Smithsonian présente des parures personnelles remontant à environ 100 000 ans. Un ornement porté sur le corps pouvait rendre visible une appartenance ou un statut. Il faut néanmoins séparer deux conclusions : reconnaître une parure est une interprétation fondée sur l’objet et son contexte ; affirmer que sa forme désignait un groupe précis exigerait de connaître une convention sociale dont le sens ne nous est pas directement accessible.',
+          'Une autre distinction sépare symbole et écriture. Une parure peut transmettre un renseignement à qui en connaît l’usage sans pour autant noter le mot qui désigne son porteur. Inversement, lorsqu’une écriture note des mots, elle donne accès à une langue déjà employée par ses utilisateurs. On peut donc dater un témoignage matériel de communication sans disposer d’une date de naissance du langage.'
+        ],
+        example: {
+          statement: 'Dans une sépulture, des perles sont disposées autour du cou. Un cartel propose : « Ce collier donnait le nom du défunt. » Quelle partie de cette interprétation faut-il justifier ?',
+          calculation: 'La position des perles appuie l’hypothèse d’un collier. Pour y lire un nom, il faudrait aussi montrer que leur disposition notait une suite de signes linguistiques et établir la valeur de ces signes.',
+          answer: 'Le port d’une parure est plausible. En revanche, rien dans la seule disposition décrite ne permet de lire un nom.'
+        },
+        exercise: {
+          question: 'Pourquoi la date d’une parure symbolique ne donne-t-elle pas celle de la première parole ?',
+          answer: 'La datation porte sur un objet et son contexte. Elle n’enregistre aucune parole et ne permet pas d’exclure des pratiques linguistiques antérieures.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence y a-t-il entre « cette parure pouvait signaler une appartenance » et « elle désignait tel groupe » ?',
+            answer: 'La première proposition avance une fonction possible. La seconde attribue un sens précis, qui demanderait un indice indépendant.'
+          },
+          {
+            question: 'Un signe visible doit-il représenter un mot pour transmettre une information ?',
+            answer: 'Non. Une convention sociale peut permettre de reconnaître un statut sans que le signe en note le nom.'
+          },
+          {
+            question: 'Que faudrait-il ajouter à la légende « le premier mot humain » placée sous une parure préhistorique ?',
+            answer: 'Il faudrait remplacer la légende : « Parure préhistorique ; sa signification précise et les mots employés par ses utilisateurs ne sont pas connus. »'
+          }
+        ],
+        sources: [
+          { title: 'Smithsonian Institution, Human Origins Program — Language & Symbols', url: 'https://humanorigins.si.edu/human-characteristics/language-symbols' },
+          { title: 'Smithsonian Institution, Human Origins Program — Behavioral Evidence', url: 'https://humanorigins.si.edu/evidence/behavior' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-tablettes-uruk',
+      title: 'Uruk : tenir un compte avant de transcrire une phrase',
+      field: 'Mésopotamie du Sud · Fin du IVe millénaire av. J.-C.',
+      summary: 'Lire les premières tablettes comme des instruments de comptabilité et comprendre pourquoi reconnaître une marchandise n’équivaut pas à retrouver son nom.',
+      lesson: {
+        sections: [
+          'Vers 3300 av. J.-C., en Mésopotamie du Sud, des scribes consignent sur l’argile des quantités et des catégories de biens. Ces tablettes, dites proto-cunéiformes, répondent notamment à une question pratique : quelle quantité de quel produit faut-il porter au compte ? Leur disposition fait partie de l’information. Pour les interpréter, il faut regarder quels signes numériques et quels signes de produits sont regroupés dans une même entrée.',
+          'Une tablette du Metropolitan Museum of Art en fournit un cas concret : ses entrées concernent notamment du malt, et le musée propose d’y reconnaître un document relatif à une distribution de grain par un grand temple. Les deux affirmations n’ont pas la même portée. Identifier le produit noté est une étape de la lecture ; déterminer l’institution responsable et la nature de l’opération est une interprétation du compte dans son ensemble.',
+          'Un compte peut être intelligible sans écrire la phrase qu’un lecteur prononcerait pour l’expliquer. Les notations archaïques étudiées ici enregistrent des biens et des nombres sans expliciter les relations grammaticales comme le ferait un récit. La distinction importe aussi pour le nom de l’écriture : « cunéiforme » renvoie à la forme en coin des traits imprimés dans l’argile, non au nom d’une langue. Les signes des premières tablettes étaient souvent tracés plutôt qu’imprimés.'
+        ],
+        example: {
+          statement: 'Dans un compte fictif, une case porte un signe numérique valant cinq et un signe de céréale. Deux lecteurs proposent « cinq unités de céréale » et « le temple a prêté cinq unités de céréale ». Quelle lecture exige un indice supplémentaire ?',
+          calculation: 'Les deux signes justifient la quantité et la catégorie de bien. La seconde proposition ajoute un acteur et qualifie l’opération de prêt, alors qu’une livraison ou un stock pourraient aussi faire l’objet d’un compte.',
+          answer: 'La lecture qui mentionne un prêt du temple exige d’autres indices. L’entrée isolée indique seulement cinq unités de la céréale identifiée.'
+        },
+        exercise: {
+          question: 'Peut-on connaître la prononciation d’un nom de produit dès que l’on a identifié ce produit sur une tablette ?',
+          answer: 'Non. Reconnaître ce qui a été compté ne suffit pas à établir la forme sonore du mot employé pour le désigner.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi conserver la disposition en cases lorsqu’on reproduit une tablette comptable ?',
+            answer: 'Elle permet de vérifier quels nombres sont associés à quels biens. Une liste continue de signes risquerait de faire perdre ces relations.'
+          },
+          {
+            question: 'Que signifie le préfixe « proto- » dans « proto-cunéiforme » ?',
+            answer: 'Il désigne ici la phase archaïque de l’écriture qui précède les formes cunéiformes ultérieures.'
+          },
+          {
+            question: 'Quelle erreur commet-on en présentant 3300 av. J.-C. comme la date de la première langue humaine ?',
+            answer: 'On transforme un repère approximatif de l’histoire régionale de l’écriture en date d’origine du langage, événement que ces tablettes ne documentent pas.'
+          }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — The Origins of Writing', url: 'https://www.metmuseum.org/essays/the-origins-of-writing' },
+          { title: 'Metropolitan Museum of Art — Tablette administrative comportant des entrées relatives au malt', url: 'https://www.metmuseum.org/art/collection/search/327385' },
+          { title: 'Metropolitan Museum of Art — Compte de Dugga et présentation des techniques cunéiformes', url: 'https://www.metmuseum.org/art/collection/search/322447' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-egyptien-hieroglyphique',
+      title: 'Égyptien ancien : quand une image note un son',
+      field: 'Égypte ancienne · Écriture hiéroglyphique, avec des exemples de l’Ancien Empire',
+      summary: 'Distinguer les signes qui notent des consonnes, ceux qui représentent un mot et ceux qui en précisent le domaine de sens.',
+      lesson: {
+        sections: [
+          'Devant un hiéroglyphe, deux questions semblent n’en faire qu’une : « Qu’est-ce qui est dessiné ? » et « Que faut-il lire ? » Elles sont pourtant distinctes. Un signe figuratif peut fonctionner comme phonogramme : le scribe l’emploie alors pour noter une ou plusieurs consonnes. Dans un autre emploi, un signe peut représenter un mot entier. Traduire chaque dessin par le nom français de l’objet figuré ferait donc disparaître une part essentielle de l’inscription : les sons de la langue égyptienne.',
+          'Le déterminatif remplit une autre fonction. Généralement placé à la fin d’un mot, il oriente le lecteur vers un domaine de sens sans ajouter de consonne à prononcer. Le répertoire pédagogique de University College London donne notamment des signes classant des mots parmi les personnes, les bâtiments ou les localités. Un déterminatif de localité aide ainsi à reconnaître un nom de lieu ; il ne fournit pas, à lui seul, le nom de cette localité.',
+          'La notation phonétique hiéroglyphique classique laisse ordinairement les voyelles non écrites. Il faut donc distinguer la translittération, qui représente les signes selon une convention savante, de la prononciation historique. Le « e » que l’on insère parfois entre des consonnes pour faciliter la lecture à voix haute est un bon exemple : il rend une suite plus facile à dire en cours, mais ne prouve pas que les anciens Égyptiens prononçaient cette voyelle à cet endroit.'
+        ],
+        example: {
+          statement: 'Dans un exemple schématique, deux mots présentent la même suite de consonnes écrites. L’un se termine par un déterminatif de personne et l’autre par un déterminatif de lieu. Qu’apprend-on ?',
+          calculation: 'La partie phonétique donne la même suite écrite. Les déterminatifs ajoutent une distinction de sens ; ils ne livrent ni des consonnes supplémentaires ni les voyelles absentes.',
+          answer: 'Le premier mot relève du domaine des personnes et le second de celui des lieux. On ne peut pas en conclure qu’ils avaient exactement la même prononciation.'
+        },
+        exercise: {
+          question: 'Comment un signe non prononcé peut-il être indispensable à l’interprétation d’un mot ?',
+          answer: 'Lorsqu’une suite de consonnes admet plusieurs lectures, le déterminatif peut écarter celles qui n’appartiennent pas au domaine de sens indiqué.'
+        },
+        exercises: [
+          {
+            question: 'Un phonogramme hiéroglyphique correspond-il toujours à une seule consonne ?',
+            answer: 'Non. Il peut en représenter une ou plusieurs.'
+          },
+          {
+            question: 'Un déterminatif de bâtiment permet-il de traduire automatiquement le mot par « maison » ?',
+            answer: 'Non. Il indique une catégorie. Il faut tenir compte des autres signes et du contexte pour identifier le mot.'
+          },
+          {
+            question: 'Pourquoi ne pas prendre la prononciation d’un mot en salle de cours pour un enregistrement de l’égyptien ancien ?',
+            answer: 'Elle peut comporter des voyelles introduites par convention moderne pour faciliter la lecture, et non attestées par l’inscription.'
+          }
+        ],
+        sources: [
+          { title: 'University College London, Digital Egypt for Universities — The System of Egyptian Hieroglyphic Writing', url: 'https://www.ucl.ac.uk/museums-static/digitalegypt/writing/system.html' },
+          { title: 'University College London, Digital Egypt for Universities — Consonnes, lecture et déterminatifs', url: 'https://www.ucl.ac.uk/museums-static/digitalegypt/writing/system1.html' },
+          { title: 'University College London, Digital Egypt for Universities — Sélection de déterminatifs', url: 'https://www.ucl.ac.uk/museums-static/digitalegypt/writing/determinatives.html' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-grec-mycenien',
+      title: 'Grec mycénien : la tablette aux trépieds met une lecture à l’épreuve',
+      field: 'Crète et Grèce continentale · Linéaire B, vers 1400–1190 av. J.-C.',
+      summary: 'Suivre le passage d’un inventaire partiellement reconnaissable à une lecture en grec, puis tester cette lecture sur un document indépendant.',
+      lesson: {
+        sections: [
+          'Les tablettes en linéaire B retrouvées notamment à Cnossos, en Crète, et à Pylos, sur le continent, combinent des signes syllabiques, des nombres et des signes désignant des biens. Avant même le déchiffrement, un dessin reconnaissable pouvait livrer une partie de l’information : à côté d’un nombre, la silhouette d’un cheval suggère que l’entrée concerne des chevaux. Elle ne dit toutefois pas dans quelle langue le scribe a écrit les groupes de signes voisins.',
+          'Pour dépasser cette limite, Alice Kober étudia les régularités internes des groupes de signes, notamment les terminaisons qui variaient alors que le début du groupe restait stable. Ce travail permettait d’examiner des relations grammaticales possibles sans attribuer d’emblée une traduction à chaque groupe. En 1952, Michael Ventris proposa une lecture du linéaire B comme notation d’une forme ancienne du grec. John Chadwick collabora ensuite avec lui à l’étude et à la publication du déchiffrement.',
+          'Une tablette de Pylos apporta en 1953 une vérification particulièrement parlante. La lecture proposée donnait « tripode », forme grecque au duel signifiant « deux trépieds » ; venaient ensuite le signe figurant un récipient à trois pieds et le nombre deux. La force de l’exemple tient à cette triple concordance : les valeurs syllabiques, la forme grammaticale et les indications comptables aboutissent à la même lecture sur un document nouvellement étudié.'
+        ],
+        example: {
+          statement: 'Sur la tablette de Pylos, quel indice vérifie précisément le duel plutôt que la seule identification d’un récipient ?',
+          calculation: 'Le dessin renseigne sur la nature de l’objet. Le duel désigne un ensemble de deux ; c’est donc la notation numérique qu’il faut comparer à la forme grammaticale.',
+          answer: 'Le nombre deux confirme la quantité exprimée par le duel. Le dessin, de son côté, confirme qu’il s’agit bien de trépieds.'
+        },
+        exercise: {
+          question: 'Pourquoi une nouvelle tablette est-elle un meilleur test que la relecture répétée du seul document ayant servi à proposer des valeurs ?',
+          answer: 'Elle vérifie que ces valeurs permettent de lire un cas qui n’a pas servi à les choisir, au lieu de simplement reproduire l’interprétation de départ.'
+        },
+        exercises: [
+          {
+            question: 'Que désignent respectivement « linéaire B » et « grec mycénien » ?',
+            answer: 'Le premier terme désigne l’écriture ; le second, la forme ancienne du grec qu’elle note.'
+          },
+          {
+            question: 'Qu’apporte l’étude de terminaisons variables avant même la traduction ?',
+            answer: 'Elle met en évidence des groupes apparentés et permet de tester l’hypothèse de variations grammaticales sans présupposer le sens des mots.'
+          },
+          {
+            question: 'Dans « deux trépieds », le nombre deux compte-t-il les pieds ou les récipients ?',
+            answer: 'Il compte les récipients. Les trois pieds caractérisent chaque objet ; ils ne constituent pas la quantité portée à l’inventaire.'
+          }
+        ],
+        sources: [
+          { title: 'Université de Cambridge, Mycenaean Epigraphy Group — The Decipherment of Linear B', url: 'https://www.classics.cam.ac.uk/research/projects/mycep/decipherment' },
+          { title: 'Université de Cambridge — Le processus de déchiffrement et la tablette aux trépieds', url: 'https://www.classics.cam.ac.uk/sites/default/files/process.pdf' },
+          { title: 'Université de Cambridge, dépôt de recherche — Reconstruction of an orthographic system: the Linear B syllabary', url: 'https://www.repository.cam.ac.uk/items/07a206ee-05d8-4cbb-a206-51c399687a7a' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-chinois-inscriptions-oraculaires',
+      title: 'Chine des Shang : distinguer la fissure, le présage et le texte',
+      field: 'Chine ancienne · Inscriptions divinatoires de la fin du IIe millénaire av. J.-C.',
+      summary: 'Examiner les plus anciens documents conservés en langue chinoise à partir de leur support, de leur usage rituel et des préoccupations de la cour.',
+      lesson: {
+        sections: [
+          'À la fin de la dynastie Shang, la cour royale pratique des consultations divinatoires sur des omoplates de bœuf et des plastrons de tortue, c’est-à-dire les parties ventrales de leurs carapaces. La collection Hopkins, conservée à Cambridge, permet d’étudier ces objets comme documents : la forme du support, ses surfaces préparées, les fissures et les inscriptions sont autant d’indices distincts. Une copie ne reproduisant que les caractères laisserait de côté une partie du déroulement du rite.',
+          'Le support était préparé en creusant des cavités sur une face. La chaleur appliquée à ces endroits provoquait des fissures visibles sur l’autre face ; le devin les interprétait dans le cadre de la consultation. Les caractères gravés près des fissures relevaient d’une autre opération : ils consignaient du langage. Une même pièce porte ainsi deux types de traces lisibles en des sens différents : le devin interprétait une fissure comme un présage ; le lecteur d’une inscription y reconnaît des mots.',
+          'Ces consultations portent notamment sur les récoltes, la chasse, les conflits ou la maladie. Elles renseignent donc à la fois sur une forme ancienne du chinois et sur ce que la cour jugeait utile de soumettre à la divination. Ces deux apports ont une limite commune : on lit un ensemble de textes sélectionnés par une pratique royale. Un sujet peu représenté sur ces supports n’était pas nécessairement absent des conversations, et un événement envisagé lors d’une consultation n’est pas, de ce seul fait, un événement survenu.'
+        ],
+        example: {
+          statement: 'Une notice indique qu’une inscription porte sur l’issue d’une chasse. Un lecteur en déduit que la chasse a réussi. Quelle information manque-t-il ?',
+          calculation: 'Le sujet de la consultation indique ce que la cour souhaitait savoir. Pour établir le résultat de la chasse, il faudrait une mention de l’issue effective ou un témoignage indépendant.',
+          answer: 'La consultation est attestée, mais son seul objet ne prouve pas le succès de l’expédition.'
+        },
+        exercise: {
+          question: 'Pourquoi ne faut-il pas transcrire chaque fissure d’un os oraculaire comme un caractère chinois ?',
+          answer: 'La fissure est une fracture provoquée puis interprétée dans le rite. Le caractère est un signe d’écriture gravé : les deux traces n’ont ni la même origine matérielle ni la même fonction.'
+        },
+        exercises: [
+          {
+            question: 'Que désigne le plastron dans la description d’une pièce oraculaire ?',
+            answer: 'La partie ventrale de la carapace de la tortue.'
+          },
+          {
+            question: 'À quoi sert l’examen des deux faces du support ?',
+            answer: 'Il permet de mettre en relation les cavités préparées pour la chauffe avec les fissures apparues sur la face opposée.'
+          },
+          {
+            question: 'Pourquoi ne pas présenter ces inscriptions comme un échantillon de toutes les conversations sous les Shang ?',
+            answer: 'Elles proviennent d’une activité particulière, la divination royale, qui sélectionnait les sujets et les formulations à conserver.'
+          }
+        ],
+        sources: [
+          { title: 'Cambridge Digital Library — Chinese Oracle Bones, collection Hopkins : fac-similés et préparation des supports', url: 'https://cudl.lib.cam.ac.uk/view/MS-CUL-00001-00155' },
+          { title: 'Université de Cambridge — Étude et numérisation des os oraculaires de la collection', url: 'https://www.cam.ac.uk/research/news/world-first-as-3000-year-old-chinese-oracle-bones-go-3d' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-pierre-de-rosette',
+      title: 'La pierre de Rosette : trois écritures pour deux langues',
+      field: 'Égypte ptolémaïque · Décret de 196 av. J.-C. et déchiffrement au XIXe siècle',
+      summary: 'Comprendre comment les versions égyptiennes et grecque d’un même décret permettent de proposer des lectures, puis de les vérifier au-delà de la pierre.',
+      lesson: {
+        sections: [
+          'La pierre de Rosette conserve des versions d’un décret de 196 av. J.-C. en l’honneur de Ptolémée V. On y distingue trois écritures : les hiéroglyphes égyptiens, l’écriture démotique et l’alphabet grec. Il ne s’agit pas pour autant de trois langues distinctes : les deux premières inscriptions relèvent de l’égyptien, tandis que la troisième est en grec. Cette distinction explique à la fois la difficulté du document et son intérêt : un même acte officiel a été formulé selon plusieurs traditions d’écriture.',
+          'Pour les savants qui étudient la pierre après sa découverte en 1799, le grec constitue le point d’appui : il permet de comprendre le sujet du décret et d’anticiper la présence de certains noms et titres dans les passages égyptiens. Il ne fournit pas un dictionnaire signe par signe. Deux versions d’un même acte peuvent ordonner les mots différemment, et un nom écrit en alphabet grec n’occupe pas nécessairement autant de signes dans une autre écriture.',
+          'Les recherches de Thomas Young puis l’avancée décisive de Jean-François Champollion en 1822 éclairent la place des signes phonétiques dans les hiéroglyphes. L’enjeu dépassait la reconnaissance du nom de Ptolémée : il fallait montrer que des valeurs sonores pouvaient aussi servir à lire des noms égyptiens dans d’autres inscriptions. C’est ce passage d’un rapprochement local à une lecture réutilisable qui distingue un déchiffrement d’une identification isolée.'
+        ],
+        example: {
+          statement: 'Un élève veut numéroter les mots de la version grecque et reporter automatiquement le sens du cinquième mot sur le cinquième groupe hiéroglyphique. Pourquoi cette méthode échoue-t-elle ?',
+          calculation: 'L’unité commune est le décret et son contenu, non la position de chaque mot. Il faut d’abord repérer des passages comparables, puis tester des correspondances précises, par exemple à partir d’un nom royal.',
+          answer: 'Le rang d’un mot ne garantit pas son équivalent dans une autre langue. C’est la cohérence de plusieurs correspondances, confirmées ailleurs, qui justifie une lecture.'
+        },
+        exercise: {
+          question: 'Comment la pierre de Rosette et la tablette aux trépieds permettent-elles de vérifier une lecture par deux voies différentes ?',
+          answer: 'À Rosette, une version en langue connue donne accès au contenu d’un texte parallèle. À Pylos, sans traduction parallèle, une forme grecque lue grâce au déchiffrement concorde avec le dessin de l’objet et sa quantité.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi « trois écritures » est-il plus exact que « trois langues » pour décrire la pierre ?',
+            answer: 'Les hiéroglyphes et le démotique y notent tous deux de l’égyptien ; la troisième écriture note le grec.'
+          },
+          {
+            question: 'À quoi correspondent les dates de 196 av. J.-C., 1799 et 1822 ?',
+            answer: 'Respectivement à la date du décret, à la découverte de la pierre de Rosette et à l’annonce par Champollion de résultats décisifs pour le déchiffrement.'
+          },
+          {
+            question: 'Quel test est plus convaincant que la seule reconnaissance d’un nom déjà attendu ?',
+            answer: 'Appliquer les valeurs proposées à une autre inscription et obtenir une lecture cohérente sans changer arbitrairement la valeur des signes.'
+          }
+        ],
+        sources: [
+          { title: 'British Museum — Room 4 Touch Tour Guide, section consacrée à la pierre de Rosette', url: 'https://www.britishmuseum.org/sites/default/files/2023-11/Room-4-Touch-Tour-Guide.pdf' },
+          { title: 'British Museum — Hieroglyphs: unlocking ancient Egypt', url: 'https://ticketing.britishmuseum.org/hieroglyphs-unlocking-ancient-egypt/52' },
+          { title: 'University College London, Digital Egypt for Universities — Fonctionnement de l’écriture hiéroglyphique', url: 'https://www.ucl.ac.uk/museums-static/digitalegypt/writing/system.html' }
+        ]
+      }
+    }
+  ]
+},
 ]
