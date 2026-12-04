@@ -12668,4 +12668,255 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-precolombienne',
+  sortYear: -21000,
+  title: 'Histoire Précolombienne: Les premiers peuples chasseurs-cueilleurs en Amérique',
+  note: 'Six chapitres sur les routes possibles du peuplement, les empreintes de White Sands, les occupations de la côte péruvienne, les grottes de Paisley, la tradition Clovis et les hauts plateaux andins. Les âges sont approximatifs. L’abréviation « cal AP » désigne les années calendaires avant le présent, comptées par convention à partir de 1950. L’année de tri, vers 21 000 avant notre ère, correspond à la borne ancienne arrondie des empreintes étudiées à White Sands, et non à une date certaine d’arrivée en Amérique.',
+  chapters: [
+    {
+      id: 'histoire-beringie-routes',
+      title: 'Béringie : comment reconstituer une route de peuplement ?',
+      field: 'Paléogéographie · Sibérie orientale, Alaska et nord-ouest du Canada · Dernière glaciation',
+      summary: 'Distinguer trois questions : où pouvait-on passer, de quelles ressources disposait-on en chemin et quels vestiges attestent que des personnes y sont effectivement passées ?',
+      lesson: {
+        sections: [
+          'Le détroit de Béring sépare aujourd’hui la Sibérie de l’Alaska. Pendant des phases froides du Pléistocène, une partie de l’eau des océans était immobilisée dans les glaces. Le niveau marin plus bas laissait à découvert une vaste plaine entre l’Asie et l’Amérique du Nord. Cette terre, qui faisait partie de la Béringie, n’était donc pas un pont étroit franchi en quelques pas. Pour les populations qui la fréquentaient, il s’agissait d’un territoire où vivre et se déplacer, plutôt que d’une frontière entre deux continents.',
+          'Atteindre l’Alaska et gagner les terres situées au sud des grandes calottes glaciaires sont deux étapes géographiquement distinctes. Pour la seconde, les chercheurs examinent notamment une voie longeant la façade pacifique et un passage intérieur entre les glaces de l’ouest canadien. Sur une carte, une bande de terrain libre de glace peut sembler praticable. Pour des voyageurs qui devaient se nourrir en chemin, une question supplémentaire se pose : quand ce terrain a-t-il porté une végétation et une faune susceptibles de fournir des ressources ?',
+          'Pedersen et ses collègues ont étudié les sédiments de lacs situés dans un secteur resserré du corridor intérieur. Du pollen, des restes visibles à l’œil nu et de l’ADN conservé dans les sédiments y documentent une végétation de steppe ainsi que la présence du bison et du mammouth vers 12 600 cal AP. Les auteurs en concluent que ce secteur n’explique pas les présences humaines déjà attestées plus au sud avant cette date. Ce résultat borne un scénario précis : il ne retrace pas, à lui seul, un voyage par la côte et n’exclut pas un usage ultérieur du corridor.'
+        ],
+        example: {
+          statement: 'Une carte indique qu’un passage est libre de glace. Un chercheur en conclut que les premiers groupes ont nécessairement suivi ce passage. Quelle étape manque dans sa démonstration ?',
+          calculation: 'Il faut d’abord comparer la date d’ouverture à celle des sites à expliquer. Il faut ensuite distinguer les indices de ressources disponibles des traces d’un déplacement humain.',
+          answer: 'La carte établit une possibilité géographique. Même un passage ouvert et pourvu en ressources reste un itinéraire hypothétique tant que des vestiges humains ne permettent pas d’en documenter l’usage.'
+        },
+        exercise: {
+          question: 'Pourquoi la mise en évidence d’une ancienne plaine entre la Sibérie et l’Alaska ne suffit-elle pas à expliquer les empreintes humaines du Nouveau-Mexique ?',
+          answer: 'La plaine explique comment des terres asiatiques et nord-américaines ont pu être reliées. Elle ne donne ni la date du déplacement des personnes qui ont laissé ces traces, ni leur trajet entre l’Alaska et le sud des glaces.'
+        },
+        exercises: [
+          {
+            question: 'Quel changement physique a fait émerger la partie de la Béringie aujourd’hui sous la mer ?',
+            answer: 'La baisse du niveau marin pendant des phases glaciaires a découvert des terres auparavant submergées.'
+          },
+          {
+            question: 'De l’ADN de bison dans un sédiment lacustre est-il une preuve directe de chasse ?',
+            answer: 'Non. Il indique la présence de l’animal dans le milieu étudié. Pour établir une chasse, il faudrait aussi des indices d’intervention humaine.'
+          },
+          {
+            question: 'Un passage devenu viable vers 12 600 cal AP pourrait-il expliquer une occupation située plus au sud dès 14 200 cal AP ?',
+            answer: 'Non, pas par un trajet qui aurait dépendu de cette ouverture tardive. En années avant le présent, 14 200 est plus ancien que 12 600.'
+          }
+        ],
+        sources: [
+          { title: 'National Park Service — Bering Land Bridge National Preserve', url: 'https://www.nps.gov/articles/bering.htm' },
+          { title: 'Pedersen et al. — Postglacial viability and colonization in North America’s ice-free corridor, Nature (2016)', url: 'https://www.nature.com/articles/nature19085' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-white-sands',
+      title: 'White Sands : dater les pas laissés sur un ancien rivage',
+      field: 'Archéologie des empreintes · Bassin de Tularosa, Nouveau-Mexique · Environ 23 000 à 21 000 cal AP',
+      summary: 'Comprendre comment une empreinte atteste un geste humain et comment la comparaison de plusieurs méthodes permet de lui attribuer un âge.',
+      lesson: {
+        sections: [
+          'À White Sands, dans l’actuel Nouveau-Mexique, des personnes ont marché sur un sol humide au bord d’un lac du bassin de Tularosa. Leurs pieds ont déformé la surface, puis des sédiments ont recouvert les creux et conservé leur forme. Une suite de pas enregistre ainsi un déplacement à l’endroit même où il s’est produit. Elle ne renseigne pas aussi directement sur la durée du séjour : traverser une rive ne signifie pas nécessairement que l’on y a établi un campement.',
+          'Comment dater un creux, qui ne contient pas en lui-même de matière organique à mesurer ? Les premières estimations reposaient sur des graines d’une plante aquatique, Ruppia cirrhosa, conservées dans les couches associées aux empreintes. Une objection portait sur la provenance du carbone : si la plante avait absorbé du carbone ancien dissous dans l’eau, sa datation au radiocarbone pouvait la faire paraître plus vieille qu’elle ne l’était. Répéter la mesure sur d’autres graines de la même plante n’aurait pas suffi à écarter ce biais.',
+          'En 2023, Pigati et ses collègues ont publié deux contrôles : la datation au radiocarbone de pollen terrestre provenant des mêmes niveaux et la datation de sédiments par luminescence stimulée optiquement. Cette seconde méthode estime le temps écoulé depuis la dernière exposition suffisante des grains minéraux à la lumière. Les résultats soutiennent l’intervalle d’environ 23 000 à 21 000 cal AP repris par l’US Geological Survey. C’est un repère de présence humaine au Nouveau-Mexique pendant le dernier maximum glaciaire, pas la date du premier pas humain sur le continent.'
+        ],
+        example: {
+          statement: 'Pour vérifier la date des graines aquatiques, une équipe hésite entre mesurer cent graines supplémentaires de la même espèce ou analyser aussi du pollen terrestre des mêmes couches. Quel choix teste le mieux l’objection liée à l’eau du lac ?',
+          calculation: 'Une grande série de graines peut donner des mesures très proches qui partagent toutes le même biais. Le pollen d’une plante terrestre permet de changer de source de carbone tout en conservant le contexte stratigraphique.',
+          answer: 'L’analyse du pollen terrestre teste plus directement cette objection. La luminescence apporte un contrôle supplémentaire parce qu’elle ne repose pas sur le carbone.'
+        },
+        exercise: {
+          question: 'Quelle différence y a-t-il entre « des personnes étaient déjà là vers cette époque » et « les premières personnes sont arrivées à cette époque » ?',
+          answer: 'La première proposition décrit ce que les traces permettent d’établir sur le site. La seconde ajoute, sans preuve fournie par ces empreintes, qu’aucune présence antérieure n’a existé.'
+        },
+        exercises: [
+          {
+            question: 'Qu’a-t-on mesuré au radiocarbone à White Sands : la forme du pied ou des matières organiques associées aux traces ?',
+            answer: 'Des matières organiques dans les couches associées aux traces, notamment des graines aquatiques et du pollen terrestre.'
+          },
+          {
+            question: 'Pourquoi faut-il noter précisément de quelle couche provient chaque échantillon ?',
+            answer: 'Parce qu’une mesure peut être exacte pour l’échantillon sans donner l’âge du passage humain si l’échantillon appartient à un autre épisode de dépôt.'
+          },
+          {
+            question: 'Une piste humaine suffit-elle à reconstituer le régime alimentaire des personnes qui l’ont laissée ?',
+            answer: 'Non. Les pas attestent leur déplacement. Il faudrait d’autres vestiges, par exemple des restes alimentaires associés à une occupation, pour étudier ce qu’elles mangeaient.'
+          }
+        ],
+        sources: [
+          { title: 'Pigati et al. — Independent age estimates resolve the controversy of ancient human footprints at White Sands, Science (2023)', url: 'https://www.usgs.gov/publications/independent-age-estimates-resolve-controversy-ancient-human-footprints-white-sands' },
+          { title: 'US Geological Survey — Fossil footprints and Ice Age ecosystems of White Sands National Park', url: 'https://pubs.usgs.gov/publication/fs20253046' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-huaca-prieta',
+      title: 'Huaca Prieta : se nourrir entre le Pacifique et la terre ferme',
+      field: 'Archéologie littorale · Côte nord du Pérou · Occupations intermittentes entre environ 15 000 et 8 000 cal AP',
+      summary: 'Lire sous un monticule plus récent les traces de séjours anciens et comprendre pourquoi les ressources du rivage comptent autant que le grand gibier dans certains récits de peuplement.',
+      lesson: {
+        sections: [
+          'À Huaca Prieta, la structure la plus visible n’est pas la première page de l’histoire du lieu. Sous le grand monticule construit par des populations plus récentes, les archéologues ont atteint des dépôts contenant des outils et des restes alimentaires. Les recherches menées sous le monticule et dans des sites voisins documentent des présences intermittentes entre environ 15 000 et 8 000 cal AP. Attribuer cet intervalle au monument lui-même reviendrait à confondre le sol sur lequel on a construit avec la construction qui l’a recouvert.',
+          'Les vestiges comprennent des restes de poissons, d’otaries et de plantes, ainsi que des galets travaillés et des fragments de fibres végétales entrelacées. Ces indices répondent à des questions différentes : les restes animaux identifient des ressources exploitées, tandis que les fibres montrent une manière de transformer une matière première. Leur réunion change le portrait des occupants. Les décrire seulement par leurs outils de pierre laisserait de côté aussi bien leur travail des végétaux que leur connaissance du littoral.',
+          'La côte pouvait être un lieu où revenir pour ses ressources, et pas seulement une voie de passage vers le sud. C’est une interprétation compatible avec la répétition des occupations et la variété des aliments retrouvés. Elle ne suppose ni que les mêmes familles aient fréquenté le lieu pendant sept millénaires, ni que tous les aliments de la séquence aient été consommés ensemble. Pour décrire un repas ou une saison de séjour, il faudrait resserrer l’analyse à un contexte bien plus court.'
+        ],
+        example: {
+          statement: 'Un cartel annonce : « Il y a 15 000 ans, les habitants construisaient le grand monticule de Huaca Prieta. » Les datations citées viennent de dépôts situés sous le monticule. Comment corriger le cartel ?',
+          calculation: 'Identifier l’événement auquel appartiennent les échantillons : ils se rattachent aux occupations anciennes du secteur, et non aux matériaux mis en place pour élever le monument.',
+          answer: 'On peut écrire : « Le secteur était déjà fréquenté il y a environ 15 000 ans. À Huaca Prieta, des couches d’occupation anciennes ont ensuite été recouvertes par un monticule. »'
+        },
+        exercise: {
+          question: 'Pourquoi la présence d’un fragment de fibres entrelacées et celle d’un os de poisson ne suffisent-elles pas, ensemble, à identifier un filet de pêche ?',
+          answer: 'Le premier vestige atteste le travail des fibres et le second la présence du poisson. Pour identifier un filet, il faudrait aussi des caractères techniques ou une association plus précise démontrant la fonction de l’objet.'
+        },
+        exercises: [
+          {
+            question: 'Que signifie « occupation intermittente » dans ce cas ?',
+            answer: 'Des séjours sont documentés à différents moments de l’intervalle, sans preuve que le lieu ait été habité sans interruption.'
+          },
+          {
+            question: 'Quel vestige corrige particulièrement bien l’image d’une population dont la technologie se serait limitée à la pierre ?',
+            answer: 'Les fragments de fibres végétales entrelacées, car ils conservent le résultat d’un travail technique sur une autre matière.'
+          },
+          {
+            question: 'Quelle différence y a-t-il entre exploiter les ressources du littoral péruvien et avoir suivi la côte depuis la Béringie ?',
+            answer: 'La première proposition porte sur les activités documentées au Pérou. La seconde porte sur un itinéraire à l’échelle continentale que ces vestiges locaux ne suffisent pas à établir.'
+          }
+        ],
+        sources: [
+          { title: 'Dillehay et al. — Simple technologies and diverse food strategies of the Late Pleistocene and Early Holocene at Huaca Prieta, Coastal Peru, Science Advances (2017)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5443642/' },
+          { title: 'Dillehay et al. — A late Pleistocene human presence at Huaca Prieta, Peru, and early Pacific Coastal adaptations, Quaternary Research (2012)', url: 'https://www.sciencedirect.com/science/article/pii/S0033589412000221' },
+          { title: 'Vanderbilt University — Northern coast of Peru was a hospitable rest stop for early Americans', url: 'https://news.vanderbilt.edu/2017/05/24/northern-coast-of-peru-was-a-hospitable-rest-stop-for-early-americans/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-paisley',
+      title: 'Paisley : reconnaître une présence humaine dans les grottes de l’Oregon',
+      field: 'Archéologie du Grand Bassin · Oregon · Présence humaine vers 14 200 cal AP',
+      summary: 'Voir comment des déjections anciennes et un objet en fibres permettent de tester une attribution humaine sans dépendre de la découverte d’une pointe de pierre.',
+      lesson: {
+        sections: [
+          'Dans les grottes de Paisley, des coprolithes, c’est-à-dire des déjections anciennes conservées, posaient deux questions : de quand dataient-ils et quel organisme les avait produits ? Une date ancienne ne suffit pas à établir une présence humaine si la déjection provient d’un animal. Inversement, détecter de l’ADN humain sur un échantillon ne suffit pas à montrer que cet ADN s’y trouvait au moment du dépôt. L’âge et l’origine doivent donc être établis séparément avant de soutenir une même conclusion.',
+          'En 2020, Shillito et ses collègues ont comparé les résultats génétiques à des biomarqueurs lipidiques, des molécules grasses dont la combinaison aide à distinguer l’origine des matières fécales. Leur étude confirme l’origine humaine de trois coprolithes antérieurs à Clovis. Elle ne valide pas pour autant toutes les attributions précédemment proposées sur la seule base de l’ADN. Ce résultat est important : corriger l’identification de certains spécimens n’oblige pas à rejeter ceux pour lesquels plusieurs indices indépendants concordent.',
+          'L’équipe a aussi daté au radiocarbone un objet en fibres de plante des marais, interprété comme un fragment possible de panier ou de natte. L’objet apporte un indice différent des coprolithes : quelqu’un a choisi et agencé ces fibres. La fonction exacte du fragment reste incertaine, mais son étude contribue à documenter la fréquentation ancienne des grottes. L’ensemble des résultats soutient une présence humaine vers 14 200 cal AP, antérieure à la fenêtre chronologique habituellement retenue pour Clovis.'
+        ],
+        example: {
+          statement: 'Un coprolithe ancien contient de l’ADN humain. Comment vérifier qu’il ne s’agit pas d’une déjection animale ayant reçu de l’ADN provenant d’un autre dépôt ?',
+          calculation: 'Comparer l’attribution génétique au profil des molécules fécales du spécimen. Une mesure supplémentaire de son âge répondrait à la question « quand ? », mais non à la question « de quelle origine ? ».',
+          answer: 'La concordance du profil lipidique avec une origine humaine renforce l’attribution. Une discordance impose de réexaminer ce spécimen plutôt que d’appliquer la même réponse à toute la grotte.'
+        },
+        exercise: {
+          question: 'Si le fragment de fibres s’avérait être une natte plutôt qu’un panier, quelle conclusion devrait changer et laquelle resterait valable ?',
+          answer: 'Il faudrait modifier l’interprétation de sa fonction. Le constat d’un travail humain des fibres resterait valable : il repose sur leur agencement, pas sur l’identification d’un récipient.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi un coprolithe animal très ancien ne suffit-il pas à dater une occupation humaine ?',
+            answer: 'Il documente la présence de l’animal. Une relation démontrée avec une activité humaine serait nécessaire pour en tirer une conclusion sur les personnes.'
+          },
+          {
+            question: 'Combien de coprolithes antérieurs à Clovis l’étude de 2020 identifie-t-elle comme humains grâce aux biomarqueurs lipidiques ?',
+            answer: 'Trois. Ce nombre désigne des spécimens étudiés, et non trois personnes nécessairement distinctes.'
+          },
+          {
+            question: 'À Paisley, que veut dire « antérieur à Clovis » ?',
+            answer: 'Il s’agit d’une comparaison de dates. Elle ne donne ni le nom que se donnaient les occupants des grottes ni leur langue.'
+          }
+        ],
+        sources: [
+          { title: 'Shillito et al. — Pre-Clovis occupation of the Americas identified by human fecal biomarkers in coprolites from Paisley Caves, Oregon, Science Advances (2020)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7363456/' },
+          { title: 'University of Oregon — Paisley Caves study uncovers a new scoop on ancient poop', url: 'https://news.uoregon.edu/content/paisley-caves-study-uncovers-new-scoop-ancient-poop' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-clovis',
+      title: 'Clovis : ce que les pointes de pierre révèlent des chasseurs',
+      field: 'Archéologie nord-américaine · Tradition Clovis · Environ 13 050 à 12 750 cal AP selon Waters, Stafford et Carlson',
+      summary: 'Identifier une tradition technique, examiner les indices de chasse aux grands mammifères et comprendre pourquoi Clovis ne marque pas le début du peuplement américain.',
+      lesson: {
+        sections: [
+          'Clovis est le nom donné par les archéologues à un ensemble de vestiges nord-américains, d’après des découvertes faites près de la ville de Clovis, au Nouveau-Mexique. Parmi les objets caractéristiques figurent des pointes de pierre à cannelure : une dépression allongée part de la base sur la face de la pièce. Ces caractères permettent de comparer des objets trouvés loin les uns des autres. Ils ne constituent pas un nom de peuple transmis par les artisans et ne permettent pas, à eux seuls, de savoir quelle langue ceux-ci parlaient.',
+          'Dans le Sud-Ouest des États-Unis, des sites comme Murray Springs, en Arizona, ont livré des vestiges associés à la grande faune. La chasse au mammouth fait bien partie des activités documentées pour Clovis. Il serait pourtant trompeur de transformer un lieu où un grand animal a été exploité en image de tous les repas d’une population. Un site de chasse répond particulièrement bien à la question « quel animal a été exploité ici ? », beaucoup moins bien à la question « de quoi ces personnes vivaient-elles pendant toute une année ? ».',
+          'Waters, Stafford et Carlson ont réexaminé les datations de contextes Clovis et proposent en 2020 un intervalle d’environ 13 050 à 12 750 cal AP. Cette estimation date une tradition archéologique à partir de sites retenus pour la qualité de leurs associations. Comparée aux empreintes de White Sands ou aux vestiges de Paisley, elle montre pourquoi « première tradition de pointes longtemps reconnue » et « première présence humaine » ne sont pas synonymes. Les pas ou les fibres peuvent attester des personnes là où aucune pointe Clovis n’est présente.'
+        ],
+        example: {
+          statement: 'Une exposition présente Paisley vers 14 200 cal AP et le début estimé de Clovis vers 13 050 cal AP. Quel écart sépare ces deux repères ?',
+          calculation: 'Les deux âges utilisent la même référence. On soustrait le plus petit du plus grand : 14 200 − 13 050 = 1 150 ans.',
+          answer: 'Le repère de Paisley précède d’environ 1 150 ans la borne ancienne proposée pour Clovis. C’est un écart entre estimations, pas la durée d’une migration entre deux sites.'
+        },
+        exercise: {
+          question: 'Deux sites éloignés livrent des pointes ressemblantes. Quelle conclusion peut-on défendre avant de disposer d’autres indices ?',
+          answer: 'Les artisans ont employé des formes ou des procédés comparables. La ressemblance mérite une enquête sur la transmission des techniques, mais elle ne démontre ni une langue commune ni le déplacement d’un groupe précis.'
+        },
+        exercises: [
+          {
+            question: 'À quelle partie d’une pointe Clovis le terme « cannelure » fait-il référence ?',
+            answer: 'À une dépression longitudinale qui part de la base de la pointe sur l’une de ses faces.'
+          },
+          {
+            question: 'Pourquoi une pointe trouvée seule en surface est-elle moins utile pour établir une chronologie qu’une pointe en place dans une couche bien datée ?',
+            answer: 'La pièce de surface conserve sa forme, mais son association avec un dépôt ou un échantillon datable est incertaine. La pièce en place peut être reliée à un contexte dont on vérifie l’âge.'
+          },
+          {
+            question: 'Qu’est-ce que la découverte de sites antérieurs à Clovis change à l’interprétation de cette tradition ?',
+            answer: 'Elle écarte Clovis comme point de départ de toute l’histoire humaine en Amérique, sans enlever aux vestiges Clovis leur valeur pour étudier la chasse et les savoir-faire de cette période.'
+          }
+        ],
+        sources: [
+          { title: 'Waters, Stafford et Carlson — The age of Clovis—13,050 to 12,750 cal yr B.P., Science Advances (2020)', url: 'https://doi.org/10.1126/sciadv.aaz0455' },
+          { title: 'National Park Service — Paleoindian, Science of the American Southwest', url: 'https://www.nps.gov/subjects/swscience/paleoindian.htm' },
+          { title: 'National Park Service — Origin of the Clovis Points', url: 'https://www.nps.gov/bela/learn/historyculture/origin-of-the-clovis-points.htm' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-andes-altitude',
+      title: 'Andes : travailler la pierre et séjourner à plus de 4 000 mètres',
+      field: 'Archéologie de haute montagne · Bassin de Pucuncho, sud du Pérou · Fin du Pléistocène',
+      summary: 'Comparer un atelier de taille et un abri sous roche pour comprendre comment les chasseurs-cueilleurs ont fréquenté la haute montagne, sans confondre visites répétées et résidence permanente.',
+      lesson: {
+        sections: [
+          'Dans le bassin andin de Pucuncho, Rademaker et ses collègues distinguent deux lieux dont les vestiges n’ont pas la même signification. L’atelier de Pucuncho se trouve à 4 355 mètres d’altitude. On y a notamment identifié deux pointes dites en queue de poisson, un type situé approximativement entre 12 800 et 11 500 ans avant le présent. Le mot « atelier » met ici l’accent sur le travail de la pierre : les déchets laissés par la taille renseignent sur une activité que l’objet terminé, s’il a ensuite été emporté, pourrait ne plus signaler sur place.',
+          'L’abri sous roche de Cuncaicha se situe à 4 480 mètres. La séquence d’occupation publiée remonte à environ 12 400 ans et comprend 21 datations antérieures à 11 500 ans. Sa valeur ne tient pas seulement à son altitude : la succession de dépôts bien conservés permet de replacer les vestiges dans le temps. Les chercheurs disposent ainsi d’un autre argument que la seule forme d’un objet pour établir que des personnes fréquentaient la haute montagne dès la fin du Pléistocène.',
+          'À cette altitude, séjourner implique notamment de composer avec le froid et la moindre disponibilité de l’oxygène. L’atelier et l’abri montrent que ces contraintes n’ont pas empêché des activités humaines précoces. Ils ne révèlent toutefois pas, à eux seuls, si chaque séjour couvrait toutes les saisons ni quelles adaptations physiologiques possédaient les occupants. Comparer Cuncaicha au littoral de Huaca Prieta permet de retenir une conclusion historique plus solide : les premiers chasseurs-cueilleurs du Pérou ont exploité des milieux très différents, sans que ces deux dossiers prouvent un trajet direct de l’un à l’autre.'
+        ],
+        example: {
+          statement: 'Un musée veut placer les 21 datations anciennes de Cuncaicha sur un schéma et inscrire sous chacune : « une année d’habitation ». Est-ce justifié ?',
+          calculation: 'Compter des datations revient à compter des échantillons mesurés. Plusieurs peuvent appartenir au même épisode, et un intervalle entre deux résultats peut comprendre des épisodes non échantillonnés.',
+          answer: 'Non. La légende correcte indique que 21 datations sont antérieures à 11 500 ans. Elles consolident la chronologie de l’abri sans livrer un décompte des années habitées.'
+        },
+        exercise: {
+          question: 'Un guide attribue à l’abri de Cuncaicha l’altitude de 4 355 mètres et les deux pointes en queue de poisson. Quelle confusion a-t-il faite ?',
+          answer: 'Il a réuni les données de deux sites voisins. Les 4 355 mètres et les deux pointes décrites se rapportent à l’atelier de Pucuncho. Cuncaicha est l’abri situé à 4 480 mètres dont la séquence remonte à environ 12 400 ans.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi les éclats abandonnés dans un atelier peuvent-ils être aussi instructifs que les pièces finies ?',
+            answer: 'Ils indiquent que la pierre a été travaillée sur place. Une pièce finie isolée pourrait, au contraire, avoir été fabriquée ailleurs puis transportée.'
+          },
+          {
+            question: 'Quel indice faudrait-il chercher pour distinguer un séjour saisonnier d’une présence à plusieurs saisons ?',
+            answer: 'Des vestiges dont la saison peut être déterminée, par exemple des restes animaux portant des indices de saison de capture, à condition qu’ils soient bien associés au niveau étudié.'
+          },
+          {
+            question: 'De White Sands à Cuncaicha, pourquoi chaque site ne répond-il pas à la même question historique ?',
+            answer: 'Une piste enregistre le passage de personnes sur une surface ; un atelier conserve les traces du travail de la pierre ; un abri stratifié permet de comparer des occupations successives. L’interprétation doit partir de ce que chaque type de vestige conserve effectivement.'
+          }
+        ],
+        sources: [
+          { title: 'Rademaker et al. — Paleoindian settlement of the high-altitude Peruvian Andes, Science (2014)', url: 'https://pubmed.ncbi.nlm.nih.gov/25342802/' },
+          { title: 'Dillehay et al. — Simple technologies and diverse food strategies of the Late Pleistocene and Early Holocene at Huaca Prieta, Coastal Peru, Science Advances (2017)', url: 'https://doi.org/10.1126/sciadv.1602778' }
+        ]
+      }
+    }
+  ]
+},
 ]
