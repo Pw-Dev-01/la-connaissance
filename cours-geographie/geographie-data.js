@@ -1,10 +1,11 @@
-window.courseCatalog = [
+﻿window.courseCatalog = [
   // BRANCHE UNIQUE : LES GRANDS FLEUVES
   {
     id: 'grands-fleuves',
     title: 'Les grands fleuves du monde : caractéristiques, fonctionnement et impacts sur les sociétés humaines',
     note: 'Dix chapitres consacrés à dix grands systèmes fluviaux du monde. Chaque chapitre étudie la localisation du fleuve, son bassin versant, son régime hydrologique, ses milieux naturels, les activités humaines liées à ses eaux et les enjeux de gestion. Les longueurs et les superficies de bassins peuvent varier selon les méthodes de mesure et les limites retenues.',
     chapters: [
+
 
       // CHAPITRE 1 : AMAZONe
       {
@@ -51,6 +52,7 @@ window.courseCatalog = [
         }
       },
 
+
       // CHAPITRE 2 : NIL
       {
         id: 'nil',
@@ -95,6 +97,7 @@ window.courseCatalog = [
           ]
         }
       },
+
 
       // CHAPITRE 3 : YANGTSE
       {
@@ -141,6 +144,7 @@ window.courseCatalog = [
         }
       },
 
+
       // CHAPITRE 4 : MISSISSIPPI-MISSOURI
       {
         id: 'mississippi-missouri',
@@ -185,6 +189,7 @@ window.courseCatalog = [
           ]
         }
       },
+
 
       // CHAPITRE 5 : CONGO
       {
@@ -231,6 +236,7 @@ window.courseCatalog = [
         }
       },
 
+
       // CHAPITRE 6 : GANGE
       {
         id: 'gange',
@@ -275,6 +281,7 @@ window.courseCatalog = [
           ]
         }
       },
+
 
       // CHAPITRE 7 : MEKONG
       {
@@ -321,6 +328,7 @@ window.courseCatalog = [
         }
       },
 
+
       // CHAPITRE 8 : DANUBE
       {
         id: 'danube',
@@ -366,6 +374,7 @@ window.courseCatalog = [
         }
       },
 
+
       // CHAPITRE 9 : VOLGA
       {
         id: 'volga',
@@ -410,6 +419,7 @@ window.courseCatalog = [
           ]
         }
       },
+
 
       // CHAPITRE 10 : PARANA
       {
@@ -457,6 +467,7 @@ window.courseCatalog = [
       }
     ]
   },
+
 
  {
   id: 'grandes-montagnes',
@@ -1172,6 +1183,7 @@ window.courseCatalog = [
     }
   ]
 },
+
 
 {
   id: 'grands-lacs',
@@ -1898,6 +1910,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'regions-polaires',
   title: 'Les régions polaires : géographie, climats, glaces et écosystèmes de l’Arctique et de l’Antarctique',
@@ -2016,6 +2029,7 @@ window.courseCatalog = [
     }
   ]
 },
+
 
 {
   id: 'zone-desertique',
@@ -2656,6 +2670,7 @@ window.courseCatalog = [
   ]
 },
 
+
  {
   id: 'oceans-mers',
   title: 'Les océans et les mers depuis leur formation',
@@ -3223,6 +3238,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'grandes-forets',
   sortYear: false,
@@ -3534,6 +3550,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'continents-actuels',
   title: 'Les cinq continents et leurs caractéristiques géographiques',
@@ -3781,6 +3798,8 @@ window.courseCatalog = [
     }
   ]
 },
+
+
 
 
 {
@@ -4064,6 +4083,8 @@ window.courseCatalog = [
 },
 
 
+
+
 {
   id: 'nord-canadien',
   title: 'Grand nord canadien',
@@ -4344,6 +4365,8 @@ window.courseCatalog = [
 },
 
 
+
+
 {
   id: 'japon',
   title: 'Japon',
@@ -4620,6 +4643,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'vietnam',
   title: 'Vietnam',
@@ -4895,6 +4919,7 @@ window.courseCatalog = [
     }
   ]
 },
+
 
  
 {
@@ -5249,6 +5274,8 @@ window.courseCatalog = [
 },
 
 
+
+
 {
   id: 'mongolie',
   title: 'Mongolie : territoires, milieux naturels, sociétés et développement',
@@ -5522,6 +5549,8 @@ window.courseCatalog = [
     }
   ]
 },
+
+
 
 
 {
@@ -5827,6 +5856,9 @@ window.courseCatalog = [
     }
   ]
 },
+
+
+
 
 
 
@@ -6199,6 +6231,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'cordillere-andes',
   sortYear: false,
@@ -6500,6 +6533,7 @@ window.courseCatalog = [
   ]
 },
 
+
 {
   id: 'armenie',
   sortYear: false,
@@ -6800,6 +6834,7 @@ window.courseCatalog = [
     }
   ]
 },
+
 
 {
   id: 'alpes',
@@ -7121,6 +7156,8 @@ window.courseCatalog = [
     }
   ]
 },
+
+
 
 
 {
@@ -8931,336 +8968,276 @@ window.courseCatalog = [
   ]
 },
 
+
 {
-  id: 'mongolie',
-  title: 'Mongolie : Le gigantisme sauvage',
-  note: 'Six chapitres de géographie physique et humaine consacrés à l’immensité du territoire mongol, aux reliefs et aux climats continentaux, aux ressources en eau, aux milieux naturels, au pastoralisme et aux transformations contemporaines. Les chiffres sont associés à leur source et à leur date lorsque celles-ci sont disponibles ; les données nationales peuvent varier selon les méthodes de mesure.',
+  id: 'islande',
+  title: 'Islande : île volcanique, paysages minéraux',
+  note: 'Six chapitres de géographie physique consacrés au cadre tectonique, au volcanisme, aux roches et aux reliefs, aux glaciers, aux eaux, au climat et aux milieux naturels islandais. Les chiffres de superficie glaciaire sont datés, car les glaciers évoluent. Les phénomènes volcaniques et glaciaires sont décrits à partir de sources institutionnelles et scientifiques.',
   chapters: [
     {
-      id: 'mongolie-territoire-reliefs',
-      title: 'Un territoire immense au cœur de l’Asie',
-      field: 'Géographie physique · Localisation, frontières et grands ensembles de relief',
-      summary: 'Situer la Mongolie entre la Russie et la Chine, comprendre son enclavement et lire l’organisation de ses montagnes, plateaux, bassins et grandes plaines.',
+      id: 'islande-cadre-tectonique',
+      title: 'Une île au cœur de la dorsale médio-atlantique',
+      field: 'Géographie physique · Tectonique des plaques et formation de l’Islande',
+      summary: 'Expliquer pourquoi l’Islande est l’un des rares endroits où une dorsale océanique active est visible à l’air libre, et comment cette situation structure son relief.',
       lesson: {
         sections: [
-          'La Mongolie est un État d’Asie centrale et orientale, entièrement enclavé entre la Fédération de Russie au nord et la Chine au sud. Elle ne possède aucun accès direct à une mer ouverte, ce qui contribue à son éloignement des grandes influences océaniques et complique certains échanges. Le National Digital Atlas of Mongolia indique une superficie de 1 564 116 km² et une frontière terrestre totale de 8 252,6 km. La frontière avec la Chine représente 4 709,6 km et celle avec la Russie 3 543 km. Ces valeurs décrivent un territoire très étendu, mais faiblement peuplé à l’échelle de sa superficie. L’enclavement ne signifie pas isolement absolu : les routes, les chemins de fer et les postes frontaliers relient le pays à ses deux voisins, qui jouent un rôle majeur dans ses échanges.',
-          'Le relief mongol est loin de se réduire à une plaine uniforme. L’ouest est dominé par l’Altaï mongol, prolongé vers le sud-est par le Gobi-Altaï. Ces ensembles montagneux comprennent des sommets élevés, des vallées et des bassins intramontagnards. Le point culminant national est le pic Khüiten, dans le massif de l’Altaï, à 4 374 m selon l’Atlas numérique national. Au centre se trouvent notamment les monts Khangai, tandis que les monts Khövsgöl occupent le nord et les monts Khentii le nord-est. Ces reliefs organisent les précipitations, les écoulements, les sols et la répartition des formations végétales. Ils constituent aussi des barrières et des couloirs naturels qui influencent les déplacements humains et animaux.',
-          'À l’est, le paysage s’ouvre sur de vastes steppes et des plaines ondulées, notamment dans la région de Dornod. Au sud, le Gobi est un vaste ensemble aride composé de plateaux, de montagnes basses, de dépressions, de plaines caillouteuses et de secteurs sableux. Il ne faut donc pas le représenter comme une mer continue de dunes : les dunes n’en sont qu’un élément parmi d’autres. L’altitude moyenne nationale est élevée, autour de 1 580 m selon l’Atlas numérique national, et plus de 80 % du territoire se situe au-dessus de 1 000 m. L’association de l’altitude, de l’éloignement des océans et de la latitude explique une partie des contrastes climatiques du pays.',
-          'La position de transition entre la taïga sibérienne au nord et les régions désertiques d’Asie centrale au sud donne à la Mongolie une grande diversité de paysages sur un même territoire. Du nord au sud, on passe progressivement de milieux froids et relativement humides à des steppes sèches et à des espaces désertiques. D’ouest en est, l’altitude et la structure des reliefs changent également. Cette diversité explique pourquoi une description générale du climat ou de la végétation mongole doit toujours être nuancée selon les régions et l’altitude.'
+          'L’Islande se situe dans l’Atlantique Nord, à proximité du cercle polaire arctique. Son originalité géologique tient à sa position sur la dorsale médio-atlantique, une limite divergente où la plaque nord-américaine et la plaque eurasienne s’écartent. La plupart des dorsales océaniques se trouvent sous la mer ; en Islande, une partie de cette zone de divergence traverse les terres émergées. L’île permet donc d’observer directement des formes associées à l’ouverture progressive d’un domaine océanique. La limite n’est pas une ligne unique et simple : elle se répartit en zones de rift, fractures, failles et systèmes volcaniques dont la localisation et l’activité varient au cours du temps.',
+          'L’écartement des plaques favorise la remontée de matériaux chauds du manteau et la production de magma par décompression. En se refroidissant, ce magma construit de nouvelles roches, principalement basaltiques, et participe à l’édification du plancher volcanique islandais. La présence d’un point chaud, ou panache mantellique, sous la région islandaise est également retenue dans les modèles géologiques pour expliquer l’apport thermique et magmatique particulièrement important. Le fonctionnement de l’île résulte donc de la combinaison d’une dorsale active et d’une alimentation mantellique renforcée ; il serait inexact de réduire le volcanisme islandais à une seule de ces causes.',
+          'Les zones volcaniques actives traversent principalement l’île du sud-ouest au nord-est, avec plusieurs segments et zones de transfert. Les failles normales et les fissures témoignent de l’extension de la croûte. Dans certains secteurs, le sol peut se déformer lors de mouvements magmatiques ou tectoniques. Les séismes sont associés à ces réajustements, mais leur présence ne signifie pas automatiquement qu’une éruption est imminente. La répartition des reliefs, des volcans et des champs géothermiques s’explique ainsi par une dynamique profonde qui continue de transformer l’île.',
+          'La croûte islandaise est jeune à l’échelle géologique. Selon l’Institut des sciences naturelles d’Islande, les roches de socle les plus anciennes actuellement visibles à la surface ont environ 16 millions d’années. Cette ancienneté reste faible comparée à celle de nombreux ensembles continentaux. L’île n’est pas un fragment ancien de continent : elle s’est construite par accumulation de produits volcaniques au voisinage d’une limite de plaques. Cette construction progressive explique la grande place des roches magmatiques et la jeunesse de nombreux paysages.'
         ],
         example: {
-          statement: 'L’Atlas numérique national indique une superficie de 1 564 116 km². Quelle est la conséquence géographique essentielle de l’absence de littoral ?',
-          calculation: 'Un État enclavé ne possède pas de côte maritime ouverte. Pour accéder aux ports maritimes, ses marchandises doivent donc transiter par le territoire d’États voisins.',
-          answer: 'La Mongolie dépend de corridors de transport terrestres et de la coopération avec ses voisins pour accéder aux ports et aux marchés maritimes. Cela constitue une contrainte géographique, sans empêcher les échanges internationaux.'
+          statement: 'L’Islande est traversée par une limite divergente entre les plaques nord-américaine et eurasienne. Quel processus tectonique caractérise cette limite ?',
+          calculation: 'Une limite divergente correspond à un écartement de plaques. La remontée du manteau et la fusion partielle par décompression peuvent produire du magma qui se solidifie et forme de la nouvelle croûte.',
+          answer: 'Les plaques s’écartent. Le magma issu du manteau peut remonter, puis se refroidir et contribuer à former de nouvelles roches dans la zone de rift.'
         },
         exercise: {
-          question: 'Pourquoi est-il inexact de présenter la Mongolie comme un pays entièrement plat et couvert de dunes ?',
-          answer: 'Parce que le territoire comprend de hauts massifs montagneux, des plateaux, des bassins, des plaines herbeuses, des steppes et des secteurs désertiques. Les dunes ne représentent qu’une partie des paysages du Gobi.'
+          question: 'Pourquoi la position de l’Islande sur la dorsale médio-atlantique est-elle essentielle pour comprendre sa géographie ?',
+          answer: 'Parce que cette limite divergente explique l’extension de la croûte, la présence de fissures et de zones volcaniques, ainsi que la construction continue d’une grande partie du relief islandais.'
         },
         exercises: [
           {
-            question: 'Quels sont les deux pays qui entourent la Mongolie ?',
-            answer: 'La Russie au nord et la Chine au sud.'
+            question: 'Quelles sont les deux grandes plaques tectoniques qui s’écartent au niveau de l’Islande ?',
+            answer: 'La plaque nord-américaine et la plaque eurasienne.'
           },
           {
-            question: 'Quel est le point culminant de la Mongolie selon le National Digital Atlas of Mongolia ?',
-            answer: 'Le pic Khüiten, dans l’Altaï mongol, à 4 374 m.'
+            question: 'Une dorsale médio-océanique est-elle une limite convergente ou divergente ?',
+            answer: 'Une limite divergente : les plaques s’éloignent l’une de l’autre.'
           },
           {
-            question: 'Quel grand ensemble naturel occupe une partie importante du sud du pays ?',
-            answer: 'Le Gobi, qui associe déserts, steppes arides, plateaux, dépressions et montagnes basses.'
+            question: 'La seule présence d’un séisme permet-elle d’affirmer qu’une éruption va se produire ?',
+            answer: 'Non. Un séisme peut être lié à différents mouvements tectoniques ou magmatiques ; son interprétation exige d’autres observations et une analyse scientifique.'
           }
         ],
         sources: [
-          {
-            title: 'National Digital Atlas of Mongolia — Geographical Location, Physical Geography',
-            url: 'https://www.mongolianatlas.ac.mn/en/atlas/general'
-          },
-          {
-            title: 'National Digital Atlas of Mongolia — Natural Resources',
-            url: 'https://www.mongolianatlas.ac.mn/en/atlas/nature'
-          },
-          {
-            title: 'FAO — General Introduction to Mongolia',
-            url: 'https://www.fao.org/4/w8302e/w8302e03.htm'
-          }
+          { title: 'UNESCO — Vatnajökull National Park: Dynamic Nature of Fire and Ice', url: 'https://whc.unesco.org/en/list/1604/' },
+          { title: 'Natural Science Institute of Iceland — Geomorphology', url: 'https://www.natt.is/en/geology/geomorphology' },
+          { title: 'Natural Science Institute of Iceland — Geology', url: 'https://www.natt.is/en/geology' },
+          { title: 'Natural Science Institute of Iceland — Geological maps', url: 'https://www.natt.is/en/resources/geospatial-data/geological-maps' }
         ]
       }
     },
     {
-      id: 'mongolie-climat-continental',
-      title: 'Un climat continental aux contrastes extrêmes',
-      field: 'Géographie climatique · Continentalité, températures, précipitations et changement climatique',
-      summary: 'Expliquer les amplitudes thermiques, la faiblesse et l’inégale répartition des précipitations, ainsi que les évolutions climatiques observées.',
+      id: 'islande-volcanisme',
+      title: 'Le volcanisme islandais et la construction des paysages',
+      field: 'Géographie physique · Volcanisme, éruptions et formes volcaniques',
+      summary: 'Comprendre la diversité des systèmes volcaniques, des coulées basaltiques, des cratères, des fissures et des éruptions sous-glaciaires.',
       lesson: {
         sections: [
-          'La Mongolie possède un climat fortement continental. Son éloignement des océans limite l’apport régulateur de l’humidité maritime : les hivers sont très froids, les étés peuvent être chauds et les écarts de température entre saisons sont importants. L’altitude élevée renforce le froid dans de nombreuses régions. Les conditions ne sont toutefois pas identiques partout : les vallées et les bassins peuvent connaître des inversions thermiques, les montagnes modifient les précipitations et le sud désertique présente des caractéristiques différentes du nord forestier. Il faut donc distinguer les tendances nationales des situations locales.',
-          'La quatrième communication nationale de la Mongolie à la Convention-cadre des Nations unies sur les changements climatiques, publiée en avril 2024, décrit de forts contrastes saisonniers. Elle indique pour les saisons des plages de températures moyennes très différentes selon les régions et les altitudes. Le document rapporte également un minimum absolu de température de −55,3 °C enregistré à Zuun gobi, dans la province d’Uvs, le 31 décembre 1976. Il s’agit d’un record observé dans une station et non d’une température habituelle de l’ensemble du pays. Les valeurs extrêmes doivent toujours être replacées dans leur contexte géographique et statistique.',
-          'Les précipitations sont généralement faibles et leur répartition est très inégale. Les régions montagneuses du nord et de l’ouest reçoivent davantage d’humidité que les régions méridionales du Gobi. La majeure partie des précipitations tombe pendant la saison chaude, ce qui concentre la croissance des plantes et la recharge de nombreux cours d’eau sur une période relativement courte. Cette saisonnalité rend les écosystèmes pastoraux sensibles à la succession des conditions météorologiques : un été sec peut réduire la disponibilité de l’herbe et du fourrage pour l’hiver. Les moyennes annuelles ne suffisent donc pas à décrire les risques ; la date des pluies, leur intensité et leur répartition locale comptent également.',
-          'Le réchauffement climatique est documenté dans la communication nationale de 2024. Sur la période 1940–2022, le rapport estime que la température hivernale moyenne a augmenté d’environ 3,2 °C et la température estivale d’environ 1,6 °C. Ces valeurs correspondent à des tendances calculées sur une période et selon une méthode données ; elles ne signifient pas que chaque hiver ou chaque été est systématiquement plus chaud que le précédent. Le réchauffement modifie aussi les sols gelés, les glaciers, la disponibilité de l’eau et les conditions des pâturages. Il peut aggraver certains risques, notamment lorsqu’il se combine à des sécheresses, à une forte pression pastorale ou à une mauvaise préparation des troupeaux.'
+          'Le volcanisme islandais est lié à la dorsale médio-atlantique et à l’apport mantellique associé au point chaud. L’Institut des sciences naturelles d’Islande recense environ 41 systèmes volcaniques considérés comme actifs, en incluant les systèmes sous-marins. Ce nombre dépend de la définition et de la délimitation retenues pour un système volcanique ; il ne signifie pas que 41 volcans sont en éruption simultanément. Un système comprend généralement un volcan central et un ensemble de fissures éruptives, parfois accompagné d’un champ géothermique. Les éruptions peuvent se produire au niveau du volcan central ou le long des fissures.',
+          'Le basalte est la roche volcanique dominante. Un magma basaltique est généralement relativement fluide : sur la terre ferme, il peut s’écouler et former des coulées étendues, des champs de lave et des édifices volcaniques aux pentes souvent faibles. Les éruptions fissurales peuvent produire de longues rangées de cratères et de vastes nappes de lave. D’autres magmas, notamment rhyolitiques, sont plus riches en silice et plus visqueux ; selon leur teneur en gaz et les conditions de mise en place, ils peuvent être associés à des éruptions plus explosives et à la formation de dépôts fragmentaires.',
+          'L’eau modifie fortement le style éruptif. Lorsqu’un magma entre en contact avec de l’eau, notamment sous un glacier ou dans un milieu marin, la vaporisation rapide de l’eau peut fragmenter le magma et produire des cendres et autres matériaux pyroclastiques. Les éruptions sous-glaciaires peuvent construire des reliefs particuliers, comme des crêtes de hyaloclastite et des montagnes tabulaires appelées tuyas lorsque leur morphologie résulte d’une éruption sous une épaisse couverture de glace. Ces formes renseignent sur l’interaction entre activité volcanique et glaciation passée.',
+          'Surtsey, au sud de l’Islande, illustre la naissance d’une île volcanique lors d’une éruption sous-marine commencée en 1963. L’éruption a d’abord été fortement influencée par l’interaction entre le magma et l’eau de mer, puis les conditions ont évolué à mesure que l’édifice émergé se développait. Surtsey constitue également un laboratoire naturel pour étudier la colonisation d’un milieu nouvellement formé par les organismes vivants. Cet exemple rappelle que le volcanisme ne construit pas seulement des reliefs : il crée aussi de nouveaux substrats et de nouveaux milieux écologiques.',
+          'Le volcanisme présente des risques pour les sociétés et les infrastructures. Les dangers varient selon le type d’éruption et le contexte : coulées de lave, retombées de cendres, émissions de gaz, perturbations des transports, ou fonte de glace pouvant provoquer des crues glaciaires soudaines. Il faut distinguer l’aléa, qui correspond à un phénomène potentiellement dangereux, de l’exposition et de la vulnérabilité des populations et des équipements. La surveillance scientifique repose notamment sur les observations sismiques, géodésiques, géochimiques et satellitaires ; aucune observation isolée ne permet de prévoir avec certitude le déroulement d’une éruption.'
         ],
         example: {
-          statement: 'Le rapport national de 2024 estime une hausse de 3,2 °C de la température hivernale moyenne entre 1940 et 2022. Comment interpréter correctement ce chiffre ?',
-          calculation: 'Il s’agit d’une variation de moyenne calculée sur une longue période, et non d’une hausse annuelle constante ni d’une prévision pour une localité particulière.',
-          answer: 'Ce chiffre indique une tendance au réchauffement des hivers à l’échelle de la Mongolie sur la période étudiée. Il ne permet pas, à lui seul, de prévoir la température d’un hiver donné.'
+          statement: 'Deux éruptions se produisent dans des contextes différents : l’une sur un terrain sec, l’autre sous un glacier. Pourquoi leurs produits peuvent-ils être différents ?',
+          calculation: 'Sur terrain sec, une lave basaltique fluide peut s’écouler et se solidifier en coulée. Sous un glacier, l’eau issue de la glace peut entrer en contact avec le magma et favoriser sa fragmentation.',
+          answer: 'Le contexte sous-glaciaire favorise les interactions entre magma et eau, susceptibles de produire des matériaux fragmentés et des roches comme la hyaloclastite. Sur terrain sec, une lave basaltique peut plus facilement former une coulée.'
         },
         exercise: {
-          question: 'Pourquoi le climat continental mongol peut-il produire à la fois des hivers très froids et des étés chauds ?',
-          answer: 'L’éloignement des océans réduit leur effet modérateur. La forte continentalité favorise de grandes amplitudes saisonnières, auxquelles s’ajoutent les effets de l’altitude et du relief.'
+          question: 'Comment l’interaction entre un volcan et un glacier peut-elle modifier à la fois le relief et les risques naturels ?',
+          answer: 'Elle peut produire des roches et des reliefs glaciovolcaniques, tandis que la chaleur de l’éruption peut faire fondre de la glace et provoquer une crue glaciaire soudaine appelée jökulhlaup.'
         },
         exercises: [
           {
-            question: 'Quel facteur géographique majeur explique la forte continentalité de la Mongolie ?',
-            answer: 'Son éloignement des océans et l’absence de littoral.'
+            question: 'Quelle roche volcanique domine largement le socle islandais ?',
+            answer: 'Le basalte.'
           },
           {
-            question: 'Quel organisme international reçoit la quatrième communication nationale mongole publiée en 2024 ?',
-            answer: 'La Convention-cadre des Nations unies sur les changements climatiques (CCNUCC / UNFCCC).'
+            question: 'Qu’appelle-t-on un système volcanique ?',
+            answer: 'Un ensemble de structures volcaniques généralement associées à une même organisation magmatique, comprenant souvent un volcan central et des fissures éruptives.'
           },
           {
-            question: 'Pourquoi une moyenne nationale des précipitations peut-elle masquer des différences importantes ?',
-            answer: 'Parce que les montagnes du nord et de l’ouest sont généralement plus humides que les régions arides du sud, et que les pluies sont saisonnières.'
+            question: 'Pourquoi une éruption sous-glaciaire peut-elle provoquer une crue soudaine ?',
+            answer: 'La chaleur volcanique peut faire fondre rapidement de la glace ; l’eau accumulée sous le glacier peut ensuite être libérée brutalement.'
           }
         ],
         sources: [
-          {
-            title: 'UNFCCC — Fourth National Communication of Mongolia (2024)',
-            url: 'https://unfccc.int/sites/default/files/resource/MONGOLIA%20FOURTH%20NC%202024.pdf'
-          },
-          {
-            title: 'National Digital Atlas of Mongolia — Geographical Location, Physical Geography',
-            url: 'https://www.mongolianatlas.ac.mn/en/atlas/general'
-          },
-          {
-            title: 'FAO — General Introduction to Mongolia',
-            url: 'https://www.fao.org/4/w8302e/w8302e03.htm'
-          }
+          { title: 'Natural Science Institute of Iceland — Volcanic activity', url: 'https://www.natt.is/en/geology/volcanic-activity' },
+          { title: 'Vatnajökull National Park — Geology', url: 'https://www.vatnajokulsthjodgardur.is/en/nature--history/geology' },
+          { title: 'UNESCO — Vatnajökull National Park: Dynamic Nature of Fire and Ice', url: 'https://whc.unesco.org/en/list/1604/' },
+          { title: 'Natural Science Institute of Iceland — Rocks', url: 'https://www.natt.is/en/geology/bedrock/rocks' }
         ]
       }
     },
     {
-      id: 'mongolie-eaux-hydrologie',
-      title: 'L’eau : une ressource rare et inégalement répartie',
-      field: 'Géographie hydrologique · Bassins versants, lacs, fleuves, glaciers et eaux souterraines',
-      summary: 'Comprendre les trois grands bassins de drainage, le rôle des lacs et des glaciers et les tensions liées à la disponibilité de l’eau.',
+      id: 'islande-roches-reliefs',
+      title: 'Les roches, les sols et les grands reliefs minéraux',
+      field: 'Géographie physique · Géologie, lithologie et géomorphologie',
+      summary: 'Identifier les principales roches islandaises et expliquer la formation des champs de lave, plateaux, montagnes de tuf, dépôts et plaines sableuses.',
       lesson: {
         sections: [
-          'La Mongolie est un pays relativement pauvre en eau disponible dans de nombreuses régions, malgré la présence de grands lacs et de cours d’eau. Les ressources sont très inégalement réparties : les montagnes et les régions septentrionales et occidentales concentrent une part importante des eaux de surface, tandis que le centre, le sud et le sud-est sont plus arides. La quatrième communication nationale de la Mongolie (2024) rappelle que les précipitations constituent la source de renouvellement des eaux de surface et des eaux souterraines. Dans un climat sec, une évaporation élevée et des pluies irrégulières rendent les ressources particulièrement vulnérables aux variations climatiques.',
-          'Le réseau hydrographique mongol appartient à trois grands ensembles de drainage. Au nord, certains cours d’eau rejoignent le bassin de l’océan Arctique par le système de la Selenga et du lac Baïkal. À l’est et au nord-est, des cours d’eau s’inscrivent dans le bassin du Pacifique, notamment par les systèmes de l’Amour et de l’Argoun. Une grande partie du territoire appartient toutefois à des bassins endoréiques d’Asie centrale : les eaux s’écoulent vers des lacs ou des dépressions intérieures sans rejoindre l’océan. La communication nationale de 2024 estime que 68 % du territoire relève du bassin de drainage intérieur d’Asie centrale, contre 20,5 % pour le bassin arctique et 11,5 % pour le bassin pacifique.',
-          'Les grands cours d’eau comprennent notamment la Selenga, l’Orkhon, la Tuul, la Kherlen et l’Onon. Les lacs Khövsgöl, Uvs, Khyargas et Buir constituent d’autres éléments importants du paysage hydrologique. Le lac Khövsgöl, au nord, est un grand réservoir d’eau douce et un milieu écologique remarquable. Selon l’UNESCO, 96 rivières et ruisseaux se jettent dans ce lac et un seul cours d’eau, l’Eg, en sort. Ce fonctionnement contribue à un renouvellement relativement lent de ses eaux. Il illustre le rôle des lacs dans les équilibres hydrologiques et écologiques du pays.',
-          'Les glaciers et le pergélisol des montagnes participent au fonctionnement hydrologique, notamment en stockant temporairement de l’eau sous forme solide ou dans des sols gelés. Leur évolution peut modifier les débits saisonniers et la disponibilité de l’eau en aval. Les eaux souterraines jouent également un rôle essentiel pour l’alimentation humaine, les activités minières et l’abreuvement du bétail, surtout dans les régions où les eaux de surface sont rares ou saisonnières. L’OCDE souligne en 2025 le poids important des eaux souterraines dans les usages, alors qu’elles ne représentent qu’une faible part du stock total estimé. Cela rend nécessaire une gestion prudente des prélèvements, de la qualité de l’eau et des besoins concurrents des villes, des activités économiques et des éleveurs.'
+          'Le socle islandais est constitué principalement de roches magmatiques, c’est-à-dire de roches issues du refroidissement d’un magma. Les roches volcaniques, formées en surface, dominent les affleurements. Le basalte est particulièrement répandu ; on trouve également des roches plus riches en silice, comme la rhyolite, ainsi que des roches plutoniques formées en profondeur, par exemple le gabbro. Les roches sédimentaires ne représentent qu’une part minoritaire du volume de l’île, estimée par l’Institut des sciences naturelles d’Islande à environ 8 à 10 %. Les roches et leurs minéraux permettent de reconstituer les conditions de formation et l’histoire des systèmes volcaniques.',
+          'Les champs de lave constituent l’un des paysages les plus caractéristiques. Une coulée se refroidit en surface et peut former une croûte solide tandis que la lave continue parfois à circuler en dessous. Après refroidissement, le terrain peut être rugueux, fracturé, crevassé ou localement couvert de débris. La végétation colonise progressivement ces surfaces, mais son installation dépend de l’âge de la lave, de l’humidité, du climat, de la stabilité du substrat et des apports de matière organique. Les mousses et les lichens jouent souvent un rôle pionnier dans certains milieux, sans que toutes les coulées présentent le même degré de colonisation.',
+          'Les paysages minéraux ne sont pas uniquement volcaniques. Les glaciers arrachent, transportent et déposent des matériaux, produisant des moraines, des vallées remodelées, des lacs de marge glaciaire et des plaines d’épandage. Les rivières transportent ensuite sables et graviers et peuvent inciser des gorges ou déplacer leurs chenaux. Les vents peuvent remobiliser les particules fines dans les espaces ouverts. Les dépôts superficiels islandais comprennent notamment des tills glaciaires, des sédiments fluviatiles, des matériaux de pente et des dépôts associés aux crues glaciaires.',
+          'Les sandurs sont de vastes plaines d’épandage constituées de sédiments transportés par les eaux glaciaires. Ils se développent notamment en aval des glaciers et peuvent être remodelés par les crues issues de vidanges de lacs sous-glaciaires ou de fortes fontes. Leur surface est souvent parcourue par des chenaux multiples qui se divisent et se rejoignent. Les dépôts peuvent être renouvelés ou déplacés au cours des épisodes de crue, ce qui rend ces plaines particulièrement dynamiques. Le Skeiðarársandur, au sud du Vatnajökull, est un exemple important de paysage façonné par les eaux glaciaires.',
+          'Les sols islandais sont souvent influencés par les matériaux volcaniques, notamment les cendres. Leur développement dépend de la nature des dépôts, du climat, de la végétation et des processus d’érosion. Dans certains secteurs, les sols peuvent être fragiles et sensibles à l’érosion éolienne ou hydrique, en particulier lorsque la couverture végétale est faible. Il serait toutefois inexact de décrire toute l’Islande comme un désert minéral : les paysages varient fortement entre hauts plateaux, vallées, zones côtières, champs de lave, prairies et secteurs humides.'
         ],
         example: {
-          statement: 'La communication nationale de 2024 attribue 68 % du territoire mongol au bassin de drainage intérieur d’Asie centrale. Que signifie « bassin endoréique » ?',
-          calculation: 'Dans un bassin endoréique, les eaux de surface ne s’écoulent pas vers un océan. Elles peuvent rejoindre un lac, une zone humide ou une dépression où elles s’évaporent ou s’infiltrent.',
-          answer: 'Une grande partie des eaux de cette zone reste à l’intérieur du continent. C’est pourquoi les lacs et les dépressions intérieures sont des éléments majeurs de la géographie de l’eau en Mongolie.'
+          statement: 'Une plaine située en aval d’un glacier contient des sables et des graviers déposés par des eaux de fonte. Quel type de paysage peut-elle former ?',
+          calculation: 'Les eaux glaciaires transportent des sédiments, puis les déposent lorsque leur vitesse et leur capacité de transport diminuent. Des chenaux peuvent se déplacer et se ramifier sur la plaine.',
+          answer: 'Il s’agit d’un sandur, une plaine d’épandage proglaciaire construite par les eaux de fonte et parfois remodelée par des crues glaciaires.'
         },
         exercise: {
-          question: 'Pourquoi la présence de grands lacs ne signifie-t-elle pas que l’eau est abondante partout en Mongolie ?',
-          answer: 'Les ressources sont spatialement concentrées, les précipitations sont faibles dans plusieurs régions et les distances entre les points d’eau sont importantes. La disponibilité locale dépend aussi de la saison, de la qualité et des usages.'
+          question: 'Pourquoi les paysages islandais ne peuvent-ils pas être expliqués uniquement par le volcanisme ?',
+          answer: 'Parce que les glaciers, les rivières, les vagues, le gel et le vent érodent, transportent et déposent également des matériaux. Le relief résulte de l’action combinée de ces processus.'
         },
         exercises: [
           {
-            question: 'Quels sont les trois grands ensembles de drainage de la Mongolie ?',
-            answer: 'Le bassin de l’océan Arctique, le bassin de l’océan Pacifique et le bassin intérieur d’Asie centrale.'
+            question: 'Quelle est la roche volcanique la plus répandue en Islande ?',
+            answer: 'Le basalte.'
           },
           {
-            question: 'Qu’est-ce qu’un bassin endoréique ?',
-            answer: 'Un bassin dont les eaux ne rejoignent pas directement l’océan et s’accumulent dans des lacs ou des dépressions intérieures.'
+            question: 'Qu’est-ce qu’une moraine ?',
+            answer: 'Un dépôt de matériaux transportés puis abandonnés par un glacier.'
           },
           {
-            question: 'Quel cours d’eau sort du lac Khövsgöl selon l’UNESCO ?',
-            answer: 'La rivière Eg.'
+            question: 'Comment se forme un sandur ?',
+            answer: 'Par le dépôt de sédiments transportés par les eaux de fonte glaciaire, souvent dans un réseau de chenaux changeants.'
           }
         ],
         sources: [
-          {
-            title: 'OECD — Water Demand Management in Mongolia (2025), section on water resources',
-            url: 'https://www.oecd.org/en/publications/2025/04/water-demand-management-in-mongolia_1f3ff26f/full-report/water-as-a-key-factor-for-resilient-economic-growth_85bc1f8c.html'
-          },
-          {
-            title: 'UNFCCC — Fourth National Communication of Mongolia (2024)',
-            url: 'https://unfccc.int/sites/default/files/resource/MONGOLIA%20FOURTH%20NC%202024.pdf'
-          },
-          {
-            title: 'UNESCO — Khuvsgul Lake Biosphere Reserve',
-            url: 'https://www.unesco.org/en/mab/khuvsgul-lake'
-          },
-          {
-            title: 'National Digital Atlas of Mongolia — Natural Resources',
-            url: 'https://www.mongolianatlas.ac.mn/en/atlas/nature'
-          }
+          { title: 'Natural Science Institute of Iceland — Rocks', url: 'https://www.natt.is/en/geology/bedrock/rocks' },
+          { title: 'Natural Science Institute of Iceland — Surficial deposits', url: 'https://www.natt.is/en/geology/surficial-deposits' },
+          { title: 'Natural Science Institute of Iceland — Geomorphology', url: 'https://www.natt.is/en/geology/geomorphology' },
+          { title: 'International Union of Geological Sciences — Vatnajökull Geoheritage Site', url: 'https://iugs-geoheritage.org/geoheritage_sites/vatnajokull/' }
         ]
       }
     },
     {
-      id: 'mongolie-ecosystemes-biodiversite',
-      title: 'Des taïgas aux déserts : une mosaïque d’écosystèmes',
-      field: 'Biogéographie · Taïga, forêt-steppe, steppes, milieux arides et biodiversité',
-      summary: 'Étudier la succession des milieux naturels du nord au sud, les espèces emblématiques et les enjeux de conservation.',
+      id: 'islande-glaciers',
+      title: 'Les glaciers et les paysages façonnés par la glace',
+      field: 'Géographie physique · Glaciologie et géomorphologie glaciaire',
+      summary: 'Étudier les calottes glaciaires, les langues glaciaires, les lagunes, les traces d’érosion et le recul contemporain des glaciers islandais.',
       lesson: {
         sections: [
-          'La diversité écologique de la Mongolie résulte de la combinaison de la latitude, de l’altitude, du relief et de la disponibilité en eau. Au nord, les secteurs montagneux et les zones proches de la Sibérie accueillent des forêts boréales ou taïgas, des prairies de vallées et des milieux humides. Plus au sud, les formations forestières deviennent moins continues et la forêt-steppe fait la transition vers les steppes ouvertes. Dans les régions plus sèches, la végétation se raréfie et se compose d’espèces adaptées au manque d’eau, aux sols pauvres et aux fortes variations thermiques. Ces ensembles ne forment pas des bandes parfaitement régulières : l’exposition des versants, l’altitude et les conditions locales créent de nombreuses mosaïques.',
-          'Les steppes constituent l’un des paysages les plus caractéristiques du pays. Elles sont dominées par des graminées et des plantes herbacées adaptées à un climat marqué par une saison de croissance courte et des précipitations limitées. Elles fournissent des habitats à de grands herbivores et représentent la base écologique du pastoralisme. Le Gobi, de son côté, comprend des déserts froids et des steppes désertiques où les plantes sont souvent espacées. Les zones de sources, les lits de rivières et les oasis locales y prennent une importance disproportionnée pour la faune et les activités humaines, car ils concentrent l’eau et la végétation.',
-          'La faune mongole comprend des espèces emblématiques des montagnes, des steppes et des milieux désertiques. Le léopard des neiges fréquente les reliefs montagneux ; la gazelle de Mongolie est associée aux grandes steppes ; le chameau sauvage de Bactriane est lié aux milieux désertiques d’Asie centrale. Le cheval de Przewalski, autrefois disparu à l’état sauvage, a fait l’objet de programmes de réintroduction. Les espèces ne sont pas réparties uniformément : leur présence dépend des habitats, de la disponibilité des proies et de l’eau, des perturbations et de la continuité des espaces naturels. Les déplacements saisonniers de certains animaux rendent les corridors écologiques particulièrement importants.',
-          'Les espaces protégés et les reconnaissances internationales contribuent à préserver ces milieux. L’UNESCO répertorie notamment le bassin de l’Uvs Nuur et les paysages de Dauria parmi les biens naturels du patrimoine mondial. Le programme Man and the Biosphere décrit également la réserve de biosphère du lac Khövsgöl, qui associe taïga, montagnes, prairies humides et forêts-steppes. La conservation ne consiste pas seulement à protéger des espèces isolées : elle doit maintenir les habitats, les cycles hydrologiques, les déplacements de la faune et les usages locaux compatibles avec la durabilité des milieux.'
+          'Les glaciers couvrent une part importante du territoire islandais. Selon l’Institut des sciences naturelles d’Islande, ils occupaient environ 10 % de la superficie du pays dans les données de référence présentées sur son site. Vatnajökull est la plus grande calotte glaciaire d’Islande ; sa superficie était d’environ 7 600 km² en 2023. Cette valeur est datée et ne doit pas être présentée comme une mesure permanente. D’autres grandes calottes sont Langjökull, Hofsjökull et Mýrdalsjökull. Une calotte glaciaire est une masse de glace qui recouvre une vaste surface terrestre et alimente des glaciers émissaires s’écoulant vers les marges.',
+          'Un glacier se forme lorsque l’accumulation de neige sur plusieurs saisons dépasse durablement les pertes par fonte, sublimation et vêlage. Sous son propre poids, la glace se déforme et s’écoule. Les langues glaciaires qui descendent des calottes peuvent creuser et élargir les vallées, polir le substrat rocheux et transporter des blocs, des graviers et des sables. Les débris transportés puis déposés forment notamment des moraines latérales et frontales. Les stries glaciaires laissées sur la roche indiquent la direction du déplacement de la glace, sous réserve d’une interprétation géomorphologique correcte.',
+          'Les marges glaciaires sont des espaces où les transformations sont particulièrement visibles. Le retrait d’un glacier peut libérer des dépressions qui se remplissent d’eau et deviennent des lacs proglaciaires. Des sédiments s’accumulent en avant du front glaciaire, tandis que les cours d’eau modifient les plaines d’épandage. La lagune de Jökulsárlón est associée au front de Breiðamerkurjökull, une langue issue de Vatnajökull. Ces paysages évoluent avec les variations de la glace, des apports sédimentaires et du niveau des eaux.',
+          'Les glaciers islandais ont connu des variations au cours des périodes froides et chaudes du passé. Depuis la fin du Petit Âge glaciaire, la tendance générale est au recul de nombreux glaciers, avec une accélération marquée dans le contexte du réchauffement climatique récent. Le parc national de Vatnajökull documente l’amincissement et le recul des langues glaciaires méridionales. Les conséquences comprennent la transformation des paysages, la modification des débits des rivières, l’apparition de nouveaux lacs et une contribution à l’élévation du niveau marin. L’évolution n’est toutefois pas identique pour tous les glaciers et toutes les années.',
+          'La glace interagit étroitement avec le volcanisme. Une éruption sous un glacier peut faire fondre rapidement de grandes quantités de glace et produire de l’eau qui s’accumule sous la calotte. Lorsqu’elle est libérée brutalement, cette eau peut provoquer un jökulhlaup, une crue glaciaire soudaine. Ces événements peuvent transporter d’importantes quantités de sédiments et remodeler les plaines et les vallées. Le terme désigne un phénomène hydrologique et géomorphologique, pas exclusivement une crue provoquée par une éruption : certaines vidanges de lacs glaciaires peuvent aussi produire des jökulhlaups.'
         ],
         example: {
-          statement: 'Pourquoi le nord de la Mongolie présente-t-il généralement des paysages plus forestiers que le sud du Gobi ?',
-          calculation: 'La comparaison géographique met en relation latitude, précipitations, températures et altitude. Les régions septentrionales sont en général plus fraîches et plus humides que les régions méridionales arides.',
-          answer: 'Les conditions plus humides du nord permettent le développement de la taïga et de la forêt-steppe, tandis que le déficit hydrique du sud favorise les steppes sèches et les formations désertiques.'
+          statement: 'Une langue glaciaire recule et laisse derrière elle une dépression qui se remplit d’eau. Quel type de lac peut se former ?',
+          calculation: 'Le retrait du front glaciaire expose une dépression ou un bassin pouvant retenir l’eau de fonte et les précipitations. Le lac ainsi formé est situé en avant du glacier ou à proximité de sa marge.',
+          answer: 'Un lac proglaciaire, c’est-à-dire un lac associé à la marge d’un glacier.'
         },
         exercise: {
-          question: 'Pourquoi la protection des corridors écologiques est-elle importante dans les steppes mongoles ?',
-          answer: 'Parce que plusieurs espèces se déplacent sur de vastes distances. La fragmentation des habitats peut interrompre leurs déplacements, isoler les populations et limiter l’accès aux ressources saisonnières.'
+          question: 'Cite deux conséquences géographiques possibles du recul des glaciers islandais.',
+          answer: 'Le recul peut favoriser l’extension de lacs proglaciaires et transformer les réseaux de rivières et les plaines sédimentaires. Il contribue également à l’élévation du niveau marin par la perte de glace continentale.'
         },
         exercises: [
           {
-            question: 'Quel type de forêt caractérise notamment le nord montagneux de la Mongolie ?',
-            answer: 'La taïga, ou forêt boréale.'
+            question: 'Quelle était la superficie approximative de Vatnajökull en 2023 selon l’Institut des sciences naturelles d’Islande ?',
+            answer: 'Environ 7 600 km² en 2023. Cette donnée est datée et évolutive.'
           },
           {
-            question: 'Quelle espèce emblématique est associée aux hautes montagnes d’Asie centrale ?',
-            answer: 'Le léopard des neiges.'
+            question: 'Comment appelle-t-on un dépôt de débris abandonné par un glacier ?',
+            answer: 'Une moraine.'
           },
           {
-            question: 'Citez un bien naturel mongol inscrit au patrimoine mondial de l’UNESCO.',
-            answer: 'Le bassin de l’Uvs Nuur ou les paysages de Dauria.'
+            question: 'Qu’est-ce qu’un jökulhlaup ?',
+            answer: 'Une crue glaciaire soudaine, souvent liée à la libération rapide d’eau accumulée sous ou près d’un glacier.'
           }
         ],
         sources: [
-          {
-            title: 'UNESCO — Khuvsgul Lake Biosphere Reserve',
-            url: 'https://www.unesco.org/en/mab/khuvsgul-lake'
-          },
-          {
-            title: 'UNESCO — Mongolia, World Heritage Convention',
-            url: 'https://whc.unesco.org/en/statesparties/mn'
-          },
-          {
-            title: 'UNESCO — Khomyn Tal Biosphere Reserve',
-            url: 'https://www.unesco.org/en/mab/khomyn-tal'
-          },
-          {
-            title: 'National Digital Atlas of Mongolia — Natural Resources',
-            url: 'https://www.mongolianatlas.ac.mn/en/atlas/nature'
-          }
+          { title: 'Natural Science Institute of Iceland — Glaciers', url: 'https://www.natt.is/en/geology/water/glaciers' },
+          { title: 'Vatnajökull National Park — Glaciology', url: 'https://www.vatnajokulsthjodgardur.is/en/melting-glaciers/glaciology' },
+          { title: 'Vatnajökull National Park — Vatnajökull ice cap', url: 'https://www.vatnajokulsthjodgardur.is/en/melting-glaciers/vatnajokullglacier' },
+          { title: 'UNESCO — Vatnajökull National Park: Dynamic Nature of Fire and Ice', url: 'https://whc.unesco.org/en/list/1604/' }
         ]
       }
     },
     {
-      id: 'mongolie-pastoralisme-nomadisme',
-      title: 'Le pastoralisme nomade, une adaptation aux milieux',
-      field: 'Géographie humaine · Élevage extensif, mobilité saisonnière et organisation des territoires ruraux',
-      summary: 'Comprendre les liens entre les contraintes naturelles, la mobilité des troupeaux, les pratiques d’élevage et les transformations du mode de vie pastoral.',
+      id: 'islande-eaux-geothermie',
+      title: 'Les eaux, les rivières et l’énergie géothermique',
+      field: 'Géographie physique · Hydrologie, eaux souterraines et géothermie',
+      summary: 'Montrer comment les précipitations, les glaciers, la perméabilité des roches et la chaleur interne organisent les ressources en eau et les paysages hydrothermaux.',
       lesson: {
         sections: [
-          'Le pastoralisme occupe une place historique et économique majeure dans les campagnes mongoles. Il repose sur l’élevage extensif de plusieurs espèces complémentaires : moutons, chèvres, chevaux, bovins, yaks dans les régions adaptées et chameaux dans les espaces arides. Cette diversité permet de valoriser des milieux très différents et de répartir les risques. Les troupeaux fournissent notamment viande, lait, cachemire, laine, peaux et moyens de transport ou de travail. Le pastoralisme est étroitement lié aux caractéristiques du milieu : la disponibilité de l’herbe et de l’eau varie selon les saisons, les altitudes et les régions.',
-          'La mobilité saisonnière est une stratégie d’adaptation à cette variabilité. Les familles d’éleveurs déplacent leurs campements et leurs troupeaux entre des pâturages utilisés à différentes périodes de l’année. Ces déplacements ne sont pas aléatoires : ils dépendent des ressources fourragères, des points d’eau, de la neige, des conditions météorologiques, des droits d’usage et des réseaux sociaux locaux. Les parcours peuvent varier selon les régions et les familles ; il serait donc inexact de présenter un calendrier unique applicable à toute la Mongolie. La mobilité permet de limiter localement la pression sur les pâturages, à condition que les itinéraires et les ressources restent accessibles.',
-          'Le cheptel et la pression pastorale ont évolué avec les transformations économiques et sociales. La quatrième communication nationale de la Mongolie à la CCNUCC décrit un suivi de l’état des pâturages fondé sur 1 519 sites de surveillance. Pour l’évaluation de 2020, le rapport indique que les espèces végétales dominantes avaient changé par rapport au niveau de référence dans près de 70 % des surfaces étudiées. Dans l’échantillon évalué, 31,1 % des pâturages étaient classés comme non dégradés, tandis que d’autres catégories allaient de la dégradation légère à très sévère. Ces résultats concernent le dispositif et la méthode de suivi cités dans le rapport ; ils ne doivent pas être transformés en une mesure intemporelle de chaque pâturage du pays.',
-          'Le dzud est un risque climatique et pastoral majeur. Ce terme désigne des conditions hivernales difficiles qui peuvent empêcher les animaux d’accéder à la nourriture, notamment lorsque le froid, la neige, la glace ou les conséquences d’une sécheresse estivale se combinent. Les épisodes de dzud peuvent provoquer des pertes importantes de bétail et fragiliser les revenus des ménages. La vulnérabilité dépend de plusieurs facteurs : état des pâturages avant l’hiver, réserves de fourrage, mobilité, accès aux services vétérinaires, capacité financière et qualité des infrastructures. Le pastoralisme contemporain associe ainsi des savoirs locaux, des moyens de transport modernes, des télécommunications et des politiques publiques de gestion des risques.'
+          'L’eau est omniprésente dans les paysages islandais sous forme de précipitations, de neige, de glace, de rivières, de lacs, de sources et d’eaux souterraines. Les grands cours d’eau sont souvent alimentés par la fonte nivale et glaciaire, mais les précipitations et les eaux souterraines contribuent également à leur régime. Les rivières transportent des sédiments, creusent des vallées et des gorges, construisent des plaines alluviales et alimentent de nombreuses cascades. Leur débit varie selon les saisons, les conditions météorologiques et la présence de glaciers dans leur bassin versant.',
+          'La circulation de l’eau dépend fortement de la nature et de l’âge des roches. Dans les terrains volcaniques récents, les fractures et les cavités peuvent rendre le sous-sol très perméable : une partie des précipitations s’infiltre alors rapidement. Dans des roches plus anciennes ou moins perméables, l’écoulement de surface peut être plus important. L’Institut des sciences naturelles d’Islande souligne que les eaux souterraines constituent la principale origine de l’eau potable, à hauteur d’environ 96 % selon les données présentées par l’institut. Cette proportion décrit l’approvisionnement en eau potable, et non la part de toutes les eaux circulant dans les milieux naturels.',
+          'La géothermie résulte du transfert de chaleur depuis des roches chaudes, des intrusions magmatiques ou des zones où le gradient thermique est élevé vers les eaux souterraines. L’eau chauffée peut remonter et apparaître sous forme de sources chaudes, de fumerolles, de mares de boue ou de geysers. Les champs géothermiques de haute température sont généralement associés aux zones volcaniques actives ; les champs de basse température peuvent se trouver hors de ces zones, dans des secteurs où les eaux circulent au contact de roches encore chaudes en profondeur. Les manifestations visibles varient selon la température, la composition chimique des fluides, la pression et la structure des roches.',
+          'Le mot geyser vient du nom de Geysir, dans la région de Haukadalur. Un geyser est une source chaude capable d’éruptions intermittentes, lorsque l’eau souterraine chauffée et pressurisée est expulsée par un conduit. Tous les bassins géothermaux ne sont pas des geysers : une source chaude peut s’écouler de façon continue, tandis qu’une fumerolle émet principalement de la vapeur et des gaz. Les dépôts minéraux visibles autour des sources proviennent de substances dissoutes qui précipitent lorsque les eaux se refroidissent ou changent de pression.',
+          'La géothermie est une ressource énergétique importante en Islande, notamment pour le chauffage et certaines productions électriques. Elle ne doit cependant pas être confondue avec une énergie sans impact. Les installations doivent tenir compte des caractéristiques des réservoirs, de la gestion des fluides, des émissions éventuelles de gaz et de la protection des milieux géothermaux. Les sources chaudes et les terrains hydrothermaux sont aussi des milieux naturels fragiles, dont les communautés biologiques et les formations minérales peuvent être perturbées par les aménagements.'
         ],
         example: {
-          statement: 'Pourquoi la mobilité saisonnière des troupeaux est-elle une stratégie adaptée aux steppes mongoles ?',
-          calculation: 'La ressource fourragère varie dans l’espace et dans le temps. En changeant de pâturage selon les saisons, les éleveurs peuvent rechercher de meilleures ressources et éviter de concentrer durablement les animaux sur une même zone.',
-          answer: 'La mobilité permet d’ajuster l’utilisation des pâturages à leur disponibilité saisonnière. Elle contribue à la résilience du système pastoral, mais dépend de l’accès aux parcours et d’une gestion collective des ressources.'
+          statement: 'Dans une zone volcanique, l’eau de pluie s’infiltre dans des fractures, se réchauffe au contact de roches chaudes, puis remonte à la surface. Quel phénomène observe-t-on ?',
+          calculation: 'L’eau circule dans les fractures, reçoit de la chaleur en profondeur, puis remonte sous l’effet de différences de densité et de pression. À la surface, elle peut alimenter une source chaude ou un autre phénomène hydrothermal.',
+          answer: 'Il s’agit d’une manifestation géothermale, par exemple une source chaude si l’eau ressort en surface.'
         },
         exercise: {
-          question: 'Pourquoi la dégradation des pâturages ne peut-elle pas être expliquée par un seul facteur ?',
-          answer: 'Elle dépend de l’interaction entre la pression du cheptel, les sécheresses, les changements climatiques, les pratiques de gestion, l’accès à l’eau et les caractéristiques écologiques locales.'
+          question: 'Pourquoi la géologie influence-t-elle la répartition des eaux de surface et des eaux souterraines en Islande ?',
+          answer: 'Parce que la perméabilité des roches varie. Les fractures des terrains volcaniques récents favorisent l’infiltration, tandis que des terrains moins perméables favorisent davantage le ruissellement de surface.'
         },
         exercises: [
           {
-            question: 'Citez quatre espèces domestiques élevées dans le pastoralisme mongol.',
-            answer: 'Les moutons, les chèvres, les chevaux et les bovins ; les yaks et les chameaux sont également élevés dans les régions adaptées.'
+            question: 'Quelle est la principale origine de l’eau potable en Islande selon l’Institut des sciences naturelles d’Islande ?',
+            answer: 'Les eaux souterraines, qui représentent environ 96 % de l’approvisionnement en eau potable selon les données de l’institut.'
           },
           {
-            question: 'Que désigne le terme dzud ?',
-            answer: 'Un épisode hivernal particulièrement difficile pour les troupeaux, lié à des conditions météorologiques et à l’accès limité à la nourriture.'
+            question: 'Quelle différence existe-t-il entre une source chaude et un geyser ?',
+            answer: 'Une source chaude évacue de l’eau chauffée, souvent de manière relativement continue ; un geyser connaît des expulsions intermittentes et parfois puissantes.'
           },
           {
-            question: 'Combien de sites de suivi des pâturages sont mentionnés dans la quatrième communication nationale ?',
-            answer: '1 519 sites de surveillance.'
+            question: 'Pourquoi les champs géothermiques de haute température sont-ils souvent localisés dans les zones volcaniques actives ?',
+            answer: 'Parce que ces zones sont associées à des intrusions magmatiques et à des roches chaudes qui fournissent l’énergie thermique aux fluides souterrains.'
           }
         ],
         sources: [
-          {
-            title: 'UNFCCC — Fourth National Communication of Mongolia (2024), pasture and soil section',
-            url: 'https://unfccc.int/sites/default/files/resource/MONGOLIA%20FOURTH%20NC%202024.pdf'
-          },
-          {
-            title: 'World Bank — Mongolia: country context and development agenda',
-            url: 'https://consultations.worldbank.org/content/dam/sites/consultations/doc/migration/Mongolia-CPF-Concept-Note-for-consultations-eng-FINAL.pdf'
-          },
-          {
-            title: 'United Nations — World Social Report 2021, rural communities in Mongolia',
-            url: 'https://desapublications.un.org/file/534/download'
-          },
-          {
-            title: 'FAO Mongolia — Our Office',
-            url: 'https://www.fao.org/mongolia/our-office/en'
-          }
+          { title: 'Natural Science Institute of Iceland — Water', url: 'https://www.natt.is/en/geology/water' },
+          { title: 'Natural Science Institute of Iceland — Geothermal heat', url: 'https://www.natt.is/en/geology/water/geothermal-heat' },
+          { title: 'Natural Science Institute of Iceland — Freshwater habitat types', url: 'https://www.natt.is/en/flora-funga/habitat-types/freshwater-habitat-types' },
+          { title: 'Natural Science Institute of Iceland — Volcanic activity', url: 'https://www.natt.is/en/geology/volcanic-activity' }
         ]
       }
     },
     {
-      id: 'mongolie-populations-transformations',
-      title: 'Peuplement, villes et pressions sur les territoires',
-      field: 'Géographie humaine et environnementale · Densités, urbanisation, ressources et aménagement',
-      summary: 'Analyser la faible densité de population, la concentration urbaine, le poids d’Oulan-Bator et les défis de durabilité des territoires.',
+      id: 'islande-climat-milieux',
+      title: 'Le climat, les écosystèmes et les paysages vivants',
+      field: 'Géographie physique · Climatologie, biogéographie et milieux naturels',
+      summary: 'Comprendre les contrastes climatiques de l’île, le rôle de l’océan Atlantique Nord, les milieux végétaux et les effets du changement climatique.',
       lesson: {
         sections: [
-          'La Mongolie présente une très faible densité de population en raison de l’immensité de son territoire et de conditions naturelles parfois contraignantes. Les populations sont réparties entre la capitale, quelques villes importantes, les centres de districts et de vastes espaces ruraux. Les données démographiques évoluent avec les recensements et les estimations : il faut donc toujours préciser leur date. Un rapport de la Banque mondiale publié en 2022 décrit une urbanisation rapide et une forte concentration de la population et des activités à Oulan-Bator. Cette concentration s’explique par l’attraction des emplois, des établissements d’enseignement, des services de santé, des administrations et des infrastructures.',
-          'Oulan-Bator concentre une part majeure des fonctions politiques, économiques et culturelles du pays. Cette primauté urbaine crée des avantages d’agglomération, mais aussi des difficultés d’aménagement. Le rapport de la Banque mondiale consacré à l’avenir urbain durable de la Mongolie analyse notamment les différences d’accès aux emplois, aux transports et aux équipements entre les quartiers centraux et les quartiers de ger, où de nombreuses familles vivent dans des habitations traditionnelles ou des logements associés à cet habitat. L’étalement urbain, les besoins en chauffage, la qualité de l’air, les déplacements et l’accès aux réseaux constituent des enjeux majeurs de planification.',
-          'Les villes secondaires, notamment Erdenet et Darkhan, jouent un rôle important dans l’organisation du territoire, mais leur poids démographique et économique reste très inférieur à celui de la capitale. Les distances, le climat et la faible densité rendent coûteuse la construction et l’entretien des routes, des réseaux d’eau, de l’électricité et des services publics. Dans les régions rurales, les populations pastorales peuvent être éloignées des écoles, des établissements de santé et des marchés. Les technologies de communication, les systèmes solaires autonomes et les services mobiles contribuent à réduire certains obstacles, sans supprimer les contraintes liées à l’éloignement.',
-          'L’économie mongole est fortement liée à l’exploitation des ressources minérales, à l’élevage et aux échanges avec les pays voisins. Les activités minières peuvent soutenir les exportations et les recettes publiques, mais elles exercent aussi des pressions sur les ressources en eau, les sols, les paysages et les infrastructures. Les conflits d’usage peuvent opposer besoins des villes, élevage, industrie et conservation. Les enjeux de durabilité consistent à mieux encadrer les prélèvements d’eau, limiter les pollutions, préserver les pâturages, planifier les villes et maintenir la connectivité des habitats. Il n’existe pas de solution unique : les choix doivent être adaptés aux caractéristiques physiques et sociales de chaque région.'
+          'Malgré sa latitude élevée, l’Islande possède un climat océanique relativement doux pour une région située près du cercle polaire arctique. Les eaux et les circulations atmosphériques de l’Atlantique Nord modèrent les températures, en particulier sur les littoraux. Cette influence ne signifie pas que le climat est uniforme ou toujours clément : les changements de temps sont fréquents, les vents peuvent être forts et les tempêtes affectent régulièrement l’île. Les contrastes entre les côtes et les hautes terres sont importants, car l’altitude, l’exposition aux vents et la distance à la mer modifient les températures et les précipitations.',
+          'Les précipitations sont inégalement réparties. Les régions méridionales et occidentales reçoivent généralement davantage de précipitations que certaines régions septentrionales, en raison de la circulation des masses d’air et du relief. Les montagnes provoquent des effets orographiques : l’air humide forcé de s’élever se refroidit et peut produire des précipitations plus abondantes sur les versants exposés. Les hautes terres et les secteurs englacés peuvent recevoir des quantités importantes de précipitations, dont une partie s’accumule sous forme de neige. Les chiffres climatiques doivent toujours être associés à une période de référence, car les normales et les tendances évoluent.',
+          'Les conditions climatiques et la jeunesse des sols influencent la répartition de la végétation. Les paysages comprennent des prairies, des landes, des zones humides, des formations de bouleaux, des mousses et des lichens, ainsi que de vastes espaces peu végétalisés dans les hautes terres et les terrains récemment remaniés. La végétation dépend de la température, de l’humidité, du vent, de la nature du sol et de la durée de la saison de croissance. Dans certains secteurs, les plantes colonisent progressivement les dépôts volcaniques ou glaciaires ; ailleurs, l’érosion, le froid et les conditions édaphiques limitent leur développement.',
+          'Les milieux aquatiques et littoraux complètent cette diversité. Les lacs, rivières, sources et zones humides abritent des communautés adaptées aux variations de température, de lumière et de nutriments. Les eaux souterraines des terrains volcaniques peuvent aussi héberger des organismes spécialisés. Les côtes sont soumises à l’action des vagues, aux apports sédimentaires et aux variations saisonnières des conditions marines. L’Islande ne constitue donc pas un milieu naturel unique : elle rassemble des écosystèmes terrestres, d’eau douce, glaciaires et marins qui répondent à des contraintes différentes.',
+          'Le changement climatique transforme déjà les milieux islandais. Le recul et l’amincissement des glaciers modifient les paysages, les débits hydrologiques et les habitats. La hausse des températures peut également déplacer les limites de répartition de certaines espèces et modifier les saisons biologiques. Les effets ne sont pas identiques partout : ils dépendent des conditions locales, des espèces concernées et des interactions entre climat, sols, eau et usages humains. L’étude de l’Islande permet ainsi d’observer les liens entre climat, cryosphère, hydrologie, biodiversité et activités humaines dans un environnement particulièrement sensible aux changements environnementaux.'
         ],
         example: {
-          statement: 'Pourquoi la concentration des habitants et des activités à Oulan-Bator pose-t-elle un défi d’aménagement ?',
-          calculation: 'Une forte concentration accroît la demande en logements, transports, énergie, eau, services publics et gestion des déchets. Si les infrastructures ne progressent pas au même rythme, des inégalités d’accès et des nuisances apparaissent.',
-          answer: 'La croissance urbaine nécessite une planification coordonnée du logement, des transports, de l’énergie et des services. Le rapport de la Banque mondiale souligne notamment les écarts d’accès aux équipements entre quartiers consolidés et quartiers de ger.'
+          statement: 'Deux versants d’une même région sont soumis à des vents humides dominants. L’un est exposé au vent et l’autre se trouve à l’abri. Pourquoi leurs précipitations peuvent-elles différer ?',
+          calculation: 'L’air humide s’élève sur le versant exposé, se refroidit et peut condenser sa vapeur d’eau. Après avoir franchi le relief, l’air descendant est généralement plus sec.',
+          answer: 'Le versant exposé peut recevoir davantage de précipitations par effet orographique, tandis que le versant sous le vent peut se trouver dans une zone d’abri pluviométrique.'
         },
         exercise: {
-          question: 'Comment l’enclavement et la faible densité de population influencent-ils l’organisation des réseaux de transport et de services ?',
-          answer: 'Les grandes distances et le faible nombre d’usagers par zone augmentent souvent le coût par habitant des infrastructures. Les réseaux doivent relier des centres éloignés et s’adapter à des conditions climatiques difficiles.'
+          question: 'Pourquoi le climat islandais ne peut-il pas être décrit uniquement comme un climat polaire ?',
+          answer: 'Parce que l’influence de l’Atlantique Nord adoucit les températures littorales. Le climat reste frais, humide et changeant, avec de forts contrastes entre côtes et hautes terres.'
         },
         exercises: [
           {
-            question: 'Quelle ville domine le réseau urbain mongol ?',
-            answer: 'Oulan-Bator, capitale politique et principal centre économique et démographique.'
+            question: 'Quel rôle joue l’Atlantique Nord dans le climat islandais ?',
+            answer: 'Il contribue à modérer les températures, notamment sur les côtes, tout en étant associé à un temps souvent variable et venteux.'
           },
           {
-            question: 'Citez deux défis urbains analysés par la Banque mondiale à Oulan-Bator.',
-            answer: 'Les inégalités d’accès aux équipements et aux emplois, les besoins de transport, l’étalement urbain ou la résilience climatique.'
+            question: 'Qu’est-ce qu’un effet orographique sur les précipitations ?',
+            answer: 'L’augmentation possible des précipitations lorsqu’une masse d’air humide est forcée de s’élever le long d’un relief et se refroidit.'
           },
           {
-            question: 'Pourquoi les activités minières peuvent-elles créer des tensions territoriales ?',
-            answer: 'Elles peuvent entrer en concurrence avec d’autres usages de l’eau et des sols, transformer les paysages et exercer des pressions sur les écosystèmes.'
+            question: 'Donne deux conséquences possibles du réchauffement climatique sur les milieux islandais.',
+            answer: 'Le recul des glaciers et la modification des habitats ou de la répartition de certaines espèces.'
           }
         ],
         sources: [
-          {
-            title: 'World Bank — Sustainable Urban Future: How Mongolia’s Cities Can Become Low-Carbon, Resilient, and Inclusive (2022)',
-            url: 'https://documents1.worldbank.org/curated/en/099102324135018598/pdf/P16706314aafbf0e21abb21427ad30a17c5.pdf'
-          },
-          {
-            title: 'World Bank — Mongolia country context and development agenda',
-            url: 'https://consultations.worldbank.org/content/dam/sites/consultations/doc/migration/Mongolia-CPF-Concept-Note-for-consultations-eng-FINAL.pdf'
-          },
-          {
-            title: 'FAO Mongolia — Our Office',
-            url: 'https://www.fao.org/mongolia/our-office/en'
-          },
-          {
-            title: 'OECD — Water Demand Management in Mongolia (2025)',
-            url: 'https://www.oecd.org/en/publications/2025/04/water-demand-management-in-mongolia_1f3ff26f/full-report/water-as-a-key-factor-for-resilient-economic-growth_85bc1f8c.html'
-          }
+          { title: 'Icelandic Meteorological Office — Icelandic climate', url: 'https://en.vedur.is/weather/climate_in_iceland/' },
+          { title: 'Icelandic Meteorological Office — Climate report', url: 'https://en.vedur.is/climatology/iceland/climate-report/' },
+          { title: 'Natural Science Institute of Iceland — Geomorphology', url: 'https://www.natt.is/en/geology/geomorphology' },
+          { title: 'UNESCO — Vatnajökull National Park: Dynamic Nature of Fire and Ice', url: 'https://whc.unesco.org/en/list/1604/' }
         ]
       }
     }
   ]
 },
 
-
 ]
-
