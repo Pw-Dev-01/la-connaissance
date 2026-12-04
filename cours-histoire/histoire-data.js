@@ -12919,4 +12919,259 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-inca',
+  sortYear: -3000,
+  title: 'Histoire Inca: Les prémices des cultures andines',
+  note: 'Le repère de 3000 av. J.-C. correspond au début approximatif du parcours dans la vallée de Supe, et non au premier peuplement des Andes ni à la naissance de l’Empire inca. Les six chapitres suivent des sociétés de la côte pacifique, des hautes vallées et de l’Altiplano jusqu’à l’expansion inca du XVe siècle. Certaines furent contemporaines : il faut lire leur histoire sur une carte autant que sur une frise.',
+  chapters: [
+    {
+      id: 'histoire-inca-caral',
+      title: 'Caral et Áspero : une vallée agricole en relation avec la mer',
+      field: 'Andes centrales · Vallée de Supe et littoral du Pérou · IIIe millénaire av. J.-C.',
+      summary: 'Relier deux sites pour comprendre comment les pêcheurs du Pacifique et les cultivateurs de la vallée de Supe participaient à une même économie.',
+      lesson: {
+        sections: [
+          'Caral ne se trouve pas au bord de la mer, mais à environ 26 kilomètres du littoral, dans la vallée de Supe. On y distingue des bâtiments publics surélevés, des places circulaires aménagées en contrebas et des ensembles résidentiels. Cette disposition permet de lire le plan du site : les habitants ne réservaient pas tout l’espace construit au logement. Ils consacraient aussi du terrain et du travail à des édifices autour desquels une collectivité pouvait se réunir.',
+          'À Áspero, près de l’embouchure du Supe, les pêcheurs exploitaient notamment les anchois, les sardines et les coquillages du Pacifique. Le coton cultivé dans la vallée servait à confectionner des filets. Le lien entre agriculture et pêche allait donc au-delà d’un échange de nourriture : une plante produite à l’intérieur des terres fournissait un outil de travail aux pêcheurs, tandis qu’une partie des prises alimentait les échanges avec les établissements de la vallée.',
+          'Cette complémentarité change la façon d’expliquer Caral. Étudier seulement ses grands édifices ferait oublier les activités qui contribuaient à faire vivre le centre ; étudier seulement les restes de poissons ferait oublier les fibres, les techniques et les relations nécessaires à leur capture. Les deux sites éclairent ainsi des aspects différents d’une même organisation régionale. Leur relation ne nous renseigne pas pour autant sur le prix des denrées ou les règles précises de leur répartition.'
+        ],
+        example: {
+          statement: 'Un filet de coton est présenté dans une exposition sur Áspero. Pourquoi sa légende devrait-elle aussi mentionner la vallée de Supe ?',
+          calculation: 'On distingue la provenance de la matière première du lieu d’utilisation de l’objet : le coton est une plante cultivée, alors que le filet sert ici à prélever une ressource marine.',
+          answer: 'Le filet relie matériellement les cultivateurs de la vallée aux pêcheurs du littoral. Il documente cette relation mieux qu’une légende limitée à « outil de pêche ».'
+        },
+        exercise: {
+          question: 'Pourquoi décrire Caral comme une ville de pêcheurs installée sur la plage serait-il doublement trompeur ?',
+          answer: 'Caral se trouve à l’intérieur de la vallée et comprenait notamment des résidences et de grands bâtiments publics. Áspero est le site côtier dont les activités de pêche éclairent les relations de Caral avec la mer.'
+        },
+        exercises: [
+          {
+            question: 'Sur un plan de Caral, que signifie « place circulaire en contrebas » ?',
+            answer: 'Il s’agit d’un espace circulaire dont le sol se trouve plus bas que le niveau qui l’entoure, et non d’un bâtiment dressé sur une plateforme.'
+          },
+          {
+            question: 'Quel produit agricole entrait dans la chaîne de production de la pêche sans être lui-même un aliment ?',
+            answer: 'Le coton, dont les fibres servaient à fabriquer des filets.'
+          },
+          {
+            question: 'Que date le repère de 3000 av. J.-C. dans cette branche ?',
+            answer: 'Il situe approximativement le début du parcours régional consacré à Supe et à Áspero. Il ne date ni le premier peuplement andin ni une fondation inca.'
+          }
+        ],
+        sources: [
+          { title: 'Zona Arqueológica Caral — Sitios arqueológicos : Ciudad Sagrada de Caral et Áspero', url: 'https://zonacaral.gob.pe/es/sitios-arqueologicos/' },
+          { title: 'Zona Arqueológica Caral — Mujeres y hombres de pesca de la Civilización Caral', url: 'https://www.gob.pe/institucion/caral/noticias/605390-mujeres-y-hombres-de-pesca-de-la-civilizacion-caral' },
+          { title: 'Ruth Shady Solís et Daniel Cáceda Guillén — Áspero, la ciudad pesquera de la Civilización Caral', url: 'https://www.zonacaral.gob.pe/downloads/publicaciones/libro-aspero-ciudad-pesquera-de-la-civilizacion-caral-2008.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-inca-chavin',
+      title: 'Chavín de Huántar : voir et entendre un sanctuaire de montagne',
+      field: 'Andes centrales · Hautes terres du Pérou · Sanctuaire actif au Ier millénaire av. J.-C.',
+      summary: 'Étudier Chavín comme lieu de pèlerinage en confrontant trois témoins : le plan des galeries, les images sculptées et les conques transformées en instruments.',
+      lesson: {
+        sections: [
+          'À Chavín de Huántar, les places et les terrasses visibles de l’extérieur ne constituent qu’une partie du sanctuaire. Des galeries traversent l’intérieur des constructions. Suivre leur tracé sur un plan aide à comprendre une différence concrète : depuis une place, plusieurs personnes peuvent voir une façade ensemble ; dans un passage fermé, ce que l’on aperçoit dépend de sa position. L’architecture organisait donc les conditions dans lesquelles les visiteurs découvraient le lieu.',
+          'Le son offre un autre accès au sanctuaire. Les fouilles ont livré des pututus, instruments à vent façonnés dans de grandes coquilles marines. Ces instruments figurent aussi dans l’iconographie de Chavín. Des chercheurs ont mesuré les sons que produisent les conques et étudié leur propagation dans les espaces conservés. Ils peuvent ainsi tester ce qu’un auditeur placé en un point donné pouvait entendre, plutôt que de déduire toute l’expérience du sanctuaire de ses seules sculptures.',
+          'La présence de coquilles marines dans cette haute vallée témoigne du déplacement de matières ou d’objets depuis le monde côtier. Elle prend un sens particulier à Chavín, que l’UNESCO décrit comme un centre cérémoniel et de pèlerinage fréquenté par des populations de diverses provenances. Mais les indices ne répondent pas tous à la même question : une conque atteste une circulation matérielle, une mesure acoustique établit un effet sonore possible, et ni l’une ni l’autre ne livre les croyances d’un visiteur précis.'
+        ],
+        example: {
+          statement: 'Une expérience montre que le son d’un pututu reste audible au-delà d’un tournant où le musicien n’est plus visible. Que pourrait-on en conclure ?',
+          calculation: 'On sépare le phénomène testé, entendre sans voir, de l’intention prêtée aux anciens utilisateurs, qui n’est pas mesurée par l’expérience.',
+          answer: 'Cette disposition aurait permis de faire entendre un instrument sans montrer sa source. Il faudrait d’autres indices pour affirmer que tel était le but d’une cérémonie particulière.'
+        },
+        exercise: {
+          question: 'Pourquoi les pututus de Chavín sont-ils à la fois des indices géographiques et des sources pour l’histoire de la musique ?',
+          answer: 'Leurs coquilles sont d’origine marine alors que le sanctuaire se trouve en montagne. Leur transformation en instruments et leurs propriétés acoustiques documentent aussi des pratiques sonores.'
+        },
+        exercises: [
+          {
+            question: 'Quelle partie du sanctuaire manquerait à une étude fondée exclusivement sur les façades ?',
+            answer: 'Le réseau de galeries intérieures, qui modifie les parcours, les lignes de vue et les conditions d’écoute.'
+          },
+          {
+            question: 'Quel indice complète la découverte des instruments eux-mêmes ?',
+            answer: 'Des représentations de pututus sur la pierre et la céramique permettent de rapprocher les objets fouillés des images produites à Chavín.'
+          },
+          {
+            question: 'Un centre de pèlerinage est-il nécessairement la capitale politique de tous ceux qui le fréquentent ?',
+            answer: 'Non. Des visiteurs peuvent partager un lieu de culte sans relever de la même autorité politique. La fréquentation religieuse et la domination territoriale demandent des preuves différentes.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO — Site archéologique de Chavin', url: 'https://whc.unesco.org/fr/list/330' },
+          { title: 'Stanford University — Chavín de Huántar Archaeological Acoustics Project', url: 'https://ccrma.stanford.edu/groups/chavin/project.html' },
+          { title: 'Stanford University — Étude acoustique des pututus excavés à Chavín', url: 'https://ccrma.stanford.edu/groups/chavin/pututus.html' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-inca-nasca',
+      title: 'Nasca et Palpa : lire des figures à l’échelle du paysage',
+      field: 'Côte méridionale du Pérou · Géoglyphes · Repère général de l’UNESCO : environ 500 av. J.-C. à 500 apr. J.-C.',
+      summary: 'Comprendre comment des tracés au sol ont été réalisés et pourquoi leur relation avec les chemins compte autant que la silhouette des figures.',
+      lesson: {
+        sections: [
+          'Dans la plaine côtière aride du sud du Pérou, les géoglyphes de Nasca et de Palpa ont été réalisés en déplaçant des pierres ou du gravier à la surface du sol. Le dessin ne se réduit pas aux célèbres silhouettes animales : il comprend aussi de longues lignes et des surfaces géométriques, notamment des trapèzes. La fourchette chronologique donnée par l’UNESCO concerne l’ensemble du paysage inscrit. Elle ne signifie pas que chaque figure a été exécutée à la même époque.',
+          'Pour étudier une figure, on peut d’abord en relever le contour, puis la replacer sur une carte des déplacements. Une étude de terrain publiée en 2024 distingue ainsi deux associations sur la pampa de Nasca : les petites figures en relief sont souvent proches de sentiers, tandis que les grandes figures dessinées par des lignes sont davantage associées au réseau de lignes et de trapèzes. Une photographie isolée d’un animal, même très nette, fait disparaître cette information sur les lieux par lesquels on pouvait l’approcher.',
+          'Cette répartition ouvre une question historique : les mêmes personnes rencontraient-elles les différents dessins dans les mêmes circonstances ? Les auteurs proposent que certaines petites figures aient été vues au cours de déplacements sur les sentiers et que de grandes figures aient été liées à des activités rituelles collectives. La proximité entre figure et chemin est une observation cartographique ; l’usage social proposé en est une interprétation. Il n’est donc pas nécessaire d’attribuer une fonction unique à tous les géoglyphes.'
+        ],
+        example: {
+          statement: 'On dispose de deux documents : un gros plan d’une figure animale et une carte où figurent aussi les sentiers et les trapèzes. Lequel utiliser pour étudier son rapport aux déplacements ?',
+          calculation: 'Le gros plan renseigne sur la forme. La carte permet de mesurer les distances et de comparer la position de cette figure avec celle d’autres tracés.',
+          answer: 'La carte répond mieux à la question des déplacements. Le gros plan reste utile pour identifier les détails que la carte simplifie.'
+        },
+        exercise: {
+          question: 'Comment tester l’idée que certaines figures étaient associées à des sentiers, sans supposer d’avance leur signification ?',
+          answer: 'Il faut cartographier les figures et les sentiers, mesurer leurs distances et comparer les résultats entre plusieurs catégories de figures. Le sens des motifs est une question distincte.'
+        },
+        exercises: [
+          {
+            question: 'Quel geste technique caractérise ici la réalisation des géoglyphes ?',
+            answer: 'Le déplacement de pierres ou de gravier en surface pour former un motif sur le terrain.'
+          },
+          {
+            question: 'Un trapèze et un oiseau dessiné au sol appartiennent-ils à la même catégorie descriptive ?',
+            answer: 'Tous deux sont des géoglyphes, mais le premier est géométrique et le second figuratif.'
+          },
+          {
+            question: 'Peut-on attribuer la date de 500 av. J.-C. à un dessin particulier au seul motif qu’il appartient au site ?',
+            answer: 'Non. La borne ancienne d’une chronologie d’ensemble ne date pas individuellement chaque réalisation.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO — Lignes et géoglyphes de Nasca et de Palpa', url: 'https://whc.unesco.org/fr/list/700' },
+          { title: 'Masato Sakai et al. — Prospection des géoglyphes figuratifs de Nasca et analyse de leurs relations avec les chemins, PNAS, 2024', url: 'https://doi.org/10.1073/pnas.2407652121' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-inca-moche',
+      title: 'Moche : les vallées de la côte nord et l’art du portrait',
+      field: 'Côte septentrionale du Pérou · Centres régionaux moche · Environ 200 à 800 apr. J.-C.',
+      summary: 'Passer du paysage à l’objet : situer les centres moche dans leurs vallées, puis examiner ce qu’un visage modelé dans l’argile permet de connaître.',
+      lesson: {
+        sections: [
+          'Sur la côte nord du Pérou, les rivières traversent une région désertique avant de rejoindre le Pacifique. Les populations moche tiraient parti à la fois des terres cultivables des vallées et des ressources marines. Plusieurs centres régionaux se distinguent par de grandes plateformes en briques de terre crue, parfois ornées de reliefs peints. Ces ressemblances témoignent de traditions partagées ; la nature exacte des liens politiques entre les centres reste toutefois débattue.',
+          'Les potiers moche ont donné à certaines bouteilles la forme d’une tête humaine. On peut y observer un pli du front, une joue charnue, une cicatrice ou un œil atteint. C’est surtout la comparaison de plusieurs récipients qui justifie le terme de portrait : certains présentent une combinaison de traits si proche que les spécialistes proposent d’y reconnaître le même individu, parfois à des âges différents. On passe ainsi de la description d’un visage à une hypothèse que l’on peut éprouver sur une série d’objets.',
+          'L’une de ces bouteilles, conservée au Metropolitan Museum of Art et datée des Ve–VIe siècles, invite à regarder aussi la partie située au-dessus de la tête. Deux branches creuses rejoignent un conduit unique : c’est le goulot dit « en étrier ». Le terme décrit une silhouette, non la fonction d’un étrier. La forme du récipient et le traitement du visage sont observables ; ils ne suffisent pas à retrouver le nom du personnage ni à déterminer le liquide qu’a contenu cette bouteille.'
+        ],
+        example: {
+          statement: 'Deux bouteilles portent un goulot en étrier. Leurs visages présentent aussi la même cicatrice au même endroit. Quel rapprochement est le plus utile pour étudier l’identité du modèle ?',
+          calculation: 'Le goulot est une forme largement partagée. Une cicatrice placée de manière identique est un indice plus individualisant, à vérifier en comparant aussi les autres traits.',
+          answer: 'La cicatrice et l’ensemble du visage rendent plausible la représentation d’un même individu. Le seul goulot rapproche les bouteilles sur le plan technique, pas sur celui de l’identité.'
+        },
+        exercise: {
+          question: 'Comment présenter un vase-portrait sans transformer une ressemblance en certitude biographique ?',
+          answer: 'On décrit d’abord les traits visibles et on indique les objets de comparaison. On peut proposer qu’un individu revienne dans plusieurs portraits sans lui attribuer un nom ou une fonction que ces objets n’établissent pas.'
+        },
+        exercises: [
+          {
+            question: 'Dans quel matériau les grandes plateformes de nombreux centres moche étaient-elles construites ?',
+            answer: 'En briques de terre crue. Certaines surfaces recevaient des reliefs et des décors peints.'
+          },
+          {
+            question: 'Que permet de dire la présence de pratiques artistiques semblables dans plusieurs vallées ?',
+            answer: 'Elle permet d’identifier des traditions communes ou des relations entre les centres, mais pas de conclure à elle seule à un gouvernement unique.'
+          },
+          {
+            question: 'Pourquoi ne faut-il pas situer tous les géoglyphes de Nasca avant toutes les productions moche ?',
+            answer: 'Les chronologies des deux régions se recouvrent en partie pendant les premiers siècles de notre ère. L’ordre des chapitres ne constitue pas une succession stricte.'
+          }
+        ],
+        sources: [
+          { title: 'Joanne Pillsbury, Metropolitan Museum of Art — Moche Portrait Vessels', url: 'https://www.metmuseum.org/essays/moche-portrait-head-vessels' },
+          { title: 'Metropolitan Museum of Art — Portrait Head Bottle, Ve–VIe siècles', url: 'https://www.metmuseum.org/art/collection/search/308527' },
+          { title: 'Metropolitan Museum of Art — Architectural Vessel : les centres régionaux et leur architecture', url: 'https://www.metmuseum.org/art/collection/search/308415' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-inca-wari-tiwanaku',
+      title: 'Wari et Tiwanaku : deux pouvoirs contemporains des hautes terres',
+      field: 'Hautes terres du Pérou et Altiplano bolivien · Seconde moitié du Ier millénaire apr. J.-C.',
+      summary: 'Comparer le foyer wari d’Ayacucho au centre de Tiwanaku près du lac Titicaca, sans confondre leurs territoires ni le sens de leurs dates.',
+      lesson: {
+        sections: [
+          'L’expansion wari, située approximativement entre 500 et 1000 apr. J.-C., a pour foyer la région d’Ayacucho, dans les hautes terres du Pérou. L’action de cet État se lit aussi dans des objets transportables : certaines céramiques et certaines étoffes de prestige suivent des modèles communs. Un vêtement révèle ainsi autre chose que la maîtrise du tissage : comparer plusieurs pièces permet d’examiner quels choix de fabrication étaient répétés pour rendre une tenue de haut rang reconnaissable.',
+          'Tiwanaku avait un autre centre, sur l’Altiplano de l’actuelle Bolivie, près de la rive méridionale du lac Titicaca. L’UNESCO situe son apogée entre 500 et 900 apr. J.-C. Ses monuments, dont la pyramide d’Akapana, signalent l’importance politique et cérémonielle de la ville. Les ruines visibles ne résument pourtant pas toute l’agglomération ancienne : une partie des constructions était en terre crue et une partie du site se trouve sous la localité moderne. Le plan monumental conservé ne doit donc pas être pris pour un plan complet de la ville habitée.',
+          'Sur une frise, l’apogée de Tiwanaku recouvre une grande partie de la période d’expansion wari. Sur une carte, Ayacucho et le bassin du Titicaca restent deux foyers distincts. Il faut conserver les deux informations : la contemporanéité empêche de raconter simplement que Tiwanaku aurait succédé à Wari, tandis que la distinction géographique empêche de traiter leurs vestiges comme ceux d’une même capitale. Une histoire des Andes limitée à une seule succession de souverains manquerait cette coexistence.'
+        ],
+        example: {
+          statement: 'Un cartel situe une pièce wari vers 750 apr. J.-C. Est-il cohérent de la comparer à un monument de la période d’apogée de Tiwanaku ?',
+          calculation: '750 se situe à la fois entre 500 et 1000, repères retenus pour Wari, et entre 500 et 900, intervalle d’apogée de Tiwanaku.',
+          answer: 'Oui, la comparaison entre phénomènes contemporains est cohérente. Cette concordance ne prouve toutefois ni un contact direct entre les artisans ni une autorité politique commune.'
+        },
+        exercise: {
+          question: 'Pourquoi ne faut-il pas transformer « fin de l’apogée vers 900 » en « abandon de Tiwanaku en 900 » ?',
+          answer: 'L’apogée désigne une période de rayonnement maximal. Sa fin approximative n’est pas une datation de la dernière occupation du site.'
+        },
+        exercises: [
+          {
+            question: 'Quels lieux faut-il distinguer sur la carte pour éviter de confondre Wari et Tiwanaku ?',
+            answer: 'La région d’Ayacucho, foyer wari au Pérou, et le sud du bassin du Titicaca, où se situe Tiwanaku en Bolivie.'
+          },
+          {
+            question: 'Pourquoi comparer plusieurs vêtements de prestige wari plutôt qu’un seul ?',
+            answer: 'Une série permet de repérer des choix de fabrication récurrents. Une seule pièce ne suffit pas à établir qu’un modèle était standardisé.'
+          },
+          {
+            question: 'Pourquoi les grands monuments visibles à Tiwanaku ne donnent-ils pas à eux seuls les limites de la ville ancienne ?',
+            answer: 'Toutes les constructions ne se sont pas conservées de la même manière, et la localité moderne recouvre une partie de l’ancienne ville.'
+          }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — Effigy bottle : expansion wari et production des objets de prestige', url: 'https://www.metmuseum.org/art/collection/search/315052' },
+          { title: 'UNESCO — Tiwanaku : centre spirituel et politique de la culture tiwanaku', url: 'https://whc.unesco.org/fr/list/567' },
+          { title: 'Centre du patrimoine mondial — Rapport périodique sur Tiwanaku : localisation et conservation du site urbain', url: 'https://whc.unesco.org/document/216962' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-inca-chan-chan',
+      title: 'Chan Chan et Cusco : de la capitale chimú au réseau impérial inca',
+      field: 'Côte nord du Pérou et Andes · Royaume chimú et expansion inca · XVe siècle apr. J.-C.',
+      summary: 'Distinguer la construction d’une capitale, sa conquête et l’intégration de voies plus anciennes à un réseau impérial centré sur Cusco.',
+      lesson: {
+        sections: [
+          'Chan Chan était la capitale du royaume chimú, sur la côte nord du Pérou. Son plan se distingue par de grands ensembles clos que l’UNESCO désigne comme des « citadelles » ou des « palais ». À l’intérieur s’articulaient notamment des cours, des espaces de stockage et des secteurs funéraires. Les murs ne servaient donc pas seulement à délimiter la ville : ils séparaient aussi des activités et des lieux auxquels on n’accédait pas de la même manière. À Chan Chan, le plan au sol renseigne autant sur le pouvoir que la hauteur d’un monument.',
+          'Le royaume chimú atteint son apogée au XVe siècle, avant de passer sous domination inca. L’évaluation historique de l’ICOMOS situe la conquête vers 1470 : il s’agit d’un repère approximatif, non d’une date de fondation. La distinction est essentielle pour attribuer les vestiges. Dire que Chan Chan a appartenu à un territoire soumis aux Incas ne signifie pas que ceux-ci aient conçu la capitale ou bâti ses premiers palais. La conquête change l’autorité politique ; elle ne change pas rétroactivement l’identité des bâtisseurs.',
+          'À l’échelle de l’empire, le Qhapaq Ñan donne un autre exemple de cette distinction. Quatre grands axes partaient de Cusco, capitale du Tawantinsuyu, nom de l’Empire inca. Reliés à des voies secondaires, ils formaient un réseau utilisé notamment par des messagers, des caravanes et des armées. Les Incas l’ont développé en intégrant aussi des infrastructures antérieures ; il atteint son extension maximale au XVe siècle. Pour comprendre leur apport, il faut donc examiner non seulement qui a ouvert chaque passage, mais aussi qui a relié ces itinéraires et autour de quelle capitale.'
+        ],
+        example: {
+          statement: 'Une carte du XVe siècle montre Chan Chan en territoire inca et un chemin ancien intégré au Qhapaq Ñan. Peut-on légender l’ensemble « ville et route créées par les Incas » ?',
+          calculation: 'La carte indique une appartenance politique à un moment donné. Pour attribuer une construction, il faut aussi connaître son histoire antérieure : Chan Chan était une capitale chimú et le réseau routier incorporait des voies préincas.',
+          answer: 'Non. Une légende plus exacte serait : « Chan Chan, capitale chimú passée sous domination inca ; chemin intégré au réseau du Qhapaq Ñan ». Elle ne prête pas aux conquérants des constructions dont ils ont hérité.'
+        },
+        exercise: {
+          question: 'Comment expliquer que le Qhapaq Ñan soit une réalisation impériale inca alors que certaines voies sont plus anciennes ?',
+          answer: 'Un tronçon et un réseau ne sont pas le même objet historique. Une voie peut être antérieure, tandis que son raccordement à des axes organisés autour de Cusco relève du développement impérial inca.'
+        },
+        exercises: [
+          {
+            question: 'Chan Chan et Cusco étaient-elles les capitales du même pouvoir avant la conquête du royaume chimú ?',
+            answer: 'Non. Chan Chan était la capitale chimú ; Cusco était celle du pouvoir inca.'
+          },
+          {
+            question: 'À quel événement correspond le repère approximatif de 1470 ?',
+            answer: 'À la conquête du royaume chimú par les Incas, selon la chronologie retenue par l’ICOMOS, et non à la construction de Chan Chan.'
+          },
+          {
+            question: 'Quel exemple du parcours montre une relation entre milieux différents bien avant le réseau impérial inca ?',
+            answer: 'Les échanges entre Áspero, sur le littoral, et les établissements agricoles de la vallée de Supe. Ils attestent des relations anciennes entre côte et intérieur sans prouver qu’ils empruntaient déjà le futur réseau impérial.'
+          }
+        ],
+        sources: [
+          { title: 'UNESCO — Zone archéologique de Chan Chan', url: 'https://whc.unesco.org/fr/list/366' },
+          { title: 'ICOMOS — Évaluation de la zone archéologique de Chan Chan : histoire du royaume et conquête inca', url: 'https://whc.unesco.org/document/153276' },
+          { title: 'UNESCO — Qhapaq Ñan, réseau de routes andin', url: 'https://whc.unesco.org/fr/list/1459' },
+          { title: 'Centre du patrimoine mondial — Qhapaq Ñan : les quatre axes principaux au départ de Cusco', url: 'https://whc.unesco.org/document/152728' }
+        ]
+      }
+    }
+  ]
+},
 ]
