@@ -5130,4 +5130,323 @@ sources: [
     }
   ]
 },
+
+{
+  id: 'geologie-decouvertes',
+  title: 'Les grandes découvertes géologiques',
+  note: 'Dix chapitres classés selon la date des observations ou des publications, et non selon l’âge des phénomènes étudiés. Chaque chapitre part d’un indice concret, explique ce que les géologues en ont déduit et précise ce que cet indice ne permet pas de conclure à lui seul.',
+  chapters: [
+    {
+      id: 'geologie-superposition-des-strates',
+      title: '1669 — Sténon lit le temps dans la superposition des couches',
+      field: 'Stratigraphie · Ordre de dépôt et datation relative',
+      summary: 'Apprendre à lire une succession de couches sédimentaires sans confondre leur position actuelle, leur ordre de formation et leur âge en années.',
+      lesson: {
+        sections: [
+          'Dans son Prodromus de 1669, Nicolas Sténon invite à reconstituer le moment où se forme une couche de sédiments. Lorsqu’un dépôt recouvre le fond d’un bassin, le matériau qui lui sert de support est déjà en place, alors que le dépôt qui le recouvrira ensuite ne l’est pas encore. C’est le principe de superposition : dans une série sédimentaire restée à l’endroit, chaque couche est plus récente que celle sur laquelle elle repose.',
+          'Pour appliquer ce principe sur le terrain, il faut distinguer la disposition des couches lors du dépôt de celle que l’on observe aujourd’hui. Beaucoup de sédiments s’accumulent en lits horizontaux ou peu inclinés. Si toute une série a ensuite été plissée jusqu’à se renverser, sa base d’origine peut se trouver au-dessus de son sommet. La couche située le plus bas dans la falaise n’est donc pas nécessairement la première déposée.',
+          'Même dans une série intacte, la superposition établit un ordre, pas une durée. Une couche épaisse n’a pas nécessairement demandé plus de temps à se déposer qu’une couche mince. En outre, entre deux dépôts aujourd’hui en contact, la sédimentation a pu s’interrompre. Une coupe se lit donc comme une suite d’événements conservés, et non comme un calendrier dont toutes les années seraient représentées.'
+        ],
+        example: {
+          statement: 'Une falaise expose, de bas en haut, du grès, de l’argile puis du calcaire. Les trois couches sont à l’endroit. Un élève affirme que l’argile s’est déposée exactement à mi-chemin dans le temps entre les deux autres. Que peut-on vérifier ?',
+          calculation: 'La superposition donne l’ordre grès, argile, calcaire. Elle ne fournit ni la durée des dépôts ni celle des interruptions éventuelles.',
+          answer: 'L’argile est bien intermédiaire dans l’ordre de dépôt. Rien ne permet de dire qu’elle est à mi-chemin en nombre d’années.'
+        },
+        exercise: {
+          question: 'Pourquoi faut-il vérifier qu’une série est à l’endroit avant de désigner sa couche la plus ancienne ?',
+          answer: 'Parce qu’une déformation peut avoir renversé la série après son dépôt. Il faut retrouver sa base d’origine, pas seulement le point le plus bas aujourd’hui.'
+        },
+        exercises: [
+          { question: 'Que compare une datation relative ?', answer: 'Elle établit lequel de deux dépôts ou événements est antérieur à l’autre, sans nécessairement leur attribuer un âge en années.' },
+          { question: 'Une couche deux fois plus épaisse représente-t-elle deux fois plus de temps ?', answer: 'Pas nécessairement : la vitesse d’accumulation des sédiments peut varier.' },
+          { question: 'Un intervalle sans dépôt laisse-t-il obligatoirement une couche visible ?', answer: 'Non. Du temps peut s’écouler sans qu’aucun sédiment ne soit conservé.' }
+        ],
+        sources: [
+          { title: 'Columbia University — Steno’s Principles of Stratigraphy, avec extraits de 1669', url: 'https://rainbow.ldeo.columbia.edu/courses/v1001/steno.html' },
+          { title: 'National Park Service — Geologic Principles: Superposition and Original Horizontality', url: 'https://www.nps.gov/articles/geologic-principles-superposition-and-original-horizontality.htm' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-discordance-de-siccar-point',
+      title: '1788 — À Siccar Point, Hutton reconnaît le temps manquant',
+      field: 'Géologie de terrain · Discordance angulaire et érosion',
+      summary: 'Reconstituer plusieurs épisodes de l’histoire d’un littoral écossais à partir d’une seule surface de contact entre deux ensembles rocheux.',
+      lesson: {
+        sections: [
+          'En 1788, James Hutton se rend à Siccar Point, en Écosse, avec James Hall et John Playfair. On y voit des bancs sédimentaires presque verticaux, dont les extrémités sont recouvertes par des dépôts rouges beaucoup moins inclinés. Le détail décisif n’est pas la différence de couleur : c’est le fait que la base de la série supérieure coupe en travers les bancs de la série inférieure. Cette géométrie porte le nom de discordance angulaire.',
+          'Pour retrouver cette disposition, il faut remettre les événements dans l’ordre. Des sédiments se sont accumulés et ont donné les roches de la série inférieure. Ces couches ont été redressées, puis l’érosion les a tronquées. Des débris de la roche ancienne ont été incorporés aux nouveaux dépôts qui recouvrent la surface érodée. Ces fragments fournissent un second indice : leur roche d’origine existait déjà et subissait l’érosion avant leur enfouissement.',
+          'La géologie ultérieure a attribué les couches inférieures au Silurien et les dépôts rouges qui les recouvrent au Dévonien supérieur. Hutton, lui, ne disposait pas de ces âges numériques : son argument portait sur la succession des transformations. La surface de contact rend visible une lacune paradoxale : les roches situées de part et d’autre se touchent, mais leurs dépôts sont séparés par une longue histoire.'
+        ],
+        example: {
+          statement: 'À la base de la série rouge, une brèche contient des fragments de la roche qui forme les bancs redressés. Que démontre cet indice indépendamment de la couleur des deux séries ?',
+          calculation: 'Pour devenir un fragment inclus dans la brèche, la roche source a dû exister, être brisée puis fournir un débris avant le dépôt de la brèche.',
+          answer: 'La roche des bancs inférieurs est antérieure à la brèche. Le fragment atteste aussi que cette roche ancienne a fourni une partie des matériaux du nouveau dépôt.'
+        },
+        exercise: {
+          question: 'Quel détail distingue ici une discordance angulaire d’un simple changement de sédiment ?',
+          answer: 'La surface séparant les deux ensembles tronque les bancs anciens, dont l’inclinaison est différente de celle des dépôts qui les recouvrent.'
+        },
+        exercises: [
+          { question: 'Le redressement des bancs inférieurs est-il antérieur ou postérieur à leur dépôt ?', answer: 'Il est postérieur : les couches devaient être en place avant de pouvoir être redressées.' },
+          { question: 'Pourquoi placer l’érosion avant le dépôt de la série supérieure ?', answer: 'Parce que cette série recouvre les extrémités déjà tronquées des bancs inférieurs.' },
+          { question: 'L’angle entre les deux séries mesure-t-il la durée de la lacune ?', answer: 'Non. Il renseigne sur leur différence d’orientation, pas sur le nombre d’années écoulées.' }
+        ],
+        sources: [
+          { title: 'British Geological Survey, Earthwise — Siccar Point: an excursion', url: 'https://earthwise.bgs.ac.uk/index.php/Siccar_Point_-_an_excursion' },
+          { title: 'Edinburgh Geological Society — Hutton’s Unconformity at Siccar Point, guide de terrain', url: 'https://edinburghgeolsoc.org/downloads/lothian-geology/LothianGeologyGuide_SiccarPoint_v1.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-carte-et-fossiles',
+      title: '1815 — William Smith cartographie les terrains grâce aux fossiles',
+      field: 'Cartographie géologique · Fossiles et corrélation stratigraphique',
+      summary: 'Comprendre comment relier des observations faites dans des carrières et des tranchées éloignées lorsque les couches disparaissent sous la végétation ou le sol.',
+      lesson: {
+        sections: [
+          'En 1815, William Smith publie une carte géologique de l’Angleterre, du pays de Galles et d’une partie de l’Écosse. Son problème est pratique : un banc rocheux visible dans une tranchée n’est pas nécessairement exposé jusqu’à la carrière suivante. Pour prolonger le tracé sur la carte, il faut décider quels terrains se correspondent de part et d’autre de la partie invisible.',
+          'Smith remarque que les couches se succèdent dans un ordre reconnaissable et que certaines contiennent des ensembles caractéristiques de fossiles. Une roche claire ressemblant à un calcaire déjà observé ne constitue qu’un premier indice. Si ses fossiles correspondent également, et si les terrains situés au-dessus et au-dessous se succèdent dans l’ordre attendu, le rapprochement repose sur plusieurs observations plutôt que sur la seule apparence de la roche.',
+          'La carte permet alors une prédiction vérifiable : en suivant le tracé d’un terrain jusqu’à une nouvelle coupe, on peut rechercher les roches et les fossiles annoncés. Il faut cependant distinguer continuité cartographique et simultanéité exacte. Reconnaître deux dépôts comme appartenant au même intervalle stratigraphique ne signifie pas que chaque grain de sédiment s’y est déposé au même instant.'
+        ],
+        example: {
+          statement: 'Dans une carrière, deux calcaires se ressemblent. Le calcaire inférieur contient un assemblage de fossiles A et le supérieur un assemblage B. Une tranchée voisine expose un calcaire à assemblage B au-dessus d’un niveau à assemblage A. Quel rapprochement tester en premier ?',
+          calculation: 'Comparer à la fois le contenu des calcaires et l’ordre vertical des deux assemblages. Le niveau B occupe la même position relative dans les deux coupes.',
+          answer: 'On testera d’abord la correspondance entre le calcaire B de la tranchée et le calcaire supérieur de la carrière, puis on vérifiera les terrains voisins.'
+        },
+        exercise: {
+          question: 'Quel avantage les fossiles apportent-ils quand plusieurs bancs ont la même apparence ?',
+          answer: 'Des assemblages fossiles distincts peuvent différencier ces bancs et aider à reconnaître leur position dans la succession locale.'
+        },
+        exercises: [
+          { question: 'Que signifie corréler deux coupes géologiques ?', answer: 'Proposer, à partir d’indices observables, une correspondance entre certains de leurs niveaux.' },
+          { question: 'La carte de 1815 couvre-t-elle toute l’Écosse ?', answer: 'Non. Son titre indique qu’elle couvre l’Angleterre, le pays de Galles et une partie de l’Écosse.' },
+          { question: 'Comment mettre à l’épreuve le tracé d’une couche sous une zone sans affleurement ?', answer: 'Examiner une nouvelle coupe sur son prolongement prévu et comparer les roches, les fossiles et leur ordre avec ceux attendus.' }
+        ],
+        sources: [
+          { title: 'University of New Hampshire — William “Strata” Smith on the Web, fac-similés de la carte et de ses publications', url: 'https://ceps.unh.edu/earth-sciences/william-strata-smith-web' },
+          { title: 'Geological Society of London — A Delineation of the Strata of England and Wales, with Part of Scotland', url: 'https://www.geolsoc.org.uk/about-us/history/visiting-the-william-smith-map/a-delineation-of-the-strata-of-england-and-wales-with-part-of-scotland/' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-noyau-terrestre',
+      title: '1906 — Oldham détecte la signature sismique du noyau terrestre',
+      field: 'Sismologie · Temps de parcours et structure profonde',
+      summary: 'Découvrir comment des instruments placés à la surface peuvent révéler une région centrale dont aucun échantillon n’a été prélevé.',
+      lesson: {
+        sections: [
+          'Un séisme produit plusieurs familles d’ondes. Certaines se propagent surtout près de la surface, tandis que les ondes de volume traversent l’intérieur de la planète. En 1906, Richard Dixon Oldham exploite cette distinction : pour étudier les grandes profondeurs, il compare les arrivées des ondes qui ont voyagé à travers la Terre, plutôt que celles qui en ont principalement suivi la surface.',
+          'Oldham examine les temps d’arrivée en fonction de la distance entre le séisme et la station. Les enregistrements très éloignés sont particulièrement instructifs : certaines ondes y parviennent par des trajets qui pénètrent profondément dans la Terre. Or le comportement des arrivées lointaines ne prolonge pas simplement celui des arrivées plus proches. Oldham en déduit l’existence d’un noyau dont les propriétés de propagation diffèrent de celles des régions qui l’enveloppent.',
+          'L’instrument n’enregistre pas la frontière du noyau : il enregistre le mouvement du sol au cours du temps. La frontière est une interprétation qui doit rendre compte d’un ensemble de relevés. Cette distinction aide à comprendre la portée de la découverte : mettre en évidence une région centrale distincte ne revient pas encore à mesurer précisément sa taille, à déterminer sa composition chimique ou à distinguer un noyau interne d’un noyau externe.'
+        ],
+        example: {
+          statement: 'Un modèle reproduit les arrivées observées aux stations proches, mais prévoit systématiquement des arrivées trop précoces pour une famille d’ondes ayant traversé la région centrale. Quelle modification tester ?',
+          calculation: 'Isoler ce qui distingue les trajets mal reproduits : leur passage en profondeur. Tester ensuite un modèle dans lequel la vitesse de ces ondes y est différente.',
+          answer: 'Une vitesse plus faible dans la région centrale pourrait allonger les temps calculés. Il faut recalculer les trajets et vérifier aussi que le nouveau modèle conserve son accord avec les autres stations.'
+        },
+        exercise: {
+          question: 'Pourquoi un seul signal tardif serait-il un argument moins solide qu’un écart qui se répète à plusieurs stations ?',
+          answer: 'Une arrivée isolée peut avoir été mal identifiée. Un écart qui varie de façon cohérente avec la distance impose une contrainte plus forte au modèle de l’intérieur terrestre.'
+        },
+        exercises: [
+          { question: 'Qu’est-ce qu’un sismogramme ?', answer: 'Un enregistrement du mouvement du sol en fonction du temps à une station.' },
+          { question: 'Pourquoi privilégier les ondes de volume pour rechercher le noyau ?', answer: 'Parce que certains de leurs trajets traversent les régions profondes que l’on cherche à étudier.' },
+          { question: 'Quelle conclusion ne faut-il pas attribuer à Oldham en 1906 ?', answer: 'La mise en évidence de la séparation entre noyau externe et noyau interne, qui constitue une étape ultérieure.' }
+        ],
+        sources: [
+          { title: 'Richard Dixon Oldham, 1906 — The Constitution of the Interior of the Earth, as Revealed by Earthquakes', url: 'https://doi.org/10.1144/GSL.JGS.1906.062.01-04.21' },
+          { title: 'Harvard University — Reproduction de la publication originale d’Oldham', url: 'https://courses.seas.harvard.edu/climate/eli/Courses/EPS281r/Sources/Earth-interior-structure-seismology/Oldham/2-Oldham-1906.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-derive-des-continents',
+      title: '1912 — Wegener propose la dérive des continents',
+      field: 'Géologie historique · Paléogéographie et mobilité continentale',
+      summary: 'Évaluer l’hypothèse d’une ancienne réunion des continents en comparant des indices qui ne dépendent pas seulement du dessin des côtes.',
+      lesson: {
+        sections: [
+          'En 1912, Alfred Wegener présente publiquement l’idée que les continents ont changé de position relative. Il développe ses arguments dans un livre publié en 1915. Le rapprochement des contours de l’Afrique et de l’Amérique du Sud attire l’attention, mais une ressemblance de forme laisse une grande liberté d’ajustement. La question géologique est plus exigeante : une fois les continents rapprochés, d’autres observations prennent-elles un sens qu’elles n’avaient pas sur la carte actuelle ?',
+          'Les fossiles fournissent un test indépendant du contour des terres. Des restes de Mesosaurus sont connus en Afrique australe et en Amérique du Sud. Quand on rapproche ces continents, les gisements se retrouvent dans des régions voisines plutôt que de part et d’autre de l’Atlantique. La comparaison avec d’autres répartitions fossiles et avec des terrains géologiques correspondants permet de tester la même reconstruction sans modifier la position des continents pour chaque indice.',
+          'Wegener défend ainsi la mobilité des continents sans disposer d’un mécanisme physique convaincant pour leur déplacement. La distinction est importante : une reconstruction peut expliquer des observations anciennes sans expliquer correctement les forces en jeu. La tectonique des plaques modifiera ensuite le modèle lui-même : ce sont des plaques lithosphériques, pouvant porter à la fois un continent et un domaine océanique, qui se déplacent les unes par rapport aux autres.'
+        ],
+        example: {
+          statement: 'Deux reconstructions rapprochent également bien les contours de l’Afrique et de l’Amérique du Sud. Une seule rapproche aussi les gisements de mêmes fossiles et les prolongements de terrains géologiques comparables. Laquelle est la mieux étayée ?',
+          calculation: 'Conserver le même ajustement géographique et compter non pas les ressemblances de forme, mais les catégories indépendantes d’observations qu’il explique.',
+          answer: 'La seconde reconstruction est mieux étayée. Elle satisfait plusieurs contraintes avec le même ajustement, sans pour autant démontrer à elle seule le mécanisme du déplacement.'
+        },
+        exercise: {
+          question: 'Pourquoi la présence de Mesosaurus sur deux continents n’est-elle pas une mesure de leur vitesse de séparation ?',
+          answer: 'Elle renseigne sur leur ancienne proximité. Pour calculer une vitesse moyenne, il faudrait aussi déterminer une distance parcourue et une durée.'
+        },
+        exercises: [
+          { question: 'Comment appelle-t-on le supercontinent associé à la reconstruction de Wegener ?', answer: 'La Pangée.' },
+          { question: 'À quoi correspondent les dates de 1912 et de 1915 ?', answer: '1912 correspond à la présentation publique de l’hypothèse par Wegener ; 1915, à la première édition de son livre sur l’origine des continents et des océans.' },
+          { question: 'Pourquoi une plaque ne se confond-elle pas avec un continent ?', answer: 'Parce qu’une même plaque peut porter de la lithosphère continentale et de la lithosphère océanique.' }
+        ],
+        sources: [
+          { title: 'U.S. Geological Survey — Alfred Lothar Wegener', url: 'https://pubs.usgs.gov/gip/dynamic/wegener.html' },
+          { title: 'U.S. Geological Survey — Rejoined continents, carte des répartitions fossiles', url: 'https://pubs.usgs.gov/gip/dynamic/continents.html' },
+          { title: 'U.S. Geological Survey — Historical perspective', url: 'https://pubs.usgs.gov/gip/dynamic/historical.html' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-noyau-interne',
+      title: '1936 — Inge Lehmann distingue un noyau à l’intérieur du noyau',
+      field: 'Sismologie · Ondes de compression et noyau interne',
+      summary: 'Suivre l’enquête menée à partir d’ondes faibles, enregistrées à des distances où le modèle du noyau ne prévoyait pas leur arrivée.',
+      lesson: {
+        sections: [
+          'Trente ans après les travaux d’Oldham, la question n’est plus simplement de savoir si la Terre possède un noyau, mais si celui-ci est uniforme. Quand une onde de compression passe du manteau au noyau externe, sa vitesse change et sa trajectoire est déviée. Dans un modèle simple, cette déviation laisse à la surface une plage de distances où certaines arrivées directes ne sont pas attendues. C’est une zone d’ombre pour ces trajets précis, et non une région privée de tout signal sismique.',
+          'Inge Lehmann étudie de faibles arrivées d’ondes de compression que ce modèle explique mal. Dans son article de 1936, intitulé P′, elle examine ce qui se passerait si les ondes se propageaient plus vite dans une région située au centre du noyau. La frontière de cette région offrirait des trajets supplémentaires, notamment par réflexion. Une partie de l’énergie pourrait alors atteindre des stations placées dans la zone d’ombre du modèle précédent.',
+          'L’apport décisif est la distinction entre noyau externe et noyau interne, aussi appelé graine. Il faut néanmoins séparer deux questions physiques : existe-t-il une frontière qui modifie les trajets des ondes, et quel est l’état de la matière de chaque côté ? Le raisonnement de 1936 s’appuie sur les vitesses des ondes de compression. Le modèle établi distingue aujourd’hui un noyau externe liquide et un noyau interne solide ; la seule détection d’une onde de compression ne suffit pas à prouver la solidité.'
+        ],
+        example: {
+          statement: 'Une station enregistre une faible arrivée là où un modèle à noyau uniforme n’en prévoit pas. Un modèle avec noyau interne prévoit une arrivée à cette distance. Quel contrôle rendrait la comparaison plus convaincante ?',
+          calculation: 'Comparer aussi les temps d’arrivée prévus et observés à plusieurs distances, plutôt que de vérifier seulement la présence d’un signal à une station.',
+          answer: 'Le second modèle gagne en crédibilité s’il explique une série cohérente d’arrivées, sans perdre sa capacité à reproduire les signaux déjà bien expliqués.'
+        },
+        exercise: {
+          question: 'Pourquoi le terme « zone d’ombre » ne signifie-t-il pas « silence absolu » ?',
+          answer: 'Parce que l’ombre concerne des familles d’ondes et des trajets définis. De l’énergie arrivée par un autre trajet peut y être enregistrée.'
+        },
+        exercises: [
+          { question: 'Quelle propriété distingue le noyau interne dans le modèle testé par Lehmann ?', answer: 'La vitesse des ondes de compression y est plus élevée que dans le noyau externe.' },
+          { question: 'Quelle frontière ne faut-il pas confondre avec celle étudiée par Lehmann ?', answer: 'La frontière entre le manteau et le noyau externe. Lehmann propose une frontière supplémentaire à l’intérieur du noyau.' },
+          { question: 'Une onde de compression peut-elle traverser un liquide ?', answer: 'Oui. Sa présence ne suffit donc pas à conclure que tout son trajet s’est effectué dans un solide.' }
+        ],
+        sources: [
+          { title: 'Inge Lehmann, 1936 — P′, publication originale reproduite par Harvard University', url: 'https://courses.seas.harvard.edu/climate/eli/Courses/EPS281r/Sources/Inner-Core/Lehman-Inge-1936.pdf' },
+          { title: 'American Museum of Natural History — Inge Lehmann: Discoverer of the Earth’s Inner Core', url: 'https://www.amnh.org/learn-teach/curriculum-collections/earth-inside-and-out/inge-lehmann-discoverer-of-the-earth-s-inner-core' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-age-de-la-terre',
+      title: '1956 — Patterson estime l’âge de la Terre grâce au plomb des météorites',
+      field: 'Géochronologie · Isotopes du plomb et âge planétaire',
+      summary: 'Comprendre pourquoi dater la formation de la Terre est un autre problème que dater une roche terrestre, et comment les météorites permettent de les distinguer.',
+      lesson: {
+        sections: [
+          'Une roche terrestre peut être beaucoup plus jeune que la planète qui la porte. Dater sa cristallisation, même avec une grande précision, ne revient donc pas à dater la formation de la Terre. Clair Patterson aborde le problème en comparant des météorites et du plomb terrestre : il cherche si leurs compositions isotopiques sont compatibles avec une évolution commencée à une époque commune.',
+          'La méthode exploite deux chaînes de désintégration. L’uranium 238 produit à terme du plomb 206, tandis que l’uranium 235 produit du plomb 207. Les deux transformations ne se font pas au même rythme. Des matériaux partis d’une même composition isotopique du plomb, mais contenant des proportions différentes d’uranium par rapport au plomb, acquièrent donc des compositions distinctes au cours du temps. C’est la relation entre plusieurs échantillons, et non la quantité totale de plomb d’une seule pierre, qui sert d’horloge.',
+          'En 1956, Patterson publie pour les météorites un âge de 4,55 ± 0,07 milliards d’années. Il montre que les données sur le plomb terrestre sont compatibles avec son modèle et en déduit un âge comparable pour la Terre. Ce nombre est le résultat historique de l’étude, avec son incertitude. Il ne désigne ni l’âge de toutes les roches terrestres ni un instant observé où la planète se serait formée d’un seul coup.'
+        ],
+        example: {
+          statement: 'Dans le résultat publié par Patterson, que représente une incertitude de 0,07 milliard d’années et quelles sont les bornes arithmétiques correspondantes ?',
+          calculation: 'Un milliard vaut mille millions. Ainsi, 0,07 milliard vaut 70 millions ; 4,55 − 0,07 = 4,48 et 4,55 + 0,07 = 4,62.',
+          answer: 'Le résultat historique s’écrit 4,55 milliards d’années avec une incertitude annoncée de 70 millions d’années. Les bornes correspondantes sont 4,48 et 4,62 milliards d’années ; elles ne mesurent pas la durée de formation de la Terre.'
+        },
+        exercise: {
+          question: 'Un granite s’est cristallisé il y a un milliard d’années. En quoi sa datation est-elle compatible avec celle de Patterson ?',
+          answer: 'Les deux âges portent sur des événements différents : la cristallisation de ce granite a pu se produire longtemps après la formation de la planète.'
+        },
+        exercises: [
+          { question: 'Quels isotopes du plomb sont les produits finaux des chaînes de l’uranium 238 et de l’uranium 235 ?', answer: 'Le plomb 206 pour l’uranium 238 et le plomb 207 pour l’uranium 235.' },
+          { question: 'Pourquoi la simple présence de plomb dans une météorite ne donne-t-elle pas son âge ?', answer: 'Une partie du plomb était présente au départ. Il faut distinguer cette composante de celle produite par désintégration radioactive.' },
+          { question: 'Quel contrôle relie le résultat météoritique à la Terre dans l’étude de 1956 ?', answer: 'Patterson vérifie que le plomb terrestre est compatible avec le modèle d’évolution isotopique établi à partir des météorites.' }
+        ],
+        sources: [
+          { title: 'Clair Patterson, 1956 — Age of Meteorites and the Earth, Geochimica et Cosmochimica Acta', url: 'https://www.sciencedirect.com/science/article/pii/0016703756900369' },
+          { title: 'University of Colorado Boulder — Texte intégral de l’article de Patterson', url: 'https://geode.colorado.edu/~geolsci/courses/GEOL5700-9/pdf/Fall07/Patterson.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-bandes-magnetiques-oceaniques',
+      title: '1963 — Les bandes magnétiques mettent l’expansion océanique à l’épreuve',
+      field: 'Géophysique marine · Paléomagnétisme et dorsales',
+      summary: 'Relier un signal mesuré depuis un navire au refroidissement des basaltes, aux inversions du champ terrestre et au déplacement du plancher océanique.',
+      lesson: {
+        sections: [
+          'Lorsqu’un navire traverse une dorsale océanique avec un magnétomètre, il ne photographie pas des rayures au fond de l’eau. Il mesure des variations du champ magnétique. Après comparaison avec le champ de référence, les écarts dessinent des anomalies positives et négatives. Plusieurs traversées permettent de cartographier des bandes qui, sur de vastes portions du plancher océanique, suivent approximativement la direction de la dorsale.',
+          'En 1963, Frederick Vine et Drummond Matthews proposent de relier ces anomalies à deux phénomènes. D’une part, de la croûte océanique se forme près de l’axe d’une dorsale et s’en éloigne. D’autre part, lorsque le basalte refroidit, certains minéraux acquièrent une aimantation qui conserve la direction du champ terrestre de l’époque. Si sa polarité s’inverse, les basaltes formés ensuite enregistrent la nouvelle polarité ; les anciens ne doivent pas tous changer d’aimantation pour que la bande suivante apparaisse.',
+          'Cette explication permet une prédiction précise. Si les deux flancs s’écartent de manière comparable, on doit retrouver de chaque côté de l’axe une succession d’anomalies correspondantes, dans le même ordre en s’éloignant de la dorsale. Lorsqu’un changement de polarité est daté indépendamment, sa distance à l’axe permet en outre d’estimer une vitesse moyenne. La distance mesurée sur un seul flanc donne une demi-vitesse d’expansion, pas directement la vitesse d’écartement des deux plaques.'
+        ],
+        example: {
+          statement: 'Dans un cas idéal et symétrique, une limite de polarité âgée de 2 millions d’années se trouve à 40 km de l’axe sur chaque flanc. À quelle vitesse moyenne les deux flancs se sont-ils écartés l’un de l’autre ?',
+          calculation: 'Sur un flanc, 40 km ÷ 2 millions d’années = 20 km par million d’années, soit 2 cm/an. La distance entre les deux limites homologues est de 80 km ; elle a augmenté en moyenne de 4 cm/an.',
+          answer: 'La demi-vitesse est de 2 cm/an sur chaque flanc. La vitesse totale d’écartement est de 4 cm/an dans cet exemple symétrique.'
+        },
+        exercise: {
+          question: 'Pourquoi une suite de plusieurs bandes correspondantes est-elle plus informative qu’une seule anomalie positive de chaque côté ?',
+          answer: 'Parce que le modèle prédit un ordre de formation. Retrouver une succession entière teste cet ordre, alors qu’une paire d’anomalies de même signe pourrait être rapprochée à tort.'
+        },
+        exercises: [
+          { question: 'Quel instrument mesure les variations du champ magnétique durant la traversée ?', answer: 'Un magnétomètre.' },
+          { question: 'Dans le modèle simple, où trouve-t-on la croûte océanique la plus jeune ?', answer: 'Près de l’axe actif de la dorsale, où se forme la nouvelle croûte.' },
+          { question: 'Pourquoi la distance à l’axe ne suffit-elle pas à donner une vitesse ?', answer: 'Il faut également connaître le temps écoulé depuis la formation du repère que l’on mesure.' }
+        ],
+        sources: [
+          { title: 'Frederick Vine et Drummond Matthews, 1963 — Magnetic Anomalies over Oceanic Ridges, Nature', url: 'https://www.nature.com/articles/199947a0.pdf' },
+          { title: 'U.S. Geological Survey — Developing the theory', url: 'https://pubs.usgs.gov/gip/dynamic/developing.html' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-failles-transformantes',
+      title: '1965 — Wilson prédit le mouvement des failles transformantes',
+      field: 'Tectonique des plaques · Failles océaniques et mécanismes des séismes',
+      summary: 'Comprendre pourquoi deux segments de dorsale décalés sur une carte peuvent donner une impression trompeuse du sens de glissement entre les plaques.',
+      lesson: {
+        sections: [
+          'Sur une carte des fonds marins, l’axe d’une dorsale peut sembler interrompu puis reprendre plus loin, décalé sur le côté. Une première lecture consisterait à imaginer une dorsale autrefois continue, coupée et déplacée par une faille. En 1965, John Tuzo Wilson propose une géométrie différente : deux axes distincts produisent simultanément du plancher océanique, et une faille transformante assure la liaison entre eux.',
+          'Pour déterminer le mouvement, il faut suivre les roches qui se forment de chaque côté des deux axes. Entre les axes, les deux lèvres de la faille appartiennent à des plaques différentes qui coulissent l’une contre l’autre. Au-delà des axes, dans ce modèle à deux plaques, les terrains de part et d’autre du prolongement appartiennent à la même plaque. La trace peut rester visible sous forme de zone de fracture sans que toute sa longueur constitue une frontière active.',
+          'Le modèle fait une prédiction qui le distingue d’un simple décalage : sur la portion active, le sens du glissement est opposé à celui que suggérerait le déplacement d’une dorsale initialement continue. En 1967, Lynn Sykes teste cette prédiction en étudiant les mouvements associés aux séismes. Pour les dix séismes de son étude situés sur des zones de fracture recoupant une dorsale, le sens du mouvement correspond à celui prévu pour les failles transformantes.'
+        ],
+        example: {
+          statement: 'Une longue trace rectiligne dépasse de part et d’autre les extrémités de deux axes de dorsale décalés. Faut-il tracer la frontière entre les plaques sur toute sa longueur ?',
+          calculation: 'Suivre le plancher qui s’éloigne de chaque axe. Repérer où les terrains situés de part et d’autre de la trace sont portés par deux plaques différentes.',
+          answer: 'Dans cette configuration idéale, seule la portion qui relie les deux axes est la frontière transformante active. Les prolongements sont des traces conservées au sein des plaques.'
+        },
+        exercise: {
+          question: 'Comment départager deux interprétations qui donnent le même dessin apparent de la dorsale sur une carte ?',
+          answer: 'Déduire le sens de glissement prévu par chacune, puis le comparer au mouvement indiqué par les enregistrements des séismes sur la portion active.'
+        },
+        exercises: [
+          { question: 'Quel mouvement domine sur une faille transformante idéale ?', answer: 'Un coulissement latéral relatif des deux plaques.' },
+          { question: 'Quelle différence y a-t-il entre une dorsale et la faille transformante qui relie deux de ses segments ?', answer: 'À la dorsale, les plaques s’écartent et de la croûte océanique se forme. Sur la transformante idéale, elles coulissent sans création ni destruction nette de lithosphère.' },
+          { question: 'Pourquoi les observations de Sykes constituent-elles un test du modèle de Wilson ?', answer: 'Parce que le sens de glissement avait été prédit avant d’être confronté aux mouvements déduits de ces séismes.' }
+        ],
+        sources: [
+          { title: 'John Tuzo Wilson, 1965 — A New Class of Faults and their Bearing on Continental Drift, Nature', url: 'https://www.nature.com/articles/207343a0' },
+          { title: 'Lynn Sykes, 1967 — Mechanism of Earthquakes and Nature of Faulting on the Mid-Oceanic Ridges', url: 'https://doi.org/10.1029/JZ072i008p02131' }
+        ]
+      }
+    },
+    {
+      id: 'geologie-impact-de-chicxulub',
+      title: '1980 — Une anomalie d’iridium met sur la piste de l’impact de Chicxulub',
+      field: 'Géochimie et stratigraphie · Crise biologique de la limite Crétacé–Paléogène',
+      summary: 'Suivre le passage d’une mesure chimique dans des sédiments à l’hypothèse d’un impact, puis au rapprochement entre ces dépôts et un cratère précis.',
+      lesson: {
+        sections: [
+          'En 1980, Luis Alvarez, Walter Alvarez, Frank Asaro et Helen Michel publient des mesures effectuées sur des dépôts marins d’Italie, du Danemark et de Nouvelle-Zélande. À la limite qui marque la fin du Crétacé, la concentration en iridium dépasse le niveau de fond local. L’intérêt ne tient pas seulement à la valeur élevée d’une mesure : l’enrichissement se retrouve au même repère stratigraphique dans des régions très éloignées. La crise biologique associée à cette limite est située à environ 66 millions d’années.',
+          'L’iridium est rare dans la croûte terrestre par comparaison avec certains matériaux météoritiques. Les auteurs proposent qu’un grand impact ait dispersé des matériaux à l’échelle planétaire. Dans leur scénario, la poussière injectée dans l’atmosphère aurait réduit la lumière disponible pour la photosynthèse et perturbé les chaînes alimentaires. Il faut distinguer ce qui a été mesuré, la concentration en iridium, de ce qui est proposé pour l’expliquer : une origine, un transport et des conséquences biologiques.',
+          'L’article de 1980 ne localisait pas le cratère. Une vérification ultérieure a consisté à chercher le marqueur chimique à l’intérieur même de la structure d’impact de Chicxulub, au Mexique. En 2021, une équipe publie les résultats de quatre laboratoires ayant analysé une carotte prélevée sur l’anneau de pics du cratère. L’anomalie d’iridium se trouve dans des sédiments déposés après l’impact. Sa position relie ainsi la succession locale du cratère au niveau reconnu loin de Chicxulub.'
+        ],
+        example: {
+          statement: 'En Italie, l’article de 1980 rapporte une concentration en iridium environ 30 fois supérieure au niveau de fond local. Cette mesure permet-elle, à elle seule, de placer le point d’impact au Mexique ?',
+          calculation: 'Le rapport compare une couche italienne à son niveau de fond. Il mesure un enrichissement, pas une distance à la source ni une direction de provenance.',
+          answer: 'Non. Il établit une anomalie en Italie. La localisation de l’impact et le lien avec Chicxulub demandent des observations indépendantes, notamment dans le cratère lui-même.'
+        },
+        exercise: {
+          question: 'Pourquoi est-il important de savoir où se situe le niveau enrichi en iridium dans la carotte de Chicxulub ?',
+          answer: 'Sa présence dans les dépôts postérieurs à l’impact est compatible avec la retombée de matériaux dispersés par cet événement. Un enrichissement dans une roche beaucoup plus ancienne n’aurait pas la même signification.'
+        },
+        exercises: [
+          { question: 'Quels sont les trois pays représentés dans les mesures publiées en 1980 ?', answer: 'L’Italie, le Danemark et la Nouvelle-Zélande.' },
+          { question: 'Quelle différence y a-t-il entre 1980 et 66 millions d’années dans ce chapitre ?', answer: '1980 est l’année de publication de l’hypothèse ; environ 66 millions d’années est le temps écoulé depuis l’impact et la crise de la fin du Crétacé.' },
+          { question: 'Quel résultat de 2021 relie directement une archive du cratère au marqueur mondial ?', answer: 'La détection, dans une carotte de Chicxulub, d’un niveau enrichi en iridium au sein des sédiments déposés après l’impact.' }
+        ],
+        sources: [
+          { title: 'Luis Alvarez, Walter Alvarez, Frank Asaro et Helen Michel, 1980 — Extraterrestrial Cause for the Cretaceous-Tertiary Extinction, Science', url: 'https://pubmed.ncbi.nlm.nih.gov/17783054/' },
+          { title: 'Steven Goderis et collaborateurs, 2021 — Globally Distributed Iridium Layer Preserved within the Chicxulub Impact Structure, Science Advances', url: 'https://pubmed.ncbi.nlm.nih.gov/33627429/' }
+        ]
+      }
+    }
+  ]
+},
 ]

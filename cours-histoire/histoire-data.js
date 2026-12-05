@@ -14012,9 +14012,9 @@ sortYear: -3200,
 },
 
 {
-  id: 'histoire-observatoires',
+  id: 'histoire-paris-greenwich',
   sortYear: 1667,
-  title: 'Histoire des grands Observatoires Astronomiques',
+  title: 'Histoire des Observatoires de Paris et Greenwich',
   note: 'Dix chapitres suivent deux observatoires, Paris et Greenwich, depuis le tracé du méridien de Paris en 1667 jusqu’à la conférence de Washington en 1884. Cinq chapitres sont consacrés à chaque établissement. Ils sont entrelacés pour montrer comment une même question, celle du repérage dans l’espace et dans le temps, a conduit à des réalisations différentes : une carte de la Lune, des tables pour les marins, un étalon de longueur ou encore une prédiction de planète.',
   chapters: [
     {
