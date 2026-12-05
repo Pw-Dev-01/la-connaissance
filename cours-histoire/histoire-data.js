@@ -13431,7 +13431,7 @@ sortYear: -3200,
 {
   id: 'histoire-monuments-egypte-antique',
   sortYear: -2670,
-  title: 'Les Monuments de l\'Egypte Antique',
+  title: 'Monuments de l\'Egypte Antique',
   note: 'Dix chapitres pour apprendre à lire un monument égyptien : suivre un parcours dans un temple, reconnaître les traces d’un chantier et distinguer un vestige conservé d’une restitution. Le parcours commence avec Djéser à Saqqarah et s’achève avec le sanctuaire d’Isis à Philæ. Le repère de tri, vers 2670 av. J.-C., correspond approximativement au début du parcours, non à une année certaine de construction. Les chapitres sont classés selon la phase étudiée : à Karnak, par exemple, il s’agit de la grande salle hypostyle et non de la fondation du sanctuaire.',
   chapters: [
     {
@@ -13749,6 +13749,336 @@ sortYear: -3200,
           { title: 'Ministère égyptien du Tourisme et des Antiquités — Philae', url: 'https://egymonuments.gov.eg/en/archaeological-sites/philae' },
           { title: 'Ministère égyptien du Tourisme et des Antiquités — Nubian Monuments from Abu Simbel to Philae', url: 'https://egymonuments.gov.eg/world-heritage/nubian-monuments-from-abu-simbel-to-philae/' },
           { title: 'UNESCO, Centre du patrimoine mondial — Nubian Monuments from Abu Simbel to Philae', url: 'https://whc.unesco.org/en/list/88' }
+        ]
+      }
+    }
+  ]
+},
+
+{
+  id: 'histoire-monuments-egypte-antique',
+  sortYear: -2667,
+  title: 'Les Monuments de l\'Egypte Antique',
+  note: 'Dix chapitres suivent les monuments depuis la pyramide de Djéser jusqu’aux sanctuaires de Philae et d’Edfou. Le tri prend pour repère 2667 av. J.-C., début approximatif du règne de Djéser selon la notice du ministère égyptien consacrée à son complexe, et non année certaine de fondation. Pour les sites bâtis sous plusieurs dynasties, la date d’un édifice est distinguée de celle du site. Les exercices s’appuient sur des indices que l’on peut examiner : une pente, un plan, un journal de chantier, un relief ou une inscription datée.',
+  chapters: [
+    {
+      id: 'histoire-saqqara-djeser',
+      title: 'Saqqara : comment le tombeau de Djéser est devenu une pyramide',
+      field: 'Architecture funéraire · Ancien Empire · IIIe dynastie · XXVIIe siècle av. J.-C.',
+      summary: 'Lire le complexe de Djéser en coupe pour distinguer les étapes du chantier, la silhouette à six degrés et l’emplacement de la sépulture.',
+      lesson: {
+        sections: [
+          'À Saqqara, le tombeau du roi Netjerikhet, plus connu sous le nom de Djéser, n’a pas été commencé sous la forme que nous lui connaissons. Le premier état reprenait le principe du mastaba : une construction basse, à sommet plat, élevée au-dessus d’une sépulture. Des agrandissements successifs ont abouti à six degrés dont la largeur diminue vers le sommet. Les six degrés que l’on peut compter sur une vue extérieure décrivent donc la forme achevée ; ils ne constituent pas à eux seuls le calendrier des travaux.',
+          'La chambre funéraire ne se trouve pas dans le degré inférieur. Elle est aménagée au fond d’un puits central, à environ 28 mètres sous la surface. Une coupe du monument permet de réunir deux ouvrages qu’une photographie sépare mal : au-dessus du sol, la masse de pierre qui signale la tombe ; au-dessous, le puits et les espaces creusés pour la sépulture royale. Prendre le niveau du sol comme repère évite de confondre hauteur construite et profondeur excavée.',
+          'La pyramide fait partie d’un ensemble clos qui comprend des cours et des constructions rituelles. La cour de la fête-Sed renvoie au jubilé de renouvellement du pouvoir royal. Sa présence change la lecture du site : le programme ne prévoyait pas seulement un endroit où déposer le corps de Djéser, mais aussi des lieux où représenter la continuité de sa fonction royale. Le plan de l’ensemble répond ainsi à une question que la seule silhouette de la pyramide laisse ouverte : que devait-il advenir du roi après son inhumation ?'
+        ],
+        example: {
+          statement: 'Sur une coupe, le sol vaut 0 m. Un élève place la chambre funéraire à +28 m parce qu’il l’imagine au milieu des degrés. Où doit-il la reporter ?',
+          calculation: 'Les 28 m mesurent la profondeur du puits à partir du sol. Une profondeur se reporte sous la ligne de référence, et non au-dessus.',
+          answer: 'Il doit placer la chambre vers −28 m, sous la pyramide. Les degrés appartiennent à la construction en élévation.'
+        },
+        exercise: {
+          question: 'Pourquoi un plan de l’enceinte et une coupe de la pyramide sont-ils complémentaires ?',
+          answer: 'Le plan situe les cours rituelles par rapport à la pyramide ; la coupe situe la chambre funéraire par rapport au sol. Ensemble, ils montrent comment le complexe réunit sépulture et affirmation du pouvoir royal.'
+        },
+        exercises: [
+          { question: 'Quel caractère du mastaba permet de le distinguer de la pyramide achevée de Djéser ?', answer: 'Le mastaba présente une partie supérieure plate et basse ; la pyramide achevée superpose six degrés de largeur décroissante.' },
+          { question: 'Compter six degrés suffit-il à identifier six campagnes de travaux ?', answer: 'Non. Le nombre de degrés décrit le profil final. Pour distinguer les états de construction, il faut aussi étudier les agrandissements de la maçonnerie.' },
+          { question: 'Que commémorait la fête-Sed évoquée dans le complexe ?', answer: 'Le renouvellement de la puissance royale lors d’un jubilé.' }
+        ],
+        sources: [
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — The Step Pyramid Complex of Djoser', url: 'https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — A Virtual Tour through the Step Pyramid Complex of Djoser', url: 'https://egymonuments.gov.eg/en/news/a-virtual-tour-through-the-step-pyramid-complex-of-djoser' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Old Kingdom', url: 'https://egymonuments.gov.eg/en/historical-periods/old-kingdom' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-dahchour-snefrou',
+      title: 'Dahchour : deux pyramides de Snéfrou, deux profils différents',
+      field: 'Architecture et matériaux · Ancien Empire · IVe dynastie',
+      summary: 'Comparer la pyramide rhomboïdale et la pyramide rouge à partir de trois indices : la pente des faces, la couverture des chambres et les pierres du parement.',
+      lesson: {
+        sections: [
+          'À Dahchour, deux pyramides élevées sous Snéfrou permettent de comparer des choix de construction sans changer de règne. Sur la pyramide dite rhomboïdale, chaque face présente une rupture de pente : mesurée par rapport à l’horizontale, l’inclinaison passe d’environ 55° dans la partie basse à environ 43° dans la partie haute. Cette rupture est observable. L’explication selon laquelle les bâtisseurs ont voulu limiter les contraintes sur l’ouvrage est une interprétation technique : elle ne se lit pas sur la pierre de la même manière que l’angle.',
+          'Le profil extérieur ne révèle pas l’organisation intérieure. La pyramide rhomboïdale possède deux entrées, l’une au nord et l’autre à l’ouest, qui desservent des chambres à des niveaux différents. Leurs couvertures illustrent l’encorbellement : chaque assise de pierre avance au-delà de celle qu’elle surmonte, de sorte que l’ouverture à couvrir se rétrécit vers le haut. Vu de l’intérieur, le plafond évoque un escalier inversé ; il ne reproduit pas la pente de la face extérieure.',
+          'Plus au nord, la pyramide rouge présente des faces à pente continue. Son nom est un indice sur son état actuel, pas une description fidèle de son aspect neuf : le calcaire rougeâtre du noyau est devenu visible avec la disparition d’une grande partie du parement extérieur en calcaire clair. Il faut donc distinguer deux comparaisons : celle des profils, qui oppose une pente brisée à une pente continue, et celle des surfaces, dont l’apparence a changé depuis l’Antiquité.'
+        ],
+        example: {
+          statement: 'Un relevé simplifié donne 55° pour la partie basse de la pyramide rhomboïdale et 43° pour la partie haute. Laquelle est la plus raide ?',
+          calculation: 'Les deux angles sont mesurés depuis la même horizontale. Le plus grand correspond à la pente la plus raide ; leur écart vaut environ 55° − 43° = 12°.',
+          answer: 'La partie basse est la plus raide. L’écart d’environ 12° décrit le changement de profil, mais ne prouve pas à lui seul pourquoi il a été décidé.'
+        },
+        exercise: {
+          question: 'Une restitution colore en rouge toute la surface extérieure de la pyramide rouge au temps de Snéfrou. Quelle correction apporter ?',
+          answer: 'Il faut distinguer le noyau rougeâtre du parement clair qui le recouvrait. La couleur des pierres exposées aujourd’hui ne suffit pas pour restituer celle du monument achevé.'
+        },
+        exercises: [
+          { question: 'Quel indice extérieur identifie la pyramide rhomboïdale ?', answer: 'Une même face présente deux inclinaisons, la partie supérieure étant moins raide que la partie inférieure.' },
+          { question: 'Sur quelles faces se trouvent ses deux entrées ?', answer: 'Sur les faces nord et ouest.' },
+          { question: 'Comment reconnaître une couverture en encorbellement sur une coupe ?', answer: 'Les assises opposées avancent progressivement l’une vers l’autre, ce qui réduit la largeur de l’ouverture au-dessus de la chambre.' }
+        ],
+        sources: [
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — The Bent Pyramid', url: 'https://egymonuments.gov.eg/en/monuments/the-bent-pyramid' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — The Red Pyramid', url: 'https://egymonuments.gov.eg/en/monuments/the-red-pyramid' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-gizeh-kheops',
+      title: 'Gizeh : suivre une cargaison de calcaire jusqu’au chantier de Khéops',
+      field: 'Archéologie des chantiers · Ancien Empire · IVe dynastie · XXVIe siècle av. J.-C.',
+      summary: 'Relier la maçonnerie de la Grande Pyramide au journal de Merer pour déterminer quelle partie de l’approvisionnement est effectivement documentée.',
+      lesson: {
+        sections: [
+          'Les trois grandes pyramides du plateau de Gizeh appartiennent à trois rois distincts : Khéops, Khéphren et Mykérinos. Celle de Khéops, appelée Grande Pyramide, atteignait à l’origine environ 146,5 mètres. Son noyau est principalement constitué de calcaire local, tandis que ses faces étaient revêtues d’un calcaire fin de Tourah. Pour comprendre le chantier, il faut donc suivre plusieurs circuits d’approvisionnement : l’origine des pierres d’une surface ne donne pas celle de toute la masse du bâtiment.',
+          'Des papyrus découverts au Ouadi el-Jarf, sur la côte de la mer Rouge, apportent un témoignage contemporain du règne de Khéops. Le journal de l’inspecteur Merer consigne les activités d’une équipe qui transporte par bateau des blocs de calcaire des carrières de Tourah vers Akhet-Khoufou, le complexe de Khéops à Gizeh. Le lieu de découverte des archives et l’itinéraire qu’elles documentent sont différents : rien n’oblige à faire passer les blocs de Tourah par la mer Rouge.',
+          'La précision du journal tient à ce qu’il enregistre des tâches et des déplacements, non à ce qu’il expliquerait toute la pyramide. Il permet d’identifier une équipe, un matériau et une destination. En revanche, il ne décrit pas le dispositif qui a hissé chaque bloc jusqu’à son assise définitive. Le transport fluvial est ici documenté par un texte ; les procédés d’élévation restent une question distincte, à examiner avec d’autres indices.'
+        ],
+        example: {
+          statement: 'Une carte relie Tourah au Ouadi el-Jarf, puis le Ouadi el-Jarf à Gizeh. Son auteur affirme avoir reproduit le trajet des blocs en suivant le journal de Merer.',
+          calculation: 'Attribuer à chaque lieu son rôle : Tourah est le lieu de chargement du calcaire, Gizeh la destination du transport décrit et le Ouadi el-Jarf le lieu de découverte des papyrus.',
+          answer: 'Il faut tracer le transport documenté de Tourah vers Gizeh et signaler séparément le point de découverte des archives. Le détour par la mer Rouge n’est pas établi.'
+        },
+        exercise: {
+          question: 'Pourquoi « Merer décrit le transport de calcaire vers le chantier » est-il plus exact que « Merer explique comment la Grande Pyramide a été construite » ?',
+          answer: 'La première proposition précise l’opération attestée. La seconde englobe aussi la taille, le levage et la mise en place des blocs, que ce journal ne décrit pas dans leur ensemble.'
+        },
+        exercises: [
+          { question: 'Quelle différence de provenance observe-t-on entre le noyau et le parement calcaire ?', answer: 'Le noyau emploie principalement du calcaire local ; le calcaire fin du parement provenait de Tourah.' },
+          { question: 'À quel état du monument correspond la hauteur de 146,5 mètres ?', answer: 'À la hauteur originelle estimée de la pyramide de Khéops, et non à une mesure de son sommet actuel.' },
+          { question: 'Le témoignage d’une équipe permet-il de calculer l’effectif total du chantier ?', answer: 'Non. Il faudrait également savoir combien d’équipes travaillaient, à quelles tâches et pendant quelles périodes.' }
+        ],
+        sources: [
+          { title: 'Institut français d’archéologie orientale — Pierre Tallet, Les papyrus de la mer Rouge I : le journal de Merer', url: 'https://www.ifao.egnet.net/uploads/publications/divers/MIFAO136_ann_01.pdf' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — The Great Pyramid', url: 'https://egymonuments.gov.eg/en/monuments/the-great-pyramid/' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Giza Plateau', url: 'https://egymonuments.gov.eg/archaeological-sites/giza-plateau/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-deir-el-bahari-montouhotep',
+      title: 'Deir el-Bahari : le tombeau et le temple de Montouhotep II',
+      field: 'Architecture funéraire thébaine · Moyen Empire · XIe dynastie · Vers 2050–2000 av. J.-C.',
+      summary: 'Restituer le parcours d’un complexe à terrasses, identifier les personnes auxquelles il était consacré et reconnaître la partie du monument dont la forme reste discutée.',
+      lesson: {
+        sections: [
+          'Sur la rive occidentale de Thèbes, Montouhotep II fit établir son complexe au pied du cirque de falaises de Deir el-Bahari. Depuis le jardin situé à l’avant, on apercevait des terrasses à colonnades ; une large rampe axiale permettait de gagner la plateforme supérieure. Plus à l’ouest, vers la montagne, se succédaient une cour et une salle à colonnes. Le visiteur antique ne découvrait donc pas une façade isolée : l’architecture le faisait changer de niveau et de rapport à la falaise.',
+          'Le complexe associait la sépulture du roi au temple de son culte funéraire. Des femmes de l’entourage royal y disposaient aussi d’aménagements propres. Un fragment de la chapelle de la reine Henhenet, conservé au Metropolitan Museum of Art, en donne un exemple nommé. Ce vestige conduit à nuancer l’expression « monument de Montouhotep » : elle identifie le souverain autour duquel le programme était organisé, non l’unique personne dont on y entretenait la mémoire.',
+          'La restitution de la partie centrale est plus incertaine que celle de la rampe ou des terrasses. Les spécialistes s’accordent sur la présence d’un massif central, mais divergent sur son couronnement, parfois restitué sous la forme d’une pyramide. Un dessin qui complète le sommet fait donc un choix. Dans une maquette pédagogique, représenter ce couronnement par une pièce amovible permettrait de comparer les hypothèses sans donner à la partie disparue le même statut qu’aux vestiges observés.'
+        ],
+        example: {
+          statement: 'Deux restitutions montrent les mêmes terrasses, mais une seule ajoute une pyramide centrale. Se contredisent-elles sur tout le monument ?',
+          calculation: 'Comparer les dessins élément par élément : les terrasses et la plateforme sont communes ; la différence porte sur la forme donnée au sommet disparu.',
+          answer: 'Le désaccord est localisé au couronnement. Il n’annule pas les observations qui permettent de restituer le parcours par la rampe et les terrasses.'
+        },
+        exercise: {
+          question: 'Quel objet choisir pour montrer que le complexe ne concernait pas seulement le roi, et pourquoi ?',
+          answer: 'Un fragment de la chapelle de Henhenet : il rattache une reine identifiée à un aménagement funéraire précis du complexe.'
+        },
+        exercises: [
+          { question: 'Quel élément réglait la montée vers la plateforme du temple ?', answer: 'Une large rampe disposée dans l’axe du parcours.' },
+          { question: 'Quelles fonctions faut-il conserver dans une légende consacrée au monument royal ?', answer: 'Celle de sépulture du roi et celle de temple destiné à son culte funéraire.' },
+          { question: 'Comment signaler sur une coupe que la pyramide sommitale est hypothétique ?', answer: 'Par un tracé distinct accompagné d’une légende telle que « couronnement proposé ; forme discutée ».' }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — Relief with Birds in the Papyrus Thicket : architecture du complexe', url: 'https://www.metmuseum.org/art/collection/search/545290' },
+          { title: 'Metropolitan Museum of Art — Part of the Shrine of Queen Henhenet', url: 'https://www.metmuseum.org/art/collection/search/544208' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Middle Kingdom', url: 'https://egymonuments.gov.eg/en/historical-periods/middle-kingdom' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-deir-el-bahari-hatchepsout',
+      title: 'Le temple d’Hatchepsout : monter vers la falaise, lire les reliefs',
+      field: 'Architecture religieuse et image royale · Nouvel Empire · XVIIIe dynastie · XVe siècle av. J.-C.',
+      summary: 'Suivre les trois terrasses d’Hatchepsout et interpréter deux ensembles d’images : les statues royales de la terrasse supérieure et le récit de l’expédition vers Pount.',
+      lesson: {
+        sections: [
+          'Plusieurs siècles après Montouhotep II, Hatchepsout fit bâtir son temple à côté du sien. À Deir el-Bahari, les deux édifices partagent le même cadre de falaises et le principe d’une montée axiale ; ils ne sont pourtant ni contemporains ni identiques. Chez Hatchepsout, trois terrasses reliées par des rampes scandent la progression. Depuis le bas, les lignes horizontales des portiques rendent les niveaux distincts ; depuis les rampes, on découvre successivement les espaces auxquels chacun donne accès.',
+          'Le programme figuré change au cours du parcours. Sur la terrasse supérieure, des statues adossées aux piliers représentent Hatchepsout sous une forme associée à Osiris, dieu des morts. Elles ne cherchent pas seulement à transmettre les traits physiques de la souveraine. Leur attitude, leur forme et leur répétition sur le portique placent la personne royale dans un cadre religieux. La position des statues fait donc partie du témoignage, au même titre que leur apparence.',
+          'Sur la terrasse médiane, les reliefs consacrés à l’expédition vers le pays de Pount donnent à voir des voyageurs, des produits rapportés et des arbres transportés. Ces détails renseignent sur ce que la cour tenait à montrer de l’entreprise. Le lieu d’exposition compte : dans un temple, l’expédition est présentée comme un accomplissement du règne lié au culte d’Amon. Les images sont ainsi une source sur les échanges et sur leur présentation officielle, non une carte permettant de reconstituer à elle seule chaque étape du trajet.'
+        ],
+        example: {
+          statement: 'Un cartel sous un relief de Pount indique : « Cette scène donne l’itinéraire exact de l’expédition ». Quelle légende conviendrait mieux ?',
+          calculation: 'Séparer ce que montre l’image, comme le transport d’arbres, de ce qu’exigerait un itinéraire exact : une succession de lieux identifiables et des indications de parcours.',
+          answer: '« Le relief montre des arbres rapportés de Pount et présente l’expédition comme un accomplissement du règne d’Hatchepsout. »'
+        },
+        exercise: {
+          question: 'Pourquoi la mention « Deir el-Bahari » ne suffit-elle pas pour dater une photographie de temple à terrasses ?',
+          answer: 'Le site contient notamment les complexes de Montouhotep II, de la XIe dynastie, et d’Hatchepsout, de la XVIIIe. Il faut identifier l’édifice photographié.'
+        },
+        exercises: [
+          { question: 'Quel dispositif permettait de passer d’une terrasse à l’autre ?', answer: 'Des rampes reliaient les trois niveaux.' },
+          { question: 'À quel dieu renvoient les statues royales de forme osirienne ?', answer: 'À Osiris. C’est Hatchepsout qui est représentée sous une forme associée au dieu.' },
+          { question: 'Qu’apporte la localisation d’un relief dans son portique par rapport à une image recadrée ?', answer: 'Elle permet de replacer la scène à un niveau précis du temple et de la lire comme un élément d’un parcours religieux et royal.' }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — Dieter Arnold, Model of the Temple of Hatshepsut at Deir el-Bahri', url: 'https://www.metmuseum.org/essays/2012-139-hatshepsut-model' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Hatshepsut Temple', url: 'https://egymonuments.gov.eg/monuments/hatshepsut-temple/' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Deir al-Bahari', url: 'https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-vallee-des-rois-toutankhamon',
+      title: 'La vallée des Rois : retrouver le parcours de la tombe de Toutânkhamon',
+      field: 'Archéologie funéraire · Nouvel Empire · XVIIIe dynastie · XIVe siècle av. J.-C.',
+      summary: 'Lire le plan de KV 62, distinguer les pièces et les passages, puis comprendre pourquoi une tombe exceptionnellement bien conservée n’est pas nécessairement inviolée.',
+      lesson: {
+        sections: [
+          'Dans la vallée des Rois, sur la rive occidentale de Thèbes, de nombreuses sépultures du Nouvel Empire ont été creusées dans la roche. On appelle hypogée ce type de tombe souterraine. La sépulture de Toutânkhamon porte le numéro moderne KV 62. À la différence de la pyramide de Djéser, sa forme se lit mal depuis l’extérieur : le relevé de l’escalier, du couloir et des pièces est indispensable pour comprendre le monument.',
+          'Le plan publié par le Theban Mapping Project permet de suivre un trajet précis. Après l’escalier et le couloir, on atteint l’antichambre. L’annexe est accessible depuis cette antichambre ; la salle dite du trésor communique, elle, avec la chambre funéraire. Les quatre pièces ne sont donc pas alignées comme les étapes d’un seul corridor. Autre distinction utile : seule la chambre funéraire porte un décor mural peint, alors que le mobilier était réparti dans plusieurs espaces.',
+          'La découverte de 1922 par l’équipe d’Howard Carter a rendu célèbre la richesse du mobilier conservé. Pourtant, des intrusions avaient eu lieu dès l’Antiquité et la tombe avait été refermée. « Relativement intacte » signifie ici que le mobilier et son contexte ont été préservés dans une mesure exceptionnelle par rapport à d’autres sépultures royales de la vallée. Cela ne signifie ni que personne n’y était entré après les funérailles, ni que chaque objet occupait encore sa place initiale.'
+        ],
+        example: {
+          statement: 'Sur un plan à compléter, un élève relie l’annexe directement au trésor. Comment vérifier ce passage ?',
+          calculation: 'Suivre les ouvertures sur le relevé plutôt que la seule proximité des pièces : l’annexe ouvre sur l’antichambre et le trésor sur la chambre funéraire.',
+          answer: 'Il n’existe pas de passage direct entre l’annexe et le trésor. Sur le plan, le trajet passe par l’antichambre puis par la chambre funéraire.'
+        },
+        exercise: {
+          question: 'Comment corriger la phrase « En 1922, Carter entre dans une tombe que personne n’a ouverte depuis les funérailles » ?',
+          answer: 'En 1922, son équipe découvre une tombe qui conserve une part exceptionnelle de son mobilier malgré des intrusions antiques. La richesse de la découverte n’efface pas ces traces antérieures.'
+        },
+        exercises: [
+          { question: 'Pourquoi ne compte-t-on pas le couloir parmi les quatre pièces de KV 62 ?', answer: 'C’est un passage d’accès. Les quatre pièces sont l’antichambre, l’annexe, la chambre funéraire et le trésor.' },
+          { question: 'Où se trouve le décor mural peint de la tombe ?', answer: 'Dans la chambre funéraire.' },
+          { question: 'La petite taille de KV 62 permet-elle de conclure que son mobilier était pauvre ?', answer: 'Non. L’étendue de l’espace creusé et la richesse des objets déposés sont deux données différentes ; KV 62 l’illustre directement.' }
+        ],
+        sources: [
+          { title: 'Theban Mapping Project — KV 62 Tutankhamen', url: 'https://thebanmappingproject.com/tombs/kv-62-tutankhamen' },
+          { title: 'Theban Mapping Project — KV 62 : plan, coupes et axonométrie', url: 'https://thebanmappingproject.com/sites/default/files/plans/KV62_1.pdf' },
+          { title: 'Theban Mapping Project — KV 54 Tutankhamen Cache : indices sur les intrusions', url: 'https://thebanmappingproject.com/tombs/kv-54-tutankhamen-cache' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Tomb of Tutankhamun', url: 'https://egymonuments.gov.eg/en/monuments/tomb-of-tutankhamun/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-karnak-salle-hypostyle',
+      title: 'Karnak : comment éclairer une salle couverte de 134 colonnes ?',
+      field: 'Architecture religieuse thébaine · Site attesté au Moyen Empire · Grande salle hypostyle de la XIXe dynastie',
+      summary: 'Reconstituer la toiture et l’éclairage de la grande salle d’Amon-Rê à partir de la hauteur des colonnes et des ouvertures ménagées au-dessus des parties latérales.',
+      lesson: {
+        sections: [
+          'Karnak, sur la rive orientale du Nil à Thèbes, réunit plusieurs temples et chapelles. Le culte d’Amon y est attesté dès le Moyen Empire ; la grande salle hypostyle étudiée ici relève d’un chantier bien postérieur, associé à Séthi Ier, de la XIXe dynastie. Dater la salle et dater le sanctuaire sont donc deux opérations différentes. La mention « XIXe dynastie » convient à ce chapitre architectural, mais elle ne fait pas de Séthi Ier le fondateur de tout Karnak.',
+          'Une salle hypostyle est une salle dont la toiture repose sur des rangées de colonnes. Celle de Karnak en compte 134. Les douze colonnes de la nef centrale, disposées en deux files, dépassent les colonnes latérales ; leurs chapiteaux figurent des ombelles de papyrus ouvertes. La différence de hauteur fait davantage que souligner l’axe de circulation : elle permet de porter la couverture centrale à un niveau supérieur aux toitures voisines.',
+          'Entre ces deux niveaux de toiture, des ouvertures munies de claustras en pierre laissaient entrer la lumière en hauteur. On peut ainsi expliquer l’éclairage antique sans imaginer une cour centrale ouverte au ciel. La ruine donne aujourd’hui une impression différente, parce qu’une grande partie de la couverture a disparu. Pour restituer l’ambiance de la salle, la bonne question n’est pas seulement « où tombe le soleil aujourd’hui ? », mais « par quelles ouvertures pouvait-il entrer quand le toit était en place ? »'
+        ],
+        example: {
+          statement: 'Une restitution conserve les 134 colonnes mais aligne tous les toits à la même hauteur. Quelle caractéristique devient alors inexplicable ?',
+          calculation: 'Repérer les douze colonnes plus hautes et comparer le niveau qu’elles portent avec celui des parties latérales. Les fenêtres hautes occupent précisément l’intervalle entre ces niveaux.',
+          answer: 'Le toit uniforme supprime la place des claustras. Il faut surélever la couverture de la nef centrale pour restituer le dispositif d’éclairage.'
+        },
+        exercise: {
+          question: 'Une photographie prise en plein soleil prouve-t-elle que les rites se déroulaient dans une salle aussi lumineuse dans l’Antiquité ?',
+          answer: 'Non. L’image montre l’éclairage d’une ruine largement découverte. Dans la salle couverte, la lumière entrait notamment par les claustras de la nef centrale.'
+        },
+        exercises: [
+          { question: 'Combien de colonnes reste-t-il en dehors du groupe des douze grandes colonnes centrales ?', answer: '122 colonnes : 134 − 12 = 122.' },
+          { question: 'Que représente le chapiteau des grandes colonnes de la nef centrale ?', answer: 'Une ombelle de papyrus ouverte.' },
+          { question: 'Quelle précision manque à la phrase « Karnak date de Séthi Ier » ?', answer: 'Il faut nommer la grande salle hypostyle. Le site et le culte d’Amon à Karnak sont plus anciens que ce chantier.' }
+        ],
+        sources: [
+          { title: 'Université de Memphis — Karnak Great Hypostyle Hall Project : présentation du monument', url: 'https://www.memphis.edu/hypostyle/welcome/' },
+          { title: 'Université de Memphis — The Great Columns', url: 'https://www.memphis.edu/hypostyle/tour_hall/great_columns.php' },
+          { title: 'Université de Memphis — The Clerestory and Roof', url: 'https://www.memphis.edu/hypostyle/tour_hall/clerestory_roof.php' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Middle Kingdom : premières attestations de Karnak', url: 'https://egymonuments.gov.eg/en/historical-periods/middle-kingdom' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-abou-simbel',
+      title: 'Abou Simbel : deux temples taillés dans le rocher, puis déplacés',
+      field: 'Architecture rupestre en Nubie · Nouvel Empire · XIXe dynastie · XIIIe siècle av. J.-C.',
+      summary: 'Distinguer le grand temple de Ramsès II du petit temple associé à Néfertari et à Hathor, puis comprendre ce que leur sauvetage a conservé et ce qu’il a changé.',
+      lesson: {
+        sections: [
+          'À Abou Simbel, en Nubie, Ramsès II fit aménager deux temples rupestres. Le terme décrit leur technique d’origine : les salles ont été creusées dans le massif rocheux et les façades sculptées dans la paroi. Quatre colosses assis de Ramsès II dominaient la façade du grand temple ; l’un s’est effondré dans l’Antiquité. Les fragments au sol appartiennent donc à l’histoire ancienne du monument et ne sont pas le signe d’une statue oubliée lors du remontage moderne.',
+          'Dans le grand temple, les représentations du souverain changent de signification à mesure que l’on s’enfonce dans le rocher. En façade, Ramsès II apparaît à une échelle colossale ; dans le sanctuaire intérieur, il siège sous une forme divinisée avec Amon-Rê, Rê-Horakhty et Ptah. Le petit temple voisin a son propre programme, consacré à Hathor et à la reine Néfertari. Réduire Abou Simbel aux quatre colosses efface donc à la fois le sanctuaire intérieur et le second édifice.',
+          'Au XXe siècle, le lac de retenue du haut barrage d’Assouan menaçait de submerger les temples. Ils ont été découpés en blocs puis remontés en hauteur, dans le cadre de la campagne internationale de sauvegarde des monuments de Nubie. Le paradoxe est concret : pour préserver des salles antiques taillées dans un rocher continu, il a fallu séparer ce rocher puis en recomposer l’agencement. Les sculptures sont antiques ; leur emplacement actuel et l’aménagement qui les abrite résultent du sauvetage moderne.'
+        ],
+        example: {
+          statement: 'Deux photographies montrent les mêmes colosses, l’une avant le sauvetage et l’autre après. Peut-on en conclure qu’elles ont été prises devant la même falaise antique, au même endroit ?',
+          calculation: 'Identifier séparément ce qui a été déplacé et ce qui a changé : les blocs sculptés ont été conservés, mais leur altitude et leur emplacement ont été modifiés.',
+          answer: 'Les photographies montrent les éléments du même temple, mais pas son implantation au même endroit. Une légende doit préciser si elle présente le site d’origine ou le site de remontage.'
+        },
+        exercise: {
+          question: 'Pourquoi « temple rupestre » et « monument remonté en blocs » sont-ils deux descriptions compatibles ?',
+          answer: 'La première décrit la construction antique dans la roche ; la seconde décrit l’intervention du XXe siècle destinée à la préserver de la submersion.'
+        },
+        exercises: [
+          { question: 'Qui représentent les quatre grands colosses assis de la façade principale ?', answer: 'Ramsès II, représenté quatre fois.' },
+          { question: 'Quel détail du sanctuaire intérieur atteste la représentation divine du roi ?', answer: 'Ramsès II divinisé y siège avec Amon-Rê, Rê-Horakhty et Ptah.' },
+          { question: 'À quelles figures est associé le petit temple ?', answer: 'À la déesse Hathor et à la reine Néfertari.' }
+        ],
+        sources: [
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Abu Simbel', url: 'https://egymonuments.gov.eg/archaeological-sites/abu-simbel/' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Travailler ensemble : Abu Simbel', url: 'https://whc.unesco.org/fr/histoires-abu-simbel/' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Monuments de Nubie d’Abou Simbel à Philae', url: 'https://whc.unesco.org/fr/list/88' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-philae-isis',
+      title: 'Philae : un sanctuaire d’Isis et une inscription datée de 394',
+      field: 'Cultes et écritures · Temple commencé sous Ptolémée II au IIIe siècle av. J.-C. · Usages jusque dans l’Antiquité tardive',
+      summary: 'Lire Philae à plusieurs échelles de temps : le chantier ptolémaïque, les pratiques des prêtres, les usages chrétiens et le transfert moderne sur l’île d’Agilkia.',
+      lesson: {
+        sections: [
+          'Près d’Assouan, le grand temple d’Isis à Philae fut commencé sous Ptolémée II au IIIe siècle av. J.-C. Un édifice associé, le mammisi ou maison de la naissance divine, célébrait la naissance d’Horus. Une scène y représente Isis allaitant son fils. Ce détail donne un sens précis au nom du bâtiment : il ne s’agit pas d’une maternité ordinaire, mais d’un lieu où la filiation divine d’Horus, dieu associé à la royauté, était mise en images et célébrée.',
+          'Un autre témoignage change l’échelle chronologique du site. En 394 apr. J.-C., le prêtre Esmet-Akhom y grava une inscription : c’est la dernière inscription hiéroglyphique datée connue. Chaque mot de cette formule compte. Le témoignage établit qu’un prêtre employait encore des hiéroglyphes à Philae à cette date ; il ne donne ni le jour où toute connaissance de l’écriture disparut, ni la date de fermeture de tous les sanctuaires égyptiens. L’usage chrétien ultérieur du temple constitue encore une autre étape.',
+          'Le nom « Philae » désigne aussi une île qu’il faut distinguer du lieu de visite actuel. Pour soustraire les édifices aux eaux, les monuments ont été démontés puis remontés sur l’île voisine d’Agilkia. Une carte historique et une carte de visite peuvent donc placer le temple en deux points différents sans se contredire. La première peut indiquer l’implantation antique ; la seconde doit guider le lecteur vers l’emplacement actuel des vestiges.'
+        ],
+        example: {
+          statement: 'Une frise donne 394 apr. J.-C. pour la « construction du temple de Philae ». Quelle information a été mal classée ?',
+          calculation: 'Identifier le support daté : 394 est la date d’un graffito hiéroglyphique, tandis que le chantier du grand temple d’Isis commence sous Ptolémée II, avant notre ère.',
+          answer: 'Il faut créer deux entrées : « début du temple d’Isis sous Ptolémée II » et « inscription hiéroglyphique d’Esmet-Akhom en 394 apr. J.-C. ».'
+        },
+        exercise: {
+          question: 'Pourquoi remplacer « les hiéroglyphes disparaissent en 394 » par « la dernière inscription hiéroglyphique datée connue est de 394 » ?',
+          answer: 'La seconde phrase décrit la limite du témoignage disponible. Une dernière attestation datée ne démontre pas que l’usage ou la connaissance de l’écriture ont cessé partout cette année-là.'
+        },
+        exercises: [
+          { question: 'Quelle scène explique la fonction du mammisi de Philae ?', answer: 'Isis y allaite Horus ; l’édifice était consacré à la célébration de la naissance divine.' },
+          { question: 'Sur quelle île se trouvent aujourd’hui les monuments déplacés de Philae ?', answer: 'Sur l’île d’Agilkia, près de leur implantation antique.' },
+          { question: 'Que peut-on conclure avec certitude du graffito d’Esmet-Akhom ?', answer: 'Qu’un prêtre employait encore l’écriture hiéroglyphique à Philae en 394 apr. J.-C.' }
+        ],
+        sources: [
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Philae', url: 'https://egymonuments.gov.eg/archaeological-sites/philae/' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Le sauvetage des monuments et sites de Nubie', url: 'https://whc.unesco.org/fr/activites/173/' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Nubian Monuments from Abu Simbel to Philae', url: 'https://egymonuments.gov.eg/en/world-heritage/nubian-monuments-from-abu-simbel-to-philae' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-edfou-horus',
+      title: 'Edfou : lire les rites et retrouver les couleurs du temple d’Horus',
+      field: 'Architecture et épigraphie religieuses · Époque ptolémaïque · 237–57 av. J.-C.',
+      summary: 'Comprendre pourquoi la longue chronologie du chantier, la position des textes et les traces de pigments sont trois sources distinctes sur le même temple.',
+      lesson: {
+        sections: [
+          'À Edfou, sur la rive occidentale du Nil, le temple d’Horus fut commencé en 237 av. J.-C. sous Ptolémée III et achevé en 57 av. J.-C. sous Ptolémée XII. Un même édifice porte donc un programme poursuivi sous plusieurs souverains. Les deux dates encadrent 180 ans d’histoire du chantier ; elles ne signifient pas que chaque salle a demandé 180 ans de travail, ni que les travaux se sont déroulés sans interruption. Pour dater précisément une paroi, il faut descendre à l’échelle de la salle et de son inscription.',
+          'Au cœur du temple, le sanctuaire de la barque et la chapelle axiale appelée Mesenit permettent d’étudier ensemble les textes, les reliefs et les gestes du culte. Un texte relevé sur une paroi ne livre pas seulement des mots : son emplacement indique avec quelles scènes il était associé et dans quel espace rituel il prenait sens. C’est pourquoi les chercheurs comparent les décors des deux pièces en conservant la position de chaque inscription, au lieu de réunir les textes comme s’ils provenaient d’une seule surface.',
+          'Le temple n’était pas non plus un monument de pierre uniformément nue. Le travail conjoint des restaurateurs égyptiens et de l’université de Wurtzbourg a permis de documenter des pigments et des traces de feuille d’or. Ces vestiges obligent à corriger l’image d’un décor purement sculpté. Ils imposent également une limite : retrouver une couleur ou une dorure sur un motif établit le traitement de cette zone ; cela n’autorise pas à attribuer la même finition à toutes les parois.'
+        ],
+        example: {
+          statement: 'Une légende indique : « Temple bâti en 180 ans par Ptolémée III ». Quelle partie du calcul est juste, et quelle attribution est fausse ?',
+          calculation: 'Les dates étant toutes deux antérieures à notre ère, l’intervalle est de 237 − 57 = 180 ans. Le début relève du règne de Ptolémée III et l’achèvement de celui de Ptolémée XII.',
+          answer: 'L’intervalle de 180 ans est juste. La légende doit attribuer à Ptolémée III le commencement du chantier, et non la totalité des travaux.'
+        },
+        exercise: {
+          question: 'Une équipe relève une trace de feuille d’or sur une partie d’un relief. Quelle information doit accompagner le prélèvement ou la photographie ?',
+          answer: 'Il faut identifier la salle, la paroi et le motif précis. Cette localisation permet d’établir quelle partie du décor était dorée sans généraliser à tout le temple.'
+        },
+        exercises: [
+          { question: 'À quel dieu le grand temple d’Edfou est-il consacré ?', answer: 'À Horus, représenté notamment sous la forme d’un faucon.' },
+          { question: 'Que perd-on en publiant la traduction d’une inscription sans situer la paroi ?', answer: 'On perd sa relation avec la pièce, les scènes voisines et les rites auxquels le décor était associé.' },
+          { question: 'Que répond une trace de pigment à la question « de quelle couleur était le temple » ?', answer: 'Elle fournit une preuve locale de couleur. Une restitution plus étendue exige d’autres traces dont la position et la conservation ont été vérifiées.' }
+        ],
+        sources: [
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Edfu Temple', url: 'https://egymonuments.gov.eg/monuments/temple-of-edfu/' },
+          { title: 'Université de Wurtzbourg, Horus Behedety Project — Barque Sanctuary and Mesenit', url: 'https://www.phil.uni-wuerzburg.de/en/aegyptologie/forschung/horus-behedety-project/barque-sanctuary-and-mesenit/' },
+          { title: 'Université de Wurtzbourg — Restauration du temple d’Edfou : inscriptions, peintures et dorures', url: 'https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/restoration-edfu/' }
         ]
       }
     }
