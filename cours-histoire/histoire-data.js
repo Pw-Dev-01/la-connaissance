@@ -14333,4 +14333,327 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-observatoires',
+  title: 'Les grands observatoires: La tête dans les étoiles aux quatre coins du monde',
+  note: 'Dix chapitres suivent une question : comment transformer ce que l’on perçoit du ciel en une mesure que d’autres pourront vérifier ? Le parcours va des tours solaires de Chankillo aux antennes d’ALMA. Chaque chapitre précise son repère chronologique : datation archéologique, fondation, mise en service ou campagne d’observation. Les valeurs proposées pour les exercices sont distinguées des mesures historiques.',
+  chapters: [
+    {
+      id: 'histoire-chankillo',
+      title: 'Chankillo : lire l’année sur une ligne de treize tours',
+      field: 'Archéoastronomie · Vallée de Casma, Pérou · Entre 250 et 200 av. J.-C.',
+      summary: 'Reconstituer le fonctionnement d’un calendrier solaire à partir de trois éléments encore observables : une station de visée, une crête aménagée et la course annuelle du Soleil.',
+      lesson: {
+        sections: [
+          'Dans la vallée de Casma, sur la côte péruvienne, treize tours de pierre se découpent sur la crête d’une colline. Pour comprendre leur disposition, il faut quitter la crête et se placer à l’un des points d’observation. Depuis le côté ouest, le Soleil levant apparaît derrière le profil des tours ; depuis le côté est, c’est le coucher que l’on peut repérer. L’instrument comprend donc aussi le terrain entre les tours et l’observateur : déplacer le point de vue change les alignements.',
+          'Le Soleil ne se lève pas au même endroit toute l’année. Son point de lever se déplace le long de l’horizon, atteint une position extrême à un solstice, puis repart en sens inverse. Les tours et leurs intervalles jalonnent ce trajet. Le dispositif ne sert donc pas seulement à reconnaître les deux extrêmes : il permet de situer des dates intermédiaires. Pour interpréter une position qui se répète à deux saisons, il faut toutefois savoir dans quel sens le point de lever se déplace.',
+          'Deux affirmations sur Chankillo n’ont pas le même statut. On peut tester la fonction calendaire en confrontant les alignements du site aux directions des levers et des couchers. L’existence d’un culte solaire est une interprétation du contexte cérémoniel, jugée probable par l’UNESCO. Retrouver la géométrie de l’instrument ne suffit pas à retrouver le nom d’une fête ni le sens que ses participants lui donnaient.'
+        ],
+        example: {
+          statement: 'Deux relevés, effectués à des mois différents depuis la station occidentale, placent le lever du Soleil dans le même intervalle entre deux tours. Faut-il conclure à une erreur ?',
+          calculation: 'Entre deux solstices, le point de lever parcourt l’horizon dans un sens ; pendant la moitié suivante de l’année, il le parcourt en sens inverse. Un repère intermédiaire peut donc être franchi deux fois.',
+          answer: 'Non. Des relevés effectués les jours précédents permettraient de distinguer les deux passages par le sens du déplacement.'
+        },
+        exercise: {
+          question: 'Pourquoi une photographie des treize tours prise depuis un drone ne suffit-elle pas à démontrer la fonction calendaire du site ?',
+          answer: 'Elle montre la disposition des constructions, mais pas leur profil depuis la station de visée. Il faut comparer ce profil aux directions que prennent les levers ou les couchers au cours de l’année.'
+        },
+        exercises: [
+          { question: 'De quel côté des tours faut-il se placer pour étudier les levers ?', answer: 'À l’ouest des tours, afin de regarder vers l’est à travers leur alignement.' },
+          { question: 'Quel changement de mouvement caractérise un solstice sur ce calendrier ?', answer: 'Le point de lever atteint une extrémité de son parcours annuel sur l’horizon, puis inverse le sens de son déplacement.' },
+          { question: 'Quelle conclusion est la mieux étayée : les tours servaient de repères solaires, ou chaque tour représentait une fête précise ?', answer: 'La première : les alignements sont vérifiables. Ils n’établissent pas à eux seuls une correspondance entre chaque tour et une fête.' }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — Chankillo Archaeoastronomical Complex', url: 'https://whc.unesco.org/en/list/1624' },
+          { title: 'République du Pérou — Dossier de proposition d’inscription de Chankillo', url: 'https://whc.unesco.org/document/172302' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-dengfeng',
+      title: 'Dengfeng : retrouver les saisons dans l’ombre de midi',
+      field: 'Astronomie solaire · Gaocheng, Henan, Chine · XIIIe siècle, époque Yuan',
+      summary: 'Comprendre comment une barre horizontale et une règle de pierre permettent de suivre la hauteur du Soleil sans viser directement son disque.',
+      lesson: {
+        sections: [
+          'À Gaocheng, près de Dengfeng, deux monuments témoignent d’observations solaires à des époques différentes : une stèle de l’époque Tang et un observatoire de l’époque Yuan. Dans ce dernier, une barre horizontale relie deux petites constructions en haut d’une plateforme. Au nord s’étend une longue échelle de mesure. La grandeur que l’on y relève est très concrète : la distance horizontale à laquelle tombe, à midi solaire, l’ombre de la barre.',
+          'À hauteur de barre constante, le rapport entre ombre et saison tient à la géométrie des rayons solaires. Quand le Soleil passe haut dans le ciel, les rayons rencontrent le sol près du pied de l’instrument ; quand il passe bas, l’ombre s’allonge. Relever l’ombre au midi solaire local permet de comparer des passages du Soleil au méridien. Mesurer un jour au lever et le lendemain à midi mêlerait deux effets : le mouvement quotidien du Soleil et sa variation saisonnière.',
+          'À Dengfeng, l’ombre de midi est plus longue au voisinage du solstice de décembre qu’au voisinage de celui de juin. Pour situer un solstice, un relevé isolé ne suffit pas : une ombre longue peut encore s’allonger le lendemain. C’est la série des mesures, avant et après l’extrême, qui fait apparaître le retournement. Le monument conserve ainsi la partie matérielle d’une méthode dont l’autre partie est la répétition patiente des lectures.'
+        ],
+        example: {
+          statement: 'Dans un modèle simplifié, une barre est à 4 mètres au-dessus d’un sol horizontal. À midi solaire, le Soleil se trouve à 45° au-dessus de l’horizon. À quelle distance du pied de la verticale de la barre se forme son ombre ?',
+          calculation: 'Dans la coupe verticale orientée vers le Soleil, la hauteur et la longueur de l’ombre forment les deux côtés perpendiculaires d’un triangle. À 45°, ces côtés ont la même longueur.',
+          answer: 'L’ombre se forme à 4 mètres du pied de la verticale. Il s’agit d’un modèle géométrique, non des dimensions historiques de l’observatoire.'
+        },
+        exercise: {
+          question: 'Une personne relève une ombre courte à midi, puis une ombre longue le soir du même jour. A-t-elle mis en évidence un changement de saison ?',
+          answer: 'Non. Les deux lectures traduisent d’abord la variation de hauteur du Soleil au cours de la journée. Pour étudier les saisons, il faut comparer des ombres relevées au midi solaire de jours différents.'
+        },
+        exercises: [
+          { question: 'Quelle partie du dispositif projette l’ombre utilisée pour la mesure ?', answer: 'La barre horizontale située en haut de la plateforme.' },
+          { question: 'Dans quelle direction s’étend l’échelle de mesure ?', answer: 'Vers le nord, du côté où tombe l’ombre à midi solaire sur ce site.' },
+          { question: 'Quelle observation montrerait que le maximum annuel de longueur vient d’être dépassé ?', answer: 'Après une période d’allongement, plusieurs lectures comparables montreraient un raccourcissement de l’ombre de midi.' }
+        ],
+        sources: [
+          { title: 'Portail du patrimoine astronomique — Dengfeng Observatory, China : description du dispositif Yuan', url: 'https://web.astronomicalheritage.net/index.php/show-entity?idunescowhc=1305' },
+          { title: 'Portail du patrimoine astronomique — Dengfeng dans les monuments historiques du Centre du ciel et de la terre', url: 'https://web.astronomicalheritage.net/show-entity?identity=61&idsubentity=1' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-samarcande',
+      title: 'Samarcande : du grand arc d’Ulugh Beg aux tables astronomiques',
+      field: 'Astronomie de position · Samarcande, actuel Ouzbékistan · Fondation en 1424',
+      summary: 'Suivre une mesure depuis sa lecture sur un arc monumental jusqu’à sa réutilisation, loin de l’observatoire, dans un recueil de tables.',
+      lesson: {
+        sections: [
+          'En 1420, le souverain timouride Ulugh Beg établit à Samarcande une école où sont enseignées les sciences mathématiques. Quatre ans plus tard, il fonde un observatoire. Son instrument principal est un immense arc, généralement appelé sextant, d’environ 40 mètres de rayon. Une partie en est logée dans une tranchée creusée dans la colline. L’arc suit le plan du méridien local : le plan vertical qui passe par le nord et le sud.',
+          'Lorsqu’un astre traverse ce plan, sa direction peut être rapportée à l’arc gradué. La taille de l’instrument répond à un problème de lecture : pour un même écart angulaire, deux marques sont plus éloignées sur un grand arc que sur un petit. Ce gain n’est pas un grossissement optique. Agrandir l’arc ne rend pas l’astre plus lumineux et ne corrige pas une mauvaise orientation de l’instrument ; cela donne davantage de place pour distinguer les graduations.',
+          'Le résultat destiné à circuler n’était pas une copie de l’arc, mais un zīj : un recueil de tables et de méthodes de calcul. Celui de Samarcande est compilé en 1438–1439. Il associe la révision de paramètres astronomiques à un travail mathématique, notamment sur les tables trigonométriques. Des copies et des traductions permettent ensuite à des lecteurs éloignés d’utiliser les résultats sans avoir accès au bâtiment ni aux observations initiales.'
+        ],
+        example: {
+          statement: 'Sur un arc idéal de 40 mètres de rayon, quelle longueur représente un angle de 1° ?',
+          calculation: 'Un tour entier mesure 2 × π × 40 mètres. Un degré en représente la 360e partie : 80 × π ÷ 360 ≈ 0,698 mètre.',
+          answer: 'Environ 70 centimètres. Cette longueur est l’espacement théorique correspondant à un degré, pas une estimation de l’erreur des observations historiques.'
+        },
+        exercise: {
+          question: 'Un grand arc est finement gradué, mais son plan ne coïncide pas avec le méridien local. Pourquoi une lecture très soignée ne résout-elle pas le problème ?',
+          answer: 'L’observateur peut lire fidèlement une valeur rapportée au mauvais plan. L’espacement des graduations facilite la lecture, tandis que l’orientation détermine ce que cette lecture représente.'
+        },
+        exercises: [
+          { question: 'Les 40 mètres désignent-ils le rayon de l’arc ou le diamètre d’un miroir ?', answer: 'Le rayon de l’arc. Il ne s’agit pas d’un miroir de télescope.' },
+          { question: 'Quelle étape sépare l’école et l’achèvement des tables de 1438–1439 ?', answer: 'La fondation de l’observatoire en 1424, après celle de l’école en 1420.' },
+          { question: 'Pourquoi le zīj compte-t-il dans l’histoire de l’observatoire autant que ses vestiges ?', answer: 'Les vestiges renseignent sur la manière de mesurer ; le zīj conserve des résultats et des méthodes que d’autres astronomes ont pu reprendre.' }
+        ],
+        sources: [
+          { title: 'Portail du patrimoine astronomique — Ulugh Beg’s Observatory, Samarkand', url: 'https://web.astronomicalheritage.net/index.php/show-entity?idunescowhc=603' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Samarkand, Crossroad of Cultures', url: 'https://whc.unesco.org/en/list/603' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-greenwich',
+      title: 'Greenwich : observer les étoiles pour trouver sa longitude en mer',
+      field: 'Astronomie nautique · Greenwich, Angleterre · Fondation en 1675',
+      summary: 'Comprendre pourquoi un marin qui cherche sa position en mer a besoin de mesures précises faites à terre, parfois bien avant son départ.',
+      lesson: {
+        sections: [
+          'En 1675, le roi Charles II confie à John Flamsteed une mission liée à la navigation : améliorer la connaissance des positions célestes pour aider à déterminer la longitude en mer. Le 10 août, Flamsteed pose la première pierre de l’Observatoire royal de Greenwich. Le problème n’est pas de reconnaître le nord. Un navire peut connaître sa direction de marche sans savoir à quelle distance angulaire vers l’est ou l’ouest il se trouve d’un méridien de référence.',
+          'Pourquoi dresser une carte précise des étoiles pour répondre à cette question ? La Lune se déplace par rapport aux étoiles de fond. Si des tables donnent à quelles heures de référence elle doit se trouver à certaines distances angulaires de ces étoiles, un navigateur peut comparer sa mesure aux prévisions et en déduire l’heure de référence. Une position stellaire erronée fausse la comparaison, même lorsque le navigateur manie correctement son instrument.',
+          'Reste à comparer cette heure de référence à l’heure locale. Dans le modèle du jour solaire moyen, 24 heures correspondent à 360° de longitude, soit 15° par heure. Le lieu où le midi arrive le plus tôt est le plus à l’est. La fondation de Greenwich n’a pas fourni d’un coup des tables suffisamment précises : elle a organisé le travail d’observation nécessaire pour qu’une méthode de ce genre devienne utilisable.'
+        ],
+        example: {
+          statement: 'Au même instant, il est 14 h en temps solaire moyen local à bord et 12 h sur le méridien de référence. Quelle est la longitude du navire dans ce modèle ?',
+          calculation: 'Le temps local est en avance de 2 h. À raison de 360° ÷ 24 = 15° par heure, l’écart de longitude vaut 2 × 15° = 30°.',
+          answer: 'Le navire se trouve à 30° à l’est du méridien de référence. Le calcul porte sur des temps solaires moyens comparables, pas sur des fuseaux horaires civils.'
+        },
+        exercise: {
+          question: 'Un navigateur mesure parfaitement l’écart entre la Lune et une étoile, mais la position de cette étoile est fausse dans ses tables. Sa longitude sera-t-elle nécessairement juste ?',
+          answer: 'Non. La comparaison avec les tables peut lui faire attribuer la mesure au mauvais instant de référence. L’erreur sur cet instant se répercute sur la longitude.'
+        },
+        exercises: [
+          { question: 'Quel est le rôle de John Flamsteed en 1675 ?', answer: 'Premier astronome royal, il reçoit la mission d’améliorer les données astronomiques utiles à la navigation.' },
+          { question: 'Une différence de quatre minutes de temps solaire moyen représente quel écart de longitude ?', answer: 'Un degré : une heure correspond à 15°, donc quatre minutes à 15 × 4 ÷ 60 = 1°.' },
+          { question: 'Pourquoi une direction de marche vers l’ouest n’est-elle pas une longitude ouest ?', answer: 'La direction décrit le mouvement du navire ; la longitude situe sa position par rapport à un méridien. On peut naviguer vers l’ouest tout en restant à l’est de ce méridien.' }
+        ],
+        sources: [
+          { title: 'Royal Museums Greenwich — The founding of the Royal Observatory', url: 'https://www.rmg.co.uk/stories/space-astronomy/curatorial/founding-royal-observatory' },
+          { title: 'Royal Museums Greenwich — John Flamsteed, the first Astronomer Royal', url: 'https://www.rmg.co.uk/stories/space-astronomy/who-was-john-flamsteed-first-astronomer-royal' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-jaipur',
+      title: 'Jaipur : entrer dans l’instrument au Jantar Mantar',
+      field: 'Architecture astronomique · Jaipur, Inde · Première moitié du XVIIIe siècle',
+      summary: 'Lire l’heure sur un mur incliné, puis repérer un astre dans une paire de cuves : deux solutions de Jaipur pour inscrire des coordonnées célestes dans la pierre.',
+      lesson: {
+        sections: [
+          'À Jaipur, le maharaja Sawai Jai Singh II fait construire un observatoire dont les instruments fixes se visitent comme des bâtiments. L’UNESCO en distingue une vingtaine de principaux, conçus pour l’observation à l’œil nu. Leur taille ne sert pas à rapprocher les astres : elle permet de matérialiser des plans, des angles et des échelles de lecture. Selon la grandeur recherchée, l’observateur doit choisir le bon instrument et savoir où se placer.',
+          'Le Samrat Yantra est un cadran solaire équatorial. L’arête inclinée de son mur triangulaire est parallèle à l’axe de rotation de la Terre. Son ombre se déplace sur des quadrants gradués et indique le temps solaire apparent local. Sur le grand cadran, certaines subdivisions correspondent à deux secondes de temps. Ce chiffre décrit la finesse de la graduation : le bord de l’ombre présente une pénombre, et sa position ne se lit pas aussi simplement qu’un trait gravé.',
+          'Le Jai Prakash répond à une autre question : où l’astre se trouve-t-il dans le ciel ? Deux cuves hémisphériques portent des réseaux de coordonnées qui représentent la voûte céleste à l’envers. Chaque cuve alterne des surfaces gravées et des passages où l’observateur peut se tenir. Les deux sont complémentaires : à un passage dans l’une correspond une surface de lecture dans l’autre. Le vide entre les pierres fait donc partie de la conception de l’instrument.'
+        ],
+        example: {
+          statement: 'Sur le grand Samrat Yantra, l’ombre avance de cinq petites subdivisions valant chacune deux secondes de temps. Quelle durée la lecture indique-t-elle ?',
+          calculation: 'L’écart lu est de 5 × 2 secondes = 10 secondes. Le calcul utilise la valeur des divisions sans supposer que le bord de l’ombre est parfaitement net.',
+          answer: 'Dix secondes de temps solaire apparent local. Cela ne signifie pas que chacune des deux lectures était exacte à deux secondes près.'
+        },
+        exercise: {
+          question: 'Dans une restauration hypothétique du Jai Prakash, pourquoi serait-ce une erreur de combler les passages des deux cuves par de la pierre ?',
+          answer: 'Ces passages ne sont pas des lacunes accidentelles. Ils donnent accès aux surfaces de lecture, et les secteurs gravés de l’autre cuve couvrent les directions manquantes.'
+        },
+        exercises: [
+          { question: 'À quoi est parallèle l’arête du Samrat Yantra qui projette l’ombre ?', answer: 'À l’axe de rotation de la Terre.' },
+          { question: 'Une montre réglée sur l’heure officielle doit-elle afficher midi quand le cadran indique midi ?', answer: 'Pas nécessairement. Le cadran donne le temps solaire apparent du lieu, tandis que l’heure officielle suit une convention de fuseau et ne reproduit pas les variations du temps solaire apparent.' },
+          { question: 'Quel instrument choisir pour étudier une représentation gravée des coordonnées célestes ?', answer: 'Le Jai Prakash, dont les cuves portent les réseaux de coordonnées.' }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — The Jantar Mantar, Jaipur', url: 'https://whc.unesco.org/en/list/1338' },
+          { title: 'Projet Jantar Mantar — Samrat Yantra : géométrie du cadran et lecture de l’ombre', url: 'https://www.jantarmantar.org/learn/observatories/instruments/samrat/index.html' },
+          { title: 'Projet Jantar Mantar — Jai Prakash : fonctionnement des cuves complémentaires', url: 'https://jantarmantar.org/learn/observatories/instruments/jaiPrakash/index.html' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-le-cap',
+      title: 'Le Cap : des étoiles de navigation à l’inventaire photographique',
+      field: 'Astrométrie et photographie · Le Cap, actuelle Afrique du Sud · Fondation en 1820',
+      summary: 'Comparer deux façons de documenter le ciel austral : mesurer des étoiles choisies une à une et conserver sur une plaque un champ entier à dépouiller.',
+      lesson: {
+        sections: [
+          'Le 20 octobre 1820, la Couronne britannique autorise l’Amirauté à établir un observatoire au cap de Bonne-Espérance. L’objectif répond notamment aux besoins de la navigation dans les mers australes. Depuis les latitudes de l’Europe du Nord, une partie du ciel austral ne se lève jamais ; se déplacer vers le sud change donc les étoiles accessibles aux instruments. Cette décision institutionnelle ne marque pas le début de l’observation du ciel en Afrique, ni même celui des relevés astronomiques au Cap.',
+          'Fearon Fallows, chargé de mettre l’établissement en route, commence à observer depuis une installation provisoire au Cap. En 1824 paraît son catalogue de 273 étoiles principales. Un tel catalogue ne livre pas simplement une suite de noms : il fournit des positions auxquelles un autre observateur peut confronter ses propres visées. Le travail pouvait donc produire des résultats utiles avant même de disposer du bâtiment définitif.',
+          'Plus tard au XIXe siècle, David Gill engage un relevé photographique du ciel austral, le Cape Photographic Durchmusterung. Une plaque conserve les images de nombreuses étoiles à la fois ; les mesurer et les identifier reste un travail distinct de la prise de vue. Le catalogue donne des positions et des éclats pour 454 875 étoiles australes. Son ampleur illustre un changement de méthode, mais son nombre d’entrées ne dit pas, à lui seul, quelle est la précision de chaque position.'
+        ],
+        example: {
+          statement: 'Une étoile est visible sur une plaque du Cap. Pour l’ajouter à un catalogue, suffit-il d’écrire qu’elle est à trois centimètres du bord ?',
+          calculation: 'La distance au bord dépend du cadrage et de l’orientation de la plaque. Il faut rapporter l’image à des repères célestes connus et établir la correspondance entre les positions sur la plaque et les coordonnées du ciel.',
+          answer: 'Non. Trois centimètres décrivent un emplacement sur le support, pas une direction céleste qu’un autre observatoire pourrait retrouver.'
+        },
+        exercise: {
+          question: 'Pourquoi le total de 454 875 étoiles ne démontre-t-il pas que chaque position du relevé photographique est plus exacte que chacune des 273 positions de Fallows ?',
+          answer: 'Le nombre d’entrées renseigne sur l’étendue du relevé. Pour comparer l’exactitude, il faudrait étudier les erreurs de position, par exemple à partir d’étoiles communes aux deux catalogues.'
+        },
+        exercises: [
+          { question: 'Que date le 20 octobre 1820 : la première observation du ciel au Cap ou une décision de fondation ?', answer: 'L’autorisation d’établir l’observatoire permanent. Des observations au Cap sont documentées avant cette date.' },
+          { question: 'Pourquoi le choix d’une latitude australe compte-t-il davantage qu’un simple changement de bâtiment ?', answer: 'La latitude détermine quelles régions du ciel peuvent passer au-dessus de l’horizon et à quelle hauteur elles culminent.' },
+          { question: 'Quel avantage une plaque offre-t-elle après la nuit d’observation ?', answer: 'Elle conserve un enregistrement du champ que l’on peut examiner et mesurer de nouveau, sans attendre que les étoiles soient à nouveau visibles.' }
+        ],
+        sources: [
+          { title: 'South African Astronomical Observatory — History of the SAAO', url: 'https://www.saao.ac.za/about/history/' },
+          { title: 'Astronomical Society of Southern Africa — Cape Photographic Durchmusterung', url: 'https://assa.saao.ac.za/sections/history/surveys/cpd/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mont-wilson',
+      title: 'Mont Wilson : une étoile variable révèle la distance d’Andromède',
+      field: 'Astronomie extragalactique · Californie, États-Unis · Observations de 1923, résultat présenté en 1925',
+      summary: 'Reconstituer l’argument qui permet de passer d’un point lumineux sur une plaque à la conclusion qu’Andromède se trouve hors de la Voie lactée.',
+      lesson: {
+        sections: [
+          'Dans la nuit du 5 au 6 octobre 1923, Edwin Hubble photographie Andromède avec le télescope Hooker de 100 pouces du mont Wilson. Les astronomes connaissent déjà cet objet sous l’aspect d’une nébuleuse spirale ; la question est celle de sa distance. La comparaison de plaques prises à différentes dates révèle qu’une étoile d’abord prise pour une nova est une variable de type céphéide. Une seule photographie, même remarquable, ne montre pas la répétition qui permet cette identification.',
+          'La clé vient des travaux d’Henrietta Swan Leavitt : pour des céphéides d’un même type, la période de variation est liée à la luminosité intrinsèque. L’observateur mesure d’abord la période, c’est-à-dire la durée d’un cycle d’éclat. Une relation période-luminosité étalonnée lui donne alors une estimation de la puissance lumineuse de l’étoile. Cette étape est indispensable : un astre qui paraît faible peut être intrinsèquement peu lumineux ou se trouver très loin.',
+          'En comparant la luminosité estimée à l’éclat reçu, Hubble obtient une distance qui place Andromède au-delà de la Voie lactée. Le résultat présenté en 1925 concerne donc aussi la nature de l’objet : il s’agit d’une autre galaxie. La force de l’argument ne tient pas à une ressemblance entre deux spirales, mais à une distance déduite d’une propriété mesurable des étoiles. Cela n’implique pas que la première valeur numérique de cette distance était définitive.'
+        ],
+        example: {
+          statement: 'Deux céphéides ont la même luminosité intrinsèque. Après correction de l’absorption, on reçoit quatre fois moins de lumière de la seconde. Combien de fois est-elle plus éloignée ?',
+          calculation: 'À luminosité intrinsèque égale, le flux reçu varie comme l’inverse du carré de la distance. Pour diviser le flux par 4, il faut multiplier la distance par √4.',
+          answer: 'La seconde est deux fois plus éloignée. Sans l’hypothèse de luminosités égales, le seul rapport des flux ne suffirait pas.'
+        },
+        exercise: {
+          question: 'Que manque-t-il à un astronome qui dispose d’une seule photographie très nette d’une céphéide, mais d’aucune autre mesure de sa variation ?',
+          answer: 'Il lui manque sa période. Une image fixe donne un éclat à un instant particulier, pas la durée d’un cycle nécessaire pour appliquer la relation période-luminosité.'
+        },
+        exercises: [
+          { question: 'Hubble a-t-il découvert l’existence de l’objet visible appelé Andromède ?', answer: 'Non. L’objet était déjà observé ; ses mesures ont établi qu’il se trouve hors de la Voie lactée.' },
+          { question: 'Quelle est la différence entre luminosité intrinsèque et flux reçu ?', answer: 'La luminosité est la puissance rayonnée par la source ; le flux reçu est la puissance qui atteint une unité de surface au lieu d’observation.' },
+          { question: 'Pourquoi conserver des plaques d’Andromède prises à des dates différentes ?', answer: 'Elles permettent de comparer l’éclat d’une même étoile au cours du temps, puis de rechercher une variation périodique.' }
+        ],
+        sources: [
+          { title: 'Mount Wilson Observatory — Discovery of the True Nature of the Extragalactic Universe', url: 'https://www.mtwilson.edu/discovering-mount-wilson-chapter-8-discovery-of-the-true-nature-of-the-extragalactic-universe/' },
+          { title: 'Mount Wilson Observatory — Chronologie des observations et de la présentation du résultat', url: 'https://www.mtwilson.edu/timeline/' },
+          { title: 'Mount Wilson Institute — Mount Wilson’s Variable Century, dossier historique du centenaire', url: 'https://www.mtwilson.edu/wp-content/uploads/2023/11/2023-Fall-Reflections.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-parkes',
+      title: 'Parkes : chronométrer les pulsars avec une parabole',
+      field: 'Radioastronomie · Nouvelle-Galles du Sud, Australie · Mise en service en 1961',
+      summary: 'Découvrir un observatoire dont le résultat peut être non pas une image, mais une série d’heures d’arrivée d’impulsions radio.',
+      lesson: {
+        sections: [
+          'Près de Parkes, en Australie, le radiotélescope de 64 mètres aujourd’hui nommé Murriyang entre en service en 1961. Sa surface parabolique réfléchit les ondes radio vers le système de réception. Il ne recueille donc pas des sons venus de l’espace : comme la lumière visible, les ondes radio sont électromagnétiques. L’antenne fournit un signal que l’électronique peut enregistrer selon la fréquence et le temps.',
+          'Un pulsar est une étoile à neutrons en rotation dont un faisceau de rayonnement balaie périodiquement notre ligne de visée. Ce que mesure le radiotélescope est l’arrivée d’une impulsion, non une vue de la surface de l’étoile qui tournerait sous nos yeux. En combinant de nombreuses rotations selon une période estimée, on peut faire ressortir un profil d’impulsion dans le bruit. Ce profil fournit un repère pour comparer les instants d’arrivée d’une séance à l’autre.',
+          'Le projet Parkes Pulsar Timing Array illustre la différence entre la durée d’une impulsion et la durée d’une enquête. Sa troisième publication de données rassemble les observations de 32 pulsars, avec des séries allant jusqu’à 18 ans et un intervalle typique de trois semaines entre observations. Trois semaines ne sont donc ni la période de rotation des étoiles ni une attente entre deux impulsions : c’est le rythme auquel le programme revenait en général mesurer ses sources.'
+        ],
+        example: {
+          statement: 'Dans un enregistrement fictif, 2 secondes séparent l’arrivée de l’impulsion numéro 1 de celle de l’impulsion numéro 101. Quelle est la période moyenne si aucune impulsion n’a été manquée ?',
+          calculation: 'Entre les impulsions 1 et 101, il y a 100 intervalles. La période moyenne vaut 2 secondes ÷ 100 = 0,020 seconde.',
+          answer: 'La période moyenne est de 20 millisecondes. Il faut compter les intervalles, et non diviser par les 101 impulsions.'
+        },
+        exercise: {
+          question: 'Dans une archive, comment distinguer une cadence d’observation de trois semaines d’une période de pulsar de quelques millisecondes ?',
+          answer: 'La cadence sépare deux séances du programme. La période sépare deux répétitions du signal pendant une séance. Les deux durées décrivent des phénomènes différents et peuvent figurer dans le même jeu de données.'
+        },
+        exercises: [
+          { question: 'À quelle dimension du radiotélescope correspondent les 64 mètres ?', answer: 'Au diamètre de la parabole collectrice, et non à la longueur d’onde observée.' },
+          { question: 'Pourquoi un pulsar peut-il produire des impulsions sans que son émission s’éteigne entre chacune ?', answer: 'La rotation peut orienter successivement son faisceau vers la Terre puis ailleurs, comme un phare dont la lampe reste allumée.' },
+          { question: 'Que signifie « jusqu’à 18 ans » dans la description du jeu de données ?', answer: 'C’est la durée maximale couverte par les séries présentées ; cela ne signifie pas que les 32 pulsars ont tous été suivis pendant exactement 18 ans.' }
+        ],
+        sources: [
+          { title: 'CSIRO — Murriyang, our Parkes radio telescope', url: 'https://www.csiro.au/en/about/facilities-collections/ATNF/Parkes-radio-telescope-Murriyang' },
+          { title: 'CSIRO, PULSE@Parkes — Fonctionnement de Murriyang et observation des pulsars', url: 'https://research.csiro.au/pulseatparkes/parkes-radio-telescope/' },
+          { title: 'CSIRO Data Access Portal — Parkes Pulsar Timing Array, troisième publication de données', url: 'https://www.data.csiro.au/collection/csiro%3A59381v1' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-hubble',
+      title: 'Hubble : consacrer dix jours à un ciel apparemment vide',
+      field: 'Astronomie spatiale · Orbite terrestre · Lancement en 1990, premier champ profond en 1995',
+      summary: 'Examiner le choix qui a rendu le premier champ profond de Hubble instructif : consacrer du temps à une petite région sans cible brillante évidente.',
+      lesson: {
+        sections: [
+          'Lancé en 1990, le télescope spatial Hubble observe depuis l’orbite terrestre. En décembre 1995, son équipe lui assigne une cible inhabituelle : une petite région du ciel dans la direction de la Grande Ourse, apparemment pauvre en objets brillants. Choisir une galaxie déjà célèbre aurait permis d’en étudier les détails. Choisir ce champ permet de poser une autre question : que révèle une longue observation là où une exposition ordinaire montre peu de choses ?',
+          'Le premier Hubble Deep Field est assemblé à partir de 342 expositions prises avec la caméra WFPC2 au cours d’une campagne de dix jours, du 18 au 28 décembre 1995. Après alignement, les contributions d’une même source s’additionnent au même emplacement de l’image. Une partie du bruit, qui fluctue d’une pose à l’autre, ne se renforce pas aussi vite que le signal. Les dix jours décrivent la campagne, et non une photographie unique dont l’obturateur serait resté ouvert sans interruption.',
+          'L’image révèle des galaxies nombreuses et de morphologies variées dans une portion minuscule du ciel. « Profond » signifie ici que l’on atteint des sources de faible éclat apparent, parmi lesquelles des galaxies lointaines. Ce mot ne signifie pas que chaque tache faible est nécessairement plus loin que chaque tache brillante. Pour interpréter une population de galaxies, il faut distinguer ce que montre l’image — formes, couleurs, éclats apparents — de ce qui demande une estimation de distance.'
+        ],
+        example: {
+          statement: 'Dans un modèle idéal, on combine neuf poses identiques d’une source stable. Le bruit aléatoire de chaque pose est indépendant. Par quel facteur le rapport signal sur bruit augmente-t-il par rapport à une pose ?',
+          calculation: 'Le signal total est multiplié par 9. Pour des bruits indépendants de même variance, l’amplitude du bruit total est multipliée par √9 = 3. Le rapport signal sur bruit est donc multiplié par 9 ÷ 3.',
+          answer: 'Par 3. Ce modèle explique l’intérêt des poses multiples ; il ne suppose pas que tous les défauts d’une caméra disparaissent par addition.'
+        },
+        exercise: {
+          question: 'Pourquoi « Hubble n’a rien vu sur une pose courte » et « il n’y a pas de galaxie dans ce champ » ne sont-ils pas des énoncés équivalents ?',
+          answer: 'Le premier porte sur une limite de détection : un signal trop faible peut rester confondu avec le bruit. Le second affirme une absence physique que cette pose ne permet pas d’établir.'
+        },
+        exercises: [
+          { question: 'Quelle différence y a-t-il entre 1990 et 1995 dans l’histoire présentée ici ?', answer: '1990 est l’année du lancement de Hubble ; 1995 est celle de la campagne du premier Hubble Deep Field.' },
+          { question: 'Pourquoi aligner les poses avant de les additionner ?', answer: 'Pour que la lumière d’une même galaxie se retrouve au même emplacement. Sans alignement, on risque d’étaler son signal au lieu de le renforcer.' },
+          { question: 'Le faible éclat apparent d’une galaxie donne-t-il directement sa distance ?', answer: 'Non. Il dépend notamment de sa luminosité intrinsèque et de sa distance ; une mesure d’éclat ne sépare pas à elle seule ces contributions.' }
+        ],
+        sources: [
+          { title: 'NASA — Hubble’s Deepest View of the Universe : annonce du premier champ profond et description des 342 poses', url: 'https://science.nasa.gov/missions/hubble/hubbles-deepest-view-of-the-universe-unveils-bewildering-galaxies-across-billions-of-years/' },
+          { title: 'NASA — Hubble’s Deep Fields : histoire et interprétation des champs profonds', url: 'https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-alma',
+      title: 'ALMA : observer entre les antennes autant qu’avec elles',
+      field: 'Interférométrie millimétrique et submillimétrique · Plateau de Chajnantor, Chili · Inauguration le 13 mars 2013',
+      summary: 'Comprendre pourquoi deux configurations des mêmes antennes ne montrent pas les mêmes détails d’un nuage de gaz ou d’un disque de poussière.',
+      lesson: {
+        sections: [
+          'Sur le plateau de Chajnantor, dans les Andes chiliennes, ALMA est inauguré le 13 mars 2013. L’observatoire, issu d’une coopération internationale avec le Chili, est conçu pour un ensemble de 66 antennes. Il recueille notamment le rayonnement millimétrique et submillimétrique du gaz et des poussières. Ces longueurs d’onde renseignent sur de la matière froide dans des régions de formation stellaire que la poussière peut masquer en lumière visible.',
+          'Pour former une image par interférométrie, on ne se contente pas de superposer des photographies prises par les antennes. Un calculateur appelé corrélateur compare les signaux reçus par paires. La séparation entre deux antennes constitue une base ; sa projection dans la direction de la source détermine, avec la longueur d’onde, l’échelle angulaire sondée. Des bases de longueurs et d’orientations différentes apportent des informations complémentaires pour reconstruire la répartition de l’émission sur le ciel.',
+          'À longueur d’onde égale, les plus longues bases donnent accès aux détails les plus fins ; les bases courtes servent à restituer des structures plus étendues. Écarter les antennes n’est donc pas toujours préférable : le bon choix dépend de la taille apparente de ce que l’on cherche. Surtout, un réseau étendu sur plusieurs kilomètres n’acquiert pas la surface collectrice d’une parabole pleine de plusieurs kilomètres. Séparer deux sources voisines et recueillir beaucoup de rayonnement sont deux performances distinctes.'
+        ],
+        example: {
+          statement: 'Deux configurations idéalisées observent à la même longueur d’onde. La plus longue base projetée passe de 500 mètres à 1 000 mètres. Comment change l’échelle angulaire minimale accessible ?',
+          calculation: 'L’ordre de grandeur de cette échelle est donné par la longueur d’onde divisée par la longueur de base. À longueur d’onde constante, doubler le dénominateur divise l’angle par deux.',
+          answer: 'La seconde configuration peut distinguer des détails environ deux fois plus fins. Ce calcul n’implique pas que les antennes recueillent deux fois plus de rayonnement.'
+        },
+        exercise: {
+          question: 'Une équipe veut cartographier à la fois un disque étendu et un anneau fin à l’intérieur. Pourquoi ne pas demander uniquement les plus longues bases ?',
+          answer: 'Les longues bases renseignent sur les détails fins, mais ne suffisent pas à restituer toute l’émission étendue. Il faut aussi échantillonner de courtes bases ; pour les échelles les plus larges, des mesures de puissance totale peuvent compléter les données interférométriques.'
+        },
+        exercises: [
+          { question: 'Quel appareil compare les signaux des antennes d’ALMA ?', answer: 'Le corrélateur, un calculateur spécialisé qui traite les signaux par paires.' },
+          { question: 'Pourquoi ALMA et un télescope en lumière visible peuvent-ils montrer des aspects différents d’une même région ?', answer: 'Ils ne mesurent pas les mêmes longueurs d’onde. Une région obscurcie dans le visible peut émettre un rayonnement millimétrique détectable provenant de ses poussières ou de son gaz.' },
+          { question: 'Quel point commun relie les tours de Chankillo aux antennes d’ALMA malgré la différence de technique ?', answer: 'Dans les deux cas, la disposition fait partie de la mesure : à Chankillo, c’est la position des tours par rapport à la station de visée ; à ALMA, ce sont les séparations et les orientations des paires d’antennes.' }
+        ],
+        sources: [
+          { title: 'Observatoire européen austral — Inauguration officielle d’ALMA, 13 mars 2013', url: 'https://www.eso.org/public/news/eso1312/' },
+          { title: 'Observatoire ALMA — Interferometry : bases, corrélation et résolution angulaire', url: 'https://www.almaobservatory.org/en/about-alma/how-alma-works/technologies/interferometry/' },
+          { title: 'Observatoire ALMA — Capabilities : gaz, poussières et formation des étoiles', url: 'https://www.almaobservatory.org/en/about-alma/how-alma-works/capabilities/' },
+          { title: 'Observatoire ALMA — Antennas : composition du réseau', url: 'https://www.almaobservatory.org/en/about-alma/how-alma-works/technologies/antennas/' }
+        ]
+      }
+    }
+  ]
+},
 ]
