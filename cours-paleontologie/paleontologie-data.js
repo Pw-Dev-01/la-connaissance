@@ -5498,4 +5498,330 @@ window.courseCatalog = [
     }
   ]
 },
+
+{
+  id: 'paleontologie-découvertes',
+  title: 'Les grandes découvertes paléontologiques',
+  note: 'Dix chapitres classés selon l’histoire des découvertes, de 1823 à 2004, et non selon l’âge des fossiles. Chaque titre précise le jalon retenu : découverte sur le terrain, reconnaissance d’un gisement ou description scientifique. Les leçons distinguent ce que conserve le fossile, ce que sa comparaison avec d’autres spécimens permet de déduire et ce qui reste incertain.',
+  chapters: [
+    {
+      id: 'paleontologie-plesiosaure-de-mary-anning',
+      title: '1823 — Mary Anning découvre un plésiosaure en connexion anatomique',
+      field: 'Paléontologie des vertébrés · Lyme Regis, Angleterre · Jurassique inférieur',
+      summary: 'Comprendre pourquoi des os restés en place les uns par rapport aux autres renseignent mieux sur le corps d’un reptile marin que des vertèbres isolées.',
+      lesson: {
+        sections: [
+          'En décembre 1823, à Lyme Regis, sur la côte du Dorset, Mary Anning met au jour un squelette presque complet de Plesiosaurus dolichodeirus. Des restes de plésiosaures étaient déjà connus. La nouveauté tient surtout à la disposition des os : de nombreuses pièces se trouvent encore dans l’ordre qu’elles occupaient dans le corps. On parle de squelette articulé, ou en connexion anatomique.',
+          'Cette disposition permet de suivre la colonne vertébrale depuis la petite tête jusqu’au tronc et de reconnaître la longueur remarquable du cou. Une vertèbre détachée renseigne sur sa propre forme ; une série de vertèbres en place indique aussi comment elles se succédaient et quelle région du corps elles constituaient. Le même squelette associe ce cou à quatre membres transformés en palettes natatoires.',
+          'Cette combinaison inhabituelle a d’abord fait douter de l’authenticité du spécimen. La question pouvait être examinée sur la pièce elle-même : les os formaient-ils des séries cohérentes, ou avait-on rapproché artificiellement des éléments disparates ? Reconnaître la continuité du squelette permettait de défendre une anatomie surprenante sans prétendre connaître, à partir de sa seule forme, tous les mouvements de l’animal vivant.'
+        ],
+        example: {
+          statement: 'Deux collections contiennent chacune trente vertèbres. Dans la première, elles sont isolées ; dans la seconde, elles se suivent entre un crâne et un tronc. Laquelle renseigne le mieux sur le cou ?',
+          calculation: 'Le nombre de pièces est identique. Seule la seconde collection conserve une information supplémentaire : la position de chaque vertèbre par rapport à ses voisines et aux autres régions du squelette.',
+          answer: 'La seconde permet de reconnaître une série cervicale et d’en étudier les proportions. Le simple comptage des pièces isolées ne donne pas cette information.'
+        },
+        exercise: {
+          question: 'Un squelette presque complet peut-il aussi être articulé ?',
+          answer: 'Oui. La complétude concerne le nombre de pièces conservées ; l’articulation concerne leur position relative. Quelques os peuvent manquer alors que les autres sont restés en connexion.'
+        },
+        exercises: [
+          { question: 'Quelle découverte faut-il attribuer à Mary Anning en décembre 1823 ?', answer: 'La mise au jour, à Lyme Regis, du squelette presque complet et articulé de Plesiosaurus dolichodeirus étudié ici, et non la première observation de tout reste de plésiosaure.' },
+          { question: 'Quelles parties du squelette établissent que la petite tête se trouvait loin du tronc ?', answer: 'Les vertèbres cervicales successives, dont la disposition matérialise la longueur du cou.' },
+          { question: 'La forme des palettes natatoires suffit-elle à établir la vitesse exacte de nage ?', answer: 'Non. Elle renseigne sur les structures disponibles pour nager, pas directement sur la vitesse atteinte par l’animal vivant.' }
+        ],
+        sources: [
+          { title: 'Natural History Museum, Londres — Mary Anning: The unsung hero of fossil discovery', url: 'https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html' },
+          { title: 'Natural History Museum, Londres — Mary Anning fossils: Seven highlights from the Jurassic Coast', url: 'https://www.nhm.ac.uk/discover/mary-anning-fossils.html' },
+          { title: 'Natural History Museum, Londres — What is a plesiosaur?', url: 'https://www.nhm.ac.uk/discover/what-is-a-plesiosaur.html' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-description-de-megalosaurus',
+      title: '1824 — Megalosaurus est décrit à partir des fossiles de Stonesfield',
+      field: 'Anatomie comparée · Oxfordshire, Angleterre · Jurassique moyen',
+      summary: 'Suivre le passage d’une collection d’os fragmentaires à la description scientifique d’un grand reptile carnivore, avant même la création du groupe des dinosaures.',
+      lesson: {
+        sections: [
+          'Le 20 février 1824, William Buckland présente à la Geological Society de Londres des ossements provenant de Stonesfield. L’une des pièces les plus instructives est un dentaire droit : la partie de la mâchoire inférieure qui porte les dents. Le jalon de 1824 est celui de la description scientifique de Megalosaurus, et non celui de l’extraction de tous les fossiles. James Parkinson avait déjà employé ce nom en 1822.',
+          'Le dentaire donne accès à des caractères qu’une estimation de taille ne fournit pas : la forme des dents, leur implantation et leurs proportions par rapport à la mâchoire. Buckland confronte ces pièces à l’anatomie de reptiles connus. Les dessins de Mary Morland, notamment celui du dentaire, permettent à d’autres naturalistes d’examiner les mêmes détails et de discuter les comparaisons sans disposer de l’original.',
+          'Megalosaurus est le premier animal à avoir fait l’objet d’une description scientifique de ce type parmi ceux qui seront ensuite réunis sous le nom de dinosaures. Cela ne veut dire ni qu’il fut le premier dinosaure à vivre, ni que Buckland connaissait sa silhouette complète. Le dentaire documente directement une partie de la tête ; la posture du corps exige d’autres pièces, notamment celles des membres.'
+        ],
+        example: {
+          statement: 'Une exposition présente une mâchoire originale à côté d’une silhouette complète de Megalosaurus. Les deux objets apportent-ils le même type de preuve ?',
+          calculation: 'Sur l’original, on peut mesurer les dents et la portion de mâchoire conservée. Pour dessiner le corps entier, il faut aussi utiliser d’autres os et compléter les régions manquantes par comparaison.',
+          answer: 'Non. La mâchoire est un fossile ; la silhouette est une reconstitution. On peut réviser la seconde sans que la première ait changé.'
+        },
+        exercise: {
+          question: 'Pourquoi « premier dinosaure décrit » est-il plus précis que « premier dinosaure » ?',
+          answer: 'La première expression situe un événement dans l’histoire des sciences. La seconde pourrait, à tort, désigner le plus ancien dinosaure dans l’histoire du vivant.'
+        },
+        exercises: [
+          { question: 'Quelle pièce de Stonesfield Mary Morland a-t-elle notamment illustrée ?', answer: 'Le dentaire droit de Megalosaurus, un os portant des dents de la mâchoire inférieure.' },
+          { question: 'La date de 1824 correspond-elle à la première utilisation connue du nom Megalosaurus ?', answer: 'Non. James Parkinson l’avait employé en 1822 ; en 1824, Buckland présente et publie sa description.' },
+          { question: 'Quel matériel chercher pour départager deux reconstitutions différentes de la posture ?', answer: 'Des éléments des membres et de leurs articulations, car la forme du dentaire ne permet pas à elle seule de trancher.' }
+        ],
+        sources: [
+          { title: 'Oxford University Museum of Natural History — Megalosaurus', url: 'https://www.oumnh.ox.ac.uk/about-megalosaurus' },
+          { title: 'Oxford University Museum of Natural History — The Oxfordshire Dinosaurs', url: 'https://oumnh.ox.ac.uk/learn-oxfordshire-dinosaurs' },
+          { title: 'Oxford University Museum of Natural History — Presenting... 200 years of Megalosaurus', url: 'https://www.oumnh.ox.ac.uk/event/presenting...-200-years-of-megalosaurus' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-archeopteryx-de-baviere',
+      title: '1861 — Un squelette d’Archaeopteryx associe des plumes à une longue queue osseuse',
+      field: 'Évolution des oiseaux · Bavière, Allemagne · Jurassique supérieur',
+      summary: 'Lire sur un même fossile une combinaison de caractères que l’étude séparée d’une plume et d’un squelette ne permettrait pas d’établir.',
+      lesson: {
+        sections: [
+          'En 1861, un squelette d’Archaeopteryx est découvert en Bavière dans les calcaires de Solnhofen. Acquis en 1862 pour les collections britanniques, il est aujourd’hui connu comme le spécimen de Londres. Les deux dates ont donc des sens distincts. Il faut également distinguer ce squelette d’une plume isolée historiquement associée au nom Archaeopteryx, dont l’attribution précise a été discutée.',
+          'Les empreintes de longues plumes se trouvent autour d’un squelette qui conserve notamment une longue queue formée de vertèbres. Ce qui compte n’est pas seulement la présence de plumes au Jurassique : c’est leur association avec une architecture osseuse différente de celle d’un oiseau actuel à queue courte. Une plume isolée ne permettrait pas d’observer cette combinaison chez son porteur.',
+          'Archaeopteryx éclaire la parenté entre oiseaux et autres dinosaures théropodes en montrant que les caractères familiers des oiseaux actuels ne sont pas tous apparus ensemble. La parenté et le comportement restent deux questions distinctes : l’empreinte d’une aile renseigne sur sa forme, mais elle n’enregistre ni le battement d’aile, ni la durée d’un vol. Ces capacités nécessitent des analyses supplémentaires.'
+        ],
+        example: {
+          statement: 'Une dalle porte une plume seule. Une autre conserve des plumes disposées le long des ailes et de la queue d’un squelette. Quelle hypothèse la seconde permet-elle de tester plus directement ?',
+          calculation: 'La seconde dalle conserve la position des plumes par rapport aux os. On peut donc comparer la répartition du plumage avec l’organisation du squelette qui le portait.',
+          answer: 'Elle permet de vérifier l’association entre un plumage et des caractères osseux précis chez un même animal, ce que la plume isolée ne permet pas à elle seule.'
+        },
+        exercise: {
+          question: 'Pourquoi ne suffit-il pas de constater la présence de plumes pour reconstituer exactement la manière de voler ?',
+          answer: 'Une empreinte conserve une structure au repos. Les mouvements possibles dépendent aussi des articulations, de la musculature et des propriétés mécaniques de l’aile.'
+        },
+        exercises: [
+          { question: 'À quoi renvoie le nom « spécimen de Londres » ?', answer: 'À la collection qui conserve ce spécimen, et non à son lieu de découverte, situé en Bavière.' },
+          { question: 'Quelle partie dure du fossile permet de distinguer la longueur de la queue osseuse de celle des plumes ?', answer: 'La série des vertèbres caudales : on peut suivre son étendue indépendamment du contour du plumage.' },
+          { question: 'Une combinaison de caractères intermédiaires démontre-t-elle une ascendance directe ?', answer: 'Non. Elle éclaire les transformations survenues entre des lignées apparentées sans identifier nécessairement un ancêtre direct.' }
+        ],
+        sources: [
+          { title: 'Natural History Museum, Londres — Archaeopteryx', url: 'https://www.nhm.ac.uk/discover/dino-directory/archaeopteryx.html' },
+          { title: 'Natural History Museum, Londres — Fossil bird collection', url: 'https://www.nhm.ac.uk/our-science/services/collections/palaeontology/fossil-birds.html' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-schistes-de-burgess',
+      title: '1909 — Les schistes de Burgess révèlent des animaux à corps mou',
+      field: 'Paléontologie des invertébrés · Colombie-Britannique, Canada · Cambrien',
+      summary: 'Comprendre comment un gisement à conservation exceptionnelle change l’image d’une communauté marine en révélant des organismes habituellement absents des collections.',
+      lesson: {
+        sections: [
+          'En 1909, dans les Rocheuses canadiennes, Charles Doolittle Walcott découvre les couches fossilifères du site qui deviendra la carrière Walcott. Ce repère ne marque pas le début de toute la recherche régionale : des fossiles étaient déjà connus au mont Stephen voisin. Ces découvertes antérieures expliquent en partie pourquoi Walcott prospectait dans ce secteur.',
+          'Dans de nombreux gisements, les coquilles et les autres parties minéralisées se conservent mieux que les tissus mous. À Burgess, on peut aussi examiner le contour d’animaux dépourvus de squelette minéralisé ainsi que des appendices délicats. La différence est importante : si un animal n’est connu que par une enveloppe dure, ses pattes ou ses appendices antérieurs peuvent manquer précisément là où se trouvent les meilleurs indices de son mode de vie.',
+          'Les réexamens de fossiles tels qu’Opabinia ont également montré la difficulté de classer ces organismes par leur seule silhouette. Une ressemblance générale avec une crevette ne vaut pas une comparaison détaillée des segments et de leurs appendices. Les spécimens conservés en collection ont ainsi permis de reprendre les interprétations de Walcott en examinant des caractères que son classement initial n’expliquait pas bien.'
+        ],
+        example: {
+          statement: 'Deux couches marines du même âge contiennent des coquilles. Une seule conserve aussi des animaux sans parties dures. Peut-on conclure que ces animaux vivaient exclusivement sur le second site ?',
+          calculation: 'Deux explications doivent être distinguées : les milieux abritaient des communautés différentes, ou les tissus mous n’ont été conservés que dans l’une des couches.',
+          answer: 'Non. Une différence de conservation peut produire une différence entre collections, même si les organismes existaient dans les deux milieux.'
+        },
+        exercise: {
+          question: 'Quel est le biais introduit si l’on décrit une communauté cambrienne uniquement à partir de ses coquilles ?',
+          answer: 'On surreprésente les organismes à parties dures et on risque d’omettre des animaux à corps mou qui participaient pourtant à la même communauté.'
+        },
+        exercises: [
+          { question: 'Pourquoi distinguer le mont Stephen de la carrière Walcott ?', answer: 'Des fossiles du mont Stephen étaient déjà connus avant la découverte, en 1909, du site de la future carrière Walcott.' },
+          { question: 'Quel caractère comparer au-delà de la silhouette générale d’un arthropode fossile ?', answer: 'Par exemple, la position des appendices sur les différents segments du corps.' },
+          { question: 'Pourquoi garder un spécimen après sa publication ?', answer: 'Pour que d’autres chercheurs puissent vérifier les observations, repérer un caractère négligé ou tester un autre classement sur la même pièce.' }
+        ],
+        sources: [
+          { title: 'Musée royal de l’Ontario et Parcs Canada — Discoveries', url: 'https://burgess-shale.rom.on.ca/history/discoveries/' },
+          { title: 'Musée royal de l’Ontario et Parcs Canada — The Fossils', url: 'https://burgess-shale.rom.on.ca/science/the-burgess-shale/the-fossils/' },
+          { title: 'Musée royal de l’Ontario et Parcs Canada — The Burgess Shale', url: 'https://burgess-shale.rom.on.ca/science/the-burgess-shale/' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-plantes-de-rhynie',
+      title: '1912 — À Rhynie, une roche siliceuse révèle les cellules de plantes fossiles',
+      field: 'Paléobotanique · Aberdeenshire, Écosse · Dévonien inférieur',
+      summary: 'Passer de l’aspect extérieur d’un bloc de roche à l’anatomie interne de végétaux anciens grâce à l’étude de lames minces.',
+      lesson: {
+        sections: [
+          'En 1912, alors qu’il cartographie la géologie des environs de Rhynie, William Mackie remarque des pierres siliceuses inhabituelles dans un muret. Il en prépare des lames minces, c’est-à-dire des tranches de roche assez fines pour être examinées au microscope par transparence. Il y reconnaît des axes de plantes dont l’organisation reste visible jusqu’à l’échelle des cellules. L’observation décisive ne se trouvait donc pas à la surface du bloc.',
+          'Le chert de Rhynie est une roche riche en silice, formée dans un environnement d’anciennes sources chaudes. Les dépôts siliceux y ont conservé des détails internes que ne montrerait pas une simple empreinte. Au lieu de suivre uniquement le contour d’un axe végétal, on peut examiner la disposition des tissus entre sa périphérie et son centre.',
+          'La lecture dépend toutefois de l’orientation de la coupe. Une section transversale montre comment les tissus sont distribués autour de l’axe ; une section longitudinale permet d’en suivre une partie sur sa longueur. Pour restituer une structure en trois dimensions, il faut confronter ces vues. Deux profils différents au microscope ne représentent donc pas nécessairement deux espèces végétales différentes.'
+        ],
+        example: {
+          statement: 'Dans deux lames issues d’un même axe végétal, une structure apparaît ronde sur la première et allongée sur la seconde. Faut-il y reconnaître deux organes ?',
+          calculation: 'On peut tester une explication géométrique : une structure comparable à un tube donne un profil rond si on la coupe en travers et allongé si on la coupe dans le sens de la longueur.',
+          answer: 'Non. Il faut d’abord vérifier l’orientation des coupes et comparer la disposition des cellules autour de la structure.'
+        },
+        exercise: {
+          question: 'Quelle observation rend les fossiles de Rhynie particulièrement utiles pour la paléobotanique ?',
+          answer: 'La conservation de l’organisation cellulaire permet d’étudier les tissus internes de plantes dévoniennes, et pas seulement leur forme extérieure.'
+        },
+        exercises: [
+          { question: 'Pourquoi le lieu où Mackie a ramassé ses premiers blocs ne suffit-il pas à identifier leur couche d’origine ?', answer: 'Les pierres avaient été utilisées pour construire un muret ; elles avaient donc été déplacées de leur position géologique initiale.' },
+          { question: 'Dans quel environnement la silice du chert de Rhynie s’est-elle déposée ?', answer: 'Dans un système d’anciennes sources chaudes.' },
+          { question: 'Quelle serait la coupe la plus informative pour comparer le centre et la périphérie d’un axe à une hauteur donnée ?', answer: 'Une coupe transversale à cette hauteur, car elle expose ensemble le centre et la périphérie.' }
+        ],
+        sources: [
+          { title: 'University of Aberdeen — History of Research at Rhynie', url: 'https://www.abdn.ac.uk/geosciences/departments/geology/research/the-rhynie-chert/the-learning-resource-site/history-of-research-at-rhynie/' },
+          { title: 'University of Aberdeen — What is the Rhynie Chert?', url: 'https://www.abdn.ac.uk/geosciences/departments/geology/research/the-rhynie-chert/the-learning-resource-site/what-is-the-rhynie-chert/' },
+          { title: 'University of Aberdeen — The Rhynie Chert: Basic Facts', url: 'https://www.abdn.ac.uk/geosciences/departments/geology/research/the-rhynie-chert/the-learning-resource-site/basic-facts/' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-enfant-de-taung',
+      title: '1924–1925 — Le crâne de Taung conduit à la description d’Australopithecus africanus',
+      field: 'Paléoanthropologie · Taung, Afrique du Sud · Pliocène supérieur',
+      summary: 'Examiner comment la base du crâne d’un individu juvénile livre un indice sur sa posture, même en l’absence de jambes fossilisées.',
+      lesson: {
+        sections: [
+          'En 1924, des travaux de carrière à Taung, en Afrique du Sud, livrent les restes crâniens d’un jeune primate. Raymond Dart les étudie et publie en 1925 la description d’Australopithecus africanus. Le fossile comprend un moulage endocrânien naturel : il conserve une forme correspondant à l’intérieur de la boîte crânienne, et non le cerveau lui-même.',
+          'Un indice essentiel se trouve à la base du crâne. Le foramen magnum, ou grand trou occipital, est l’ouverture qui assure la continuité entre l’encéphale et la moelle épinière. Sa position relativement avancée indique que la colonne rejoignait le crâne davantage par-dessous que par-derrière. Cette disposition appuie l’interprétation d’une tête portée au-dessus d’un tronc redressé et constitue un indice en faveur de la bipédie.',
+          'Ce raisonnement ne revient pas à observer une démarche. Il relie une structure conservée à une posture probable par comparaison anatomique. Le jeune âge de l’individu ajoute une précaution : certaines proportions crâniennes évoluent pendant la croissance. Comparer le spécimen à de jeunes primates, et pas seulement à des adultes, aide à distinguer les caractères liés à l’âge de ceux qui peuvent renseigner sur la parenté.'
+        ],
+        example: {
+          statement: 'Une légende affirme : « Le crâne de Taung conserve la façon exacte dont cet individu marchait. » Comment la corriger ?',
+          calculation: 'Le fossile conserve la base du crâne, mais ni une succession de pas ni les mouvements des jambes. La position du foramen magnum permet une déduction anatomique plus limitée.',
+          answer: 'Le crâne de Taung conserve un indice de posture redressée compatible avec la bipédie ; il ne permet pas de restituer la longueur ou le rythme des pas.'
+        },
+        exercise: {
+          question: 'Pourquoi distinguer 1924 de 1925 pour l’enfant de Taung ?',
+          answer: '1924 est l’année de la découverte du fossile ; 1925 est celle de la publication dans laquelle Raymond Dart décrit et nomme Australopithecus africanus.'
+        },
+        exercises: [
+          { question: 'Un moulage endocrânien naturel contient-il les tissus originaux du cerveau ?', answer: 'Non. Il reproduit la forme de la cavité crânienne et peut en conserver certains reliefs.' },
+          { question: 'Où faut-il observer le crâne pour examiner sa relation avec la colonne vertébrale ?', answer: 'À sa base, notamment autour du foramen magnum.' },
+          { question: 'Quelle comparaison réduit le risque de prendre un caractère juvénile pour un caractère propre à une espèce ?', answer: 'Comparer des individus à des stades de développement comparables, puis examiner comment le caractère varie pendant la croissance.' }
+        ],
+        sources: [
+          { title: 'Raymond A. Dart, Nature, 1925 — Australopithecus africanus: The Man-Ape of South Africa', url: 'https://www.nature.com/articles/115195a0.pdf' },
+          { title: 'Smithsonian Institution, Human Origins Program — Taung Child', url: 'https://humanorigins.si.edu/evidence/human-fossils/fossils/taung-child' },
+          { title: 'Smithsonian Institution, Human Origins Program — Australopithecus africanus', url: 'https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-africanus' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-organismes-ediacara',
+      title: '1946 — Reg Sprigg reconnaît des empreintes fossiles dans les collines d’Ediacara',
+      field: 'Paléontologie du Précambrien · Australie-Méridionale · Édiacarien',
+      summary: 'Découvrir comment des reliefs à la base de bancs de grès ont documenté des communautés marines macroscopiques antérieures au Cambrien.',
+      lesson: {
+        sections: [
+          'En 1946, dans les collines d’Ediacara, le géologue Reg Sprigg remarque des empreintes sur la face inférieure de dalles de grès. Certaines, en forme de disque, lui rappellent des méduses. Cette comparaison lui fournit une piste pour interpréter les marques, mais reconnaître un fossile et identifier précisément l’organisme qui l’a produit sont deux résultats différents.',
+          'Dans ces dépôts, le relief peut conserver une partie de la forme extérieure d’un organisme même si son corps a disparu. Dickinsonia, par exemple, est connu par des spécimens dont le contour et les unités répétées sont reconnaissables. Sprigg illustre en 1947 le spécimen de référence de Dickinsonia costata. D’autres chercheurs peuvent ainsi comparer de nouvelles trouvailles à un fossile précis plutôt qu’à une simple description verbale.',
+          'Ces surfaces documentent des organismes de taille visible à l’œil nu qui peuplaient des milieux marins avant le Cambrien. Leur intérêt dépasse la recherche du « plus ancien animal » : une surface portant plusieurs empreintes renseigne aussi sur les formes présentes ensemble et sur leurs tailles respectives. Elle ne conserve cependant pas nécessairement l’anatomie interne qui permettrait de rattacher chacune de ces formes à un groupe actuel.'
+        ],
+        example: {
+          statement: 'Une empreinte circulaire évoque une méduse. Quelle description conserverait toute sa valeur si cette interprétation biologique était ensuite abandonnée ?',
+          calculation: 'Il faut séparer les observations reproductibles, comme le contour, les dimensions et les reliefs, de l’hypothèse sur l’identité de l’organisme.',
+          answer: 'Une description du disque, de ses reliefs et de sa position dans le grès resterait vérifiable. Le mot « méduse » devrait être présenté comme une interprétation à tester.'
+        },
+        exercise: {
+          question: 'Pourquoi est-il utile de documenter une surface fossilifère avant d’en retirer un spécimen ?',
+          answer: 'La surface conserve les positions relatives des empreintes. Une pièce isolée peut garder sa forme tout en perdant l’information sur ses voisines.'
+        },
+        exercises: [
+          { question: 'Les organismes d’Ediacara étudiés ici sont-ils antérieurs ou postérieurs aux animaux cambriens de Burgess ?', answer: 'Antérieurs. L’Édiacarien précède le Cambrien, même si Sprigg a fait sa découverte après celle de Walcott.' },
+          { question: 'Que fournit le spécimen de référence de Dickinsonia costata ?', answer: 'Une pièce matérielle à laquelle le nom de l’espèce est attaché et à laquelle d’autres spécimens peuvent être comparés.' },
+          { question: 'L’absence d’os dans un grès suffit-elle à conclure qu’aucun organisme de grande taille n’y est représenté ?', answer: 'Non. Un organisme dépourvu d’os peut laisser une empreinte macroscopique de sa surface extérieure.' }
+        ],
+        sources: [
+          { title: 'South Australian Museum — Palaeontology and the Fossil Galleries', url: 'https://www.samuseum.sa.gov.au/getDocument/8l4839nn0' },
+          { title: 'South Australian Museum — Ediacara Biota research', url: 'https://www.samuseum.sa.gov.au/ediacara-biota-research' },
+          { title: 'Union internationale des sciences géologiques — Sprigg Ediacaran Fossil Collection', url: 'https://iugs-geoheritage.org/geo-collections/sprigg-ediacaran-fossil-collection-south-australian-museum-adelaide-palaeontological-collections/' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-lucy-a-hadar',
+      title: '1974 — Lucy livre plusieurs régions du squelette d’un même australopithèque',
+      field: 'Paléoanthropologie · Hadar, Éthiopie · Pliocène, environ 3,2 millions d’années',
+      summary: 'Relier les caractères du bassin, du fémur et des bras chez un même individu pour comprendre ce que la bipédie implique, et ce qu’elle n’exclut pas.',
+      lesson: {
+        sections: [
+          'Le 24 novembre 1974, Donald Johanson et Tom Gray découvrent à Hadar, en Éthiopie, les premiers éléments du squelette surnommé Lucy. Ce spécimen, catalogué AL 288-1 et attribué à Australopithecus afarensis, date d’environ 3,2 millions d’années. Sa valeur tient moins à un os spectaculaire qu’à l’association de plusieurs régions du corps chez un même individu.',
+          'Des éléments du bassin et du fémur permettent d’étudier la manière dont le poids du tronc était transmis aux membres inférieurs. Le bassin, relativement court et large, présente une organisation adaptée à la marche bipède. Ce résultat complète celui de Taung : au lieu de déduire la posture à partir de la jonction entre la tête et la colonne, on examine ici des structures qui portent le poids du corps pendant le déplacement.',
+          'Les os des bras fournissent un autre type d’indice. Leurs proportions et certains reliefs d’insertion musculaire témoignent de membres supérieurs puissants, compatibles avec des capacités de grimpe. Il n’y a pas à choisir entre « bipède » et « capable de grimper » : ces aptitudes peuvent coexister. Le squelette renseigne bien mieux sur les mouvements possibles que sur le nombre d’heures que Lucy passait dans les arbres.'
+        ],
+        example: {
+          statement: 'Un bassin indique une bipédie habituelle tandis qu’un humérus porte des indices de forte musculature. L’un des deux résultats invalide-t-il nécessairement l’autre ?',
+          calculation: 'Les deux os ne répondent pas à la même question. Le bassin renseigne sur le soutien du tronc ; l’humérus, sur les capacités mécaniques d’un membre supérieur.',
+          answer: 'Non. Les indices sont compatibles avec un individu qui marchait sur deux jambes et conservait des membres supérieurs utiles pour grimper.'
+        },
+        exercise: {
+          question: 'Pourquoi l’association de plusieurs os chez Lucy est-elle plus informative qu’un assemblage de pièces de tailles voisines provenant de différents sites ?',
+          answer: 'Elle montre que les caractères observés coexistaient chez un même individu, sans devoir supposer que des pièces isolées appartenaient à la même espèce ou au même gabarit.'
+        },
+        exercises: [
+          { question: 'Quel identifiant permet de retrouver Lucy dans un catalogue scientifique ?', answer: 'AL 288-1, également écrit A.L. 288-1.' },
+          { question: 'Lucy appartient-elle à la même espèce que l’enfant de Taung ?', answer: 'Non. Lucy est attribuée à Australopithecus afarensis, et l’enfant de Taung à Australopithecus africanus.' },
+          { question: 'Pourquoi 1974 et 3,2 millions d’années ne sont-ils pas deux datations concurrentes ?', answer: '1974 situe la découverte humaine ; environ 3,2 millions d’années correspond à l’ancienneté du fossile.' }
+        ],
+        sources: [
+          { title: 'Arizona State University, Institute of Human Origins — Lucy’s Story', url: 'https://iho.asu.edu/node/15' },
+          { title: 'Smithsonian Institution, Human Origins Program — AL 288-1', url: 'https://humanorigins.si.edu/evidence/human-fossils/fossils/al-288-1' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-empreintes-de-laetoli',
+      title: '1978 — La piste du site G de Laetoli enregistre une marche bipède',
+      field: 'Ichnologie des hominines · Laetoli, Tanzanie · Pliocène, environ 3,66 millions d’années',
+      summary: 'Distinguer la preuve d’un déplacement réellement effectué de l’attribution, nécessairement plus indirecte, des empreintes à une espèce.',
+      lesson: {
+        sections: [
+          'À Laetoli, l’équipe dirigée par Mary Leakey remarque dès 1976 des traces animales conservées dans des dépôts de cendres volcaniques. En 1978, Paul Abell repère la célèbre piste d’hominines du site G. Il importe de préciser le site : Laetoli comprend plusieurs ensembles de traces, et les observations faites sur une piste ne s’appliquent pas automatiquement à toutes les autres.',
+          'Les empreintes du site G conservent un épisode de locomotion bipède remontant à environ 3,66 millions d’années. La succession des appuis renseigne sur la direction du déplacement, tandis que la forme des impressions montre notamment un gros orteil aligné avec les autres. Contrairement au bassin de Lucy, qui documente une aptitude anatomique, la piste enregistre des pas effectivement accomplis sur une surface précise.',
+          'Australopithecus afarensis est l’auteur probable de ces traces, notamment parce que ses fossiles sont connus à Laetoli dans des dépôts contemporains. Cette attribution n’a pas le même degré de certitude que la reconnaissance de la bipédie : aucun nom d’espèce ne se lit directement dans l’empreinte. De même, des pistes voisines ne suffisent pas à établir le lien familial ou les intentions des individus qui les ont laissées.'
+        ],
+        example: {
+          statement: 'Comparer ces deux propositions : « Des hominines ont marché ici sur deux pieds » et « Ces hominines appartenaient à Australopithecus afarensis ». Laquelle repose le plus directement sur la piste ?',
+          calculation: 'La disposition et la forme des appuis documentent le mode de déplacement. Identifier l’espèce exige aussi de comparer les traces à l’anatomie et aux fossiles connus dans la région à cette époque.',
+          answer: 'La première proposition est la plus directe. La seconde est une attribution scientifique étayée, mais elle reste plus incertaine.'
+        },
+        exercise: {
+          question: 'Pourquoi dit-on qu’une empreinte est une trace fossile et non un reste du corps ?',
+          answer: 'Le matériau conservé est le sol déformé par le pied. Il enregistre une activité de l’organisme sans être constitué par son pied fossilisé.'
+        },
+        exercises: [
+          { question: 'Quelle propriété du gros orteil distingue-t-on dans les empreintes classiques du site G ?', answer: 'Il est aligné avec les autres orteils, plutôt que nettement écarté sur le côté.' },
+          { question: 'Les marcheurs du site G auraient-ils pu être Lucy elle-même ?', answer: 'Non. Les traces de Laetoli sont plus anciennes que le squelette de Lucy et proviennent d’un autre site. Une attribution à la même espèce ne désigne pas le même individu.' },
+          { question: 'Que perdrait-on en ne gardant qu’une seule empreinte de la piste ?', answer: 'On pourrait encore étudier la forme d’un appui, mais on perdrait sa relation avec les pas suivants, notamment leur espacement et leur succession.' }
+        ],
+        sources: [
+          { title: 'Smithsonian Institution, Human Origins Program — Laetoli Footprint Trails', url: 'https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails' },
+          { title: 'Smithsonian Institution, Human Origins Program — Footprints', url: 'https://humanorigins.si.edu/evidence/behavior/footprints' },
+          { title: 'McNutt et collaborateurs, Nature, 2021 — Footprint evidence of early hominin locomotor diversity at Laetoli, Tanzania', url: 'https://www.nature.com/articles/s41586-021-04187-7' }
+        ]
+      }
+    },
+    {
+      id: 'paleontologie-tiktaalik-arctique',
+      title: '2004 — Tiktaalik révèle des articulations d’appui à l’intérieur d’une nageoire',
+      field: 'Évolution des vertébrés · Île d’Ellesmere, Nunavut, Canada · Dévonien supérieur, environ 375 millions d’années',
+      summary: 'Comprendre pourquoi une nageoire fossile éclaire l’origine des membres des tétrapodes sans constituer la preuve d’une marche habituelle sur terre.',
+      lesson: {
+        sections: [
+          'En 2004, des paléontologues découvrent dans l’Arctique canadien les fossiles du poisson qui sera nommé Tiktaalik roseae. Les premières descriptions scientifiques paraissent en 2006. Âgé d’environ 375 millions d’années, Tiktaalik possède des écailles et des nageoires, mais aussi un cou mobile. Sa tête pouvait ainsi bouger par rapport au tronc : la transition étudiée ne concerne donc pas uniquement les appendices.',
+          'La nageoire pectorale est particulièrement instructive. Sous son enveloppe se trouvent des os correspondant, par leur position et leurs articulations, à l’humérus, au radius et à l’ulna, ainsi que des éléments plus éloignés du tronc comparables à une partie du poignet. L’étude des surfaces articulaires indique qu’une nageoire pouvait se fléchir et prendre appui sur un support. Ces correspondances éclairent la transformation d’une nageoire en membre sans imposer de rebaptiser cette nageoire « patte ».',
+          'Un appui mécanique n’implique pas nécessairement une marche à terre : le fond d’un milieu aquatique fournit lui aussi un support. Le fossile renseigne sur des mouvements possibles, non sur la fréquence de sorties hors de l’eau. Son intérêt évolutif tient à cette distinction : des structures qui serviront à porter le corps chez les tétrapodes existaient déjà, sous une autre combinaison, chez des poissons qui leur étaient étroitement apparentés.'
+        ],
+        example: {
+          statement: 'Une reconstitution montre que la nageoire pectorale pouvait se plier et s’appuyer sur une surface. Est-ce suffisant pour annoncer la découverte d’une piste de marche terrestre ?',
+          calculation: 'La reconstitution teste les positions compatibles avec les articulations. Une piste exigerait une succession de traces sur un substrat dont on aurait aussi étudié le milieu de dépôt.',
+          answer: 'Non. La nageoire documente une capacité d’appui. Elle n’est ni une empreinte de pas ni la preuve que l’appui s’est produit hors de l’eau.'
+        },
+        exercise: {
+          question: 'Pourquoi comparer l’agencement des os plutôt que la seule silhouette extérieure de la nageoire ?',
+          answer: 'La position relative des pièces et leurs articulations permettent de reconnaître des correspondances anatomiques qu’une simple ressemblance de contour ne suffirait pas à établir.'
+        },
+        exercises: [
+          { question: 'Quelles dates distinguer pour Tiktaalik roseae ?', answer: 'Environ 375 millions d’années pour l’âge des fossiles, 2004 pour leur découverte et 2006 pour les premières descriptions publiées.' },
+          { question: 'Quel caractère, en dehors de la nageoire, intéresse l’étude de la transition vers les tétrapodes ?', answer: 'Le cou mobile, qui permettait des mouvements de la tête par rapport au tronc.' },
+          { question: 'Faut-il que Tiktaalik soit l’ancêtre direct des tétrapodes pour que sa nageoire éclaire l’origine de leurs membres ?', answer: 'Non. Un proche parent peut conserver une combinaison de caractères qui aide à reconstituer les transformations anatomiques sans que sa lignée soit directement ancestrale.' }
+        ],
+        sources: [
+          { title: 'University of Chicago, Shubin Lab — Tiktaalik', url: 'https://shubinlab.uchicago.edu/research-2-2/' },
+          { title: 'Shubin, Daeschler et Jenkins, Nature, 2006 — The pectoral fin of Tiktaalik roseae and the origin of the tetrapod limb', url: 'https://www.nature.com/articles/nature04637' },
+          { title: 'University of Chicago — Tiktaalik’s internal anatomy explains evolutionary shift from water to land', url: 'https://chronicle.uchicago.edu/081023/tiktaalik.shtml' }
+        ]
+      }
+    }
+  ]
+},
 ]
