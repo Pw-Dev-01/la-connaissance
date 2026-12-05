@@ -1,4 +1,4 @@
-window.courseCatalog = [
+﻿window.courseCatalog = [
   {
     id: 'premiere',
     title: 'Première · spécialité mathématiques',
@@ -5685,4 +5685,312 @@ window.courseCatalog = [
   ]
 },
 
+
+{
+  id: 'mathematiques-equations-expliquees',
+  title: 'Equations mathématiques expliquées',
+  note: 'Dix chapitres pour passer de la vérification d’une égalité à la résolution d’une équation différentielle. Le parcours se déroule dans les nombres réels, sauf indication contraire. Chaque méthode répond à deux questions distinctes : les réponses obtenues conviennent-elles, et a-t-on trouvé toutes les solutions ?',
+  chapters: [
+    {
+      id: 'mathematiques-egalite-et-solutions',
+      title: '1. Comprendre ce que signifie résoudre une équation',
+      field: 'Algèbre · Égalité, inconnue et ensemble des solutions',
+      summary: 'Distinguer une valeur qui convient, une liste complète de solutions et une identité vraie pour toutes les valeurs autorisées.',
+      lesson: {
+        sections: [
+          'Dans l’équation 2x + 1 = 7, le signe égal affirme que les expressions placées de part et d’autre ont la même valeur. La lettre x désigne un nombre à déterminer. Pour tester x = 3, on remplace x par 3 : le membre de gauche vaut 2 × 3 + 1, soit 7, comme le membre de droite. Cette vérification prouve que 3 est une solution ; à elle seule, elle ne prouve pas que 3 est la seule.',
+          'L’ensemble dans lequel on cherche fait partie du problème. L’équation x² = 4 a deux solutions réelles, −2 et 2, car chacun de ces nombres a pour carré 4. Si x désigne la longueur d’un côté en centimètres, −2 est exclu par le sens de la grandeur. Il faut donc distinguer les solutions de l’équation et celles qui répondent à la question posée.',
+          'Deux équations sont équivalentes sur un ensemble donné lorsque leurs solutions y sont exactement les mêmes. Soustraire 1 aux deux membres de 2x + 1 = 7 donne 2x = 6. L’opération est réversible : ajouter 1 restitue la première égalité. Diviser ensuite les deux membres par 2 conduit à x = 3 et établit cette fois l’unicité.'
+        ],
+        example: {
+          statement: 'Parmi les entiers de −2 à 3 inclus, lesquels vérifient x² = x + 2 ?',
+          calculation: 'Dans l’ordre −2, −1, 0, 1, 2, 3, les carrés valent 4, 1, 0, 1, 4, 9. Les valeurs correspondantes de x + 2 sont 0, 1, 2, 3, 4, 5. Les deux listes concordent uniquement aux positions de −1 et de 2.',
+          answer: 'L’ensemble des solutions demandé est {−1 ; 2}. L’examen est exhaustif parce que chacun des six entiers autorisés a été testé.'
+        },
+        exercise: {
+          question: 'Une élève vérifie que 5² = 25, puis affirme que 5 est la seule solution réelle de x² = 25. Quelle partie de son argument est correcte ?',
+          answer: 'La vérification établit que 5 est une solution. Elle ne démontre pas l’unicité : −5 est une autre solution puisque (−5)² = 25.'
+        },
+        exercises: [
+          { question: 'Quels réels vérifient x + x = 2x ?', answer: 'Tous les réels : les deux membres représentent le double du même nombre. Cette égalité est une identité.' },
+          { question: 'Quels réels vérifient x + 1 = x ?', answer: 'Aucun : soustraire x des deux côtés donnerait 1 = 0. L’ensemble des solutions est vide, noté ∅.' },
+          { question: 'L’équation 2x = 5 a-t-elle la même réponse dans les entiers et dans les réels ?', answer: 'Non. Dans les réels, sa solution est 5/2. Dans les entiers, elle n’a pas de solution, car 5/2 n’est pas entier.' }
+        ],
+        sources: [
+          { title: 'OpenStax — College Algebra 2e, § 2.2 : Linear Equations in One Variable', url: 'https://openstax.org/books/college-algebra-2e/pages/2-2-linear-equations-in-one-variable' }
+        ]
+      }
+    },
+    {
+      id: 'mathematiques-premier-degre',
+      title: '2. Mettre un problème en équation et isoler l’inconnue',
+      field: 'Algèbre · Équations du premier degré à une inconnue',
+      summary: 'Traduire un énoncé en égalité, regrouper les termes et repérer les cas où le coefficient de l’inconnue s’annule.',
+      lesson: {
+        sections: [
+          'Pour comparer deux tarifs, il faut d’abord choisir une inconnue commune. Si x désigne une distance en kilomètres, un forfait de 6 euros suivi de 2 euros par kilomètre donne un prix de 6 + 2x euros. Écrire que deux offres coûtent autant revient à égaler leurs prix pour la même distance, et non à égaler séparément leurs forfaits ou leurs prix au kilomètre.',
+          'Une équation de la forme ax + b = cx + d se ramène à (a − c)x = d − b en soustrayant cx et b aux deux membres. Si a ≠ c, la division par a − c est autorisée et donne x = (d − b)/(a − c). Cette écriture explicite ce que masque parfois l’expression « passer de l’autre côté » : on effectue en réalité la même opération des deux côtés.',
+          'Si a = c, il ne reste plus de terme en x. Lorsque b = d, les expressions sont identiques et toutes les valeurs autorisées conviennent. Lorsque b ≠ d, aucune ne convient. Dans un problème de tarifs, cela signifie que deux offres ayant le même prix au kilomètre sont toujours au même prix si leurs forfaits coïncident, et jamais sinon.'
+        ],
+        example: {
+          statement: 'L’offre A coûte 6 euros plus 2 euros par kilomètre. L’offre B coûte 15 euros plus 1,25 euro par kilomètre. Pour quelle distance les prix sont-ils égaux ?',
+          calculation: 'Avec x ≥ 0, on résout 6 + 2x = 15 + 1,25x. Soustraire 1,25x puis 6 donne 0,75x = 9, soit x = 12. Les deux prix valent alors respectivement 6 + 24 et 15 + 15.',
+          answer: 'Les offres coûtent chacune 30 euros pour 12 kilomètres. Cette distance est unique car les prix au kilomètre sont différents.'
+        },
+        exercise: {
+          question: 'Résoudre 3(2x − 1) = 4x + 9 en précisant où intervient la distributivité.',
+          answer: 'La distributivité donne 6x − 3 = 4x + 9 : le facteur 3 multiplie aussi le terme −1. On obtient ensuite 2x = 12, donc x = 6. Les deux membres initiaux valent 33.'
+        },
+        exercises: [
+          { question: 'Résoudre (x − 2)/3 = (x + 1)/5.', answer: 'Multiplier les deux membres par 15 donne 5(x − 2) = 3(x + 1), puis 2x = 13. La solution est 13/2.' },
+          { question: 'Pour quelle valeur de b l’équation 4x + b = 2(2x + 3) est-elle une identité ?', answer: 'Le membre de droite vaut 4x + 6. Il faut et il suffit que b = 6 ; pour toute autre valeur de b, il n’y a aucune solution.' },
+          { question: 'La résolution d’un problème donne x = −3, alors que x compte des billets vendus. Que conclure ?', answer: '−3 ne répond pas au problème. Si la mise en équation est correcte et que −3 est l’unique solution algébrique, les données ne permettent aucun nombre admissible de billets.' }
+        ],
+        sources: [
+          { title: 'OpenStax — College Algebra 2e, § 2.2 : Linear Equations in One Variable', url: 'https://openstax.org/books/college-algebra-2e/pages/2-2-linear-equations-in-one-variable' }
+        ]
+      }
+    },
+    {
+      id: 'mathematiques-systemes-lineaires',
+      title: '3. Résoudre deux équations simultanément',
+      field: 'Algèbre · Systèmes linéaires à deux inconnues',
+      summary: 'Choisir entre substitution et élimination, puis interpréter une solution comme un couple satisfaisant deux contraintes.',
+      lesson: {
+        sections: [
+          'Une équation comme x + y = 10 admet une infinité de couples réels : choisir x fixe y, mais ne fixe pas x. Ajouter la contrainte x − y = 2 change le problème. On ne cherche pas une solution pour chaque ligne séparément ; on cherche les couples qui appartiennent aux deux ensembles de solutions. Dans le plan, cela revient ici à rechercher le point commun à deux droites.',
+          'La substitution exploite une inconnue facile à isoler. La première équation donne y = 10 − x. Remplacer y par 10 − x dans la seconde produit x − (10 − x) = 2. On obtient x = 6, puis y = 4. La remontée à y est indispensable : 6 seul n’est pas une réponse complète à un problème portant sur un couple.',
+          'L’élimination exploite au contraire des coefficients opposés. Dans le même système, additionner les deux lignes donne directement 2x = 12. Pour conserver un système équivalent, on garde aussi l’une des deux lignes initiales : elle permet de retrouver y. Si l’élimination aboutit à une contradiction, les droites n’ont aucun point commun ; si les deux équations décrivent la même droite, chaque point de cette droite est solution.'
+        ],
+        example: {
+          statement: 'Une billetterie vend 18 places, à 8 euros au plein tarif et à 5 euros au tarif réduit. La recette est de 117 euros. Combien de places de chaque type ont été vendues ?',
+          calculation: 'Notons p le nombre de pleins tarifs et r le nombre de tarifs réduits. On a p + r = 18 et 8p + 5r = 117. Soustraire cinq fois la première égalité de la seconde donne 3p = 117 − 90 = 27. Ainsi p = 9, puis r = 9.',
+          answer: 'Il y a 9 pleins tarifs et 9 tarifs réduits. Ce sont des entiers positifs ; leur nombre total est 18 et leur recette est 72 + 45 = 117 euros.'
+        },
+        exercise: {
+          question: 'Résoudre le système 2x + y = 7 et x − y = 2. Quelle opération élimine immédiatement une inconnue ?',
+          answer: 'L’addition élimine y et donne 3x = 9, donc x = 3. La seconde équation donne y = 1. Le couple (3 ; 1) vérifie les deux lignes.'
+        },
+        exercises: [
+          { question: 'Que représente le système x + y = 3 et 2x + 2y = 6 ?', answer: 'Une même droite décrite deux fois. Les solutions sont les couples (t ; 3 − t), pour tout réel t.' },
+          { question: 'Pourquoi x + y = 3 et 2x + 2y = 7 sont-elles incompatibles ?', answer: 'Le double de la première égalité impose 2x + 2y = 6. Une même expression ne peut valoir simultanément 6 et 7.' },
+          { question: 'Pour y = 2x + 1 et 3x + y = 11, quelle méthode demande le moins de préparation ?', answer: 'La substitution : y est déjà isolée. Elle donne 3x + 2x + 1 = 11, donc x = 2 et y = 5.' }
+        ],
+        sources: [
+          { title: 'OpenStax — Precalculus 2e, § 9.1 : Systems of Linear Equations: Two Variables', url: 'https://openstax.org/books/precalculus-2e/pages/9-1-systems-of-linear-equations-two-variables' }
+        ]
+      }
+    },
+    {
+      id: 'mathematiques-second-degre',
+      title: '4. Résoudre une équation du second degré',
+      field: 'Algèbre · Produit nul, carré complété et discriminant',
+      summary: 'Choisir une méthode selon la forme du trinôme et comprendre pourquoi une équation du second degré peut avoir zéro, une ou deux solutions réelles distinctes.',
+      lesson: {
+        sections: [
+          'Lorsque l’équation est déjà factorisée, le produit nul donne le chemin le plus court. Par exemple, (x − 3)(x + 2) = 0 signifie que x − 3 = 0 ou que x + 2 = 0. Les deux solutions sont 3 et −2. La condition « produit égal à zéro » est essentielle : si le produit vaut 6, on ne peut pas conclure que l’un des facteurs vaut 6.',
+          'Compléter le carré consiste à reconnaître le début d’une identité remarquable. Ainsi x² + 6x + 1 = 0 s’écrit (x + 3)² = 8, car (x + 3)² = x² + 6x + 9. On obtient deux possibilités : x + 3 = √8 ou x + 3 = −√8. Le symbole √8 désigne un seul nombre, positif ; le second signe vient de l’équation à résoudre.',
+          'Pour ax² + bx + c = 0, avec a ≠ 0, la même transformation donne (2ax + b)² = b² − 4ac. Le membre de droite, noté Δ, est le discriminant. S’il est négatif, aucun carré réel ne peut lui être égal. S’il est nul, il existe une racine double, −b/(2a). S’il est positif, les deux racines distinctes sont (−b − √Δ)/(2a) et (−b + √Δ)/(2a).'
+        ],
+        example: {
+          statement: 'Un rectangle a une aire de 48 cm². Sa longueur dépasse sa largeur de 2 cm. Quelles sont ses dimensions exactes ?',
+          calculation: 'Pour une largeur x > 0, l’aire donne x(x + 2) = 48, donc x² + 2x − 48 = 0. La factorisation (x − 6)(x + 8) = 0 donne x = 6 ou x = −8. La seconde valeur est incompatible avec une largeur.',
+          answer: 'Le rectangle mesure 6 cm sur 8 cm. Le produit vaut bien 48 cm² et les côtés diffèrent de 2 cm.'
+        },
+        exercise: {
+          question: 'Résoudre 2x² + x − 2 = 0 sans arrondir les solutions.',
+          answer: 'Le discriminant vaut 1 − 4 × 2 × (−2) = 17. Les racines sont (−1 − √17)/4 et (−1 + √17)/4.'
+        },
+        exercises: [
+          { question: 'Résoudre x² = 5x. Pourquoi ne faut-il pas commencer par diviser par x ?', answer: 'On écrit x(x − 5) = 0, d’où x = 0 ou x = 5. Diviser par x sans traiter x = 0 ferait perdre la première solution.' },
+          { question: 'Combien de solutions réelles distinctes possède 9x² − 12x + 4 = 0 ?', answer: 'Une seule : le membre de gauche est (3x − 2)². La racine double est 2/3.' },
+          { question: 'Pour quelles valeurs réelles de m l’équation (x − 1)² = m possède-t-elle deux solutions distinctes ?', answer: 'Exactement pour m > 0. Elles sont alors 1 − √m et 1 + √m. Pour m = 0, elles se confondent ; pour m < 0, aucune solution réelle n’existe.' }
+        ],
+        sources: [
+          { title: 'OpenStax — College Algebra 2e, § 2.5 : Quadratic Equations', url: 'https://openstax.org/books/college-algebra-2e/pages/2-5-quadratic-equations' }
+        ]
+      }
+    },
+    {
+      id: 'mathematiques-equations-rationnelles',
+      title: '5. Éliminer des dénominateurs sans modifier le problème',
+      field: 'Algèbre · Équations rationnelles et valeurs interdites',
+      summary: 'Fixer le domaine avant de simplifier, puis résoudre une équation polynomiale en conservant les exclusions initiales.',
+      lesson: {
+        sections: [
+          'Dans une équation rationnelle, l’inconnue peut apparaître au dénominateur. Avant tout calcul, on exclut les valeurs qui annulent un dénominateur de l’écriture initiale. Ainsi (x² − 1)/(x − 1) coïncide avec x + 1 pour x ≠ 1, mais les expressions n’ont pas le même domaine : à x = 1, la première n’a pas de valeur alors que la seconde vaut 2.',
+          'Sur le domaine autorisé, multiplier les deux membres par un dénominateur commun non nul est réversible. Pour A/B = C/D, avec B ≠ 0 et D ≠ 0, multiplier par BD donne AD = BC. C’est le fondement du produit en croix. Si un membre contient une somme de fractions, il faut distribuer le multiplicateur à chaque terme, y compris aux termes sans fraction.',
+          'La résolution se termine en comparant les racines de la nouvelle équation au domaine de départ. Une valeur interdite ne devient jamais admissible, même si tous les dénominateurs ont disparu de la dernière ligne. Inversement, si les opérations ont été réversibles sur le domaine et que la dernière égalité est une identité, toutes les valeurs de ce domaine conviennent.'
+        ],
+        example: {
+          statement: 'Résoudre 2/(x − 1) + 1/(x + 1) = 1.',
+          calculation: 'On exclut 1 et −1. Sur le domaine restant, multiplier par (x − 1)(x + 1) donne 2(x + 1) + (x − 1) = x² − 1. Il vient 3x + 1 = x² − 1, soit x² − 3x − 2 = 0. Le discriminant vaut 17.',
+          answer: 'Les solutions sont (3 − √17)/2 et (3 + √17)/2. Aucune n’est égale à 1 ou à −1 ; les deux sont donc admises.'
+        },
+        exercise: {
+          question: 'Résoudre (x² − 4)/(x − 2) = 4. Pourquoi la simplification ne donne-t-elle pas une solution ?',
+          answer: 'Il faut x ≠ 2. Sur ce domaine, la fraction vaut x + 2. Or x + 2 = 4 impose précisément x = 2. L’équation initiale n’a donc aucune solution.'
+        },
+        exercises: [
+          { question: 'Résoudre 1/x = 1/(x + 1).', answer: 'Pour x différent de 0 et de −1, le produit en croix donne x + 1 = x. Cette égalité est impossible : il n’y a aucune solution.' },
+          { question: 'Résoudre (x² − 9)/(x − 3) = x + 3.', answer: 'Pour tout x ≠ 3, le numérateur se factorise en (x − 3)(x + 3), ce qui rend l’égalité vraie. L’ensemble des solutions est ℝ privé de 3.' },
+          { question: 'À vitesse constante v > 0, un trajet de 30 km dure une heure de plus qu’un trajet de 10 km à la même vitesse. Trouver v.', answer: 'En heures, la différence des durées est 30/v − 10/v = 1. Comme v > 0, on peut multiplier par v : on trouve v = 20 km/h. Les trajets durent 1,5 h et 0,5 h.' }
+        ],
+        sources: [
+          { title: 'OpenStax — Intermediate Algebra 2e, § 7.4 : Solve Rational Equations', url: 'https://openstax.org/books/intermediate-algebra-2e/pages/7-4-solve-rational-equations' }
+        ]
+      }
+    },
+    {
+      id: 'mathematiques-equations-avec-radicaux',
+      title: '6. Résoudre une équation contenant une racine carrée',
+      field: 'Algèbre · Radicaux, conditions de signe et équivalence',
+      summary: 'Distinguer la condition d’existence d’une racine de la condition de signe qui permet d’élever une égalité au carré.',
+      lesson: {
+        sections: [
+          'Dans les réels, √A est définie pour A ≥ 0 et désigne l’unique nombre positif ou nul dont le carré est A. Dans √(x + 6) = x, la condition x ≥ −6 suffit à définir la racine, mais pas à rendre l’égalité possible : il faut aussi x ≥ 0, car le membre de gauche ne peut pas être négatif. Ces deux conditions ne jouent pas le même rôle.',
+          'Élever une égalité au carré conserve toute solution, mais peut ajouter des candidats : 2 et −2 ont le même carré sans être égaux. Pour des expressions réelles A et B définies, √A = B équivaut aux deux conditions A = B² et B ≥ 0. La première assure déjà A ≥ 0. On peut donc soit imposer le signe avant de calculer, soit vérifier ensuite chaque candidat dans l’équation initiale.',
+          'Avec deux radicaux, mieux vaut isoler une racine avant de développer. Par exemple, √(x + 1) = √x + 1 implique x + 1 = x + 2√x + 1 : le terme 2√x provient du double produit. Sur x ≥ 0, les deux membres initiaux sont positifs ou nuls ; l’élévation au carré est alors réversible et la seule solution est x = 0.'
+        ],
+        example: {
+          statement: 'Résoudre √(2x + 3) = x et expliquer le sort de chaque candidat.',
+          calculation: 'Le membre de droite impose x ≥ 0. En élevant au carré, on obtient 2x + 3 = x², soit (x − 3)(x + 1) = 0. Les candidats sont 3 et −1. Pour x = −1, la racine est bien définie mais vaut 1, non −1.',
+          answer: 'La seule solution est 3 : √(2 × 3 + 3) = √9 = 3. Le candidat −1 est écarté pour une raison de signe, et non parce que la racine serait indéfinie.'
+        },
+        exercise: {
+          question: 'Résoudre √(x + 2) = x − 4.',
+          answer: 'Il faut x ≥ 4. L’élévation au carré donne x + 2 = x² − 8x + 16, donc (x − 7)(x − 2) = 0. Seul 7 respecte x ≥ 4, et √9 = 7 − 4.'
+        },
+        exercises: [
+          { question: 'Résoudre √(x²) = x dans ℝ.', answer: 'Comme √(x²) = |x|, l’égalité vaut exactement pour x ≥ 0. Pour x négatif, la racine vaut −x, qui est positif.' },
+          { question: 'Résoudre √(x + 5) = √(3x − 1).', answer: 'Le domaine commun est x ≥ 1/3. Les deux membres y sont positifs ou nuls ; on peut donc égaler les radicandes. De x + 5 = 3x − 1, on tire x = 3, qui est admis.' },
+          { question: 'Résoudre √(x + 4) − √x = 2.', answer: 'Sur x ≥ 0, isoler le premier radical donne √(x + 4) = 2 + √x. Le carré donne x + 4 = 4 + 4√x + x, donc x = 0. La vérification donne 2 − 0 = 2.' }
+        ],
+        sources: [
+          { title: 'OpenStax — Intermediate Algebra 2e, § 8.6 : Solve Radical Equations', url: 'https://openstax.org/books/intermediate-algebra-2e/pages/8-6-solve-radical-equations' }
+        ]
+      }
+    },
+    {
+      id: 'mathematiques-exponentielles-et-logarithmes',
+      title: '7. Retrouver un exposant à l’aide du logarithme',
+      field: 'Analyse · Fonctions réciproques et domaines logarithmiques',
+      summary: 'Résoudre des équations où l’inconnue apparaît dans un exposant ou dans un logarithme, en distinguant valeur exacte et approximation.',
+      lesson: {
+        sections: [
+          'Dans x³ = 8, l’inconnue est la base de la puissance ; dans 3ˣ = 8, elle est l’exposant. Les opérations inverses ne sont donc pas les mêmes. Pour une base a > 0 différente de 1, la fonction x ↦ aˣ est strictement monotone : deux puissances de cette base sont égales exactement lorsque leurs exposants sont égaux. Ainsi 4ˣ = 8 se réécrit 2^(2x) = 2³, d’où x = 3/2.',
+          'Lorsque les deux membres ne se ramènent pas aisément à une même base, le logarithme naturel ln permet d’isoler l’exposant. Pour b > 0, l’équation aˣ = b donne x ln(a) = ln(b), puis x = ln(b)/ln(a). Le dénominateur est non nul parce que a ≠ 1. Si b ≤ 0, l’équation n’a pas de solution réelle : une exponentielle à base positive reste strictement positive.',
+          'Dans une équation logarithmique, chaque argument doit être strictement positif. La formule ln(u) + ln(v) = ln(uv) suppose u > 0 et v > 0 ; exiger seulement uv > 0 serait insuffisant, car deux facteurs négatifs ont aussi un produit positif. Il faut donc conserver les conditions initiales après le regroupement des logarithmes.'
+        ],
+        example: {
+          statement: 'Résoudre ln(x − 1) + ln(x + 1) = ln(8).',
+          calculation: 'Il faut x − 1 > 0 et x + 1 > 0, soit x > 1. Sur ce domaine, l’égalité devient ln((x − 1)(x + 1)) = ln(8). Le logarithme étant injectif, x² − 1 = 8. Les candidats sont −3 et 3.',
+          answer: 'Seul x = 3 convient. On retrouve ln(2) + ln(4) = ln(8). Pour x = −3, aucun des deux logarithmes du membre de gauche n’est défini dans ℝ.'
+        },
+        exercise: {
+          question: 'Une quantité est modélisée par Q(t) = 80 × (1/2)^(t/6), où t ≥ 0 est exprimé en heures. Quand atteint-elle 10 ?',
+          answer: 'L’équation se ramène à (1/2)^(t/6) = 1/8 = (1/2)³. Les exposants sont égaux, donc t = 18 heures. Cela correspond à trois divisions successives par deux : 80, 40, 20, 10.'
+        },
+        exercises: [
+          { question: 'Donner la solution exacte de 5ˣ = 12 et l’encadrer entre deux entiers consécutifs.', answer: 'La solution est ln(12)/ln(5). Comme 5 < 12 < 25 et que la fonction x ↦ 5ˣ est croissante, elle est strictement comprise entre 1 et 2.' },
+          { question: 'Résoudre ln(2x − 3) = 0.', answer: 'Le domaine est x > 3/2. Comme ln(1) = 0, il faut 2x − 3 = 1, soit x = 2, valeur admise.' },
+          { question: 'Résoudre e^(2x) − 3eˣ + 2 = 0.', answer: 'Poser u = eˣ > 0 donne (u − 1)(u − 2) = 0. Les deux valeurs sont positives : eˣ = 1 donne x = 0 et eˣ = 2 donne x = ln(2).' }
+        ],
+        sources: [
+          { title: 'OpenStax — Precalculus 2e, § 4.6 : Exponential and Logarithmic Equations', url: 'https://openstax.org/books/precalculus-2e/pages/4-6-exponential-and-logarithmic-equations' }
+        ]
+      }
+    },
+    {
+      id: 'mathematiques-equations-trigonometriques',
+      title: '8. Décrire toutes les solutions d’une équation trigonométrique',
+      field: 'Trigonométrie · Cercle unité, symétries et périodicité',
+      summary: 'Passer d’une valeur trigonométrique à toutes les familles d’angles correspondantes, puis sélectionner les angles d’un intervalle.',
+      lesson: {
+        sections: [
+          'Sur le cercle unité, le cosinus est l’abscisse du point associé à un angle et le sinus son ordonnée. Résoudre sin(x) = 1/2 revient à chercher les points du cercle d’ordonnée 1/2. Il y en a deux : ils correspondent, sur un tour, à π/6 et à 5π/6. Les angles sont ici exprimés en radians ; un tour complet mesure 2π.',
+          'Sur ℝ, chaque tour supplémentaire redonne le même point. Les solutions de sin(x) = sin(α) sont donc x = α + 2kπ ou x = π − α + 2kπ, avec k entier. Pour cos(x) = cos(α), la symétrie conserve l’abscisse et donne x = α + 2kπ ou x = −α + 2kπ. Certaines familles coïncident : pour cos(x) = 1, une seule écriture, x = 2kπ, suffit.',
+          'Si l’angle est lui-même une expression, on résout d’abord pour l’angle entier, puis pour x. Dans sin(2x) = 1/2, diviser par 2 transforme aussi le terme 2kπ en kπ. Oublier de diviser ce terme fait perdre des solutions. Sur un intervalle imposé, on termine en sélectionnant les entiers k qui placent x dans cet intervalle.'
+        ],
+        example: {
+          statement: 'Résoudre sin(2x) = 1/2 sur [0 ; 2π[, intervalle qui inclut 0 mais exclut 2π.',
+          calculation: 'Il faut 2x = π/6 + 2kπ ou 2x = 5π/6 + 2kπ. Ainsi x = π/12 + kπ ou x = 5π/12 + kπ. Dans chaque famille, k = 0 et k = 1 sont les seuls entiers qui placent x dans l’intervalle.',
+          answer: 'Les quatre solutions, par ordre croissant, sont π/12, 5π/12, 13π/12 et 17π/12. Il y en a quatre car l’angle 2x parcourt deux tours lorsque x parcourt l’intervalle proposé.'
+        },
+        exercise: {
+          question: 'Résoudre 2cos²(x) − cos(x) − 1 = 0 sur [0 ; 2π[.',
+          answer: 'Poser u = cos(x) donne (2u + 1)(u − 1) = 0. Pour cos(x) = −1/2, on trouve 2π/3 et 4π/3 ; pour cos(x) = 1, on trouve 0. La borne 2π n’est pas incluse.'
+        },
+        exercises: [
+          { question: 'Résoudre sin(x) = 0 sur ℝ en une seule famille.', answer: 'Les points du cercle d’ordonnée nulle sont atteints tous les demi-tours. Les solutions sont x = kπ, pour k entier.' },
+          { question: 'Résoudre 3cos(x) = 4 sans utiliser de fonction réciproque.', answer: 'Il faudrait cos(x) = 4/3, alors qu’une abscisse du cercle unité appartient à [−1 ; 1]. Il n’y a pas de solution réelle.' },
+          { question: 'Résoudre sin(x)cos(x) = sin(x) sur [0 ; 2π[ sans perdre de solution.', answer: 'Factoriser donne sin(x)(cos(x) − 1) = 0. Le premier facteur s’annule en 0 et π, le second en 0. L’ensemble des solutions est {0 ; π}. Diviser par sin(x) aurait fait perdre π.' }
+        ],
+        sources: [
+          { title: 'OpenStax — Precalculus 2e, § 7.5 : Solving Trigonometric Equations', url: 'https://openstax.org/books/precalculus-2e/pages/7-5-solving-trigonometric-equations' }
+        ]
+      }
+    },
+    {
+      id: 'mathematiques-dichotomie-et-erreur',
+      title: '9. Encadrer une racine et garantir la précision du résultat',
+      field: 'Analyse numérique · Continuité, dichotomie et borne d’erreur',
+      summary: 'Distinguer existence, unicité et approximation, puis obtenir une valeur approchée accompagnée d’une garantie numérique.',
+      lesson: {
+        sections: [
+          'Pour résoudre f(x) = 0 sur [a ; b], on peut parfois prouver l’existence d’une racine sans connaître sa valeur exacte. Si f est continue et que f(a) et f(b) ont des signes strictement opposés, le théorème des valeurs intermédiaires garantit au moins une racine entre a et b. Il n’en garantit pas l’unicité. Une stricte monotonie sur l’intervalle apporte cette seconde information.',
+          'La dichotomie commence au milieu m = (a + b)/2. Si f(m) = 0, la racine est trouvée. Sinon, on conserve la moitié dont les extrémités donnent des signes opposés. Par exemple, si f(a) < 0, f(m) < 0 et f(b) > 0, le nouvel intervalle est [m ; b]. La justification est la même à chaque étape : la continuité garantit encore une racine dans l’intervalle conservé.',
+          'Après n partages, sauf arrêt sur une racine exacte, la largeur de l’intervalle est (b − a)/2ⁿ. Son milieu est donc à une distance d’au plus (b − a)/2^(n + 1) d’une racine de cet intervalle. Ce contrôle porte directement sur l’erreur en x, contrairement à la seule observation d’une petite valeur de |f(x)| : une fonction très peu pentue peut rester proche de zéro assez loin de sa racine.'
+        ],
+        example: {
+          statement: 'Encadrer la solution de x³ + x = 1 sur [0 ; 1] après trois partages, puis donner une approximation assortie d’une borne d’erreur.',
+          calculation: 'La fonction f(x) = x³ + x − 1 est continue et strictement croissante sur [0 ; 1]. Ses valeurs aux bornes sont −1 et 1. Les milieux successifs sont 1/2, 3/4 et 5/8 ; les valeurs de f y sont respectivement −3/8, 11/64 et −67/512. On conserve donc [1/2 ; 1], puis [1/2 ; 3/4], puis [5/8 ; 3/4].',
+          answer: 'L’unique racine appartient à [5/8 ; 3/4]. Le milieu 11/16, soit 0,6875, l’approche avec une erreur absolue d’au plus 1/16. C’est la demi-largeur du dernier intervalle, et non sa largeur entière.'
+        },
+        exercise: {
+          question: 'À partir d’un intervalle de largeur 1, combien de partages suffisent pour garantir que l’erreur du milieu est inférieure à 0,001 ?',
+          answer: 'Après n partages, l’erreur est au plus 1/2^(n + 1). Neuf partages suffisent : 1/1024 < 0,001. Huit ne donnent que la borne 1/512, trop grande pour garantir la précision demandée.'
+        },
+        exercises: [
+          { question: 'Pourquoi les signes de 1/x en −1 et en 1 ne prouvent-ils pas l’existence d’un zéro entre ces bornes ?', answer: 'La fonction n’est pas définie en 0 et n’est donc pas continue sur [−1 ; 1]. Le théorème ne s’applique pas ; 1/x ne s’annule nulle part sur son domaine.' },
+          { question: 'Si une fonction continue est positive aux deux bornes, peut-on exclure toute racine intérieure ?', answer: 'Non. Sur [−1 ; 1], f(x) = x² vaut 1 aux deux bornes mais s’annule en 0. Le changement de signe est une condition suffisante, pas nécessaire.' },
+          { question: 'Pour f(x) = x/1000000, le résidu |f(1)| vaut 0,000001. Quelle est pourtant l’erreur si l’on propose 1 comme racine ?', answer: 'La racine exacte est 0, donc l’erreur absolue vaut 1. Le petit résidu vient ici du facteur 1/1000000, pas d’une grande précision sur la position de la racine.' }
+        ],
+        sources: [
+          { title: 'Exo7 — Zéros des fonctions, partie 1 : La dichotomie', url: 'https://exo7.emath.fr/cours/ch_zeros.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'mathematiques-equations-differentielles',
+      title: '10. Déterminer une fonction à partir de sa dérivée',
+      field: 'Analyse · Équations différentielles linéaires du premier ordre',
+      summary: 'Passer d’une inconnue numérique à une fonction inconnue, établir une famille complète de solutions et appliquer une condition initiale.',
+      lesson: {
+        sections: [
+          'Dans y′(t) = 2y(t), l’inconnue n’est plus un nombre : c’est une fonction dérivable sur un intervalle. La relation doit être vraie à chaque instant de cet intervalle. Par exemple, y(t) = 3e^(2t) convient parce que sa dérivée est 6e^(2t), le double de sa valeur. La fonction nulle convient également. Une équation différentielle peut donc décrire une loi d’évolution sans préciser l’état de départ.',
+          'Pour établir toutes les solutions de y′ = ay, où a est une constante réelle, on dérive le produit e^(−at)y(t). Sa dérivée vaut e^(−at)(y′ − ay), donc zéro. Le produit est constant sur l’intervalle : il existe un réel C tel que y(t) = Ce^(at). Réciproquement, chacune de ces fonctions vérifie l’équation. Cette démonstration conserve C = 0, cas que ferait perdre une division non justifiée par y.',
+          'Pour y′ = ay + b avec a ≠ 0 et b constant, on cherche d’abord une valeur d’équilibre E : si y reste égale à E, sa dérivée est nulle, donc aE + b = 0. En posant z = y − E, on obtient z′ = az. Ainsi, sous la condition initiale y(t₀) = y₀, la solution est y(t) = E + (y₀ − E)e^(a(t − t₀)). Lorsque a < 0, c’est l’écart à l’équilibre qui décroît en valeur absolue vers zéro, pas nécessairement la grandeur y elle-même.'
+        ],
+        example: {
+          statement: 'Un modèle de refroidissement impose T′(t) = −0,2(T(t) − 20) et T(0) = 80. La température est en degrés Celsius et le temps en minutes. Quand atteint-elle 35 °C ?',
+          calculation: 'La température d’équilibre est 20 °C. L’écart initial vaut 60 °C, donc T(t) = 20 + 60e^(−0,2t). Pour atteindre 35 °C, l’écart doit passer de 60 à 15 : e^(−0,2t) = 1/4. Prendre le logarithme donne −0,2t = −ln(4).',
+          answer: 'Selon ce modèle, la température atteint 35 °C après 5 ln(4) minutes, soit environ 6,93 minutes. C’est l’écart à 20 °C qui a été divisé par quatre.'
+        },
+        exercise: {
+          question: 'Résoudre y′ + 3y = 6 avec y(0) = 5, puis vérifier séparément l’équation et la condition initiale.',
+          answer: 'L’équilibre est 2. La solution est y(t) = 2 + 3e^(−3t). Sa dérivée vaut −9e^(−3t), donc y′ + 3y = −9e^(−3t) + 6 + 9e^(−3t) = 6. À t = 0, on obtient bien y(0) = 5.'
+        },
+        exercises: [
+          { question: 'Que devient y′ = ay + b si a = 0 ? Trouver la solution telle que y(0) = y₀.', answer: 'L’équation devient y′ = b. Une primitive de la constante b est bt ; la condition initiale donne y(t) = y₀ + bt. La formule E = −b/a ne doit pas être utilisée.' },
+          { question: 'Déterminer la solution de y′ = −2y telle que y(3) = 4.', answer: 'En prenant 3 pour instant initial, on obtient y(t) = 4e^(−2(t − 3)). À t = 3, l’exposant est nul et la valeur est bien 4.' },
+          { question: 'Dans le modèle de refroidissement de l’exemple, la température atteint-elle exactement 20 °C à un instant fini ?', answer: 'Non. Pour tout instant fini t ≥ 0, l’écart 60e^(−0,2t) est strictement positif. Il tend vers zéro quand t tend vers l’infini : 20 °C est ici une limite, pas une valeur atteinte.' }
+        ],
+        sources: [
+          { title: 'Exo7 — Équations différentielles : équations linéaires du premier ordre', url: 'https://exo7.emath.fr/cours/ch_equadiff.pdf' }
+        ]
+      }
+    }
+  ]
+},
 ]
