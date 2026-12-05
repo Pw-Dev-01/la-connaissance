@@ -13683,4 +13683,325 @@
   ]
 },
 
+
+{
+  id: 'physique-decouvertes-astro-physique',
+  title: 'Les dernières grandes découvertes en astro-physique',
+  note: 'Dix découvertes sélectionnées, classées selon la date de l’annonce institutionnelle citée, de février 2016 à décembre 2026. Cette date peut différer de celle de l’observation ou de la première prépublication. Chaque chapitre distingue ce que l’instrument a enregistré, ce que les chercheurs en déduisent et ce que la mesure ne permet pas de trancher.',
+  chapters: [
+    {
+      id: 'physique-gw150914',
+      title: '2016 — GW150914 : la première détection directe d’ondes gravitationnelles',
+      field: 'Gravitation · Interférométrie laser · Annonce du 11 février 2016',
+      summary: 'Comment une variation de longueur mesurée sur Terre permet-elle de reconstituer la fusion de deux trous noirs et d’en dresser le bilan énergétique ?',
+      lesson: {
+        sections: [
+          'Le 14 septembre 2015, les détecteurs LIGO de Livingston et de Hanford enregistrent, à environ sept millisecondes d’intervalle, un signal dont la fréquence et l’amplitude augmentent avant de retomber. Chaque instrument compare, par interférence de faisceaux laser, les longueurs de deux bras perpendiculaires. La grandeur mesurée est une variation relative de longueur : les détecteurs n’ont enregistré ni la lumière des trous noirs ni un son traversant l’espace.',
+          'La forme du signal permet de remonter à sa source. À mesure que deux objets compacts perdent de l’énergie par rayonnement gravitationnel, leur orbite se resserre et ils tournent plus vite. Cette accélération explique la montée en fréquence. En comparant l’enregistrement aux formes d’onde calculées en relativité générale, les équipes identifient la fin du rapprochement, la fusion et la stabilisation du trou noir résultant.',
+          'L’analyse initiale attribue aux deux trous noirs des masses d’environ 36 et 29 masses solaires, contre environ 62 pour le trou noir final. La différence correspond à l’énergie emportée par les ondes gravitationnelles. Ces masses sont estimées à partir du signal et assorties d’incertitudes : le bilan avec des nombres arrondis illustre le phénomène sans constituer une pesée exacte.'
+        ],
+        example: {
+          statement: 'Avec les masses arrondies de l’annonce, quelle fraction de la masse initiale correspond à l’énergie rayonnée ?',
+          calculation: 'La masse initiale totale vaut environ 36 + 29 = 65 masses solaires. La différence vaut environ 65 − 62 = 3. La fraction correspondante est donc 3 ÷ 65 ≈ 0,046.',
+          answer: 'Environ 4,6 %, soit un peu moins de 5 %. Pour exprimer cette différence sous forme d’énergie, il faut appliquer E = Δm × c².'
+        },
+        exercise: {
+          question: 'Pourquoi la ressemblance entre les signaux de deux instruments éloignés compte-t-elle davantage qu’un pic intense dans un seul instrument ?',
+          answer: 'Une perturbation locale peut produire un pic dans un détecteur. Une forme d’onde compatible sur deux sites, avec un délai compatible avec sa propagation, fournit un test supplémentaire de son origine astrophysique.'
+        },
+        exercises: [
+          { question: 'Que désigne la date encodée dans GW150914 ?', answer: 'Le 14 septembre 2015, date de réception du signal sur Terre, et non celle de son annonce.' },
+          { question: 'Pourquoi la fréquence augmente-t-elle avant la fusion ?', answer: 'Les deux objets décrivent une orbite de plus en plus resserrée et rapide.' },
+          { question: 'La masse manquante dans le bilan implique-t-elle une violation de la conservation de l’énergie ?', answer: 'Non. Il faut inclure dans le bilan l’énergie qui quitte le système sous forme d’ondes gravitationnelles.' }
+        ],
+        sources: [
+          { title: 'LIGO Laboratory — Annonce de la première détection directe', url: 'https://www.ligo.caltech.edu/news/ligo20160211' },
+          { title: 'LIGO Laboratory — Comparaison des signaux de Hanford et de Livingston', url: 'https://www.ligo.caltech.edu/WA/image/159' }
+        ]
+      }
+    },
+    {
+      id: 'physique-gw170817',
+      title: '2017 — GW170817 : une fusion d’étoiles à neutrons observée en ondes gravitationnelles et en lumière',
+      field: 'Astrophysique multimessager · Étoiles à neutrons · Annonce du 16 octobre 2017',
+      summary: 'Relier trois observations distinctes : le rapprochement de deux étoiles compactes, un bref sursaut gamma et la lumière produite par la matière éjectée.',
+      lesson: {
+        sections: [
+          'Le 17 août 2017, le réseau LIGO-Virgo enregistre un événement dont le signal gravitationnel est suivi pendant environ cent secondes dans la bande des détecteurs. Sa montée en fréquence et les masses déduites de son évolution indiquent la fusion de deux étoiles à neutrons. Environ deux secondes après la fin du rapprochement, les instruments gamma enregistrent un bref sursaut. Pour la première fois, un même événement astrophysique est identifié à la fois par ses ondes gravitationnelles et par son rayonnement électromagnétique.',
+          'Les instruments ne fournissent pas tous la même information. Le signal gravitationnel contraint les propriétés du couple avant la fusion et délimite une zone de recherche dans le ciel. Les observations optiques y repèrent ensuite une nouvelle source dans la galaxie NGC 4993. Cette localisation permet aux observatoires de suivre le même objet pendant qu’il perd en luminosité et que sa couleur change.',
+          'La lumière visible et infrarouge des jours suivants est interprétée comme celle d’une kilonova. Dans ce scénario, une partie de la matière riche en neutrons est éjectée ; des noyaux y capturent rapidement des neutrons et les désintégrations radioactives ultérieures chauffent les débris. La courbe de lumière renseigne ainsi sur la fabrication d’éléments lourds, sans livrer à elle seule un inventaire exact de chaque élément produit.'
+        ],
+        example: {
+          statement: 'Les rayons gamma arrivent environ deux secondes après le signal de fusion. Cela démontre-t-il que la lumière s’est propagée moins vite ?',
+          calculation: 'Le délai observé combine un éventuel décalage entre les instants d’émission et une éventuelle différence de temps de trajet. Une seule mesure ne sépare pas ces deux contributions.',
+          answer: 'Non. Les rayons gamma peuvent avoir été émis après la fusion. La proximité des arrivées contraint la propagation relative des deux messagers, mais le retard observé ne s’interprète pas intégralement comme un retard de trajet.'
+        },
+        exercise: {
+          question: 'Pourquoi poursuivre les observations plusieurs jours après un sursaut gamma qui ne dure que quelques instants ?',
+          answer: 'Le sursaut et la kilonova ne sondent pas le même phénomène. L’évolution ultérieure de la luminosité et de la couleur renseigne sur la matière éjectée et son chauffage.'
+        },
+        exercises: [
+          { question: 'Quels sont les deux types de messagers associés à GW170817 ?', answer: 'Les ondes gravitationnelles et les photons, ces derniers ayant été observés dans plusieurs domaines du spectre.' },
+          { question: 'Quel est l’intérêt d’identifier la galaxie hôte ?', answer: 'Elle situe la fusion dans un environnement précis et permet de confronter les observations de la source à celles de sa galaxie.' },
+          { question: 'La kilonova est-elle un autre nom du sursaut gamma ?', answer: 'Non. Elle désigne l’émission transitoire alimentée par le chauffage radioactif des débris, distincte du bref sursaut gamma.' }
+        ],
+        sources: [
+          { title: 'LIGO-Virgo — Communiqué scientifique sur GW170817', url: 'https://www.ligo.caltech.edu/page/press-release-gw170817' },
+          { title: 'LIGO Laboratory — La campagne mondiale d’observation de GW170817', url: 'https://www.ligo.caltech.edu/news/ligo20171016' }
+        ]
+      }
+    },
+    {
+      id: 'physique-ombre-m87',
+      title: '2019 — M87* : la première image de l’ombre d’un trou noir',
+      field: 'Trous noirs supermassifs · Interférométrie radio · Annonce du 10 avril 2019',
+      summary: 'Lire l’image de M87* en distinguant trois objets physiques : le plasma lumineux, l’ombre apparente et l’horizon des événements.',
+      lesson: {
+        sections: [
+          'Au centre de la galaxie Messier 87, le réseau Event Horizon Telescope, ou EHT, observe à une longueur d’onde d’environ 1,3 millimètre. Les signaux enregistrés dans plusieurs observatoires sont combinés par interférométrie à très longue base. Les grandes distances entre stations donnent accès à des détails angulaires très fins. Le réseau n’est cependant pas un miroir plein de la taille de la Terre : l’image doit être reconstruite à partir des informations effectivement échantillonnées.',
+          'Le résultat publié en 2019 montre un anneau d’émission asymétrique autour d’une région centrale plus sombre. Le rayonnement provient du plasma chaud qui entoure le trou noir. La gravitation courbe les trajets lumineux et une partie des photons est capturée. Sur le fond lumineux se dessine ainsi une ombre apparente : son contour n’est pas une photographie de la surface de l’horizon.',
+          'Pour interpréter l’image, les chercheurs comparent notamment la taille de l’anneau aux simulations de gaz rayonnant près d’un trou noir. Ils obtiennent pour M87* une masse voisine de 6,5 milliards de masses solaires. L’anneau et la dépression centrale sont des propriétés de l’image reconstruite ; convertir leur échelle angulaire en estimation de masse demande en plus une distance et un modèle physique.'
+        ],
+        example: {
+          statement: 'Deux images calculées à partir des mêmes observations conservent un anneau de même diamètre, mais diffèrent par de petites taches brillantes. Quelle information retenir en priorité ?',
+          calculation: 'On sépare les structures qui persistent malgré le changement de méthode des détails qui en dépendent. On vérifie ensuite que les structures retenues restent compatibles avec les mesures du réseau.',
+          answer: 'Le diamètre de l’anneau est ici plus solidement étayé que les petites taches. La répétition d’un détail sur une image très contrastée ne remplace pas ce test de robustesse.'
+        },
+        exercise: {
+          question: 'Pourquoi est-il trompeur de dire que la partie lumineuse représente le trou noir lui-même ?',
+          answer: 'Les photons détectés proviennent du plasma extérieur. Le trou noir se manifeste par son effet sur leurs trajectoires et par la région sombre qui en résulte.'
+        },
+        exercises: [
+          { question: 'Quelle galaxie abrite M87* ?', answer: 'Messier 87. Il ne s’agit pas du trou noir central de la Voie lactée.' },
+          { question: 'Quel est le rôle des grandes distances entre radiotélescopes ?', answer: 'Elles permettent de distinguer des structures séparées par de très petits angles dans le ciel.' },
+          { question: 'L’ombre et l’horizon ont-ils le même diamètre apparent ?', answer: 'Non. La courbure des trajectoires lumineuses fait apparaître l’ombre plus grande que l’horizon.' }
+        ],
+        sources: [
+          { title: 'ESO et Event Horizon Telescope — Première image de M87*', url: 'https://www.eso.org/public/news/eso1907/' },
+          { title: 'The Messenger — Résultats de l’EHT sur M87* et rôle d’ALMA', url: 'https://doi.eso.org/10.18727/0722-6691/5150' }
+        ]
+      }
+    },
+    {
+      id: 'physique-dioxyde-carbone-wasp-39b',
+      title: '2022 — Webb identifie du dioxyde de carbone dans l’atmosphère de WASP-39 b',
+      field: 'Exoplanètes · Spectroscopie de transmission · Annonce du 25 août 2022',
+      summary: 'Comprendre comment une variation de la profondeur d’un transit avec la longueur d’onde révèle une molécule dans une atmosphère lointaine.',
+      lesson: {
+        sections: [
+          'WASP-39 b est une géante gazeuse chaude. Lorsqu’elle passe devant son étoile, son disque masque une partie de la lumière stellaire ; une autre partie de cette lumière traverse le bord de son atmosphère avant de nous parvenir. Le 10 juillet 2022, le spectrographe NIRSpec de Webb observe un tel transit. En comparant la lumière reçue pendant et hors du passage, les chercheurs mesurent la fraction occultée à différentes longueurs d’onde.',
+          'Une molécule n’absorbe pas toutes les longueurs d’onde de la même manière. Dans une bande où elle absorbe fortement, une couche de gaz plus élevée suffit à devenir opaque : la planète paraît légèrement plus grande et le transit plus profond. Le spectre de WASP-39 b présente vers 4,3 micromètres une bande caractéristique du dioxyde de carbone. C’est la forme de cette bande dans un ensemble de mesures voisines, et non la baisse globale de luminosité, qui permet l’identification.',
+          'Détecter une molécule et déterminer sa quantité sont deux problèmes distincts. L’amplitude d’une bande dépend aussi de la structure de l’atmosphère et de la présence éventuelle de nuages. Le résultat établit la présence de CO₂ dans la région sondée de cette géante gazeuse ; il ne signifie ni que le CO₂ domine son atmosphère, ni que la planète présente des conditions analogues à celles de la Terre.'
+        ],
+        example: {
+          statement: 'Dans un exemple fictif, le transit bloque 2,10 % de la lumière dans une bande d’absorption et 2,00 % juste à côté. Quel signal faut-il expliquer ?',
+          calculation: 'La différence est de 0,10 point de pourcentage, soit 0,001 du flux stellaire ou 1 000 parties par million.',
+          answer: 'Il faut expliquer cet excès d’occultation à certaines longueurs d’onde. Ce nombre ne représente pas une proportion de CO₂ dans l’atmosphère.'
+        },
+        exercise: {
+          question: 'Une seule mesure de luminosité, additionnant toutes les longueurs d’onde, permettrait-elle la même identification ?',
+          answer: 'Non. Elle renseignerait sur la profondeur globale du transit, mais perdrait la forme spectrale qui distingue le CO₂ des autres absorbeurs.'
+        },
+        exercises: [
+          { question: 'Quelle lumière analyse-t-on principalement pendant ce transit ?', answer: 'La lumière de l’étoile, dont une petite fraction a traversé l’atmosphère de la planète.' },
+          { question: 'Quel instrument a fourni le spectre de juillet 2022 ?', answer: 'NIRSpec, le spectrographe proche infrarouge du télescope spatial James-Webb.' },
+          { question: 'Pourquoi observer aussi l’étoile hors transit ?', answer: 'Pour disposer d’une référence permettant de mesurer la fraction de lumière retirée pendant le transit à chaque longueur d’onde.' }
+        ],
+        sources: [
+          { title: 'NASA — Détection de CO₂ dans l’atmosphère de WASP-39 b', url: 'https://science.nasa.gov/missions/webb/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere/' },
+          { title: 'NASA, ESA, CSA et STScI — Spectre de transmission mesuré par NIRSpec', url: 'https://science.nasa.gov/asset/webb/exoplanet-wasp-39-b-nirspec-transmission-spectrum/' }
+        ]
+      }
+    },
+    {
+      id: 'physique-fond-gravitationnel-pulsars',
+      title: '2023 — Des pulsars révèlent des indices d’un fond d’ondes gravitationnelles',
+      field: 'Radioastronomie · Chronométrie des pulsars · Annonce de juin 2023',
+      summary: 'Passer d’un écart de chronométrage ambigu sur une étoile à une signature gravitationnelle commune, répartie sur le ciel.',
+      lesson: {
+        sections: [
+          'Certains pulsars tournent avec une régularité telle que les astronomes peuvent prévoir l’arrivée de leurs impulsions radio. Ils comparent chaque instant mesuré à l’instant prédit après avoir modélisé, entre autres, la rotation du pulsar et le mouvement de la Terre. La différence est appelée résidu de chronométrage. Un résidu isolé ne révèle pas nécessairement une onde gravitationnelle : plusieurs phénomènes peuvent avancer ou retarder une impulsion.',
+          'En juin 2023, NANOGrav présente les résultats d’un jeu de données couvrant quinze ans et comprenant 68 pulsars. Le test décisif consiste à comparer les résidus par paires. Si un fond d’ondes gravitationnelles traverse la région sondée, la corrélation moyenne entre deux séries doit varier d’une façon particulière avec l’angle séparant les pulsars dans le ciel. Les données fournissent des indices en faveur de cette dépendance, dite de Hellings et Downs.',
+          'Ce fond se situe dans le domaine du nanohertz : une oscillation peut durer plusieurs années. Il ne ressemble donc pas au bref signal de fusion de GW150914. Une population de couples de trous noirs supermassifs encore en orbite peut produire collectivement un tel fond. L’accord avec ce scénario ne désigne toutefois aucun couple précis et ne démontre pas que toute autre contribution est absente.'
+        ],
+        example: {
+          statement: 'Quelle est la période d’une onde gravitationnelle de fréquence 10 nanohertz ?',
+          calculation: '10 nanohertz = 10⁻⁸ hertz. La période vaut 1 ÷ 10⁻⁸ = 100 millions de secondes, soit environ 3,2 ans.',
+          answer: 'Une seule oscillation dure un peu plus de trois ans. Cela explique l’intérêt de chronométrer les mêmes pulsars pendant de nombreuses années.'
+        },
+        exercise: {
+          question: 'Pourquoi ne suffit-il pas de constater que tous les pulsars présentent du bruit à basse fréquence ?',
+          answer: 'Un excès de bruit ne précise pas sa cause. La relation entre corrélation et séparation angulaire constitue un test supplémentaire propre à l’interprétation gravitationnelle.'
+        },
+        exercises: [
+          { question: 'Les ondes radio reçues sont-elles les ondes gravitationnelles recherchées ?', answer: 'Non. Les impulsions radio servent de repères temporels ; l’effet gravitationnel est recherché dans leurs instants d’arrivée.' },
+          { question: 'Que signifie ici le mot « fond » ?', answer: 'Un signal collectif réparti sur le ciel, plutôt qu’un événement individuel isolé dans le temps.' },
+          { question: 'Les 68 pulsars sont-ils les 68 sources supposées du fond ?', answer: 'Non. Ils forment le réseau de mesure. Les sources envisagées du fond sont notamment des couples lointains de trous noirs supermassifs.' }
+        ],
+        sources: [
+          { title: 'NANOGrav — Résultats du jeu de données de quinze ans', url: 'https://nanograv.org/news/15yrDataSet' },
+          { title: 'NANOGrav — Signature angulaire et interprétation du fond', url: 'https://nanograv.org/15yr/Summary/Background' },
+          { title: 'NANOGrav — Observations et chronométrie des 68 pulsars', url: 'https://nanograv.org/15yr/Summary/Timing' }
+        ]
+      }
+    },
+    {
+      id: 'physique-galaxie-jades-gs-z14-0',
+      title: '2024 — Webb confirme une galaxie visible moins de 300 millions d’années après le Big Bang',
+      field: 'Galaxies primordiales · Spectroscopie infrarouge · Annonce du 30 mai 2024',
+      summary: 'Suivre le passage d’une candidate repérée par ses couleurs à une galaxie située à une époque précise grâce à son spectre : JADES-GS-z14-0.',
+      lesson: {
+        sections: [
+          'Dans les images du programme JADES, une source apparaît dans certains filtres infrarouges et disparaît presque dans ceux qui sondent des longueurs d’onde plus courtes. Cette différence attire l’attention : elle peut signaler une galaxie dont la lumière ultraviolette a été fortement décalée vers l’infrarouge par l’expansion de l’Univers. Mais quelques couleurs ne suffisent pas à garantir cette interprétation, notamment lorsqu’une autre source apparaît à proximité sur l’image.',
+          'Le spectrographe NIRSpec permet de situer la chute du flux beaucoup plus précisément que les filtres. Dans le cas de JADES-GS-z14-0, le spectre montre la coupure associée à l’absorption de la lumière du côté des courtes longueurs d’onde de Lyman alpha. Sa position conduit en 2024 à une première estimation du décalage vers le rouge de 14,32, avec une incertitude asymétrique de −0,20 et +0,08. Il s’agit d’une coupure du spectre, pas de la détection d’une raie d’émission Lyman alpha.',
+          'Dans le modèle cosmologique utilisé pour l’interprétation, la lumière observée a été émise alors que l’Univers avait environ 290 millions d’années. Ce nombre décrit l’âge de l’Univers au moment de l’émission, et non celui des étoiles de la galaxie. La découverte montre surtout qu’à cette époque une galaxie pouvait déjà être assez lumineuse pour être étudiée par spectroscopie ; un seul objet ne suffit pas à établir la fréquence de telles galaxies.'
+        ],
+        example: {
+          statement: 'Pour un décalage vers le rouge arrondi à z = 14, à quelle longueur d’onde observe-t-on un repère émis à 0,1216 micromètre ?',
+          calculation: 'La longueur d’onde observée vaut la longueur d’onde émise multipliée par 1 + z. On obtient 0,1216 × 15 = 1,824 micromètre.',
+          answer: 'Le repère passe de l’ultraviolet à l’infrarouge, vers 1,82 micromètre. Le facteur d’étirement vaut 15, et non 14.'
+        },
+        exercise: {
+          question: 'Pourquoi une future mesure plus précise du décalage vers le rouge pourrait-elle différer de 14,32 sans invalider la découverte ?',
+          answer: '14,32 est la valeur centrale d’une estimation, pas une valeur exacte. Une raie étroite peut préciser la mesure tout en confirmant que la galaxie se trouve bien à un décalage proche de 14.'
+        },
+        exercises: [
+          { question: 'Quels rôles distincts jouent NIRCam et NIRSpec ?', answer: 'Les images de NIRCam aident à sélectionner les candidates ; NIRSpec décompose leur lumière pour tester l’interprétation spectrale.' },
+          { question: 'Le nombre z porte-t-il une unité de distance ?', answer: 'Non. Il exprime un décalage relatif de longueur d’onde. La conversion en distance ou en âge cosmique requiert un modèle.' },
+          { question: 'Peut-on attribuer 290 millions d’années à toutes les étoiles de cette galaxie ?', answer: 'Non. Cet âge est celui de l’Univers à l’époque observée ; les étoiles s’étaient nécessairement formées après le Big Bang.' }
+        ],
+        sources: [
+          { title: 'Équipe JADES et NASA — Annonce et démarche de confirmation', url: 'https://science.nasa.gov/blogs/webb/2024/05/30/nasas-james-webb-space-telescope-finds-most-distant-known-galaxy/' },
+          { title: 'NASA, ESA, CSA et STScI — Spectre NIRSpec de JADES-GS-z14-0', url: 'https://science.nasa.gov/asset/webb/galaxy-jades-gs-z14-0-spectrum-nirspec/' }
+        ]
+      }
+    },
+    {
+      id: 'physique-neutrino-km3-230213a',
+      title: '2025 — KM3NeT détecte la trace d’un neutrino cosmique d’ultra-haute énergie',
+      field: 'Astroparticules · Détection sous-marine · Annonce du 12 février 2025',
+      summary: 'Distinguer le neutrino incident, le muon qu’il produit et les photons effectivement enregistrés au fond de la Méditerranée.',
+      lesson: {
+        sections: [
+          'Le 13 février 2023, le détecteur sous-marin ARCA de la collaboration KM3NeT enregistre le passage d’une particule exceptionnellement énergétique. Le résultat est annoncé le 12 février 2025 sous le nom de KM3-230213A. Le dispositif n’observe pas un neutrino brillant dans l’eau : il détecte la lumière produite le long de la trajectoire d’une particule chargée secondaire, identifiée comme un muon.',
+          'Un muon suffisamment rapide dépasse la vitesse de propagation de la lumière dans l’eau, sans dépasser la vitesse de la lumière dans le vide. Il produit alors un rayonnement dit Tcherenkov. Les capteurs enregistrent la lumière à des positions et à des instants différents. L’ordre d’arrivée des photons renseigne sur la trajectoire ; la lumière associée aux pertes d’énergie du muon aide à estimer son énergie.',
+          'La collaboration estime l’énergie du muon à environ 120 pétaélectronvolts et celle du neutrino incident à environ 220 pétaélectronvolts. La seconde valeur est une estimation indirecte, pas une lecture exacte de l’énergie de départ. Un tel événement renseigne sur les énergies que peuvent atteindre les processus astrophysiques ; sa direction et son énergie ne suffisent cependant pas à identifier de manière certaine l’objet qui l’a produit.'
+        ],
+        example: {
+          statement: 'Comment exprimer l’estimation centrale de 220 pétaélectronvolts en électronvolts ?',
+          calculation: 'Le préfixe péta correspond à 10¹⁵. Ainsi, 220 PeV = 220 × 10¹⁵ eV = 2,2 × 10¹⁷ eV.',
+          answer: 'Environ 2,2 × 10¹⁷ électronvolts pour le neutrino incident. Changer d’unité n’améliore pas la précision de l’estimation.'
+        },
+        exercise: {
+          question: 'Pourquoi ne peut-on pas attribuer directement au neutrino l’énergie mesurée pour le muon ?',
+          answer: 'Le muon ne reçoit qu’une partie de l’énergie de l’interaction et peut déjà avoir perdu de l’énergie avant de traverser la zone instrumentée. Il faut donc reconstruire statistiquement l’énergie du neutrino.'
+        },
+        exercises: [
+          { question: 'Que comptent les capteurs optiques : des neutrinos, des muons ou des photons ?', answer: 'Des photons. Leur distribution dans le temps et l’espace permet de reconstruire la trace du muon.' },
+          { question: 'L’effet Tcherenkov contredit-il la relativité ?', answer: 'Non. La particule dépasse la vitesse de la lumière dans le milieu, pas la vitesse limite dans le vide.' },
+          { question: 'Pourquoi ce résultat figure-t-il en 2025 plutôt qu’en 2023 ?', answer: 'La chronologie suit l’annonce scientifique. Les données ont été enregistrées en 2023 et le résultat annoncé en 2025.' }
+        ],
+        sources: [
+          { title: 'KM3NeT — Annonce du neutrino d’ultra-haute énergie', url: 'https://www.km3net.org/km3net-detects-the-highest-energy-neutrino-ever-observed/' },
+          { title: 'KM3NeT — Reconstruction du signal et des énergies', url: 'https://www.km3net.org/km3-230213a/the-signal/' }
+        ]
+      }
+    },
+    {
+      id: 'physique-oxygene-univers-jeune',
+      title: '2025 — ALMA détecte de l’oxygène dans JADES-GS-z14-0',
+      field: 'Évolution chimique des galaxies · Spectroscopie millimétrique · Annonce de l’ESO du 20 mars 2025',
+      summary: 'Revenir sur la galaxie observée par Webb pour répondre à une autre question : son gaz avait-il déjà été enrichi par des étoiles ?',
+      lesson: {
+        sections: [
+          'Le 20 mars 2025, l’Observatoire européen austral présente deux études d’une raie d’émission dans JADES-GS-z14-0. À la différence de la coupure mesurée par Webb, cette raie provient d’une transition précise de l’oxygène doublement ionisé, noté [O III]. Sa longueur d’onde au repos est voisine de 88 micromètres. L’expansion cosmique la déplace jusque dans le domaine millimétrique accessible au réseau ALMA.',
+          'L’identification apporte deux informations distinctes. Elle établit la présence d’oxygène dans le gaz émetteur, et la position de la raie fixe plus précisément le décalage vers le rouge de la galaxie. L’équipe de Schouws obtient z = 14,1793 ± 0,0007. Cette valeur se situe dans l’intervalle de l’estimation initiale de Webb : la nouvelle mesure affine la première plutôt qu’elle ne la réfute.',
+          'L’oxygène est ici une trace d’évolution stellaire. Il a fallu que des étoiles produisent cet élément et qu’une partie se retrouve dans le gaz observé, alors que l’Univers avait moins de 300 millions d’années. La raie renseigne donc sur la rapidité de l’enrichissement chimique. Elle ne correspond ni à du dioxygène respirable ni à une mesure directe du nombre de générations stellaires qui se sont succédé.'
+        ],
+        example: {
+          statement: 'Dans quelle bande doit-on chercher une raie de 88 micromètres émise à z = 14,1793 ?',
+          calculation: 'Avec la longueur d’onde au repos arrondie, on obtient 88 × (1 + 14,1793) ≈ 1 336 micromètres, soit environ 1,34 millimètre.',
+          answer: 'Dans le domaine millimétrique. Une transition émise dans l’infrarouge lointain peut donc être observée avec ALMA plutôt qu’à sa longueur d’onde de laboratoire.'
+        },
+        exercise: {
+          question: 'Pourquoi la détection de cette raie intéresse-t-elle à la fois les spécialistes des distances et ceux de la formation des étoiles ?',
+          answer: 'Sa position spectrale donne le décalage vers le rouge. Son identification chimique établit que de l’oxygène produit par des étoiles était déjà présent dans le gaz.'
+        },
+        exercises: [
+          { question: 'Quelle différence y a-t-il entre O²⁺ et O₂ ?', answer: 'O²⁺ est un atome d’oxygène ayant perdu deux électrons. O₂ est une molécule formée de deux atomes d’oxygène.' },
+          { question: 'Pourquoi une raie étroite améliore-t-elle la mesure obtenue avec une coupure spectrale ?', answer: 'Son centre peut être localisé plus précisément et comparé à une longueur d’onde au repos bien déterminée.' },
+          { question: 'La présence d’oxygène suffit-elle à établir sa masse totale dans la galaxie ?', answer: 'Non. Il faut aussi modéliser les conditions d’émission du gaz et la fraction de l’oxygène présente dans l’état d’ionisation observé.' }
+        ],
+        sources: [
+          { title: 'ESO — Annonce de la détection d’oxygène par deux équipes', url: 'https://www.eso.org/public/news/eso2507/' },
+          { title: 'Schouws et al. — Mesure de la raie [O III] et de son décalage vers le rouge', url: 'https://doi.org/10.3847/1538-4357/adbf1b' },
+          { title: 'Carniani et al. — Enrichissement chimique de JADES-GS-z14-0', url: 'https://www.eso.org/public/archives/releases/sciencepapers/eso2507/eso2507a.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'physique-quasar-dun-aonghasa',
+      title: '2026 — Euclid et Webb identifient un quasar 630 millions d’années après le Big Bang',
+      field: 'Quasars · Croissance des trous noirs supermassifs · Annonce du 24 novembre 2026',
+      summary: 'Comprendre pourquoi le quasar Dún Aonghasa pose un problème de temps de croissance, et pas seulement une question de distance.',
+      lesson: {
+        sections: [
+          'Le 24 novembre 2026, l’Agence spatiale européenne annonce l’identification de Dún Aonghasa, un quasar repéré par Euclid puis étudié avec Webb. Un quasar est le noyau très lumineux d’une galaxie active : le rayonnement est alimenté par la matière qui tombe vers un trou noir supermassif. La lumière observée révèle donc une phase d’activité du noyau, et non une émission qui s’échapperait de l’intérieur de l’horizon.',
+          'Le décalage vers le rouge mesuré est de 8,13. Dans la chronologie cosmologique adoptée par l’équipe, le quasar est vu lorsque l’Univers avait environ 630 millions d’années. L’ESA le présente alors comme le premier quasar identifié au-delà de z = 8. Le mot « quasar » est essentiel : des galaxies étaient déjà connues à des décalages plus élevés, mais leur identification comme galaxies n’établit pas la présence d’un noyau de ce type.',
+          'Les observations de Webb conduisent à une estimation d’environ 360 millions de masses solaires pour le trou noir qui alimente le quasar. La difficulté physique tient au rapprochement de deux nombres : une masse déjà considérable et un temps de croissance inférieur à 630 millions d’années, puisque le trou noir initial ne s’est pas formé au moment même du Big Bang. Le résultat contraint les combinaisons possibles de masse initiale et de croissance ultérieure, sans imposer à lui seul un scénario unique.'
+        ],
+        example: {
+          statement: 'Le précédent quasar record d’Euclid était vu environ 670 millions d’années après le Big Bang. De combien le nouveau résultat remonte-t-il dans l’histoire cosmique ?',
+          calculation: 'On compare les âges de l’Univers aux deux époques d’émission : 670 − 630 = 40 millions d’années.',
+          answer: 'Environ 40 millions d’années plus tôt. Ce n’est ni la différence d’âge entre les deux trous noirs ni la durée séparant les observations depuis la Terre.'
+        },
+        exercise: {
+          question: 'Pourquoi une masse de 360 millions de masses solaires impose-t-elle une contrainte plus forte à une époque précoce que dans une galaxie proche observée aujourd’hui ?',
+          answer: 'À l’époque précoce, le temps disponible pour former un premier trou noir puis le faire croître est bien plus court. Un scénario doit atteindre la masse observée avant cette échéance.'
+        },
+        exercises: [
+          { question: 'À z = 8,13, par quel facteur les longueurs d’onde sont-elles étirées ?', answer: 'Par 1 + z = 9,13.' },
+          { question: 'Les 360 millions de masses solaires désignent-ils la masse de toute la galaxie ?', answer: 'Non. Il s’agit de l’estimation de masse du trou noir central qui alimente le quasar.' },
+          { question: 'Dún Aonghasa est-il observé à une époque plus ancienne que JADES-GS-z14-0 ?', answer: 'Non. Son décalage vers le rouge est plus faible. Son importance tient à la présence d’un quasar déjà alimenté par un trou noir très massif.' }
+        ],
+        sources: [
+          { title: 'ESA — Découverte de Dún Aonghasa par Euclid et suivi avec Webb', url: 'https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years' },
+          { title: 'ESA — Quasars du précédent record d’Euclid', url: 'https://www.esa.int/media/quasars-discovered-by-euclid' }
+        ]
+      }
+    },
+    {
+      id: 'physique-gaia-trous-noirs-dormants',
+      title: '2026 — Gaia révèle 23 nouveaux trous noirs dormants dans des systèmes binaires',
+      field: 'Astrométrie galactique · Dynamique stellaire · Publication Gaia DR4 du 2 décembre 2026',
+      summary: 'Déduire l’existence de compagnons invisibles grâce aux orbites d’étoiles visibles, sans attendre que les trous noirs deviennent brillants par accrétion.',
+      lesson: {
+        sections: [
+          'Le 2 décembre 2026, l’ESA publie le quatrième grand catalogue de Gaia, appelé DR4. Parmi ses résultats figurent 23 nouveaux trous noirs dormants en systèmes binaires, chacun associé à une étoile visible. « Dormant » ne signifie pas que le trou noir a cessé d’exercer sa gravitation : il ne se signale pas par le rayonnement intense d’une accrétion active. Son influence sur le mouvement de sa compagne reste, elle, mesurable.',
+          'Gaia mesure à de nombreuses reprises la position apparente d’une étoile. Pour rechercher une compagne invisible, il faut distinguer le déplacement général de l’étoile dans le ciel, l’effet annuel de parallaxe dû au mouvement de l’observatoire et la composante orbitale. La période, la dimension physique de l’orbite et la masse estimée de l’étoile visible contraignent alors la masse du compagnon. Une oscillation seule ne suffit pas : il faut aussi vérifier si une étoile ordinaire compatible avec cette masse aurait dû être visible.',
+          'Gaia BH15 illustre ce raisonnement. La collaboration lui attribue une masse d’environ 37 masses solaires ; sa compagne visible est une étoile géante pauvre en éléments lourds, dont la période orbitale est estimée à 7,2 ans. Le catalogue élargit ainsi l’étude des trous noirs stellaires au-delà des systèmes brillants en rayons X. Il ne recense toutefois pas tous les trous noirs de la Voie lactée : cette méthode exige une compagne observable et un mouvement orbital que les données permettent de distinguer.'
+        ],
+        example: {
+          statement: 'Deux systèmes hypothétiques ont la même période orbitale, mais dans le second la distance entre les deux composantes décrit une orbite de demi-grand axe deux fois plus grand. Que devient la masse totale déduite ?',
+          calculation: 'Pour une orbite binaire, la masse totale est proportionnelle à a³ / P², où a est le demi-grand axe de l’orbite relative. À période identique, doubler a multiplie donc la masse par 2³ = 8.',
+          answer: 'La masse totale est multipliée par huit. Attention : Gaia mesure le mouvement apparent de la source lumineuse. Son demi-grand axe apparent ne peut pas être substitué tel quel au demi-grand axe physique de l’orbite relative.'
+        },
+        exercise: {
+          question: 'Pourquoi un compagnon invisible de faible masse n’est-il pas automatiquement un trou noir ?',
+          answer: 'Une faible luminosité ne détermine pas la nature d’un objet. Il faut contraindre sa masse et vérifier quelles autres catégories de compagnons restent compatibles avec le mouvement observé et la lumière reçue.'
+        },
+        exercises: [
+          { question: 'Gaia a-t-il obtenu pour Gaia BH15 une image de l’ombre comparable à celle de M87* ?', answer: 'Non. Ici, la preuve est dynamique : elle repose sur les effets gravitationnels du compagnon sur l’orbite de l’étoile visible.' },
+          { question: 'Pourquoi la distance du système intervient-elle dans le calcul de masse ?', answer: 'Elle permet de convertir une dimension angulaire mesurée sur le ciel en dimension physique de l’orbite.' },
+          { question: 'Peut-on conclure que la Voie lactée ne contient que 23 trous noirs dormants ?', answer: 'Non. Le nombre 23 désigne les nouvelles découvertes binaires annoncées dans DR4, pas la population totale de la Galaxie.' }
+        ],
+        sources: [
+          { title: 'ESA — Les 23 nouveaux trous noirs dormants de Gaia DR4', url: 'https://www.esa.int/media/about-us/directorates/science/gaia/gaia-s-new-data-release-reveals-23-dormant-black-holes' },
+          { title: 'Collaboration Gaia — Systèmes binaires et propriétés de Gaia BH15', url: 'https://www.cosmos.esa.int/web/gaia/dr4-black-holes' },
+          { title: 'ESA et consortium Gaia DPAC — Documentation scientifique de Gaia DR4', url: 'https://gea.esac.esa.int/archive/documentation/GDR4/' }
+        ]
+      }
+    }
+  ]
+},
 ]
