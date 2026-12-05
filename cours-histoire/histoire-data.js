@@ -14010,4 +14010,327 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-observatoires',
+  sortYear: 1667,
+  title: 'Histoire des grands Observatoires Astronomiques',
+  note: 'Dix chapitres suivent deux observatoires, Paris et Greenwich, depuis le tracé du méridien de Paris en 1667 jusqu’à la conférence de Washington en 1884. Cinq chapitres sont consacrés à chaque établissement. Ils sont entrelacés pour montrer comment une même question, celle du repérage dans l’espace et dans le temps, a conduit à des réalisations différentes : une carte de la Lune, des tables pour les marins, un étalon de longueur ou encore une prédiction de planète.',
+  chapters: [
+    {
+      id: 'histoire-paris-fondation',
+      title: 'Paris, 1667 : tracer un méridien avant de construire l’observatoire',
+      field: 'Observatoire de Paris · Architecture scientifique et astronomie de position · 1667–1671',
+      summary: 'Comprendre pourquoi le premier geste des astronomes parisiens fut de tracer une direction au sol, et comment cette ligne pouvait servir aussi bien à observer le Soleil qu’à compter les longitudes.',
+      lesson: {
+        sections: [
+          'Le 21 juin 1667, au solstice d’été, des membres de l’Académie des sciences tracent la méridienne sur le terrain du futur Observatoire de Paris. Claude Perrault conçoit le bâtiment autour de cet axe ; sa construction s’étend de 1667 à 1671. L’ordre des opérations importe : les astronomes ne cherchent pas le nord dans un édifice achevé. C’est une direction déterminée par l’observation qui commande l’orientation de l’édifice.',
+          'Le méridien d’un lieu passe par ce lieu et par les deux pôles géographiques. Sa direction au sol est donc nord-sud. À Paris, lorsque le Soleil franchit le méridien à midi solaire, on peut mesurer sa hauteur au-dessus de l’horizon. Répétée au même endroit, cette mesure fait apparaître une variation annuelle : même à midi solaire, le Soleil n’atteint pas la même hauteur au solstice d’hiver et au solstice d’été. La grande méridienne aménagée dans la salle du deuxième étage exploite ce principe.',
+          'Le même méridien peut servir à un autre usage : définir le point de départ des longitudes sur une carte. Il faut distinguer les deux opérations. La direction du méridien local se détermine par l’astronomie ; la décision de lui attribuer la longitude 0° relève d’une convention. Paris pouvait donc servir d’origine aux cartographes français sans que les astronomes des autres pays soient obligés d’adopter ce choix.'
+        ],
+        example: {
+          statement: 'Un cartographe remplace son méridien d’origine par un autre, situé 3° plus à l’est. Un port était noté à 8° est de l’ancienne origine. Quelle longitude doit-il inscrire sur la nouvelle carte ?',
+          calculation: 'Dans cet exemple, le nouveau zéro se trouve entre l’ancien zéro et le port. Il reste 8° − 3° = 5° vers l’est entre le nouveau zéro et le port.',
+          answer: 'Le port est à 5° est de la nouvelle origine. La coordonnée change, mais ni le port ni la direction nord-sud sur place ne changent.'
+        },
+        exercise: {
+          question: 'Pourquoi deux mesures de la hauteur du Soleil prises à midi solaire, à Paris, peuvent-elles donner des résultats différents sans qu’aucun instrument soit défectueux ?',
+          answer: 'Le passage au méridien fixe un moment comparable de la journée, pas une hauteur constante. La hauteur du Soleil lors de ce passage varie au cours de l’année.'
+        },
+        exercises: [
+          { question: 'Quel événement justifie le classement chronologique de cette branche à l’année 1667 ?', answer: 'Le tracé de la méridienne du futur Observatoire de Paris, le 21 juin 1667.' },
+          { question: 'Quel rôle revient à Claude Perrault ?', answer: 'Il dessine les plans du bâtiment que l’on construit autour de l’axe méridien.' },
+          { question: 'Une ville dont la longitude est notée 0° se trouve-t-elle nécessairement sur l’équateur ?', answer: 'Non. La longitude se compte à partir d’un méridien ; c’est la latitude qui se compte à partir de l’équateur.' }
+        ],
+        sources: [
+          { title: 'Observatoire de Paris – PSL — Le site anniversaire des 350 ans : le tracé du 21 juin 1667', url: 'https://observatoiredeparis.psl.eu/le-site-anniversaire-des-350.html' },
+          { title: 'Observatoire de Paris – PSL — La méridienne de l’Observatoire de Paris', url: 'https://observatoiredeparis.psl.eu/la-meridienne-de-l-observatoire-de-paris.html' },
+          { title: 'Observatoire de Paris – PSL — Du méridien de Paris au système métrique', url: 'https://observatoiredeparis.psl.eu/10-decembre-1799-bicentenaire-du-systeme-metrique.html' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-paris-carte-lunaire',
+      title: 'Paris, 1671–1679 : comment dessiner une carte de la Lune ?',
+      field: 'Observatoire de Paris · Cartographie lunaire et archives du dessin scientifique · 1671–1679',
+      summary: 'Suivre la fabrication de la carte de Jean-Dominique Cassini depuis les observations à la lunette jusqu’à la gravure, en distinguant le relief observé, sa représentation et son interprétation.',
+      lesson: {
+        sections: [
+          'Entre 1671 et 1679, Jean-Dominique Cassini entreprend de cartographier la face visible de la Lune. Une difficulté se présente dès que l’on compare deux nuits : la direction de l’éclairage solaire change avec la phase. Près de la limite entre jour et nuit lunaires, un relief projette une ombre allongée ; éclairé plus directement, le même relief peut être moins facile à distinguer. Une carte d’ensemble ne saurait donc être la simple copie de ce que montre la lunette un soir donné.',
+          'Les archives parisiennes permettent de suivre le travail entre l’oculaire et la page imprimée. Elles conservent un atlas de 57 planches préparatoires, dessinées par Jean Patigny puis Sébastien Le Clerc d’après les observations de Cassini. Ces feuilles ont une valeur propre : elles permettent de comparer les détails relevés avant leur réunion sur une seule carte. Le nom de Cassini désigne ainsi un projet astronomique dont les traces matérielles attestent aussi le travail de dessinateurs.',
+          'La carte de 1679 décrit des formes sans établir comment elles sont apparues. Elle contient même deux interventions volontaires : un profil féminin au promontoire des Héraclides et un cœur dans la mer de la Sérénité. Ces détails donnent une règle de lecture concrète : lorsqu’une forme surprend sur une gravure scientifique, il faut revenir aux dessins et aux observations avant de lui attribuer une origine naturelle.'
+        ],
+        example: {
+          statement: 'Sur deux dessins d’une même région, un cratère occupe la même place mais son ombre est beaucoup plus longue sur le premier. Faut-il dessiner deux cratères sur la carte ?',
+          calculation: 'On compare d’abord la position du contour par rapport aux formations voisines. Si ces repères coïncident, on examine ensuite ce qui peut varier entre les deux nuits, notamment l’angle de l’éclairage.',
+          answer: 'Non. Les dessins sont compatibles avec un même cratère éclairé différemment. La longueur apparente de son ombre ne suffit pas à identifier un second relief.'
+        },
+        exercise: {
+          question: 'Que peut vérifier un historien dans les planches préparatoires qu’il ne pourrait pas vérifier avec la seule carte gravée ?',
+          answer: 'Il peut rechercher si un détail figure déjà dans un dessin d’observation, comparer plusieurs rendus et repérer ce qui a été modifié lors de la composition de la carte.'
+        },
+        exercises: [
+          { question: 'Quelle partie de la Lune le projet de Cassini représente-t-il ?', answer: 'La face observable depuis la Terre, et non la totalité du globe lunaire.' },
+          { question: 'Pourquoi la description précise d’un cratère ne démontre-t-elle pas son origine ?', answer: 'Un contour et une ombre renseignent sur une forme. Déterminer le mécanisme qui l’a produite demande d’autres indices.' },
+          { question: 'Quels noms faut-il associer aux dessins préparatoires, en plus de celui de Cassini ?', answer: 'Ceux de Jean Patigny et de Sébastien Le Clerc.' }
+        ],
+        sources: [
+          { title: 'Observatoire de Paris – PSL — La carte de la Lune par Cassini', url: 'https://observatoiredeparis.psl.eu/article4102.html' },
+          { title: 'Bibliothèque de l’Observatoire de Paris — Archives : les dessins des taches de la Lune', url: 'https://observatoiredeparis.psl.eu/archives.html' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-greenwich-fondation',
+      title: 'Greenwich, 1675 : pourquoi des marins ont besoin d’un catalogue d’étoiles',
+      field: 'Observatoire royal de Greenwich · Fondation, navigation et catalogue stellaire · À partir de 1675',
+      summary: 'Reconstituer le problème confié à John Flamsteed : utiliser le mouvement de la Lune parmi les étoiles pour retrouver une heure de référence et en déduire une longitude en mer.',
+      lesson: {
+        sections: [
+          'En 1675, Charles II nomme John Flamsteed à la fonction qui deviendra celle d’Astronomer Royal et fait établir un observatoire dans le parc de Greenwich. Flamsteed en pose la première pierre le 10 août. À l’origine de cette décision se trouve une proposition de navigation : déterminer la longitude grâce à la position de la Lune par rapport aux étoiles. L’examen du projet révèle un obstacle préalable : pour que le ciel serve de repère, encore faut-il connaître assez précisément la position des astres.',
+          'Le principe repose sur deux heures distinctes. L’observation du Soleil permet de se repérer dans la journée locale. La Lune, elle, se déplace progressivement par rapport aux étoiles : si une table indique quelle configuration doit être visible à une heure donnée du méridien de référence, le navigateur peut tenter de retrouver cette heure à partir de sa mesure. La différence entre les deux heures, une fois exprimées sur des bases comparables, renseigne sur le décalage en longitude.',
+          'La tâche de Flamsteed ne consiste donc pas à donner directement la position d’un navire. Il doit notamment améliorer les positions stellaires dont dépend la méthode. Son travail aboutit à un catalogue d’environ 3 000 étoiles, publié dans l’Historia Coelestis Britannica. Un catalogue et un atlas ne rendent pas le même service : l’atlas aide à reconnaître la disposition des étoiles ; le catalogue fournit les coordonnées numériques nécessaires aux calculs.'
+        ],
+        example: {
+          statement: 'Au même instant, il est 14 h en temps solaire moyen local sur un navire et 12 h en temps solaire moyen à Greenwich. De quel côté de Greenwich se trouve le navire ?',
+          calculation: 'Un jour solaire moyen correspond à 360° en 24 h, soit 15° par heure. L’heure locale est en avance de 2 h : 2 × 15° = 30°. Les lieux situés à l’est passent les premiers par midi.',
+          answer: 'Le navire est à 30° est de Greenwich. Le calcul utilise deux temps solaires moyens, et non les heures légales affichées dans deux pays.'
+        },
+        exercise: {
+          question: 'Pourquoi une hauteur du Soleil mesurée à midi local ne suffit-elle pas à elle seule pour obtenir la longitude ?',
+          answer: 'Chaque méridien connaît son propre midi. Pour situer ce méridien en longitude, il manque l’heure simultanée d’un méridien de référence.'
+        },
+        exercises: [
+          { question: 'Qui est le premier Astronomer Royal ?', answer: 'John Flamsteed, nommé en 1675.' },
+          { question: 'Une erreur sur la position d’une étoile de référence reste-t-elle sans conséquence si le marin mesure parfaitement son angle avec la Lune ?', answer: 'Non. La mesure peut être bonne alors que la position stellaire employée pour la comparer aux prévisions est erronée.' },
+          { question: 'Que représente un décalage de quatre minutes de temps solaire moyen ?', answer: 'Un degré de longitude, puisque 60 minutes correspondent à 15°.' }
+        ],
+        sources: [
+          { title: 'Royal Museums Greenwich — The founding of the Royal Observatory', url: 'https://www.rmg.co.uk/stories/space-astronomy/curatorial/founding-royal-observatory' },
+          { title: 'Royal Museums Greenwich — Who was John Flamsteed, the first Astronomer Royal?', url: 'https://www.rmg.co.uk/stories/space-astronomy/who-was-john-flamsteed-first-astronomer-royal' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-paris-romer-lumiere',
+      title: 'Paris, 1676 : le retard des éclipses de Io révèle le temps de parcours de la lumière',
+      field: 'Observatoire de Paris · Satellites de Jupiter et propagation de la lumière · 1676',
+      summary: 'Comprendre comment un écart entre une éclipse prévue et une éclipse observée peut renseigner sur le trajet de la lumière plutôt que sur le mouvement du satellite.',
+      lesson: {
+        sections: [
+          'À Paris, les observations des satellites de Jupiter alimentent un programme de détermination des longitudes. L’entrée de Io dans l’ombre de Jupiter, ou sa réapparition, fournit en principe un événement identifiable depuis plusieurs lieux terrestres. En comparant leurs heures locales pour le même événement, deux observateurs peuvent estimer leur différence de longitude. Mais les tables de Cassini soulèvent une difficulté inattendue : les phénomènes observés ne se produisent pas toujours à l’heure attendue.',
+          'En 1676, Ole Rømer défend une interprétation qui distingue l’instant où Io sort de l’ombre de celui où un astronome terrestre le voit réapparaître. Si la Terre s’éloigne de Jupiter entre des observations successives, la lumière doit parcourir un trajet supplémentaire. Le retard accumulé peut alors augmenter sans que Io ait ralenti sur son orbite. Lorsque la distance diminue, l’effet attendu change de sens : c’est cette relation avec la géométrie qui donne à l’explication sa force.',
+          'Il faut distinguer le résultat de Rømer de la valeur numérique qu’on lui attribue parfois. Cassini envisage lui aussi un délai de propagation, mais reste ouvert à des explications par le mouvement du satellite. Rømer défend la propagation non instantanée et estime un temps de parcours ; il ne publie pas la valeur moderne de la vitesse de la lumière. Christiaan Huygens convertit ensuite un temps de parcours et une distance estimée en une vitesse, calcul publié en 1690.'
+        ],
+        example: {
+          statement: 'Dans un exemple simplifié, la seconde de deux réapparitions de Io a lieu exactement à l’instant prévu, mais sa lumière met 40 secondes de plus à atteindre la Terre que celle de la première. Quel intervalle mesure l’astronome ?',
+          calculation: 'Intervalle entre les réceptions = intervalle entre les événements + variation du temps de trajet. La variation vaut ici +40 secondes.',
+          answer: 'L’intervalle observé dépasse de 40 secondes l’intervalle entre les réapparitions. Ces 40 secondes sont une donnée pédagogique, pas une mesure historique de Rømer.'
+        },
+        exercise: {
+          question: 'Si la lumière met longtemps à venir de Jupiter mais que le temps de trajet est exactement le même pour deux éclipses, leur intervalle observé est-il allongé ?',
+          answer: 'Non. Les deux signaux subissent le même retard. Ce retard disparaît dans la soustraction ; c’est sa variation qui modifie l’intervalle observé.'
+        },
+        exercises: [
+          { question: 'Dans quelle ombre Io entre-t-il lors de l’éclipse étudiée ?', answer: 'Dans l’ombre portée par Jupiter.' },
+          { question: 'Quelle observation permet de départager l’hypothèse d’un retard lumineux et celle d’un simple décalage constant des tables ?', answer: 'On recherche si les écarts varient avec la distance entre la Terre et Jupiter, au lieu de conserver toujours la même valeur.' },
+          { question: 'Quelle donnée supplémentaire faut-il pour passer d’un temps de propagation à une vitesse ?', answer: 'La longueur du trajet correspondant : la vitesse est la distance divisée par le temps de parcours.' }
+        ],
+        sources: [
+          { title: 'Observatoire de Paris – PSL — Il y a 340 ans, Rømer démontre que la lumière a une vitesse finie', url: 'https://observatoiredeparis.psl.eu/il-y-a-340-ans-romer-demontre.html' },
+          { title: 'Observatoire de Paris – PSL — La vitesse de la lumière : Rømer et Io', url: 'https://celerite.observatoiredeparis.psl.eu/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-greenwich-nautical-almanac',
+      title: 'Greenwich, 1766 : mettre les calculs de l’observatoire à bord des navires',
+      field: 'Observatoire royal de Greenwich · Nevil Maskelyne et les éphémérides nautiques · 1765–1767',
+      summary: 'Lire le premier Nautical Almanac comme un instrument de navigation : ses tables permettent au marin de comparer un angle mesuré en mer à une série de prévisions établies à terre.',
+      lesson: {
+        sections: [
+          'Devenu Astronomer Royal en 1765, Nevil Maskelyne organise la production du Nautical Almanac and Astronomical Ephemeris. Le premier volume paraît en 1766 pour servir en 1767 : l’année du titre désigne celle des phénomènes annoncés. Maskelyne s’inspire notamment de la Connaissance des temps française pour 1761. Les observatoires de Paris et de Greenwich ne travaillent donc pas en vase clos : l’idée de publier à l’avance des données utilisables en mer circule entre leurs traditions astronomiques.',
+          'Une « distance lunaire » n’est pas la distance entre un bateau et la Lune en kilomètres. C’est l’angle qui sépare, dans le ciel, la Lune d’un autre astre choisi. Le navigateur mesure cet angle et apporte les corrections nécessaires pour le comparer aux valeurs tabulées. La table lui permet de retrouver une heure de Greenwich ; il lui faut encore déterminer l’heure locale pour calculer sa longitude. L’almanach déplace ainsi une partie du calcul à terre sans dispenser le marin de savoir observer.',
+          'La fabrication du livre demande elle-même des contrôles. Les archives de Maskelyne conservent des calculs lunaires, de la correspondance et un journal de production commencé en 1791. On y retrouve les personnes chargées d’effectuer les calculs et celles qui en comparent les résultats. Cette organisation répond à un risque pratique : une erreur introduite dans une table imprimée peut se retrouver à bord de nombreux navires, même si chaque navigateur utilise correctement son instrument.'
+        ],
+        example: {
+          statement: 'Dans une table pédagogique, la distance angulaire vaut 40° à 12 h de Greenwich et 41° à 14 h. La mesure corrigée du marin est de 40° 30′. Quelle heure obtient-il si la variation est supposée uniforme sur cet intervalle ?',
+          calculation: '30′ représentent un demi-degré. L’angle mesuré est à mi-chemin entre les deux valeurs tabulées ; on prend donc la moitié de l’intervalle de deux heures.',
+          answer: 'Environ 13 h de Greenwich. Il s’agit d’une interpolation sur des valeurs fictives, non d’un extrait de l’almanach de 1767.'
+        },
+        exercise: {
+          question: 'Pourquoi un navigateur qui a retrouvé l’heure de Greenwich grâce à la Lune ne connaît-il pas encore sa longitude ?',
+          answer: 'Il lui manque l’heure locale au même instant. C’est la différence entre les deux heures, exprimées selon des conventions compatibles, qui fournit la longitude.'
+        },
+        exercises: [
+          { question: 'Comment peut-on publier en 1766 un almanach portant la date de 1767 ?', answer: 'Il contient des prévisions calculées pour 1767 et doit parvenir aux utilisateurs avant qu’ils en aient besoin.' },
+          { question: 'Pourquoi confier à une autre personne la comparaison de deux calculs ?', answer: 'Une divergence révèle une erreur possible avant impression et permet de reprendre le calcul en cause.' },
+          { question: 'Quelle source permet de consulter le volume historique lui-même plutôt qu’un récit de sa publication ?', answer: 'L’exemplaire numérisé du Nautical Almanac pour 1767, accessible dans la Cambridge Digital Library.' }
+        ],
+        sources: [
+          { title: 'Cambridge Digital Library — The Nautical Almanac and Astronomical Ephemeris, for the Year 1767', url: 'https://cudl.lib.cam.ac.uk/view/PR-NAO-01767' },
+          { title: 'Cambridge University Library — Papers of Nevil Maskelyne : inventaire du fonds', url: 'https://archivesearch.lib.cam.ac.uk/repositories/2/archival_objects/97316' },
+          { title: 'Cambridge Digital Library — Diary of Nautical Almanac work : manuscrit de Maskelyne', url: 'https://cudl.lib.cam.ac.uk/view/MS-RGO-00004-00324' },
+          { title: 'Royal Museums Greenwich — Longitude found: Nevil Maskelyne and the lunar method', url: 'https://www.rmg.co.uk/stories/time/longitude-found-nevil-maskelyne-lunar-method' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-paris-meridien-metre',
+      title: 'Paris, 1791–1799 : du méridien terrestre à la longueur du mètre',
+      field: 'Observatoire de Paris · Géodésie, triangulation et système métrique · 1791–1799',
+      summary: 'Distinguer la longueur choisie pour définir le mètre, la portion de méridien effectivement mesurée et le calcul nécessaire pour passer de l’une à l’autre.',
+      lesson: {
+        sections: [
+          'En 1791, l’Assemblée adopte le quart du méridien terrestre comme base du nouveau système de longueurs. Le projet attribue au mètre la dix-millionième partie de l’arc allant de l’équateur au pôle. Cette formulation donne une règle pour définir l’unité, mais pas encore un objet que l’on puisse poser sur un établi. Pour fabriquer un étalon, il faut estimer la longueur de cet arc dans les unités dont disposent déjà les observateurs.',
+          'Jean-Baptiste Delambre et Pierre Méchain travaillent de 1792 à 1798 sur une portion du méridien de Paris comprise entre Dunkerque et Barcelone. Ils procèdent par triangulation. Une longueur de base mesurée sur le terrain donne son échelle au réseau ; les angles observés entre des points éloignés permettent ensuite de calculer les côtés de triangles successifs. La distance cherchée n’est donc ni celle parcourue par les voyageurs sur les routes, ni la somme de longueurs mesurées à la règle entre les deux villes.',
+          'Les observations astronomiques de latitude indiquent quelle portion angulaire du méridien sépare les extrémités. En rapprochant cet écart de la longueur obtenue au sol et en tenant compte de la figure de la Terre, on peut estimer le quart de méridien sans aller jusqu’au pôle. L’opération relie ainsi trois métiers : l’astronome situe les stations, le géodésien mesure le réseau et le fabricant d’étalons matérialise le résultat. La loi du 10 décembre 1799 fixe le mètre issu de cette entreprise.'
+        ],
+        example: {
+          statement: 'Sur une Terre supposée parfaitement sphérique, un arc de méridien de 9° mesure 1 000 unités de longueur. Quelle longueur aurait l’arc allant de l’équateur au pôle ?',
+          calculation: 'Sur la sphère de l’exercice, les longueurs d’arc sont proportionnelles aux angles. De l’équateur au pôle, il y a 90°, soit 90 ÷ 9 = 10 fois l’arc mesuré.',
+          answer: 'Le quart de méridien mesurerait 10 000 unités. Cette proportion illustre le principe ; elle ne reproduit pas les calculs historiques appliqués à une Terre non sphérique.'
+        },
+        exercise: {
+          question: 'Deux équipes mesurent exactement les mêmes angles dans deux triangles. Peuvent-elles conclure que les côtés ont les mêmes longueurs ?',
+          answer: 'Non. Les triangles peuvent avoir la même forme à des échelles différentes. C’est pourquoi la triangulation nécessite au moins une longueur de référence mesurée.'
+        },
+        exercises: [
+          { question: 'Quelles sont les deux extrémités de l’arc étudié par Delambre et Méchain ?', answer: 'Dunkerque au nord et Barcelone au sud.' },
+          { question: 'Les deux astronomes ont-ils mesuré directement la distance de l’équateur au pôle ?', answer: 'Non. Ils ont mesuré un arc accessible afin d’estimer une longueur beaucoup plus grande.' },
+          { question: 'Dans le projet de 1791, quel nombre de mètres attribue-t-on par définition au quart de méridien ?', answer: 'Dix millions. Il s’agit de la définition visée, et non d’une mesure terrestre exacte à toute précision.' }
+        ],
+        sources: [
+          { title: 'Observatoire de Paris – PSL — 10 décembre 1799 : bicentenaire du système métrique décimal', url: 'https://observatoiredeparis.psl.eu/10-decembre-1799-bicentenaire-du-systeme-metrique.html' },
+          { title: 'Musée des Arts et Métiers — Sur mesure, les sept unités du monde : dossier sur les instruments et la triangulation', url: 'https://www.arts-et-metiers.net/sites/arts-et-metiers/files/2021-10/field_media_document-3455-dossier_de_presse_expo_sur_mesure_11042019.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-greenwich-boule-horaire',
+      title: 'Greenwich, 1833 : donner l’heure aux navires avec une boule qui tombe',
+      field: 'Observatoire royal de Greenwich · Chronomètres de marine et diffusion visuelle de l’heure · À partir de 1833',
+      summary: 'Comprendre comment un signal visible depuis la Tamise permettait aux marins de contrôler leurs chronomètres avant de prendre la mer.',
+      lesson: {
+        sections: [
+          'En 1833, Greenwich met en service une boule horaire, la Time Ball, au sommet de Flamsteed House. Depuis un navire en vue de l’observatoire, il est difficile de lire les aiguilles d’une horloge lointaine, mais il est possible de distinguer la chute d’une grosse boule sur un mât. Le dispositif transmet une information très précise avec un message très simple : le mouvement commence à l’heure annoncée, 13 h.',
+          'Le marin surveille la boule et lit son chronomètre au début de la chute. Il ne doit pas attendre que la boule atteigne le bas du mât : le temps de descente s’ajouterait à la comparaison. Le signal permet de noter de combien le chronomètre avance ou retarde, sans qu’il soit nécessaire d’en déplacer les aiguilles. En répétant cette comparaison à plusieurs jours d’intervalle, on peut aussi estimer combien de secondes l’instrument gagne ou perd par jour.',
+          'Il faut distinguer les rôles du signal et du chronomètre. La boule communique à plusieurs navires le même instant tant qu’ils sont en vue de Greenwich. Une fois le port quitté, elle ne leur transmet plus rien : c’est le chronomètre embarqué qui conserve l’heure de référence. Une erreur non corrigée de ce dernier se répercute sur la longitude calculée, même si le navigateur détermine correctement l’heure solaire locale.'
+        ],
+        example: {
+          statement: 'Au signal de 13 h, un chronomètre indique 13 h 00 min 12 s. Exactement deux jours plus tard, il indique 13 h 00 min 18 s au même signal. Quelle est sa marche moyenne sur cet intervalle ?',
+          calculation: 'L’avance est passée de 12 à 18 secondes. Le gain supplémentaire est de 6 secondes en deux jours, soit 6 ÷ 2 = 3 secondes par jour.',
+          answer: 'Le chronomètre gagne en moyenne 3 secondes par jour. Au second contrôle, son avance totale est de 18 secondes : l’avance accumulée et la marche quotidienne sont deux grandeurs différentes.'
+        },
+        exercise: {
+          question: 'Une observatrice note seulement que son chronomètre avance de 12 secondes. Peut-elle en déduire combien il gagnera le lendemain ?',
+          answer: 'Non. Un seul contrôle fournit l’écart à un instant donné. Pour estimer une marche quotidienne, il faut connaître la variation de cet écart sur une durée connue.'
+        },
+        exercises: [
+          { question: 'Quel événement précis faut-il surveiller sur le mât ?', answer: 'Le début de la chute de la boule.' },
+          { question: 'Quel avantage le signal présente-t-il pour plusieurs bateaux à quai ?', answer: 'Tous les équipages qui le voient peuvent comparer leurs chronomètres au même instant de référence.' },
+          { question: 'À quelle erreur angulaire correspond une erreur de 4 secondes sur le temps de référence ?', answer: 'À 1 minute d’arc de longitude : 4 secondes de temps représentent un soixantième des 4 minutes de temps correspondant à 1°.' }
+        ],
+        sources: [
+          { title: 'Royal Museums Greenwich — Time ball : notice de l’objet et usage par les marins', url: 'https://www.rmg.co.uk/collections/objects/rmgc-object-247981' },
+          { title: 'Royal Museums Greenwich — The Greenwich Time Ball and one time for all', url: 'https://www.rmg.co.uk/stories/time/greenwich-time-ball-one-time-all' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-paris-prediction-neptune',
+      title: 'Paris, 1846 : prédire Neptune avant de l’identifier au télescope',
+      field: 'Observatoire de Paris · François Arago, Urbain Le Verrier et la mécanique céleste · 1846',
+      summary: 'Suivre le raisonnement qui mène d’écarts dans les positions d’Uranus à une direction de recherche pour une planète inconnue, sans confondre le calcul parisien et l’identification faite à Berlin.',
+      lesson: {
+        sections: [
+          'Les positions observées d’Uranus ne s’accordent pas entièrement avec celles que donnent les calculs tenant compte des planètes connues. François Arago, responsable de l’Observatoire de Paris, invite Urbain Le Verrier, alors à l’École polytechnique, à étudier le problème. Le point de départ n’est pas une image de Neptune, mais une série de résidus : pour chaque date, on compare la position mesurée d’Uranus à celle attendue et on examine comment l’écart évolue.',
+          'Le Verrier suppose qu’une planète plus lointaine exerce sur Uranus une attraction qui manque dans le calcul. Il aborde ainsi le problème à rebours : au lieu de partir d’une planète connue pour calculer son effet, il part des effets mesurés pour chercher où pourrait se trouver la planète. John Couch Adams mène en Angleterre des recherches indépendantes. C’est toutefois la direction communiquée par Le Verrier à Johann Gottfried Galle qui guide la recherche fructueuse à Berlin.',
+          'Dans la nuit du 23 au 24 septembre 1846, Galle identifie à Berlin le nouvel astre près de la direction prédite. Il faut donc préciser ce qui a été fait et où : le programme lancé par Arago et le calcul de Le Verrier relèvent de l’histoire scientifique parisienne ; la recherche au télescope qui aboutit à l’identification a lieu à Berlin. L’accord est remarquable parce que les observateurs examinent une région annoncée à l’avance, et non une position ajustée après la découverte.'
+        ],
+        example: {
+          statement: 'Dans un jeu de données fictif, le modèle place Uranus à 100° 00′ 00″ sur un axe angulaire et l’observation à 100° 00′ 12″. Si le résidu est défini comme « observé moins calculé », que vaut-il ?',
+          calculation: 'On soustrait les deux coordonnées prises sur le même axe et à la même date : 100° 00′ 12″ − 100° 00′ 00″ = +12″.',
+          answer: 'Le résidu vaut +12 secondes d’arc. Il décrit un écart ; pris isolément, il n’en identifie pas la cause.'
+        },
+        exercise: {
+          question: 'Pourquoi l’indication d’une région du ciel avant l’observation est-elle un test plus exigeant que l’affirmation selon laquelle une planète doit exister quelque part ?',
+          answer: 'Elle expose l’hypothèse à une vérification précise : les astronomes peuvent chercher un astre dans une direction déterminée et comparer sa position réelle à la prédiction.'
+        },
+        exercises: [
+          { question: 'Quelle planète connue fournit les observations de départ ?', answer: 'Uranus, dont les positions mesurées s’écartent des prévisions.' },
+          { question: 'Le Verrier dirigeait-il déjà l’Observatoire de Paris lors de la découverte de 1846 ?', answer: 'Non. Il succède à Arago à la direction en 1854.' },
+          { question: 'Pourquoi serait-il inexact d’écrire que Le Verrier a observé Neptune depuis Paris lors de son identification ?', answer: 'Le Verrier a calculé une direction de recherche. L’identification guidée par cette prédiction a été faite à Berlin par Galle.' }
+        ],
+        sources: [
+          { title: 'Observatoire de Paris – PSL — Les 170 ans de la découverte de Neptune', url: 'https://observatoiredeparis.psl.eu/les-170-ans-de-la-decouverte.html' },
+          { title: 'NASA Jet Propulsion Laboratory — Planetary Discovery Circumstances', url: 'https://ssd.jpl.nasa.gov/planets/discovery.html' },
+          { title: 'NASA — Astronomers Discover Neptune, the Eighth Planet', url: 'https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-greenwich-cercle-airy',
+      title: 'Greenwich, 1851 : mesurer une étoile au moment où elle franchit un fil',
+      field: 'Observatoire royal de Greenwich · Cercle méridien de George Biddell Airy · À partir de 1851',
+      summary: 'Reconstituer une observation au cercle méridien : l’astronome combine un instant de passage et une lecture angulaire pour situer un astre.',
+      lesson: {
+        sections: [
+          'Le cercle méridien conçu par George Biddell Airy sert pour la première fois à une observation le 4 janvier 1851. Contrairement à un télescope que l’on oriente librement pour suivre un astre, sa lunette bascule dans le plan du méridien. Cette contrainte fait sa force : pour chaque étoile, l’astronome observe le franchissement du même plan. Il prépare le pointage en hauteur et attend que la rotation terrestre amène l’étoile dans le champ.',
+          'Dans l’oculaire, l’observateur voit l’image de l’étoile franchir des fils qui servent de repères. Il enregistre les instants des passages et lit l’angle de la lunette sur un cercle gradué. L’heure du passage, rapportée au temps sidéral local, renseigne sur l’ascension droite de l’étoile. La lecture angulaire, combinée à la latitude de l’observatoire et aux corrections d’observation, permet d’obtenir sa déclinaison. Deux lectures de nature différente fournissent ainsi les deux coordonnées recherchées.',
+          'Le raisonnement peut aussi être inversé. Si les coordonnées d’une étoile de référence sont déjà bien connues, son heure prévue de passage permet de contrôler l’horloge. En revanche, si l’étoile passe tard par rapport à la prévision, cette seule constatation ne suffit pas à accuser l’horloge : une position de catalogue imparfaite ou un défaut d’alignement peut aussi intervenir. Observer plusieurs étoiles aide à distinguer un décalage commun d’un écart propre à une seule étoile.'
+        ],
+        example: {
+          statement: 'Le passage supérieur d’une étoile de référence est prévu à 08 h 10 min 00 s en temps sidéral local. Au passage, la pendule sidérale indique 08 h 10 min 02 s. En supposant négligeables les autres erreurs, quelle correction faut-il appliquer à la pendule ?',
+          calculation: 'Correction à ajouter à la lecture = heure de référence − heure indiquée = −2 secondes.',
+          answer: 'La pendule avance de 2 secondes sidérales. Il faut retrancher 2 secondes à sa lecture, et non en ajouter.'
+        },
+        exercise: {
+          question: 'Pourquoi le cercle méridien peut-il être utile sans suivre une étoile pendant toute la nuit ?',
+          answer: 'La mesure recherchée porte sur un événement bien défini : le franchissement du méridien. L’instant et la direction de ce passage suffisent, avec les références et corrections nécessaires, à déterminer sa position.'
+        },
+        exercises: [
+          { question: 'Qui a conçu le cercle méridien entré en service en 1851 ?', answer: 'George Biddell Airy, alors Astronomer Royal.' },
+          { question: 'Quelle lecture manquerait-on en enregistrant seulement l’heure de passage ?', answer: 'La lecture angulaire de la direction de la lunette, nécessaire pour déterminer la déclinaison.' },
+          { question: 'Pourquoi préciser que la pendule de l’exemple est sidérale ?', answer: 'Le passage des étoiles se rapporte au temps sidéral local. Une heure civile ou solaire ne peut pas lui être substituée sans conversion.' }
+        ],
+        sources: [
+          { title: 'Royal Museums Greenwich — Airy Transit Circle telescope : instrument et mode d’observation', url: 'https://www.rmg.co.uk/royal-observatory/attractions/airy-transit-circle-telescope' },
+          { title: 'Royal Museums Greenwich — Airy’s Transit Circle and the dawn of the Universal Day', url: 'https://www.rmg.co.uk/stories/time/airys-transit-circle-dawn-universal-day' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-greenwich-meridien-international',
+      title: 'Greenwich, 1884 : pourquoi le zéro des longitudes passe-t-il par un observatoire ?',
+      field: 'Observatoire royal de Greenwich · Conférence internationale du méridien de Washington · 1884',
+      summary: 'Lire les décisions de 1884 en distinguant le choix du méridien initial, la définition du jour universel et la liberté de conserver des heures locales.',
+      lesson: {
+        sections: [
+          'En octobre 1884, les délégués réunis à Washington examinent une difficulté que l’on rencontre immédiatement en comparant deux cartes anciennes : une longitude de 10° est n’est intelligible que si l’on sait à l’est de quel méridien elle se trouve. La conférence recommande aux gouvernements de prendre pour origine le méridien passant par le centre de l’instrument des passages de Greenwich, le cercle d’Airy. La résolution désigne donc une ligne matérialisée par un instrument déterminé, et non vaguement la ville de Londres.',
+          'Une autre résolution propose de compter les longitudes jusqu’à 180° de part et d’autre de cette origine, positivement vers l’est et négativement vers l’ouest. La conférence propose aussi un jour universel fondé sur le jour solaire moyen, commençant à minuit moyen au méridien initial et compté de 0 à 24 heures. Ces décisions sont liées mais distinctes : la première donne un zéro à une coordonnée géographique ; la seconde donne un début commun à un décompte du temps.',
+          'Le texte préserve expressément l’usage des heures locales ou d’autres heures de référence lorsqu’elles conviennent. Il serait donc inexact de dire que la conférence a obligé toutes les horloges du monde à afficher l’heure de Greenwich. La comparaison avec Paris éclaire la portée du changement : le méridien parisien reste une direction d’observation parfaitement valable après 1884. Ce qui change, pour deux utilisateurs adoptant la recommandation, c’est qu’ils n’ont plus à convertir leurs longitudes entre deux origines nationales.'
+        ],
+        example: {
+          statement: 'Deux cartes utilisent déjà le méridien recommandé en 1884. L’une indique un phare à 4° ouest ; l’autre donne sa longitude sous la forme −4°. Leurs auteurs se contredisent-ils ?',
+          calculation: 'Dans la convention recommandée, l’est porte le signe positif et l’ouest le signe négatif. La valeur 4° ouest se traduit donc par −4°.',
+          answer: 'Non. Les deux écritures désignent la même longitude. Elles ne suffisent toutefois pas à situer le phare : il faut aussi sa latitude.'
+        },
+        exercise: {
+          question: 'Un pays utilise Greenwich comme origine sur ses cartes mais garde une heure civile différente de celle de Greenwich. Est-ce contraire aux résolutions de 1884 ?',
+          answer: 'Non. Adopter une origine commune des longitudes n’impose pas d’afficher partout la même heure civile. La résolution sur le jour universel laisse place aux autres usages horaires.'
+        },
+        exercises: [
+          { question: 'Où se tient la conférence qui recommande le méridien de Greenwich ?', answer: 'À Washington, aux États-Unis, en octobre 1884 ; elle ne se tient pas à Greenwich.' },
+          { question: 'Pourquoi nommer un instrument dans une résolution géographique ?', answer: 'Son centre et son plan d’observation désignent sans ambiguïté le méridien astronomique historique choisi comme origine.' },
+          { question: 'Quel contraste résume les histoires de Paris en 1667 et de Greenwich en 1884 ?', answer: 'À Paris, on détermine une direction astronomique pour orienter un observatoire. À Washington, on choisit par convention le méridien déjà matérialisé à Greenwich pour donner aux longitudes une origine commune.' }
+        ],
+        sources: [
+          { title: 'University of California Observatories, Lick Observatory — Actes numérisés de la conférence internationale du méridien de 1884', url: 'https://www.ucolick.org/~sla/leapsecs/scans-meridian.html' },
+          { title: 'Royal Museums Greenwich — Le cercle d’Airy et l’origine historique des longitudes', url: 'https://www.rmg.co.uk/stories/time/airys-transit-circle-dawn-universal-day' }
+        ]
+      }
+    }
+  ]
+},
 ]
