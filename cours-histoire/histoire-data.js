@@ -13755,330 +13755,256 @@ sortYear: -3200,
   ]
 },
 
+
 {
-  id: 'histoire-monuments-egypte-antique',
-  sortYear: -2667,
-  title: 'Les Monuments de l\'Egypte Antique',
-  note: 'Dix chapitres suivent les monuments depuis la pyramide de Djéser jusqu’aux sanctuaires de Philae et d’Edfou. Le tri prend pour repère 2667 av. J.-C., début approximatif du règne de Djéser selon la notice du ministère égyptien consacrée à son complexe, et non année certaine de fondation. Pour les sites bâtis sous plusieurs dynasties, la date d’un édifice est distinguée de celle du site. Les exercices s’appuient sur des indices que l’on peut examiner : une pente, un plan, un journal de chantier, un relief ou une inscription datée.',
+  id: 'histoire-indus',
+  sortYear: -5200,
+  title: 'Histoire de l’Indus : les premiers peuplements néolithiques',
+  note: 'Six chapitres sur les premières communautés agricoles des marges occidentales du bassin de l’Indus, étudiées à partir des fouilles de Mehrgarh, au Pakistan. Le repère de classement de 5200 av. J.-C. correspond à la borne ancienne arrondie de l’intervalle proposé en 2025 pour le début du cimetière néolithique sans poterie de Mehrgarh. Ce n’est ni une année de fondation certaine, ni la date du premier peuplement humain de la région.',
   chapters: [
     {
-      id: 'histoire-saqqara-djeser',
-      title: 'Saqqara : comment le tombeau de Djéser est devenu une pyramide',
-      field: 'Architecture funéraire · Ancien Empire · IIIe dynastie · XXVIIe siècle av. J.-C.',
-      summary: 'Lire le complexe de Djéser en coupe pour distinguer les étapes du chantier, la silhouette à six degrés et l’emplacement de la sépulture.',
+      id: 'histoire-mehrgarh-chronologie',
+      title: 'Mehrgarh : situer le village et dater ses premiers niveaux',
+      field: 'Archéologie du Baloutchistan · Plaine de Kachi et passage du Bolan',
+      summary: 'Situer Mehrgarh par rapport au fleuve Indus et comprendre pourquoi la datation de sépultures a changé la chronologie du site sans changer l’ordre de ses couches.',
       lesson: {
         sections: [
-          'À Saqqara, le tombeau du roi Netjerikhet, plus connu sous le nom de Djéser, n’a pas été commencé sous la forme que nous lui connaissons. Le premier état reprenait le principe du mastaba : une construction basse, à sommet plat, élevée au-dessus d’une sépulture. Des agrandissements successifs ont abouti à six degrés dont la largeur diminue vers le sommet. Les six degrés que l’on peut compter sur une vue extérieure décrivent donc la forme achevée ; ils ne constituent pas à eux seuls le calendrier des travaux.',
-          'La chambre funéraire ne se trouve pas dans le degré inférieur. Elle est aménagée au fond d’un puits central, à environ 28 mètres sous la surface. Une coupe du monument permet de réunir deux ouvrages qu’une photographie sépare mal : au-dessus du sol, la masse de pierre qui signale la tombe ; au-dessous, le puits et les espaces creusés pour la sépulture royale. Prendre le niveau du sol comme repère évite de confondre hauteur construite et profondeur excavée.',
-          'La pyramide fait partie d’un ensemble clos qui comprend des cours et des constructions rituelles. La cour de la fête-Sed renvoie au jubilé de renouvellement du pouvoir royal. Sa présence change la lecture du site : le programme ne prévoyait pas seulement un endroit où déposer le corps de Djéser, mais aussi des lieux où représenter la continuité de sa fonction royale. Le plan de l’ensemble répond ainsi à une question que la seule silhouette de la pyramide laisse ouverte : que devait-il advenir du roi après son inhumation ?'
+          'Mehrgarh ne se trouve pas sur la rive de l’Indus. Le site occupe la plaine de Kachi, au Baloutchistan pakistanais, au pied du passage du Bolan. À cet endroit, les voies qui traversent les reliefs du Baloutchistan débouchent vers les plaines de l’est. Cette position explique pourquoi un village de piémont compte dans l’histoire du bassin de l’Indus : il renseigne sur des communautés établies à sa marge occidentale, dans un milieu distinct de celui des futures villes de la plaine fluviale.',
+          'Les fouilles ont mis au jour des bâtiments et des sépultures qui ne sont pas tous contemporains. Pour les ordonner, les archéologues examinent leurs contacts : un mur posé sur un sol lui est postérieur ; une tombe creusée à travers ce sol est, elle aussi, plus récente que lui. Cette lecture, appelée stratigraphie, donne un ordre relatif. Elle ne dit pas si deux aménagements successifs sont séparés par dix ans ou par trois siècles.',
+          'En 2025, une équipe a combiné les datations au radiocarbone de l’émail dentaire humain provenant de 23 sépultures avec leur ordre stratigraphique. Son modèle situe le début du cimetière sans poterie entre environ 5200 et 4900 av. J.-C. et estime sa durée d’utilisation à deux à cinq siècles. Des chronologies antérieures faisaient remonter le début du Néolithique local jusqu’aux environs de 8000 av. J.-C. La révision porte sur l’âge et la durée des occupations : elle n’efface ni les bâtiments observés ni leur succession.'
         ],
         example: {
-          statement: 'Sur une coupe, le sol vaut 0 m. Un élève place la chambre funéraire à +28 m parce qu’il l’imagine au milieu des degrés. Où doit-il la reporter ?',
-          calculation: 'Les 28 m mesurent la profondeur du puits à partir du sol. Une profondeur se reporte sous la ligne de référence, et non au-dessus.',
-          answer: 'Il doit placer la chambre vers −28 m, sous la pyramide. Les degrés appartiennent à la construction en élévation.'
+          statement: 'Une frise place la fondation du village en 5200 av. J.-C. exactement, en citant les datations du cimetière. Comment corriger sa légende ?',
+          calculation: 'Identifier d’abord ce qui a été daté : des individus inhumés. Distinguer ensuite le résultat du modèle, qui est un intervalle, de la borne ancienne retenue pour classer la branche.',
+          answer: 'Écrire : « Début estimé de l’utilisation du cimetière sans poterie de Mehrgarh : entre environ 5200 et 4900 av. J.-C. » La première maison n’a pas été datée à l’année près.'
         },
         exercise: {
-          question: 'Pourquoi un plan de l’enceinte et une coupe de la pyramide sont-ils complémentaires ?',
-          answer: 'Le plan situe les cours rituelles par rapport à la pyramide ; la coupe situe la chambre funéraire par rapport au sol. Ensemble, ils montrent comment le complexe réunit sépulture et affirmation du pouvoir royal.'
+          question: 'Une tombe traverse un ancien sol, mais son fond se trouve plus bas que ce sol. Lequel est le plus ancien ?',
+          answer: 'Le sol est plus ancien : il existait déjà lorsqu’on a creusé la tombe. La profondeur seule donnerait ici une réponse trompeuse.'
         },
         exercises: [
-          { question: 'Quel caractère du mastaba permet de le distinguer de la pyramide achevée de Djéser ?', answer: 'Le mastaba présente une partie supérieure plate et basse ; la pyramide achevée superpose six degrés de largeur décroissante.' },
-          { question: 'Compter six degrés suffit-il à identifier six campagnes de travaux ?', answer: 'Non. Le nombre de degrés décrit le profil final. Pour distinguer les états de construction, il faut aussi étudier les agrandissements de la maçonnerie.' },
-          { question: 'Que commémorait la fête-Sed évoquée dans le complexe ?', answer: 'Le renouvellement de la puissance royale lors d’un jubilé.' }
+          {
+            question: 'Dans quelle plaine se trouve Mehrgarh ?',
+            answer: 'Dans la plaine de Kachi, au pied du passage du Bolan, à l’ouest du fleuve Indus.'
+          },
+          {
+            question: 'Quel matériau humain a servi à la révision chronologique publiée en 2025 ?',
+            answer: 'L’émail dentaire d’individus provenant de 23 sépultures néolithiques.'
+          },
+          {
+            question: 'La fourchette 5200–4900 av. J.-C. représente-t-elle toute la durée d’utilisation du cimetière ?',
+            answer: 'Non. Elle concerne son début estimé. La durée d’utilisation est un résultat distinct du modèle.'
+          }
         ],
         sources: [
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — The Step Pyramid Complex of Djoser', url: 'https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — A Virtual Tour through the Step Pyramid Complex of Djoser', url: 'https://egymonuments.gov.eg/en/news/a-virtual-tour-through-the-step-pyramid-complex-of-djoser' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Old Kingdom', url: 'https://egymonuments.gov.eg/en/historical-periods/old-kingdom' }
+          { title: 'Scientific Reports, 2025 — New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley', url: 'https://www.nature.com/articles/s41598-025-92621-5' },
+          { title: 'Mehrgarh: Neolithic Period, Seasons 1997–2000 — monographie de fouille, notice de la Harvard University', url: 'https://whitelevy.fas.harvard.edu/publications/mehrgarh-neolithic-period-seasons-1997-2000' },
+          { title: 'Jean-François Jarrige — The Early Architectural Traditions of Greater Indus as Seen from Mehrgarh, Baluchistan', url: 'https://www.jstor.org/stable/42620470' }
         ]
       }
     },
     {
-      id: 'histoire-dahchour-snefrou',
-      title: 'Dahchour : deux pyramides de Snéfrou, deux profils différents',
-      field: 'Architecture et matériaux · Ancien Empire · IVe dynastie',
-      summary: 'Comparer la pyramide rhomboïdale et la pyramide rouge à partir de trois indices : la pente des faces, la couverture des chambres et les pierres du parement.',
+      id: 'histoire-maisons-de-terre',
+      title: 'Habiter en briques de terre avant la poterie',
+      field: 'Architecture domestique · Mehrgarh, période I',
+      summary: 'Lire les plans, les foyers et les enduits pour comprendre comment les habitants construisaient et occupaient leurs maisons.',
       lesson: {
         sections: [
-          'À Dahchour, deux pyramides élevées sous Snéfrou permettent de comparer des choix de construction sans changer de règne. Sur la pyramide dite rhomboïdale, chaque face présente une rupture de pente : mesurée par rapport à l’horizontale, l’inclinaison passe d’environ 55° dans la partie basse à environ 43° dans la partie haute. Cette rupture est observable. L’explication selon laquelle les bâtisseurs ont voulu limiter les contraintes sur l’ouvrage est une interprétation technique : elle ne se lit pas sur la pierre de la même manière que l’angle.',
-          'Le profil extérieur ne révèle pas l’organisation intérieure. La pyramide rhomboïdale possède deux entrées, l’une au nord et l’autre à l’ouest, qui desservent des chambres à des niveaux différents. Leurs couvertures illustrent l’encorbellement : chaque assise de pierre avance au-delà de celle qu’elle surmonte, de sorte que l’ouverture à couvrir se rétrécit vers le haut. Vu de l’intérieur, le plafond évoque un escalier inversé ; il ne reproduit pas la pente de la face extérieure.',
-          'Plus au nord, la pyramide rouge présente des faces à pente continue. Son nom est un indice sur son état actuel, pas une description fidèle de son aspect neuf : le calcaire rougeâtre du noyau est devenu visible avec la disparition d’une grande partie du parement extérieur en calcaire clair. Il faut donc distinguer deux comparaisons : celle des profils, qui oppose une pente brisée à une pente continue, et celle des surfaces, dont l’apparence a changé depuis l’Antiquité.'
+          'Durant la période I, dite acéramique, les habitants utilisent la terre pour bâtir, alors que la vaisselle en poterie n’est pas attestée dans les niveaux qui définissent cette phase. Les murs sont montés en briques de terre crue, c’est-à-dire séchées sans cuisson. La distinction est importante : savoir choisir une terre, la façonner en briques et assembler un mur ne suppose pas que l’on fabrique aussi des récipients cuits.',
+          'Dans le secteur de fouille appelé MR3 Nord, les relevés montrent des constructions à deux, quatre ou six pièces. Pour certaines, les archéologues ont pu dessiner un plan ; pour d’autres, ils ont aussi documenté les surfaces que voyaient les occupants. Un fragment d’enduit porte ainsi des lignes rouges et des points rouges et noirs. Le plan indique comment on avait divisé l’espace ; l’enduit révèle un travail de finition que le tracé des murs, à lui seul, laisserait ignorer.',
+          'Les reconstructions superposées permettent de suivre plusieurs états du village. Il faut donc restituer chaque bâtiment avec les installations de son propre niveau, plutôt que de réunir sur un seul plan toutes les découvertes du secteur. Un foyer à galets renseigne sur l’usage du feu à un endroit précis. En revanche, compter les pièces ne suffit ni pour compter les habitants ni pour décider que chaque compartiment servait de chambre ou de réserve.'
         ],
         example: {
-          statement: 'Un relevé simplifié donne 55° pour la partie basse de la pyramide rhomboïdale et 43° pour la partie haute. Laquelle est la plus raide ?',
-          calculation: 'Les deux angles sont mesurés depuis la même horizontale. Le plus grand correspond à la pente la plus raide ; leur écart vaut environ 55° − 43° = 12°.',
-          answer: 'La partie basse est la plus raide. L’écart d’environ 12° décrit le changement de profil, mais ne prouve pas à lui seul pourquoi il a été décidé.'
+          statement: 'Un dessin de fouille montre un bâtiment de quatre pièces au-dessus des vestiges d’un bâtiment de deux pièces. Peut-on restituer une maison de six pièces ?',
+          calculation: 'Vérifier si les cloisons appartiennent au même sol d’occupation. Ici, la superposition établit que les deux plans correspondent à des états successifs.',
+          answer: 'Non. Il faut restituer deux bâtiments successifs. Additionner leurs pièces créerait une maison qui n’a pas été observée.'
         },
         exercise: {
-          question: 'Une restitution colore en rouge toute la surface extérieure de la pyramide rouge au temps de Snéfrou. Quelle correction apporter ?',
-          answer: 'Il faut distinguer le noyau rougeâtre du parement clair qui le recouvrait. La couleur des pierres exposées aujourd’hui ne suffit pas pour restituer celle du monument achevé.'
+          question: 'Que nous apprend l’enduit à lignes et à points que ne nous apprend pas le plan de la maison ?',
+          answer: 'Il montre qu’une surface murale avait reçu un décor coloré. Le plan renseigne sur les divisions de la maison, mais ne conserve pas à lui seul l’apparence des murs.'
         },
         exercises: [
-          { question: 'Quel indice extérieur identifie la pyramide rhomboïdale ?', answer: 'Une même face présente deux inclinaisons, la partie supérieure étant moins raide que la partie inférieure.' },
-          { question: 'Sur quelles faces se trouvent ses deux entrées ?', answer: 'Sur les faces nord et ouest.' },
-          { question: 'Comment reconnaître une couverture en encorbellement sur une coupe ?', answer: 'Les assises opposées avancent progressivement l’une vers l’autre, ce qui réduit la largeur de l’ouverture au-dessus de la chambre.' }
+          {
+            question: 'Pourquoi une brique de terre crue ne contredit-elle pas le terme « acéramique » ?',
+            answer: 'Parce que ce terme décrit ici une phase sans vaisselle en poterie attestée, et non une phase sans emploi de la terre.'
+          },
+          {
+            question: 'Quel indice est le plus utile pour situer une activité liée au feu : la taille d’une pièce ou un foyer en place ?',
+            answer: 'Le foyer en place, car il localise une installation effectivement destinée à recevoir du feu.'
+          },
+          {
+            question: 'Un bâtiment de quatre pièces indique-t-il que quatre familles y vivaient ?',
+            answer: 'Non. Le nombre de pièces décrit le cloisonnement ; il ne donne pas la composition du groupe qui utilisait le bâtiment.'
+          }
         ],
         sources: [
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — The Bent Pyramid', url: 'https://egymonuments.gov.eg/en/monuments/the-bent-pyramid' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — The Red Pyramid', url: 'https://egymonuments.gov.eg/en/monuments/the-red-pyramid' }
+          { title: 'Jean-François Jarrige — Mehrgarh Neolithic, figures 6 à 9 : plans, enduit peint et foyer', url: 'https://www.academia.edu/4648302/Mehrgarh_Neolithic_Mehrgarh_Neolithic_Mehrgarh_Neolithic_Mehrgarh_Neolithic_Mehrgarh_Neolithic' },
+          { title: 'Jean-François Jarrige — The Early Architectural Traditions of Greater Indus as Seen from Mehrgarh, Baluchistan', url: 'https://www.jstor.org/stable/42620470' },
+          { title: 'Mehrgarh: Neolithic Period, Seasons 1997–2000 — monographie des fouilles du village acéramique', url: 'https://whitelevy.fas.harvard.edu/publications/mehrgarh-neolithic-period-seasons-1997-2000' }
         ]
       }
     },
     {
-      id: 'histoire-gizeh-kheops',
-      title: 'Gizeh : suivre une cargaison de calcaire jusqu’au chantier de Khéops',
-      field: 'Archéologie des chantiers · Ancien Empire · IVe dynastie · XXVIe siècle av. J.-C.',
-      summary: 'Relier la maçonnerie de la Grande Pyramide au journal de Merer pour déterminer quelle partie de l’approvisionnement est effectivement documentée.',
+      id: 'histoire-cereales-et-troupeaux',
+      title: 'Se nourrir : les céréales, les troupeaux et le gibier',
+      field: 'Archéobotanique et archéozoologie · Économie villageoise',
+      summary: 'Reconstituer une économie associant cultures, élevage et chasse à partir de deux archives très différentes : les empreintes de végétaux et les ossements animaux.',
       lesson: {
         sections: [
-          'Les trois grandes pyramides du plateau de Gizeh appartiennent à trois rois distincts : Khéops, Khéphren et Mykérinos. Celle de Khéops, appelée Grande Pyramide, atteignait à l’origine environ 146,5 mètres. Son noyau est principalement constitué de calcaire local, tandis que ses faces étaient revêtues d’un calcaire fin de Tourah. Pour comprendre le chantier, il faut donc suivre plusieurs circuits d’approvisionnement : l’origine des pierres d’une surface ne donne pas celle de toute la masse du bâtiment.',
-          'Des papyrus découverts au Ouadi el-Jarf, sur la côte de la mer Rouge, apportent un témoignage contemporain du règne de Khéops. Le journal de l’inspecteur Merer consigne les activités d’une équipe qui transporte par bateau des blocs de calcaire des carrières de Tourah vers Akhet-Khoufou, le complexe de Khéops à Gizeh. Le lieu de découverte des archives et l’itinéraire qu’elles documentent sont différents : rien n’oblige à faire passer les blocs de Tourah par la mer Rouge.',
-          'La précision du journal tient à ce qu’il enregistre des tâches et des déplacements, non à ce qu’il expliquerait toute la pyramide. Il permet d’identifier une équipe, un matériau et une destination. En revanche, il ne décrit pas le dispositif qui a hissé chaque bloc jusqu’à son assise définitive. Le transport fluvial est ici documenté par un texte ; les procédés d’élévation restent une question distincte, à examiner avec d’autres indices.'
+          'À Mehrgarh, une partie de l’histoire agricole se lit dans les murs. Les méthodes habituelles de récupération des restes végétaux par flottation ayant donné de mauvais résultats, Lorenzo Costantini a examiné les briques de terre. Des végétaux pris dans la terre fraîche y avaient laissé leur empreinte. L’identification d’orge et de blé repose ainsi, pour une part, sur des formes conservées en creux, même lorsque le grain ou le fragment d’épi lui-même a disparu.',
+          'Ces empreintes ne constituent pas un inventaire du garde-manger. Pour laisser une trace dans une brique, un fragment végétal devait d’abord entrer dans la terre de construction ; pour être compté, il fallait ensuite que son empreinte soit conservée, retrouvée et reconnaissable. Une plante abondante dans les briques n’occupait donc pas nécessairement une place équivalente dans les repas. L’archéobotanique permet ici de reconnaître des céréales bien plus sûrement que de calculer la ration quotidienne d’un habitant.',
+          'Les ossements apportent une autre partie de la réponse. À côté des animaux associés à l’élevage, notamment les chèvres, les moutons et les bovins, les fouilles ont livré des restes de faune sauvage, dont la gazelle. Le développement d’une économie agricole ne signifie donc pas que le gibier ait disparu des ressources du village. Pour suivre les changements, les archéozoologues comparent des assemblages issus de niveaux successifs : un os de chèvre isolé ne suffit pas à montrer comment tout un troupeau était géré.'
         ],
         example: {
-          statement: 'Une carte relie Tourah au Ouadi el-Jarf, puis le Ouadi el-Jarf à Gizeh. Son auteur affirme avoir reproduit le trajet des blocs en suivant le journal de Merer.',
-          calculation: 'Attribuer à chaque lieu son rôle : Tourah est le lieu de chargement du calcaire, Gizeh la destination du transport décrit et le Ouadi el-Jarf le lieu de découverte des papyrus.',
-          answer: 'Il faut tracer le transport documenté de Tourah vers Gizeh et signaler séparément le point de découverte des archives. Le détour par la mer Rouge n’est pas établi.'
+          statement: 'Une brique présente une empreinte d’orge. Deux légendes sont proposées : « Présence d’orge attestée » et « L’orge fournissait la moitié des repas ». Laquelle retenir ?',
+          calculation: 'L’empreinte identifie un végétal entré dans la terre de construction. Elle ne mesure ni le volume récolté ni les quantités consommées.',
+          answer: 'Retenir « Présence d’orge attestée ». La seconde légende introduit une proportion alimentaire que la brique ne permet pas de calculer.'
         },
         exercise: {
-          question: 'Pourquoi « Merer décrit le transport de calcaire vers le chantier » est-il plus exact que « Merer explique comment la Grande Pyramide a été construite » ?',
-          answer: 'La première proposition précise l’opération attestée. La seconde englobe aussi la taille, le levage et la mise en place des blocs, que ce journal ne décrit pas dans leur ensemble.'
+          question: 'Comment expliquer la présence d’ossements de gazelle dans un village qui pratiquait déjà l’élevage ?',
+          answer: 'L’élevage et l’exploitation du gibier pouvaient coexister. Le passage à une économie agricole n’imposait pas l’abandon immédiat de la chasse.'
         },
         exercises: [
-          { question: 'Quelle différence de provenance observe-t-on entre le noyau et le parement calcaire ?', answer: 'Le noyau emploie principalement du calcaire local ; le calcaire fin du parement provenait de Tourah.' },
-          { question: 'À quel état du monument correspond la hauteur de 146,5 mètres ?', answer: 'À la hauteur originelle estimée de la pyramide de Khéops, et non à une mesure de son sommet actuel.' },
-          { question: 'Le témoignage d’une équipe permet-il de calculer l’effectif total du chantier ?', answer: 'Non. Il faudrait également savoir combien d’équipes travaillaient, à quelles tâches et pendant quelles périodes.' }
+          {
+            question: 'Quelles céréales sont notamment reconnues grâce aux empreintes de Mehrgarh ?',
+            answer: 'L’orge et le blé.'
+          },
+          {
+            question: 'Pourquoi examiner les briques lorsque la flottation fournit peu de restes ?',
+            answer: 'La brique peut conserver la forme d’un végétal disparu, tandis que la flottation vise à récupérer des restes matériels présents dans le sédiment.'
+          },
+          {
+            question: 'Pourquoi ne pas mélanger les ossements de tous les niveaux pour étudier l’évolution de l’élevage ?',
+            answer: 'Le mélange effacerait la succession des assemblages. On pourrait dresser une liste d’animaux, mais plus suivre les changements dans le temps.'
+          }
         ],
         sources: [
-          { title: 'Institut français d’archéologie orientale — Pierre Tallet, Les papyrus de la mer Rouge I : le journal de Merer', url: 'https://www.ifao.egnet.net/uploads/publications/divers/MIFAO136_ann_01.pdf' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — The Great Pyramid', url: 'https://egymonuments.gov.eg/en/monuments/the-great-pyramid/' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Giza Plateau', url: 'https://egymonuments.gov.eg/archaeological-sites/giza-plateau/' }
+          { title: 'Lorenzo Costantini — The Beginning of Agriculture in the Kachi Plain: The Evidence of Mehrgarh, eHRAF Archaeology, Yale University', url: 'https://ehrafarchaeology.yale.edu/document?id=aq40-001' },
+          { title: 'Rapports de fouille de Mehrgarh — données néolithiques sur les céréales et la faune, eHRAF Archaeology, Yale University', url: 'https://ehrafarchaeology.yale.edu/document?id=aq40-002' },
+          { title: 'Jean-François Jarrige — Mehrgarh Neolithic, figures 10 et 11 : empreintes de céréales et restes de faune', url: 'https://www.academia.edu/4648302/Mehrgarh_Neolithic_Mehrgarh_Neolithic_Mehrgarh_Neolithic_Mehrgarh_Neolithic_Mehrgarh_Neolithic' }
         ]
       }
     },
     {
-      id: 'histoire-deir-el-bahari-montouhotep',
-      title: 'Deir el-Bahari : le tombeau et le temple de Montouhotep II',
-      field: 'Architecture funéraire thébaine · Moyen Empire · XIe dynastie · Vers 2050–2000 av. J.-C.',
-      summary: 'Restituer le parcours d’un complexe à terrasses, identifier les personnes auxquelles il était consacré et reconnaître la partie du monument dont la forme reste discutée.',
+      id: 'histoire-perles-et-circulations',
+      title: 'Une perle, un fil, un coquillage : les matières qui circulent',
+      field: 'Techniques artisanales · Fibres végétales, cuivre et coquillages',
+      summary: 'Suivre un fil de coton conservé dans une perle et des coquillages retrouvés loin de la mer pour distinguer matériau, lieu de fabrication et trajet d’un objet.',
       lesson: {
         sections: [
-          'Sur la rive occidentale de Thèbes, Montouhotep II fit établir son complexe au pied du cirque de falaises de Deir el-Bahari. Depuis le jardin situé à l’avant, on apercevait des terrasses à colonnades ; une large rampe axiale permettait de gagner la plateforme supérieure. Plus à l’ouest, vers la montagne, se succédaient une cour et une salle à colonnes. Le visiteur antique ne découvrait donc pas une façade isolée : l’architecture le faisait changer de niveau et de rapport à la falaise.',
-          'Le complexe associait la sépulture du roi au temple de son culte funéraire. Des femmes de l’entourage royal y disposaient aussi d’aménagements propres. Un fragment de la chapelle de la reine Henhenet, conservé au Metropolitan Museum of Art, en donne un exemple nommé. Ce vestige conduit à nuancer l’expression « monument de Montouhotep » : elle identifie le souverain autour duquel le programme était organisé, non l’unique personne dont on y entretenait la mémoire.',
-          'La restitution de la partie centrale est plus incertaine que celle de la rampe ou des terrasses. Les spécialistes s’accordent sur la présence d’un massif central, mais divergent sur son couronnement, parfois restitué sous la forme d’une pyramide. Un dessin qui complète le sommet fait donc un choix. Dans une maquette pédagogique, représenter ce couronnement par une pièce amovible permettrait de comparer les hypothèses sans donner à la partie disparue le même statut qu’aux vestiges observés.'
+          'Une petite perle en cuivre provenant d’une sépulture néolithique de Mehrgarh a conservé un matériau bien plus fragile que le métal : des fils. Leur minéralisation au contact du cuivre en a préservé des caractères observables. Les chercheurs les ont examinés en microscopie optique puis électronique et ont identifié des fibres de coton, du genre Gossypium. La découverte tient à cette association particulière : en étudiant un objet métallique, on a retrouvé la trace d’un travail des fibres végétales.',
+          'Le résultat porte sur le fil, pas sur un vêtement entier. Il établit que du coton avait été transformé en fil et que ce fil se trouvait associé à la perle. Il ne donne ni la forme d’une étoffe, ni l’emplacement d’un champ de cotonniers, ni le statut sauvage ou domestiqué de la plante utilisée. Il faut également distinguer la découverte matérielle de sa datation : l’article sur les fibres est antérieur à la révision de 2025 de la chronologie du cimetière.',
+          'Les objets en coquillage étudiés par J. Mark Kenoyer posent une question de distance. Lorsqu’une espèce marine est identifiée dans un site de l’intérieur, sa présence relie deux milieux : celui où vivait le mollusque et celui où la coquille a été déposée. Entre les deux, plusieurs histoires restent possibles. Une coquille brute a pu circuler avant d’être façonnée, ou une parure déjà terminée a pu changer de mains. Pour situer la fabrication, des chutes de découpe ou des ébauches sont plus instructives que le seul objet fini.'
         ],
         example: {
-          statement: 'Deux restitutions montrent les mêmes terrasses, mais une seule ajoute une pyramide centrale. Se contredisent-elles sur tout le monument ?',
-          calculation: 'Comparer les dessins élément par élément : les terrasses et la plateforme sont communes ; la différence porte sur la forme donnée au sommet disparu.',
-          answer: 'Le désaccord est localisé au couronnement. Il n’annule pas les observations qui permettent de restituer le parcours par la rampe et les terrasses.'
+          statement: 'Une perle en coquillage marin est découverte à Mehrgarh. Peut-on en conclure que la personne qui la portait avait voyagé jusqu’à la côte ?',
+          calculation: 'Séparer le déplacement certain de la matière et le déplacement supposé de son propriétaire. La perle a pu être transmise par des intermédiaires.',
+          answer: 'Non. Le coquillage a quitté son milieu marin, mais son trajet ne constitue pas la biographie de la personne qui l’a porté.'
         },
         exercise: {
-          question: 'Quel objet choisir pour montrer que le complexe ne concernait pas seulement le roi, et pourquoi ?',
-          answer: 'Un fragment de la chapelle de Henhenet : il rattache une reine identifiée à un aménagement funéraire précis du complexe.'
+          question: 'Pourquoi la perle en cuivre constitue-t-elle aussi une source pour l’histoire des textiles ?',
+          answer: 'La minéralisation a conservé des fils associés à la perle. Leur observation microscopique a permis d’identifier le coton malgré la fragilité habituelle des fibres.'
         },
         exercises: [
-          { question: 'Quel élément réglait la montée vers la plateforme du temple ?', answer: 'Une large rampe disposée dans l’axe du parcours.' },
-          { question: 'Quelles fonctions faut-il conserver dans une légende consacrée au monument royal ?', answer: 'Celle de sépulture du roi et celle de temple destiné à son culte funéraire.' },
-          { question: 'Comment signaler sur une coupe que la pyramide sommitale est hypothétique ?', answer: 'Par un tracé distinct accompagné d’une légende telle que « couronnement proposé ; forme discutée ».' }
+          {
+            question: 'L’identification du genre Gossypium suffit-elle à prouver que le coton était cultivé sur place ?',
+            answer: 'Non. Elle identifie la matière des fibres, pas le lieu de croissance ni les conditions de culture du cotonnier.'
+          },
+          {
+            question: 'Quelle trouvaille étayerait mieux un façonnage local de coquillages : une parure finie ou plusieurs ébauches accompagnées de chutes ?',
+            answer: 'Les ébauches et les chutes, car elles attesteraient des étapes de transformation sur place.'
+          },
+          {
+            question: 'La révision de la chronologie du cimetière annule-t-elle l’identification microscopique du coton ?',
+            answer: 'Non. L’identité de la fibre et l’âge attribué à son contexte reposent sur des analyses différentes.'
+          }
         ],
         sources: [
-          { title: 'Metropolitan Museum of Art — Relief with Birds in the Papyrus Thicket : architecture du complexe', url: 'https://www.metmuseum.org/art/collection/search/545290' },
-          { title: 'Metropolitan Museum of Art — Part of the Shrine of Queen Henhenet', url: 'https://www.metmuseum.org/art/collection/search/544208' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Middle Kingdom', url: 'https://egymonuments.gov.eg/en/historical-periods/middle-kingdom' }
+          { title: 'Journal of Archaeological Science — First Evidence of Cotton at Neolithic Mehrgarh, Pakistan: Analysis of Mineralized Fibres from a Copper Bead', url: 'https://www.sciencedirect.com/science/article/pii/S0305440301907794' },
+          { title: 'J. Mark Kenoyer — Shell Trade and Working during the Neolithic and Early Chalcolithic at Mehrgarh', url: 'https://www.harappa.com/sites/default/files/pdf/Kenoyer1995_Shell%20Trade%20and%20Shell%20Working%20during%20the%20Neolith.pdf' },
+          { title: 'Scientific Reports, 2025 — Révision de la chronologie du cimetière néolithique de Mehrgarh', url: 'https://www.nature.com/articles/s41598-025-92621-5' }
         ]
       }
     },
     {
-      id: 'histoire-deir-el-bahari-hatchepsout',
-      title: 'Le temple d’Hatchepsout : monter vers la falaise, lire les reliefs',
-      field: 'Architecture religieuse et image royale · Nouvel Empire · XVIIIe dynastie · XVe siècle av. J.-C.',
-      summary: 'Suivre les trois terrasses d’Hatchepsout et interpréter deux ensembles d’images : les statues royales de la terrasse supérieure et le récit de l’expédition vers Pount.',
+      id: 'histoire-sepultures-et-dents',
+      title: 'Dans le cimetière : distinguer les gestes des vivants et les gestes funéraires',
+      field: 'Archéologie funéraire et anthropologie biologique · Cimetière néolithique de Mehrgarh',
+      summary: 'Lire deux histoires dans une même sépulture : celle de la mise en terre et celle des interventions que la personne a connues avant sa mort.',
       lesson: {
         sections: [
-          'Plusieurs siècles après Montouhotep II, Hatchepsout fit bâtir son temple à côté du sien. À Deir el-Bahari, les deux édifices partagent le même cadre de falaises et le principe d’une montée axiale ; ils ne sont pourtant ni contemporains ni identiques. Chez Hatchepsout, trois terrasses reliées par des rampes scandent la progression. Depuis le bas, les lignes horizontales des portiques rendent les niveaux distincts ; depuis les rampes, on découvre successivement les espaces auxquels chacun donne accès.',
-          'Le programme figuré change au cours du parcours. Sur la terrasse supérieure, des statues adossées aux piliers représentent Hatchepsout sous une forme associée à Osiris, dieu des morts. Elles ne cherchent pas seulement à transmettre les traits physiques de la souveraine. Leur attitude, leur forme et leur répétition sur le portique placent la personne royale dans un cadre religieux. La position des statues fait donc partie du témoignage, au même titre que leur apparence.',
-          'Sur la terrasse médiane, les reliefs consacrés à l’expédition vers le pays de Pount donnent à voir des voyageurs, des produits rapportés et des arbres transportés. Ces détails renseignent sur ce que la cour tenait à montrer de l’entreprise. Le lieu d’exposition compte : dans un temple, l’expédition est présentée comme un accomplissement du règne lié au culte d’Amon. Les images sont ainsi une source sur les échanges et sur leur présentation officielle, non une carte permettant de reconstituer à elle seule chaque étape du trajet.'
+          'Au cours des campagnes de 1997 à 2000, les fouilleurs ont fréquemment observé des sépultures individuelles où le corps reposait sur le côté, bras et jambes fléchis. Leur travail consistait aussi à reconnaître ce qui avait changé après l’inhumation : les os étaient souvent fragiles et comprimés par le sédiment. La position observée à la fouille résulte donc à la fois du geste initial et de transformations ultérieures. Répéter une observation sur plusieurs tombes est plus probant que d’attribuer une signification à la position d’un seul os.',
+          'Les dents racontent parfois un événement antérieur à l’inhumation. Une étude publiée en 2006 décrit onze couronnes de molaires permanentes perforées chez neuf adultes. Certaines parois portent des stries concentriques compatibles avec le mouvement d’un foret. Surtout, l’usure liée à la mastication sur les bords de certaines perforations indique que les dents avaient encore servi après l’intervention. Cet indice permet de distinguer un geste effectué sur une personne vivante d’une modification pratiquée uniquement après la mort.',
+          'Les chercheurs ont rapproché ces perforations des compétences nécessaires au perçage des perles et ont testé la capacité d’une pointe de silex à entamer l’émail. L’expérience montre qu’un geste technique était réalisable ; elle ne désigne pas la personne qui l’a accompli. Certaines dents perforées présentent une carie, d’autres non. Le terme « proto-dentisterie » décrit ici des interventions délibérées sur les dents, sans établir que chaque intervention soulageait une douleur ou qu’il existait un métier de dentiste.'
         ],
         example: {
-          statement: 'Un cartel sous un relief de Pount indique : « Cette scène donne l’itinéraire exact de l’expédition ». Quelle légende conviendrait mieux ?',
-          calculation: 'Séparer ce que montre l’image, comme le transport d’arbres, de ce qu’exigerait un itinéraire exact : une succession de lieux identifiables et des indications de parcours.',
-          answer: '« Le relief montre des arbres rapportés de Pount et présente l’expédition comme un accomplissement du règne d’Hatchepsout. »'
+          statement: 'Une molaire présente des stries concentriques dans une cavité et de l’usure sur le bord de cette cavité. Les deux traces répondent-elles à la même question ?',
+          calculation: 'Les stries renseignent sur la formation de la cavité. L’usure masticatoire affectant son bord renseigne sur ce qui s’est produit après le perçage.',
+          answer: 'Non. Les stries étayent l’interprétation d’un perçage ; l’usure indique que la personne a ensuite continué à utiliser cette dent.'
         },
         exercise: {
-          question: 'Pourquoi la mention « Deir el-Bahari » ne suffit-elle pas pour dater une photographie de temple à terrasses ?',
-          answer: 'Le site contient notamment les complexes de Montouhotep II, de la XIe dynastie, et d’Hatchepsout, de la XVIIIe. Il faut identifier l’édifice photographié.'
+          question: 'Pourquoi ne peut-on pas présenter les onze perforations comme onze traitements certains de caries ?',
+          answer: 'Une carie n’a pas été reconnue sur chacune des dents perforées. L’intervention est mieux établie que sa motivation médicale dans chaque cas.'
         },
         exercises: [
-          { question: 'Quel dispositif permettait de passer d’une terrasse à l’autre ?', answer: 'Des rampes reliaient les trois niveaux.' },
-          { question: 'À quel dieu renvoient les statues royales de forme osirienne ?', answer: 'À Osiris. C’est Hatchepsout qui est représentée sous une forme associée au dieu.' },
-          { question: 'Qu’apporte la localisation d’un relief dans son portique par rapport à une image recadrée ?', answer: 'Elle permet de replacer la scène à un niveau précis du temple et de la lire comme un élément d’un parcours religieux et royal.' }
+          {
+            question: '« Onze couronnes perforées » signifie-t-il « onze personnes » ?',
+            answer: 'Non. Les onze couronnes décrites appartenaient à neuf adultes ; le nombre de dents et le nombre de personnes sont deux mesures différentes.'
+          },
+          {
+            question: 'Quelle position du corps a fréquemment été relevée lors des campagnes de 1997 à 2000 ?',
+            answer: 'Les défunts reposaient souvent sur le côté, les bras et les jambes fléchis. Ce constat fréquent n’en fait pas une règle sans exception.'
+          },
+          {
+            question: 'Que démontre une expérience réussie de perçage de l’émail avec une pointe de silex ?',
+            answer: 'Elle démontre que cette technique est possible. Elle ne prouve pas que le même outil a servi dans chaque cas ni que l’opérateur fabriquait aussi des perles.'
+          }
         ],
         sources: [
-          { title: 'Metropolitan Museum of Art — Dieter Arnold, Model of the Temple of Hatshepsut at Deir el-Bahri', url: 'https://www.metmuseum.org/essays/2012-139-hatshepsut-model' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Hatshepsut Temple', url: 'https://egymonuments.gov.eg/monuments/hatshepsut-temple/' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Deir al-Bahari', url: 'https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari' }
+          { title: 'The 1997–2000 Field Seasons at Mehrgarh: Preliminary Anthropological and Taphonomic Evidence — observations de terrain sur les sépultures', url: 'https://www.researchgate.net/profile/Pierpaolo-Petrone/publication/284168303_The_1997-2000_Field_Seasons_at_Mehrgarh_Preliminary_Anthropological_and_Taphonomic_Evidence/links/564d96d108ae4988a7a45a2b/The-1997-2000-Field-Seasons-at-Mehrgarh-Preliminary-Anthropological-and-Taphonomic-Evidence.pdf' },
+          { title: 'Alfredo Coppa et collaborateurs — Early Neolithic Tradition of Dentistry, Nature, 2006', url: 'https://www.nature.com/articles/440755a' },
+          { title: 'Scientific Reports, 2025 — Nouvelle datation du cimetière, postérieure à l’étude des perforations dentaires', url: 'https://www.nature.com/articles/s41598-025-92621-5' }
         ]
       }
     },
     {
-      id: 'histoire-vallee-des-rois-toutankhamon',
-      title: 'La vallée des Rois : retrouver le parcours de la tombe de Toutânkhamon',
-      field: 'Archéologie funéraire · Nouvel Empire · XVIIIe dynastie · XIVe siècle av. J.-C.',
-      summary: 'Lire le plan de KV 62, distinguer les pièces et les passages, puis comprendre pourquoi une tombe exceptionnellement bien conservée n’est pas nécessairement inviolée.',
+      id: 'histoire-vannerie-et-poterie',
+      title: 'Du panier au pot : ce qui change au Néolithique céramique',
+      field: 'Techniques de fabrication · Passage de la période I à la période II de Mehrgarh',
+      summary: 'Comprendre ce que les premières poteries ajoutent à la vie matérielle du village et pourquoi leur apparition ne marque ni le début de l’agriculture ni celui des villes de l’Indus.',
       lesson: {
         sections: [
-          'Dans la vallée des Rois, sur la rive occidentale de Thèbes, de nombreuses sépultures du Nouvel Empire ont été creusées dans la roche. On appelle hypogée ce type de tombe souterraine. La sépulture de Toutânkhamon porte le numéro moderne KV 62. À la différence de la pyramide de Djéser, sa forme se lit mal depuis l’extérieur : le relevé de l’escalier, du couloir et des pièces est indispensable pour comprendre le monument.',
-          'Le plan publié par le Theban Mapping Project permet de suivre un trajet précis. Après l’escalier et le couloir, on atteint l’antichambre. L’annexe est accessible depuis cette antichambre ; la salle dite du trésor communique, elle, avec la chambre funéraire. Les quatre pièces ne sont donc pas alignées comme les étapes d’un seul corridor. Autre distinction utile : seule la chambre funéraire porte un décor mural peint, alors que le mobilier était réparti dans plusieurs espaces.',
-          'La découverte de 1922 par l’équipe d’Howard Carter a rendu célèbre la richesse du mobilier conservé. Pourtant, des intrusions avaient eu lieu dès l’Antiquité et la tombe avait été refermée. « Relativement intacte » signifie ici que le mobilier et son contexte ont été préservés dans une mesure exceptionnelle par rapport à d’autres sépultures royales de la vallée. Cela ne signifie ni que personne n’y était entré après les funérailles, ni que chaque objet occupait encore sa place initiale.'
+          'Lorsque les récipients en terre cuite entrent dans la séquence de Mehrgarh, leurs utilisateurs vivent déjà dans des bâtiments en briques et connaissent les céréales et l’élevage. L’ordre local est donc instructif : le village agricole précède la vaisselle en poterie. Les archéologues distinguent la période I, acéramique, de la période II, néolithique céramique. Ces expressions décrivent une différence visible dans les assemblages ; elles ne signifient pas que les habitants de la première période devaient se passer de tout contenant.',
+          'Parmi les premières productions décrites dans les rapports de fouille figurent des poteries dont la surface conserve des empreintes de vannerie. Une empreinte se forme au contact d’une matière encore déformable : le motif du panier permet donc de reconnaître un contact intervenu avant la cuisson. Sur un même fragment, on peut ainsi étudier une technique bien conservée, la poterie, et la trace d’une autre, le travail de fibres entrecroisées. Le panier ne disparaît pas nécessairement le jour où paraît le pot ; les deux techniques ont pu intervenir dans la fabrication d’un même récipient.',
+          'Les rapports distinguent ensuite des productions plus fines, notamment des céramiques rouges. Pour en faire un repère chronologique, il faut comparer des ensembles provenant de couches bien identifiées, plutôt que dater un fragment isolé par sa seule couleur. Cette précaution vaut aussi lorsqu’on passe du village à l’échelle régionale : Mehrgarh documente des façons anciennes de bâtir, de produire des aliments et de façonner des objets. Les villes de l’Indus, comme Harappa et Mohenjo-daro, relèvent d’une histoire urbaine ultérieure. Une technique présente dans les deux contextes ne suffit pas à faire du village néolithique une ville en devenir.'
         ],
         example: {
-          statement: 'Sur un plan à compléter, un élève relie l’annexe directement au trésor. Comment vérifier ce passage ?',
-          calculation: 'Suivre les ouvertures sur le relevé plutôt que la seule proximité des pièces : l’annexe ouvre sur l’antichambre et le trésor sur la chambre funéraire.',
-          answer: 'Il n’existe pas de passage direct entre l’annexe et le trésor. Sur le plan, le trajet passe par l’antichambre puis par la chambre funéraire.'
+          statement: 'Un tesson porte la marque de brins entrecroisés. Quelle opération peut-on placer avant la cuisson du vase ?',
+          calculation: 'La terre devait être encore assez souple pour enregistrer le relief. C’est la cuisson ultérieure qui a fixé l’empreinte conservée sur le tesson.',
+          answer: 'Le contact entre la terre humide et la vannerie a précédé la cuisson. L’empreinte renseigne sur cette étape de fabrication, pas sur le contenu du vase.'
         },
         exercise: {
-          question: 'Comment corriger la phrase « En 1922, Carter entre dans une tombe que personne n’a ouverte depuis les funérailles » ?',
-          answer: 'En 1922, son équipe découvre une tombe qui conserve une part exceptionnelle de son mobilier malgré des intrusions antiques. La richesse de la découverte n’efface pas ces traces antérieures.'
+          question: 'Un manuel affirme : « À Mehrgarh, l’invention de la poterie a permis aux habitants de devenir agriculteurs. » Comment vérifier cette phrase ?',
+          answer: 'Il faut comparer les niveaux : les indices de culture et d’habitat bâti sont déjà présents dans la période sans poterie. La succession observée à Mehrgarh contredit donc cette explication.'
         },
         exercises: [
-          { question: 'Pourquoi ne compte-t-on pas le couloir parmi les quatre pièces de KV 62 ?', answer: 'C’est un passage d’accès. Les quatre pièces sont l’antichambre, l’annexe, la chambre funéraire et le trésor.' },
-          { question: 'Où se trouve le décor mural peint de la tombe ?', answer: 'Dans la chambre funéraire.' },
-          { question: 'La petite taille de KV 62 permet-elle de conclure que son mobilier était pauvre ?', answer: 'Non. L’étendue de l’espace creusé et la richesse des objets déposés sont deux données différentes ; KV 62 l’illustre directement.' }
+          {
+            question: 'Quelle distinction sépare les périodes I et II dans la terminologie néolithique de Mehrgarh ?',
+            answer: 'La période I est dite acéramique ; la période II se caractérise notamment par la présence de vaisselle en poterie.'
+          },
+          {
+            question: 'Pourquoi une empreinte de vannerie intéresse-t-elle un spécialiste des matières périssables ?',
+            answer: 'La terre cuite peut conserver le relief des brins entrecroisés alors même que les fibres qui ont produit l’empreinte ont disparu.'
+          },
+          {
+            question: 'Quelle conclusion régionale peut-on tirer de la séquence sans faire de Mehrgarh l’origine unique des villes de l’Indus ?',
+            answer: 'Des communautés agricoles établies sur la marge occidentale du bassin maîtrisaient déjà l’architecture de terre et plusieurs artisanats avant l’urbanisation. La formation des villes est une question distincte, qui exige aussi des preuves provenant d’autres sites.'
+          }
         ],
         sources: [
-          { title: 'Theban Mapping Project — KV 62 Tutankhamen', url: 'https://thebanmappingproject.com/tombs/kv-62-tutankhamen' },
-          { title: 'Theban Mapping Project — KV 62 : plan, coupes et axonométrie', url: 'https://thebanmappingproject.com/sites/default/files/plans/KV62_1.pdf' },
-          { title: 'Theban Mapping Project — KV 54 Tutankhamen Cache : indices sur les intrusions', url: 'https://thebanmappingproject.com/tombs/kv-54-tutankhamen-cache' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Tomb of Tutankhamun', url: 'https://egymonuments.gov.eg/en/monuments/tomb-of-tutankhamun/' }
-        ]
-      }
-    },
-    {
-      id: 'histoire-karnak-salle-hypostyle',
-      title: 'Karnak : comment éclairer une salle couverte de 134 colonnes ?',
-      field: 'Architecture religieuse thébaine · Site attesté au Moyen Empire · Grande salle hypostyle de la XIXe dynastie',
-      summary: 'Reconstituer la toiture et l’éclairage de la grande salle d’Amon-Rê à partir de la hauteur des colonnes et des ouvertures ménagées au-dessus des parties latérales.',
-      lesson: {
-        sections: [
-          'Karnak, sur la rive orientale du Nil à Thèbes, réunit plusieurs temples et chapelles. Le culte d’Amon y est attesté dès le Moyen Empire ; la grande salle hypostyle étudiée ici relève d’un chantier bien postérieur, associé à Séthi Ier, de la XIXe dynastie. Dater la salle et dater le sanctuaire sont donc deux opérations différentes. La mention « XIXe dynastie » convient à ce chapitre architectural, mais elle ne fait pas de Séthi Ier le fondateur de tout Karnak.',
-          'Une salle hypostyle est une salle dont la toiture repose sur des rangées de colonnes. Celle de Karnak en compte 134. Les douze colonnes de la nef centrale, disposées en deux files, dépassent les colonnes latérales ; leurs chapiteaux figurent des ombelles de papyrus ouvertes. La différence de hauteur fait davantage que souligner l’axe de circulation : elle permet de porter la couverture centrale à un niveau supérieur aux toitures voisines.',
-          'Entre ces deux niveaux de toiture, des ouvertures munies de claustras en pierre laissaient entrer la lumière en hauteur. On peut ainsi expliquer l’éclairage antique sans imaginer une cour centrale ouverte au ciel. La ruine donne aujourd’hui une impression différente, parce qu’une grande partie de la couverture a disparu. Pour restituer l’ambiance de la salle, la bonne question n’est pas seulement « où tombe le soleil aujourd’hui ? », mais « par quelles ouvertures pouvait-il entrer quand le toit était en place ? »'
-        ],
-        example: {
-          statement: 'Une restitution conserve les 134 colonnes mais aligne tous les toits à la même hauteur. Quelle caractéristique devient alors inexplicable ?',
-          calculation: 'Repérer les douze colonnes plus hautes et comparer le niveau qu’elles portent avec celui des parties latérales. Les fenêtres hautes occupent précisément l’intervalle entre ces niveaux.',
-          answer: 'Le toit uniforme supprime la place des claustras. Il faut surélever la couverture de la nef centrale pour restituer le dispositif d’éclairage.'
-        },
-        exercise: {
-          question: 'Une photographie prise en plein soleil prouve-t-elle que les rites se déroulaient dans une salle aussi lumineuse dans l’Antiquité ?',
-          answer: 'Non. L’image montre l’éclairage d’une ruine largement découverte. Dans la salle couverte, la lumière entrait notamment par les claustras de la nef centrale.'
-        },
-        exercises: [
-          { question: 'Combien de colonnes reste-t-il en dehors du groupe des douze grandes colonnes centrales ?', answer: '122 colonnes : 134 − 12 = 122.' },
-          { question: 'Que représente le chapiteau des grandes colonnes de la nef centrale ?', answer: 'Une ombelle de papyrus ouverte.' },
-          { question: 'Quelle précision manque à la phrase « Karnak date de Séthi Ier » ?', answer: 'Il faut nommer la grande salle hypostyle. Le site et le culte d’Amon à Karnak sont plus anciens que ce chantier.' }
-        ],
-        sources: [
-          { title: 'Université de Memphis — Karnak Great Hypostyle Hall Project : présentation du monument', url: 'https://www.memphis.edu/hypostyle/welcome/' },
-          { title: 'Université de Memphis — The Great Columns', url: 'https://www.memphis.edu/hypostyle/tour_hall/great_columns.php' },
-          { title: 'Université de Memphis — The Clerestory and Roof', url: 'https://www.memphis.edu/hypostyle/tour_hall/clerestory_roof.php' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Middle Kingdom : premières attestations de Karnak', url: 'https://egymonuments.gov.eg/en/historical-periods/middle-kingdom' }
-        ]
-      }
-    },
-    {
-      id: 'histoire-abou-simbel',
-      title: 'Abou Simbel : deux temples taillés dans le rocher, puis déplacés',
-      field: 'Architecture rupestre en Nubie · Nouvel Empire · XIXe dynastie · XIIIe siècle av. J.-C.',
-      summary: 'Distinguer le grand temple de Ramsès II du petit temple associé à Néfertari et à Hathor, puis comprendre ce que leur sauvetage a conservé et ce qu’il a changé.',
-      lesson: {
-        sections: [
-          'À Abou Simbel, en Nubie, Ramsès II fit aménager deux temples rupestres. Le terme décrit leur technique d’origine : les salles ont été creusées dans le massif rocheux et les façades sculptées dans la paroi. Quatre colosses assis de Ramsès II dominaient la façade du grand temple ; l’un s’est effondré dans l’Antiquité. Les fragments au sol appartiennent donc à l’histoire ancienne du monument et ne sont pas le signe d’une statue oubliée lors du remontage moderne.',
-          'Dans le grand temple, les représentations du souverain changent de signification à mesure que l’on s’enfonce dans le rocher. En façade, Ramsès II apparaît à une échelle colossale ; dans le sanctuaire intérieur, il siège sous une forme divinisée avec Amon-Rê, Rê-Horakhty et Ptah. Le petit temple voisin a son propre programme, consacré à Hathor et à la reine Néfertari. Réduire Abou Simbel aux quatre colosses efface donc à la fois le sanctuaire intérieur et le second édifice.',
-          'Au XXe siècle, le lac de retenue du haut barrage d’Assouan menaçait de submerger les temples. Ils ont été découpés en blocs puis remontés en hauteur, dans le cadre de la campagne internationale de sauvegarde des monuments de Nubie. Le paradoxe est concret : pour préserver des salles antiques taillées dans un rocher continu, il a fallu séparer ce rocher puis en recomposer l’agencement. Les sculptures sont antiques ; leur emplacement actuel et l’aménagement qui les abrite résultent du sauvetage moderne.'
-        ],
-        example: {
-          statement: 'Deux photographies montrent les mêmes colosses, l’une avant le sauvetage et l’autre après. Peut-on en conclure qu’elles ont été prises devant la même falaise antique, au même endroit ?',
-          calculation: 'Identifier séparément ce qui a été déplacé et ce qui a changé : les blocs sculptés ont été conservés, mais leur altitude et leur emplacement ont été modifiés.',
-          answer: 'Les photographies montrent les éléments du même temple, mais pas son implantation au même endroit. Une légende doit préciser si elle présente le site d’origine ou le site de remontage.'
-        },
-        exercise: {
-          question: 'Pourquoi « temple rupestre » et « monument remonté en blocs » sont-ils deux descriptions compatibles ?',
-          answer: 'La première décrit la construction antique dans la roche ; la seconde décrit l’intervention du XXe siècle destinée à la préserver de la submersion.'
-        },
-        exercises: [
-          { question: 'Qui représentent les quatre grands colosses assis de la façade principale ?', answer: 'Ramsès II, représenté quatre fois.' },
-          { question: 'Quel détail du sanctuaire intérieur atteste la représentation divine du roi ?', answer: 'Ramsès II divinisé y siège avec Amon-Rê, Rê-Horakhty et Ptah.' },
-          { question: 'À quelles figures est associé le petit temple ?', answer: 'À la déesse Hathor et à la reine Néfertari.' }
-        ],
-        sources: [
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Abu Simbel', url: 'https://egymonuments.gov.eg/archaeological-sites/abu-simbel/' },
-          { title: 'UNESCO, Centre du patrimoine mondial — Travailler ensemble : Abu Simbel', url: 'https://whc.unesco.org/fr/histoires-abu-simbel/' },
-          { title: 'UNESCO, Centre du patrimoine mondial — Monuments de Nubie d’Abou Simbel à Philae', url: 'https://whc.unesco.org/fr/list/88' }
-        ]
-      }
-    },
-    {
-      id: 'histoire-philae-isis',
-      title: 'Philae : un sanctuaire d’Isis et une inscription datée de 394',
-      field: 'Cultes et écritures · Temple commencé sous Ptolémée II au IIIe siècle av. J.-C. · Usages jusque dans l’Antiquité tardive',
-      summary: 'Lire Philae à plusieurs échelles de temps : le chantier ptolémaïque, les pratiques des prêtres, les usages chrétiens et le transfert moderne sur l’île d’Agilkia.',
-      lesson: {
-        sections: [
-          'Près d’Assouan, le grand temple d’Isis à Philae fut commencé sous Ptolémée II au IIIe siècle av. J.-C. Un édifice associé, le mammisi ou maison de la naissance divine, célébrait la naissance d’Horus. Une scène y représente Isis allaitant son fils. Ce détail donne un sens précis au nom du bâtiment : il ne s’agit pas d’une maternité ordinaire, mais d’un lieu où la filiation divine d’Horus, dieu associé à la royauté, était mise en images et célébrée.',
-          'Un autre témoignage change l’échelle chronologique du site. En 394 apr. J.-C., le prêtre Esmet-Akhom y grava une inscription : c’est la dernière inscription hiéroglyphique datée connue. Chaque mot de cette formule compte. Le témoignage établit qu’un prêtre employait encore des hiéroglyphes à Philae à cette date ; il ne donne ni le jour où toute connaissance de l’écriture disparut, ni la date de fermeture de tous les sanctuaires égyptiens. L’usage chrétien ultérieur du temple constitue encore une autre étape.',
-          'Le nom « Philae » désigne aussi une île qu’il faut distinguer du lieu de visite actuel. Pour soustraire les édifices aux eaux, les monuments ont été démontés puis remontés sur l’île voisine d’Agilkia. Une carte historique et une carte de visite peuvent donc placer le temple en deux points différents sans se contredire. La première peut indiquer l’implantation antique ; la seconde doit guider le lecteur vers l’emplacement actuel des vestiges.'
-        ],
-        example: {
-          statement: 'Une frise donne 394 apr. J.-C. pour la « construction du temple de Philae ». Quelle information a été mal classée ?',
-          calculation: 'Identifier le support daté : 394 est la date d’un graffito hiéroglyphique, tandis que le chantier du grand temple d’Isis commence sous Ptolémée II, avant notre ère.',
-          answer: 'Il faut créer deux entrées : « début du temple d’Isis sous Ptolémée II » et « inscription hiéroglyphique d’Esmet-Akhom en 394 apr. J.-C. ».'
-        },
-        exercise: {
-          question: 'Pourquoi remplacer « les hiéroglyphes disparaissent en 394 » par « la dernière inscription hiéroglyphique datée connue est de 394 » ?',
-          answer: 'La seconde phrase décrit la limite du témoignage disponible. Une dernière attestation datée ne démontre pas que l’usage ou la connaissance de l’écriture ont cessé partout cette année-là.'
-        },
-        exercises: [
-          { question: 'Quelle scène explique la fonction du mammisi de Philae ?', answer: 'Isis y allaite Horus ; l’édifice était consacré à la célébration de la naissance divine.' },
-          { question: 'Sur quelle île se trouvent aujourd’hui les monuments déplacés de Philae ?', answer: 'Sur l’île d’Agilkia, près de leur implantation antique.' },
-          { question: 'Que peut-on conclure avec certitude du graffito d’Esmet-Akhom ?', answer: 'Qu’un prêtre employait encore l’écriture hiéroglyphique à Philae en 394 apr. J.-C.' }
-        ],
-        sources: [
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Philae', url: 'https://egymonuments.gov.eg/archaeological-sites/philae/' },
-          { title: 'UNESCO, Centre du patrimoine mondial — Le sauvetage des monuments et sites de Nubie', url: 'https://whc.unesco.org/fr/activites/173/' },
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Nubian Monuments from Abu Simbel to Philae', url: 'https://egymonuments.gov.eg/en/world-heritage/nubian-monuments-from-abu-simbel-to-philae' }
-        ]
-      }
-    },
-    {
-      id: 'histoire-edfou-horus',
-      title: 'Edfou : lire les rites et retrouver les couleurs du temple d’Horus',
-      field: 'Architecture et épigraphie religieuses · Époque ptolémaïque · 237–57 av. J.-C.',
-      summary: 'Comprendre pourquoi la longue chronologie du chantier, la position des textes et les traces de pigments sont trois sources distinctes sur le même temple.',
-      lesson: {
-        sections: [
-          'À Edfou, sur la rive occidentale du Nil, le temple d’Horus fut commencé en 237 av. J.-C. sous Ptolémée III et achevé en 57 av. J.-C. sous Ptolémée XII. Un même édifice porte donc un programme poursuivi sous plusieurs souverains. Les deux dates encadrent 180 ans d’histoire du chantier ; elles ne signifient pas que chaque salle a demandé 180 ans de travail, ni que les travaux se sont déroulés sans interruption. Pour dater précisément une paroi, il faut descendre à l’échelle de la salle et de son inscription.',
-          'Au cœur du temple, le sanctuaire de la barque et la chapelle axiale appelée Mesenit permettent d’étudier ensemble les textes, les reliefs et les gestes du culte. Un texte relevé sur une paroi ne livre pas seulement des mots : son emplacement indique avec quelles scènes il était associé et dans quel espace rituel il prenait sens. C’est pourquoi les chercheurs comparent les décors des deux pièces en conservant la position de chaque inscription, au lieu de réunir les textes comme s’ils provenaient d’une seule surface.',
-          'Le temple n’était pas non plus un monument de pierre uniformément nue. Le travail conjoint des restaurateurs égyptiens et de l’université de Wurtzbourg a permis de documenter des pigments et des traces de feuille d’or. Ces vestiges obligent à corriger l’image d’un décor purement sculpté. Ils imposent également une limite : retrouver une couleur ou une dorure sur un motif établit le traitement de cette zone ; cela n’autorise pas à attribuer la même finition à toutes les parois.'
-        ],
-        example: {
-          statement: 'Une légende indique : « Temple bâti en 180 ans par Ptolémée III ». Quelle partie du calcul est juste, et quelle attribution est fausse ?',
-          calculation: 'Les dates étant toutes deux antérieures à notre ère, l’intervalle est de 237 − 57 = 180 ans. Le début relève du règne de Ptolémée III et l’achèvement de celui de Ptolémée XII.',
-          answer: 'L’intervalle de 180 ans est juste. La légende doit attribuer à Ptolémée III le commencement du chantier, et non la totalité des travaux.'
-        },
-        exercise: {
-          question: 'Une équipe relève une trace de feuille d’or sur une partie d’un relief. Quelle information doit accompagner le prélèvement ou la photographie ?',
-          answer: 'Il faut identifier la salle, la paroi et le motif précis. Cette localisation permet d’établir quelle partie du décor était dorée sans généraliser à tout le temple.'
-        },
-        exercises: [
-          { question: 'À quel dieu le grand temple d’Edfou est-il consacré ?', answer: 'À Horus, représenté notamment sous la forme d’un faucon.' },
-          { question: 'Que perd-on en publiant la traduction d’une inscription sans situer la paroi ?', answer: 'On perd sa relation avec la pièce, les scènes voisines et les rites auxquels le décor était associé.' },
-          { question: 'Que répond une trace de pigment à la question « de quelle couleur était le temple » ?', answer: 'Elle fournit une preuve locale de couleur. Une restitution plus étendue exige d’autres traces dont la position et la conservation ont été vérifiées.' }
-        ],
-        sources: [
-          { title: 'Ministère égyptien du Tourisme et des Antiquités — Edfu Temple', url: 'https://egymonuments.gov.eg/monuments/temple-of-edfu/' },
-          { title: 'Université de Wurtzbourg, Horus Behedety Project — Barque Sanctuary and Mesenit', url: 'https://www.phil.uni-wuerzburg.de/en/aegyptologie/forschung/horus-behedety-project/barque-sanctuary-and-mesenit/' },
-          { title: 'Université de Wurtzbourg — Restauration du temple d’Edfou : inscriptions, peintures et dorures', url: 'https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/restoration-edfu/' }
+          { title: 'Rapports de fouille de Mehrgarh — périodes néolithiques I et II, empreintes de vannerie et évolution des céramiques, eHRAF Archaeology, Yale University', url: 'https://ehrafarchaeology.yale.edu/document?id=aq40-002' },
+          { title: 'Mehrgarh — publication de recherche sur le site et les antécédents régionaux de la civilisation de l’Indus, archive ouverte HAL', url: 'https://hal.science/halshs-02977150v1' },
+          { title: 'Scientific Reports, 2025 — Chronologie révisée de la phase acéramique et conséquences pour la datation de la poterie', url: 'https://www.nature.com/articles/s41598-025-92621-5' }
         ]
       }
     }
