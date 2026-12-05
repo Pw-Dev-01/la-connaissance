@@ -14004,4 +14004,322 @@
     }
   ]
 },
+
+{
+  id: 'physique-decouvertes-quantique',
+  title: 'Les dernières grandes innovations en physique quantique',
+  note: 'Dix expériences publiées de 2015 à 2026, classées selon la date de publication en ligne de l’article scientifique, et non celle de sa prépublication. La sélection suit trois questions : comment reconnaître un effet quantique, comment le contrôler et comment vérifier qu’il améliore effectivement une mesure ou un calcul ? Les valeurs expérimentales sont distinguées des exemples de calcul.',
+  chapters: [
+    {
+      id: 'physique-test-de-bell',
+      title: '2015 — Tester l’intrication entre deux diamants distants',
+      field: 'Fondements de la mécanique quantique · Inégalités de Bell',
+      summary: 'Comprendre pourquoi certaines corrélations entre deux spins sont plus probantes que le simple fait d’obtenir des réponses identiques à distance.',
+      lesson: {
+        sections: [
+          'Deux objets peuvent donner des résultats parfaitement corrélés sans aucun effet quantique : il suffit, par exemple, de placer un gant gauche et un gant droit dans deux boîtes. Le test de Bell pose une question plus exigeante. Chaque laboratoire peut choisir entre plusieurs mesures, et le choix est fait alors que les systèmes sont déjà séparés. Dans la version CHSH du test, les corrélations obtenues pour quatre combinaisons de réglages forment une quantité S. Pour les modèles locaux à variables cachées, si les réglages sont choisis indépendamment de ces variables, la valeur absolue de S ne dépasse pas 2.',
+          'À Delft, l’équipe de Bas Hensen utilise deux spins électroniques associés à des défauts dans deux diamants séparés de 1,3 kilomètre. Un signal optique annonce qu’une tentative de préparation de la paire intriquée a réussi, avant le choix des réglages. Les spins sont ensuite lus avec une efficacité suffisante pour ne pas avoir à supposer que les seuls résultats détectés représentent fidèlement tous les essais annoncés. La distance et la rapidité des mesures empêchent aussi un signal lumineux transmettant le réglage d’un côté d’atteindre l’autre à temps pour modifier son résultat.',
+          'Sur 245 essais annoncés, les chercheurs obtiennent S = 2,42 ± 0,20. Leur analyse donne, sous l’hypothèse locale testée, une probabilité d’au plus 0,039 d’observer une violation au moins aussi forte. Ce nombre n’est pas la probabilité que la théorie locale soit vraie. Le résultat porte sur les statistiques conjointes des deux laboratoires : aucun expérimentateur ne choisit le résultat individuel qu’il voudrait transmettre à l’autre.'
+        ],
+        example: {
+          statement: 'La borne locale vaut 2 et la valeur centrale mesurée vaut 2,42. De combien cette valeur dépasse-t-elle la borne ?',
+          calculation: '2,42 − 2 = 0,42. Il s’agit d’un écart sur le paramètre S, qui est sans unité.',
+          answer: 'Le dépassement observé est de 0,42. Pour juger sa portée, il faut aussi tenir compte du nombre d’essais et du test statistique.'
+        },
+        exercise: {
+          question: 'Pourquoi deux listes de résultats toujours identiques ne suffisent-elles pas, à elles seules, à établir une violation de Bell ?',
+          answer: 'Une instruction commune préparée à l’avance pourrait produire ces deux listes. Il faut examiner les corrélations obtenues pour plusieurs couples de réglages choisis indépendamment.'
+        },
+        exercises: [
+          { question: 'Quel est le rôle du signal qui annonce la préparation de la paire ?', answer: 'Il définit un essai valide avant que les réglages de mesure et les résultats des spins soient connus.' },
+          { question: 'Quelle faille une lecture efficace des spins permet-elle de fermer ?', answer: 'La faille de détection : l’accord apparent avec la mécanique quantique ne doit pas dépendre de l’exclusion sélective des résultats difficiles à détecter.' },
+          { question: 'Pourquoi faut-il réunir les données des deux laboratoires ?', answer: 'Parce que S dépend des corrélations entre résultats appariés, et non de la seule succession des résultats observés dans un laboratoire.' }
+        ],
+        sources: [
+          { title: 'Hensen et al. — Test de Bell avec deux spins séparés de 1,3 kilomètre, Nature (2015)', url: 'https://www.nature.com/articles/nature15759' },
+          { title: 'Hensen et al. — Deuxième série de mesures avec le dispositif de Delft, Scientific Reports (2016)', url: 'https://www.nature.com/articles/srep30289' }
+        ]
+      }
+    },
+    {
+      id: 'physique-intrication-par-satellite',
+      title: '2017 — Distribuer des photons intriqués entre deux stations séparées de 1 203 kilomètres',
+      field: 'Optique quantique · Liaisons satellite-sol',
+      summary: 'Distinguer trois grandeurs souvent confondues : la distance entre les stations, la longueur des trajets optiques et le nombre de paires effectivement reçues.',
+      lesson: {
+        sections: [
+          'Distribuer une paire intriquée ne consiste pas à produire deux faisceaux lumineux semblables. Il faut qu’un photon de la paire parvienne à chaque destinataire et que leurs mesures de polarisation conservent des corrélations incompatibles avec la borne de Bell. Dans une fibre, les pertes s’accumulent avec la distance. Placer la source sur un satellite permet à chaque photon d’effectuer une grande partie de son trajet dans l’espace, même si la divergence des faisceaux et la traversée de l’atmosphère occasionnent toujours des pertes.',
+          'Juan Yin et ses collègues utilisent deux liaisons descendantes : le satellite dirige un photon vers chacune des deux stations terrestres. Les stations sont séparées de 1 203 kilomètres, tandis que la somme des deux trajets satellite-sol varie entre 1 600 et 2 400 kilomètres. La première distance décrit l’éloignement des destinataires ; la seconde décrit le chemin optique total des deux membres d’une paire. Aucun des deux photons ne suit la ligne reliant les stations au sol.',
+          'Les mesures appariées donnent un paramètre de Bell de 2,37 ± 0,09. L’expérience montre que l’intrication reste observable parmi les paires détectées après les deux transmissions. Cette conclusion ne signifie pas que chaque paire émise a été reçue. C’est une distinction essentielle pour un réseau : la qualité des corrélations d’une paire reçue et la fréquence à laquelle on reçoit de telles paires répondent à deux questions différentes.'
+        ],
+        example: {
+          statement: 'Dans un modèle simplifié, chaque liaison transmet indépendamment un photon sur dix. Sur 10 000 paires émises, pour combien attend-on la réception des deux photons ?',
+          calculation: 'La probabilité de réception conjointe vaut 0,1 × 0,1 = 0,01. Le nombre moyen attendu est 10 000 × 0,01 = 100.',
+          answer: 'On attend 100 paires complètes en moyenne. Ces transmissions sont fictives : le calcul illustre l’effet cumulatif des pertes, pas le rendement mesuré du satellite.'
+        },
+        exercise: {
+          question: 'Peut-on déduire le débit de paires reçues de la seule valeur S = 2,37 ?',
+          answer: 'Non. S décrit les corrélations estimées. Pour obtenir un débit, il faut connaître le nombre de paires reçues et la durée de collecte.'
+        },
+        exercises: [
+          { question: 'Que représentent exactement les 1 203 kilomètres ?', answer: 'La séparation entre les deux stations de réception sur Terre.' },
+          { question: 'Pourquoi faut-il identifier les détections appartenant à la même paire ?', answer: 'Associer des photons issus de paires différentes brouillerait la corrélation de polarisation recherchée.' },
+          { question: 'Pourquoi une bonne transmission sur une seule des deux liaisons ne suffit-elle pas ?', answer: 'Si le photon de l’autre liaison est perdu, cette paire ne fournit pas de résultat conjoint aux deux stations.' }
+        ],
+        sources: [
+          { title: 'Yin et al. — Distribution d’intrication par satellite, Science (2017)', url: 'https://doi.org/10.1126/science.aan3211' },
+          { title: 'Yin et al. — Manuscrit des auteurs et description des deux liaisons descendantes', url: 'https://arxiv.org/abs/1707.01339' }
+        ]
+      }
+    },
+    {
+      id: 'physique-graphene-angle-magique',
+      title: '2018 — Faire apparaître la supraconductivité en tournant deux feuilles de graphène',
+      field: 'Matière condensée · Graphène bicouche et supraconductivité',
+      summary: 'Comprendre comment un angle de rotation modifie les états électroniques accessibles et pourquoi une tension électrique permet ensuite d’explorer plusieurs phases sur le même échantillon.',
+      lesson: {
+        sections: [
+          'Deux feuilles de graphène ont chacune un réseau d’atomes de carbone en nid d’abeilles. Lorsqu’on superpose les feuilles avec une petite rotation relative, leurs réseaux dessinent un motif plus grand, appelé moiré. Ce motif n’est pas seulement visible en géométrie : d’une région à l’autre, les atomes des deux couches ne se font pas face de la même façon. Le couplage entre couches modifie donc les énergies accessibles aux électrons.',
+          'Près d’un angle de 1,1°, certaines bandes d’énergie deviennent très plates : l’énergie d’un électron y varie peu avec sa quantité de mouvement cristalline. Les interactions entre électrons peuvent alors peser davantage dans le comportement collectif. Dans les dispositifs étudiés par Yuan Cao et ses collègues, un état isolant apparaît pour certains remplissages. En modifiant la densité de porteurs par une électrode de grille, sans refaire l’empilement, l’équipe observe à proximité des régions supraconductrices.',
+          'L’innovation consiste à disposer de deux réglages distincts. L’angle, fixé à la fabrication, façonne la structure des bandes ; la grille permet ensuite d’en modifier le remplissage. Les chercheurs peuvent ainsi rechercher sur un même dispositif les conditions dans lesquelles la résistance chute à très basse température. La proximité entre états isolants et supraconducteurs est un indice pour étudier les interactions, mais ne détermine pas à elle seule le mécanisme microscopique d’appariement.'
+        ],
+        example: {
+          statement: 'Deux mesures sur la même bicouche, à la même température et au même angle, donnent des résistances très différentes après modification de la tension de grille. Quel paramètre électronique a-t-on cherché à changer ?',
+          calculation: 'L’angle et la température sont maintenus fixes. La grille agit électrostatiquement sur la densité de porteurs et donc sur le remplissage des bandes.',
+          answer: 'Le paramètre visé est le remplissage électronique. Une variation de résistance seule ne suffit toutefois pas à identifier la nouvelle phase.'
+        },
+        exercise: {
+          question: 'Pourquoi modifier la grille sur un échantillon unique plutôt que comparer seulement deux échantillons fabriqués séparément ?',
+          answer: 'On fait varier le remplissage tout en conservant le même empilement et les mêmes contacts. Les différences de fabrication risquent donc moins d’être prises pour un effet du remplissage.'
+        },
+        exercises: [
+          { question: 'Le terme « bande plate » décrit-il la forme de la feuille de carbone ?', answer: 'Non. Il décrit une énergie qui varie peu en fonction de la quantité de mouvement cristalline.' },
+          { question: 'Quel phénomène géométrique produit une nouvelle périodicité dans la bicouche ?', answer: 'Le moiré dû à la superposition des deux réseaux légèrement tournés.' },
+          { question: 'L’angle proche de 1,1° suffit-il à garantir la supraconductivité ?', answer: 'Non. Dans les dispositifs étudiés, il faut aussi un remplissage adapté et une température suffisamment basse.' }
+        ],
+        sources: [
+          { title: 'Cao et al. — Supraconductivité dans le graphène bicouche à angle magique, Nature (2018)', url: 'https://www.nature.com/articles/nature26160' },
+          { title: 'Cao et al. — Manuscrit des auteurs sur les bandes plates et le réglage électrostatique', url: 'https://arxiv.org/abs/1803.02342' }
+        ]
+      }
+    },
+    {
+      id: 'physique-simulateur-atomes-rydberg',
+      title: '2021 — Observer des phases quantiques sur un réseau programmable de 256 atomes',
+      field: 'Simulation quantique · Atomes neutres et états de Rydberg',
+      summary: 'Voir comment un réseau d’atomes isolés permet d’étudier l’apparition d’un ordre collectif, site par site.',
+      lesson: {
+        sections: [
+          'Pour étudier un solide, on ne peut pas toujours choisir la position de ses constituants ni observer chacun d’eux. Sepehr Ebadi et ses collègues construisent plutôt un système modèle : des pinces optiques, formées par des faisceaux laser focalisés, maintiennent des atomes neutres sur des sites choisis. Le simulateur peut réunir jusqu’à 256 atomes en deux dimensions. La géométrie du réseau devient ainsi un paramètre de l’expérience plutôt qu’une propriété imposée par le matériau.',
+          'Un laser couple un état de basse énergie de chaque atome à un état très excité, appelé état de Rydberg. Deux atomes proches tous deux excités interagissent fortement : exciter le premier peut rendre l’excitation du second défavorable. Sur un réseau carré, cette contrainte locale peut favoriser un ordre en damier, où les excitations occupent préférentiellement un site sur deux. Le motif n’est pas inscrit dans les pinces : il résulte des interactions et des paramètres du laser.',
+          'Les chercheurs étudient la transition vers des états ordonnés en faisant varier les paramètres de commande et en observant les configurations finales. Les corrélations entre sites indiquent jusqu’à quelle distance l’ordre s’étend. C’est une simulation analogique : les interactions du dispositif reproduisent celles d’un modèle choisi. Le nombre de 256 désigne la taille maximale du réseau présenté, pas le nombre de qubits logiques protégés d’un ordinateur universel.'
+        ],
+        example: {
+          statement: 'Dans un réseau idéal de 16 × 16 sites, combien de sites sont excités si un damier parfait occupe exactement l’un des deux sous-réseaux ?',
+          calculation: 'Chaque ligne contient 8 excitations ; il y a 16 lignes. Le total vaut 8 × 16 = 128.',
+          answer: 'Le motif idéal contient 128 excitations. Un cliché expérimental peut s’en écarter et contenir, par exemple, des frontières entre domaines.'
+        },
+        exercise: {
+          question: 'Deux configurations présentent chacune 128 excitations sur 256 sites. Comment distinguer un damier d’une répartition désordonnée ?',
+          answer: 'Il faut examiner les positions relatives : un damier évite les paires excitées voisines et présente une alternance régulière à plus grande distance. Le nombre total ne contient pas cette information.'
+        },
+        exercises: [
+          { question: 'Quel outil fixe la position des atomes ?', answer: 'Des pinces optiques disposées selon la géométrie choisie.' },
+          { question: 'Pourquoi deux voisins ne s’excitent-ils pas comme deux atomes indépendants ?', answer: 'L’interaction entre états de Rydberg déplace l’énergie de leur double excitation.' },
+          { question: 'Quel avantage apporte une lecture site par site ?', answer: 'Elle révèle les motifs, les défauts et les corrélations spatiales qu’une mesure globale du nombre d’excitations masquerait.' }
+        ],
+        sources: [
+          { title: 'Ebadi et al. — Phases quantiques sur un simulateur programmable de 256 atomes, Nature (2021)', url: 'https://www.nature.com/articles/s41586-021-03582-4' },
+          { title: 'MIT — Dépôt institutionnel de la publication et du manuscrit', url: 'https://dspace.mit.edu/entities/publication/6ae341aa-2bf6-4d92-bcdb-584c8de7d668' }
+        ]
+      }
+    },
+    {
+      id: 'physique-gravite-horloge-strontium',
+      title: '2022 — Mesurer l’effet de la gravité sur le temps à l’échelle du millimètre',
+      field: 'Métrologie quantique · Horloge optique au strontium et relativité',
+      summary: 'Comprendre comment différentes tranches d’un seul nuage atomique peuvent servir d’horloges placées à des hauteurs différentes.',
+      lesson: {
+        sections: [
+          'Près de la surface terrestre, deux horloges immobiles situées à des hauteurs différentes n’accumulent pas exactement la même durée : celle du haut avance légèrement plus vite. L’effet est connu ; la difficulté expérimentale est de le résoudre lorsque la séparation verticale n’est que de l’ordre du millimètre. À cette échelle, il ne suffit pas de savoir si une horloge retarde : il faut mesurer comment sa fréquence varie à l’intérieur même de l’échantillon.',
+          'Tobias Bothwell et ses collègues interrogent des atomes de strontium ultrafroids piégés dans un réseau optique. Une transition entre deux niveaux d’énergie fournit la référence de fréquence. Au lieu de ne conserver qu’une moyenne sur tous les atomes, l’équipe distingue différentes zones du nuage selon leur hauteur. Comme ces zones sont interrogées par un même laser, une partie des fluctuations communes s’annule lorsqu’on compare leurs réponses.',
+          'L’équipe mesure un gradient de fréquence compatible avec le décalage gravitationnel attendu. Cette expérience associe deux théories aux rôles distincts : la mécanique quantique fournit une transition reproductible pour mesurer la fréquence ; la relativité générale prédit sa variation relative entre deux potentiels gravitationnels. L’observation ne constitue donc pas une détection de la quantification de la gravité.'
+        ],
+        example: {
+          statement: 'Quel écart relatif de fréquence attend-on près du sol pour une différence de hauteur de 1 millimètre ?',
+          calculation: 'Dans l’approximation de champ faible, Δf/f ≈ gΔh/c². Avec g ≈ 9,8 m/s², Δh = 0,001 m et c ≈ 3,0 × 10⁸ m/s, on obtient environ 1,1 × 10⁻¹⁹.',
+          answer: 'L’horloge du haut avance plus vite d’environ une partie sur 10¹⁹. Il s’agit d’une prédiction arrondie, non de la valeur ajustée sur les données.'
+        },
+        exercise: {
+          question: 'Pourquoi une lecture qui mélange toutes les hauteurs du nuage est-elle mal adaptée à cette expérience ?',
+          answer: 'Elle donne une fréquence moyenne. Pour estimer une pente verticale, il faut conserver l’association entre chaque mesure de fréquence et sa hauteur.'
+        },
+        exercises: [
+          { question: 'Que devient le décalage attendu si la différence de hauteur est doublée dans le même champ de pesanteur ?', answer: 'Il double dans l’approximation Δf/f ≈ gΔh/c².' },
+          { question: 'Un champ magnétique qui varie avec la hauteur mérite-t-il d’être contrôlé ?', answer: 'Oui. S’il déplace la fréquence de transition différemment selon la hauteur, il peut imiter une partie du gradient recherché.' },
+          { question: 'Quelle grandeur sans unité permet de comparer des horloges de fréquences différentes ?', answer: 'L’écart relatif de fréquence Δf/f.' }
+        ],
+        sources: [
+          { title: 'Bothwell et al. — Décalage gravitationnel dans un échantillon atomique millimétrique, Nature (2022)', url: 'https://www.nature.com/articles/s41586-021-04349-7' },
+          { title: 'NIST — Notice scientifique de l’expérience au strontium, publiée le 16 février 2022', url: 'https://www.nist.gov/publications/resolving-gravitational-redshift-across-millimetre-scale-atomic-sample' }
+        ]
+      }
+    },
+    {
+      id: 'physique-ligo-vide-comprime',
+      title: '2023 — Réduire le bruit quantique de LIGO sur une large bande de fréquences',
+      field: 'Optique quantique · Interférométrie des ondes gravitationnelles',
+      summary: 'Expliquer pourquoi un détecteur gagne à modifier les fluctuations de sa lumière différemment selon la fréquence du signal recherché.',
+      lesson: {
+        sections: [
+          'LIGO compare les phases de faisceaux laser qui ont parcouru deux bras perpendiculaires. Une onde gravitationnelle peut modifier leur différence de longueur optique, mais deux effets quantiques compliquent la lecture. Aux hautes fréquences, le bruit de comptage des photons limite la précision avec laquelle on distingue un petit changement de phase. Aux basses fréquences, les fluctuations de la pression de radiation exercent sur les miroirs une force fluctuante : l’instrument perturbe alors les objets dont il mesure le déplacement.',
+          'Un état comprimé de la lumière redistribue les fluctuations entre deux composantes du champ appelées quadratures. Réduire l’incertitude dans une quadrature a pour contrepartie de l’augmenter dans la quadrature conjuguée. Avec une orientation de compression fixe, un réglage favorable à la lecture de phase peut donc aggraver les fluctuations de force. Le choix utile dépend de la fréquence à laquelle on cherche un signal.',
+          'La collaboration LIGO emploie une cavité de filtrage de 300 mètres sur chacun de ses deux sites. La réflexion dans cette cavité fait tourner l’orientation de la compression d’une manière qui dépend de la fréquence. Les mesures publiées montrent une réduction du bruit quantique des dizaines de hertz à plusieurs kilohertz. Le gain vient d’une meilleure répartition des fluctuations pour la mesure choisie ; il ne supprime ni la relation d’incertitude ni les bruits d’origine thermique ou mécanique.'
+        ],
+        example: {
+          statement: 'À une fréquence donnée, supposons que le signal garde la même amplitude et que l’amplitude du bruit total passe de 4 à 2 unités. Que devient le rapport signal sur bruit en amplitude ?',
+          calculation: 'Pour une amplitude de signal A, le rapport passe de A/4 à A/2. Le second rapport est deux fois plus grand.',
+          answer: 'Le rapport double à cette fréquence. Le calcul ne donne pas le gain sur une onde entière, qui dépend du bruit à toutes les fréquences où elle contient du signal.'
+        },
+        exercise: {
+          question: 'Pourquoi réduire uniquement le bruit de comptage n’est-il pas la meilleure stratégie sur toute la bande de LIGO ?',
+          answer: 'Parce que les fluctuations de pression de radiation interviennent aussi. Un réglage qui améliore la phase à haute fréquence peut augmenter le mouvement des miroirs à basse fréquence.'
+        },
+        exercises: [
+          { question: 'À quoi servent les cavités de 300 mètres ?', answer: 'À rendre l’orientation de la compression dépendante de la fréquence ; ce ne sont pas les bras principaux du détecteur.' },
+          { question: 'La compression revient-elle à diminuer toutes les fluctuations de la lumière ?', answer: 'Non. Elle les redistribue entre deux quadratures conjuguées.' },
+          { question: 'Pourquoi le bruit total peut-il diminuer moins que sa composante quantique ?', answer: 'Les autres contributions, comme le bruit thermique, restent présentes et peuvent limiter la sensibilité finale.' }
+        ],
+        sources: [
+          { title: 'Collaboration LIGO O4 — Réduction du bruit par compression dépendante de la fréquence, Physical Review X (2023)', url: 'https://link.aps.org/doi/10.1103/PhysRevX.13.041021' },
+          { title: 'LIGO Laboratory, Caltech — Explication du dispositif et des cavités de filtrage', url: 'https://www.ligo.caltech.edu/news/ligo20231023' }
+        ]
+      }
+    },
+    {
+      id: 'physique-memoire-code-de-surface',
+      title: '2024 — Mieux protéger une mémoire quantique en agrandissant son code',
+      field: 'Information quantique · Correction d’erreurs et codes de surface',
+      summary: 'Comprendre le sens expérimental du seuil de correction : ajouter des composants imparfaits peut réduire, plutôt qu’augmenter, le taux d’erreur de l’information stockée.',
+      lesson: {
+        sections: [
+          'Protéger un qubit inconnu n’est pas aussi simple que copier un fichier : on ne peut pas en fabriquer plusieurs copies parfaites et indépendantes. Un code de surface encode plutôt un qubit dit logique dans l’état collectif de nombreux qubits physiques. Des mesures auxiliaires vérifient des relations entre ces qubits sans lire directement la valeur logique à préserver. Les changements de ces résultats de contrôle forment des indices, appelés syndromes, dont un décodeur se sert pour interpréter les erreurs probables.',
+          'Un code plus grand peut tolérer davantage de défauts locaux, mais il exige aussi plus d’opérations susceptibles d’introduire de nouvelles fautes. Le test décisif consiste donc à comparer des mémoires de distances de code différentes. La distance n’est pas une longueur en mètres : elle caractérise le poids minimal d’une erreur logique indétectable dans le code idéal. En régime sous le seuil, le supplément de protection l’emporte sur les nouvelles occasions d’erreur.',
+          'Dans des travaux publiés en ligne en décembre 2024, l’équipe de Google Quantum AI observe cette diminution sur des processeurs supraconducteurs Willow. Pour la mémoire de distance 7, qui mobilise 101 qubits physiques, elle rapporte environ 0,143 % d’erreur logique par cycle de correction. La grandeur mesurée porte sur la conservation d’un qubit logique au fil des cycles. Ce n’est pas le taux d’échec d’un algorithme complet, qui dépendrait aussi des portes logiques, des lectures et de la durée du calcul.'
+        ],
+        example: {
+          statement: 'Comment convertir un taux d’erreur logique de 0,143 % par cycle en nombre moyen d’erreurs par million d’essais d’un cycle réalisés dans les mêmes conditions ?',
+          calculation: '0,143 % = 0,00143. Pour 1 000 000 d’essais, le nombre moyen correspondant est 1 000 000 × 0,00143 = 1 430.',
+          answer: 'On attend environ 1 430 erreurs sur ces essais. Ce calcul n’est pas la probabilité d’échec final d’une mémoire utilisée pendant un million de cycles consécutifs.'
+        },
+        exercise: {
+          question: 'Quel résultat serait le plus probant pour montrer l’intérêt d’un code plus grand : utiliser davantage de qubits ou mesurer moins d’erreurs logiques par cycle ?',
+          answer: 'Mesurer moins d’erreurs logiques par cycle dans des conditions comparables. Le nombre de composants décrit un coût matériel, pas le bénéfice obtenu.'
+        },
+        exercises: [
+          { question: 'Pourquoi ne lit-on pas directement le qubit logique à chaque cycle ?', answer: 'Une lecture directe révélerait une valeur dans une base choisie et pourrait détruire la superposition à préserver.' },
+          { question: 'Que fait le décodeur ?', answer: 'Il utilise l’historique des syndromes pour inférer une correction ou ajuster l’interprétation du résultat logique.' },
+          { question: 'Les 101 qubits physiques fournissent-ils ici 101 qubits logiques protégés ?', answer: 'Non. Dans cette expérience de distance 7, ils contribuent au stockage et à la protection d’un seul qubit logique.' }
+        ],
+        sources: [
+          { title: 'Google Quantum AI et collaborateurs — Correction d’erreurs sous le seuil du code de surface, Nature, publication en ligne en 2024', url: 'https://www.nature.com/articles/s41586-024-08449-y' },
+          { title: 'Acharya et al. — Manuscrit des auteurs avec distances, effectifs et taux d’erreur par cycle', url: 'https://arxiv.org/abs/2408.13687' }
+        ]
+      }
+    },
+    {
+      id: 'physique-porte-quantique-distribuee',
+      title: '2025 — Exécuter une porte quantique entre deux processeurs séparés',
+      field: 'Calcul quantique distribué · Ions piégés et liaison photonique',
+      summary: 'Passer de la distribution d’une paire intriquée à son utilisation pour appliquer une opération entre deux qubits qui ne se rencontrent pas.',
+      lesson: {
+        sections: [
+          'Partager de l’intrication entre deux laboratoires et utiliser cette intrication pour calculer sont deux réalisations distinctes. Dans l’expérience d’Oxford, deux modules à ions piégés sont séparés d’environ deux mètres. Chacun comporte un qubit de réseau chargé de créer le lien et un qubit de calcul sur lequel doit agir l’opération. Cette séparation des rôles permet de tenter la préparation de la ressource distante sans confondre les photons de liaison avec les qubits qui portent les données.',
+          'Un signal annonce la création réussie de l’intrication entre les qubits de réseau. Les chercheurs la consomment ensuite à l’aide d’opérations locales, de mesures et d’une communication classique pour appliquer une porte de phase contrôlée, dite CZ, entre les qubits de calcul. Dans la base de calcul, cette porte multiplie la composante |11⟩ par −1 et laisse les trois autres inchangées. Ce signe devient observable par interférence si |11⟩ appartient à une superposition.',
+          'La fidélité rapportée pour la porte distante est d’environ 86 %. Cette valeur évalue la proximité de l’opération produite avec la porte idéale ; elle ne désigne pas la proportion de tentatives optiques ayant créé une paire. La porte est dite déterministe une fois l’intrication annoncée et disponible. La préparation de cette ressource peut, elle, demander plusieurs tentatives : le caractère déterministe de l’étape de calcul n’efface pas le temps d’attente du réseau.'
+        ],
+        example: {
+          statement: 'Une porte CZ idéale agit sur la superposition (|00⟩ + |11⟩)/√2. Quel état obtient-on et comment pourrait-on le distinguer de l’état initial ?',
+          calculation: 'La composante |00⟩ est inchangée et la composante |11⟩ change de signe. L’état final vaut donc (|00⟩ − |11⟩)/√2.',
+          answer: 'Les probabilités de lire 00 ou 11 restent chacune égales à 1/2. Il faut une mesure sensible à la phase relative, par exemple des corrélations dans la base X, pour distinguer les deux états.'
+        },
+        exercise: {
+          question: 'Pourquoi une caractérisation limitée à la lecture de 00, 01, 10 et 11 sur des entrées préparées dans cette même base manquerait-elle un défaut important de la porte CZ ?',
+          answer: 'Même la porte identité conserverait ces quatre valeurs. Il faut aussi tester des superpositions pour vérifier que la phase conditionnelle a bien été appliquée.'
+        },
+        exercises: [
+          { question: 'Qu’est-ce qui relie physiquement les modules ?', answer: 'Une liaison optique utilisée pour établir l’intrication entre leurs qubits de réseau.' },
+          { question: 'Les ions qui portent les données changent-ils de module ?', answer: 'Non. C’est l’action conjointe de la porte qui est réalisée à distance.' },
+          { question: 'Quel indicateur compléterait utilement la fidélité pour évaluer la rapidité du système ?', answer: 'Le nombre de portes distantes exécutables par seconde, en incluant le temps de préparation des liens.' }
+        ],
+        sources: [
+          { title: 'Main et al. — Calcul quantique distribué sur une liaison optique, Nature (2025)', url: 'https://www.nature.com/articles/s41586-024-08404-x' },
+          { title: 'Université d’Oxford — Présentation de l’expérience de calcul entre deux modules', url: 'https://www.physics.ox.ac.uk/news/paving-way-quantum-supercomputers' }
+        ]
+      }
+    },
+    {
+      id: 'physique-horloges-lutecium',
+      title: 'Septembre 2026 — Comparer deux horloges optiques à ion de lutécium',
+      field: 'Métrologie quantique · Exactitude, effets systématiques et comparaison de fréquences',
+      summary: 'Apprendre à lire un résultat au niveau de 10⁻¹⁹ sans confondre la différence mesurée, son incertitude et les performances propres de chaque horloge.',
+      lesson: {
+        sections: [
+          'Une horloge peut produire des oscillations très régulières tout en étant légèrement décalée de la fréquence qu’elle devrait reproduire. Pour estimer son exactitude, il faut donc étudier les perturbations qui déplacent la transition de référence et évaluer l’incertitude restant après correction. L’équipe du Centre for Quantum Technologies de Singapour applique cette démarche à deux horloges indépendantes, chacune fondée sur un seul ion de lutécium 176 chargé positivement. L’incertitude systématique relative évaluée pour chacune est proche de 1 × 10⁻¹⁹.',
+          'Construire deux appareils offre un contrôle que ne fournit pas un seul bilan théorique : on peut comparer directement les fréquences produites. Par spectroscopie de corrélation, les chercheurs trouvent un écart relatif central de −0,1 × 10⁻¹⁹, avec une incertitude statistique de 5,7 × 10⁻¹⁹ et une incertitude systématique de comparaison de 1,0 × 10⁻¹⁹. Les trois nombres ont des sens différents. En particulier, 5,7 × 10⁻¹⁹ n’est pas le décalage observé entre les horloges.',
+          'La valeur centrale est compatible avec zéro à la résolution de la comparaison. Cela renforce la confiance dans la reproductibilité des deux dispositifs sans démontrer que leur fréquence est absolument exempte de biais : un déplacement identique des deux références pourrait disparaître dans leur différence. L’intérêt métrologique du résultat tient précisément à la combinaison de deux démarches, l’analyse indépendante des perturbations et la confrontation directe des horloges.'
+        ],
+        example: {
+          statement: 'Dans la comparaison publiée, quelle composante de l’incertitude est la plus grande, et de quel facteur ?',
+          calculation: 'Les incertitudes statistique et systématique valent respectivement 5,7 × 10⁻¹⁹ et 1,0 × 10⁻¹⁹. Leur rapport est 5,7/1,0 = 5,7.',
+          answer: 'La composante statistique est 5,7 fois plus grande. Cela concerne cette comparaison, et non la taille d’un biais démontré dans l’une des deux horloges.'
+        },
+        exercise: {
+          question: 'Un écart central négatif aussi petit permet-il d’affirmer que la première horloge est plus lente que la seconde ?',
+          answer: 'Non. L’écart central est bien inférieur à son incertitude statistique ; les données sont compatibles avec une différence nulle.'
+        },
+        exercises: [
+          { question: 'Que signifie « relatif » dans un écart relatif de fréquence ?', answer: 'La différence de fréquence est divisée par une fréquence de référence. Le résultat est sans unité.' },
+          { question: 'Pourquoi répéter les mesures ne remplace-t-il pas l’étude des perturbations ?', answer: 'La répétition peut réduire une incertitude statistique, mais elle ne supprime pas nécessairement un décalage systématique.' },
+          { question: 'Quel type de biais est particulièrement difficile à révéler en comparant deux horloges de même conception ?', answer: 'Un biais commun qui déplace presque également leurs deux fréquences et s’annule donc dans la différence.' }
+        ],
+        sources: [
+          { title: 'Références optiques à ion de lutécium : article expérimental et bilan d’incertitude, Nature (2026)', url: 'https://www.nature.com/articles/s41586-026-11072-8' },
+          { title: 'Centre for Quantum Technologies, Singapour — Présentation de la comparaison des horloges', url: 'https://www.cqt.sg/highlight/2026-09-most-accurate-atomic-clock/' }
+        ]
+      }
+    },
+    {
+      id: 'physique-horloge-nucleaire-thorium',
+      title: 'Octobre 2026 — Asservir une horloge à une transition du noyau de thorium 229',
+      field: 'Physique nucléaire et optique · Références de fréquence à l’état solide',
+      summary: 'Distinguer l’observation d’une transition nucléaire de son utilisation effective pour détecter et corriger la dérive d’un oscillateur.',
+      lesson: {
+        sections: [
+          'Dans les horloges au strontium ou au lutécium, la référence fait intervenir deux états électroniques. Le thorium 229 ouvre une autre voie : son noyau possède un état excité de très basse énergie à l’échelle nucléaire, accessible avec de la lumière ultraviolette d’une longueur d’onde voisine de 148 nanomètres. Le laser interroge donc une différence d’énergie interne au noyau. Le terme « nucléaire » désigne ici l’origine de la résonance, et non la source d’alimentation de l’instrument.',
+          'Repérer une résonance en balayant la fréquence d’un laser ne suffit pas à construire une horloge. Il faut aussi savoir si l’oscillateur dérive au-dessus ou au-dessous de la fréquence recherchée, puis le corriger de façon répétée. Deux travaux publiés en octobre 2026 franchissent cette étape avec le thorium 229 incorporé dans un cristal. L’un montre notamment comment utiliser la réponse d’absorption à un laser continu pour produire le signal de correction d’une boucle d’asservissement.',
+          'Le résultat est un changement de fonction : la transition nucléaire ne sert plus seulement d’objet de spectroscopie, elle pilote un oscillateur. Il ne s’ensuit pas que toute horloge nucléaire soit plus exacte qu’une horloge électronique. Pour comparer les dispositifs, il faut mesurer leurs fluctuations sur des durées précisées, évaluer les déplacements de fréquence dus notamment à l’environnement cristallin et vérifier la reproductibilité entre échantillons.'
+        ],
+        example: {
+          statement: 'À quelle fréquence optique correspond approximativement une longueur d’onde dans le vide de 148 nanomètres ?',
+          calculation: 'Avec f = c/λ, c ≈ 3,00 × 10⁸ m/s et λ = 148 × 10⁻⁹ m, on obtient f ≈ 2,03 × 10¹⁵ Hz.',
+          answer: 'La fréquence est d’environ deux millions de milliards de hertz. C’est la fréquence de la lumière qui interroge la transition, pas le nombre de corrections que l’électronique doit effectuer chaque seconde.'
+        },
+        exercise: {
+          question: 'Deux équipes observent la même résonance. La première enregistre le spectre une fois ; la seconde utilise régulièrement un signal d’erreur pour ramener son laser sur la résonance. Quelle différence est décisive pour une horloge ?',
+          answer: 'La seconde équipe ferme une boucle de rétroaction : la référence nucléaire corrige effectivement la dérive de l’oscillateur au cours du temps.'
+        },
+        exercises: [
+          { question: 'Quelle partie de l’atome change d’état lors de la transition de référence ?', answer: 'Le noyau de thorium 229, et non le cortège électronique.' },
+          { question: 'Pourquoi une fréquence optique élevée ne garantit-elle pas à elle seule une excellente exactitude ?', answer: 'Il faut encore repérer sans biais le centre de la résonance et maîtriser les perturbations qui le déplacent.' },
+          { question: 'Que permet de tester la comparaison de deux cristaux contenant du thorium 229 ?', answer: 'Elle permet de vérifier si des échantillons distincts reproduisent la même fréquence dans les limites de mesure, plutôt que de supposer leur équivalence.' }
+        ],
+        sources: [
+          { title: 'Horloge optique nucléaire au thorium 229 avec boucle de rétroaction, Nature (2026)', url: 'https://www.nature.com/articles/s41586-026-11084-4' },
+          { title: 'Démonstration indépendante d’une horloge synchronisée sur le thorium 229, Nature (2026)', url: 'https://www.nature.com/articles/s41586-026-11122-1' }
+        ]
+      }
+    }
+  ]
+},
 ]
