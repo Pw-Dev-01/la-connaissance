@@ -507,4 +507,302 @@ window.courseCatalog = [
     }
   ]
 },
+
+
+{
+  id: 'techno-informatique-quantique',
+  title: 'Actualités informatique quantique : des corrections d’erreurs aux premiers calculs logiques vérifiables',
+  note: 'Six chapitres chronologiques couvrant des jalons documentés entre août 2024 et décembre 2026 : cryptographie post-quantique, correction d’erreurs, processeurs à ions piégés et supraconducteurs, qubits logiques, calculs vérifiables et décodage en temps réel. Les annonces industrielles sont explicitement distinguées des résultats publiés dans des articles scientifiques. Les performances annoncées ne signifient pas que les ordinateurs quantiques remplacent les ordinateurs classiques pour les usages courants.',
+  chapters: [
+    {
+      id: 'techno-informatique-quantique-cryptographie-willow',
+      title: '2024 — Cryptographie post-quantique et franchissement du seuil de correction d’erreurs',
+      field: 'Informatique quantique · Août à décembre 2024',
+      summary: 'Comprendre pourquoi la sécurité numérique se prépare aux futurs ordinateurs quantiques et pourquoi la démonstration de Willow constitue un jalon de correction d’erreurs.',
+      lesson: {
+        sections: [
+          'Le 13 août 2024, le NIST a publié trois normes fédérales de cryptographie post-quantique : FIPS 203, FIPS 204 et FIPS 205. Elles définissent respectivement un mécanisme d’établissement de clé fondé sur les réseaux euclidiens, une signature numérique fondée sur les réseaux euclidiens et une signature numérique fondée sur les fonctions de hachage. Leur objectif est de protéger les échanges et l’authentification contre des attaques futures rendues possibles par des ordinateurs quantiques suffisamment puissants. Il faut distinguer cette cryptographie post-quantique de la cryptographie quantique : les algorithmes normalisés par le NIST sont destinés à être exécutés sur des ordinateurs classiques et ne nécessitent pas de processeur quantique. Cette normalisation est donc une conséquence concrète des progrès attendus du calcul quantique, pas la preuve qu’un ordinateur actuel sait déjà casser les systèmes cryptographiques courants.',
+          'Le 9 décembre 2024, Google Quantum AI a présenté Willow, un processeur supraconducteur de 105 qubits physiques, avec une expérience de correction d’erreurs par code de surface. Le résultat important n’est pas simplement le nombre de qubits : en augmentant la taille du code de surface, l’équipe a observé une diminution du taux d’erreur du qubit logique encodé. Le résultat a été présenté comme une démonstration sous le seuil (« below threshold »), c’est-à-dire dans un régime où ajouter des qubits physiques à un code améliore la protection logique au lieu d’aggraver les erreurs. Google rapporte une réduction d’environ un facteur 2 du taux d’erreur logique à chaque augmentation de taille étudiée, de la grille 3 × 3 à 5 × 5 puis 7 × 7. Le résultat est associé à un article publié dans Nature.',
+          'Un qubit physique est l’élément matériel individuel, sensible au bruit et aux imperfections. Un qubit logique est une information quantique encodée collectivement dans plusieurs qubits physiques, afin de détecter et corriger certaines erreurs sans mesurer directement l’information logique. Le seuil dépend du code, du bruit et de l’architecture : le franchir dans une expérience donnée ne signifie pas que toutes les erreurs sont éliminées ni qu’un ordinateur quantique universel tolérant aux fautes est déjà disponible. Willow marque une étape expérimentale importante vers cette architecture, mais la construction de machines capables d’exécuter de très longs calculs fiables exige encore davantage de qubits logiques, des portes logiques fiables et un contrôle en temps réel.'
+        ],
+        example: {
+          statement: 'Dans une expérience de code de surface, le taux d’erreur logique mesuré passe de 0,14 % à 0,07 % lorsque la taille du code augmente. Quel est le facteur de réduction ?',
+          calculation: 'Facteur de réduction = 0,14 / 0,07 = 2. Le taux d’erreur est divisé par 2.',
+          answer: 'Le taux d’erreur logique est divisé par 2. Cet exemple illustre le sens d’une amélioration sous le seuil ; les valeurs numériques de l’exemple sont pédagogiques et ne sont pas présentées comme les mesures exactes de Willow.'
+        },
+        exercise: {
+          question: 'Pourquoi la publication des normes FIPS 203, 204 et 205 ne signifie-t-elle pas que le NIST a créé un ordinateur quantique ?',
+          answer: 'Parce que ces normes définissent des algorithmes cryptographiques classiques conçus pour résister à de futures attaques quantiques. Elles sont exécutées sur des systèmes informatiques classiques.'
+        },
+        exercises: [
+          {
+            question: 'À quelle date le NIST a-t-il publié les trois premières normes FIPS post-quantiques citées ici ?',
+            answer: 'Le 13 août 2024.'
+          },
+          {
+            question: 'Que signifie « sous le seuil » dans une expérience de correction d’erreurs ?',
+            answer: 'Cela signifie que, dans les conditions expérimentales et pour le code étudié, augmenter la taille de l’encodage réduit le taux d’erreur logique.'
+          },
+          {
+            question: 'Un qubit logique est-il nécessairement un qubit physique supplémentaire ?',
+            answer: 'Non. C’est une unité d’information encodée collectivement dans plusieurs degrés de liberté physiques, généralement plusieurs qubits physiques.'
+          }
+        ],
+        sources: [
+          {
+            title: 'NIST — Approval of Three Federal Information Processing Standards for Post-Quantum Cryptography (13 août 2024)',
+            url: 'https://www.nist.gov/news-events/news/2024/08/announcing-approval-three-federal-information-processing-standards-fips'
+          },
+          {
+            title: 'Google Research — Making quantum error correction work (9 décembre 2024)',
+            url: 'https://research.google/blog/making-quantum-error-correction-work/'
+          },
+          {
+            title: 'Nature — Quantum error correction below the surface code threshold',
+            url: 'https://www.nature.com/articles/s41586-024-08449-y'
+          }
+        ]
+      }
+    },
+    {
+      id: 'techno-informatique-quantique-helios',
+      title: '2025 — Helios et la montée en puissance des processeurs à ions piégés',
+      field: 'Informatique quantique · 5 novembre 2025',
+      summary: 'Étudier le lancement commercial de Helios, l’approche des ions piégés et le rôle croissant des outils de programmation hybrides.',
+      lesson: {
+        sections: [
+          'Le 5 novembre 2025, Quantinuum a annoncé le lancement commercial de Helios, un ordinateur quantique généraliste fondé sur des ions piégés. L’entreprise décrit un système de 98 qubits physiques et met en avant la fidélité de ses opérations ainsi qu’un moteur de contrôle en temps réel. Les ions sont confinés électromagnétiquement et manipulés par des impulsions laser ; cette architecture se distingue des circuits supraconducteurs, qui utilisent des circuits électriques refroidis à très basse température. Les ions piégés offrent notamment des interactions contrôlables et des temps de cohérence intéressants, mais leur mise à l’échelle exige de résoudre des problèmes de contrôle, de connectivité, de vitesse des opérations et d’intégration de nombreux composants.',
+          'Le lancement commercial signifie que des clients peuvent accéder au système par les offres de Quantinuum. Il ne faut pas interpréter les formulations promotionnelles de l’entreprise comme une comparaison indépendante et exhaustive de toutes les machines disponibles. Quantinuum a cité parmi les premiers utilisateurs ou collaborateurs Amgen, BMW Group, JPMorganChase et SoftBank. Les domaines annoncés comprennent l’étude de matériaux, la chimie, la recherche biomédicale et certaines analyses financières. Ces partenariats indiquent des pistes d’expérimentation et d’évaluation ; ils ne prouvent pas à eux seuls qu’un avantage économique général ou une accélération pratique a déjà été obtenue dans chacun de ces domaines.',
+          'Le lancement a également mis en avant Guppy, un langage de programmation fondé sur Python, destiné à exprimer des traitements quantiques et classiques dans un même programme. Cette approche hybride est essentielle parce qu’un ordinateur quantique ne fonctionne pas isolément : un ordinateur classique prépare les circuits, pilote l’expérience, traite les mesures et peut décoder les informations de correction d’erreurs. L’intérêt logiciel est donc de coordonner ces étapes et de faciliter l’expérimentation. La disponibilité commerciale d’un système constitue une étape d’accès et d’industrialisation, mais elle ne signifie pas que le système soit déjà tolérant aux fautes à grande échelle.'
+        ],
+        example: {
+          statement: 'Un processeur est annoncé avec 98 qubits physiques. Peut-on en déduire qu’il dispose de 98 qubits logiques corrigés ?',
+          calculation: 'Le nombre de qubits physiques décrit les éléments matériels. Le nombre de qubits logiques dépend du code correcteur, du nombre de qubits mobilisés par encodage, des taux d’erreur et des opérations logiques effectivement démontrées.',
+          answer: 'Non. Le nombre de qubits physiques ne permet pas, à lui seul, de calculer le nombre de qubits logiques fiables.'
+        },
+        exercise: {
+          question: 'Pourquoi un système quantique commercial a-t-il tout de même besoin d’ordinateurs classiques ?',
+          answer: 'Les ordinateurs classiques assurent notamment la préparation et l’exécution des circuits, le contrôle du matériel, le traitement des mesures et certaines opérations de correction d’erreurs.'
+        },
+        exercises: [
+          {
+            question: 'Quelle entreprise a annoncé le lancement de Helios ?',
+            answer: 'Quantinuum.'
+          },
+          {
+            question: 'Quelle est la technologie de qubits utilisée par Helios ?',
+            answer: 'Les ions piégés.'
+          },
+          {
+            question: 'Que permet de combiner le langage Guppy selon l’annonce de lancement ?',
+            answer: 'Des traitements quantiques et classiques au sein d’un même programme.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Quantinuum — Commercial launch of the Helios quantum computer (5 novembre 2025)',
+            url: 'https://www.quantinuum.com/press-releases/quantinuum-announces-commercial-launch-of-new-helios-quantum-computer-that-offers-unprecedented-accuracy-to-enable-generative-quantum-ai-genqai'
+          }
+        ]
+      }
+    },
+    {
+      id: 'techno-informatique-quantique-codes-dynamiques-silicium',
+      title: '2026 — Codes de surface dynamiques et premières opérations logiques en silicium',
+      field: 'Informatique quantique · Janvier à mars 2026',
+      summary: 'Découvrir deux pistes complémentaires : rendre la correction d’erreurs plus adaptable sur des processeurs supraconducteurs et démontrer des opérations logiques dans un processeur au silicium.',
+      lesson: {
+        sections: [
+          'Le 13 janvier 2026, Google Quantum AI a décrit une démonstration expérimentale de codes de surface dynamiques. Dans un code de surface statique, les mêmes opérations physiques sont répétées pour mesurer les syndromes, c’est-à-dire les informations indirectes qui signalent la présence possible d’erreurs. Les circuits dynamiques alternent plusieurs constructions de circuits au fil des cycles. Cette flexibilité permet de choisir différentes connectivités et portes à 2 qubits, de réduire certains couplages nécessaires et de limiter certaines erreurs corrélées. Google décrit notamment des variantes hexagonales, « walking » et iSWAP. Ces circuits peuvent aussi aider à contourner des qubits ou des couplers défaillants, mais le résultat ne signifie pas que les défauts matériels disparaissent : il montre qu’une conception plus flexible des circuits de correction peut mieux composer avec certaines imperfections.',
+          'Le 23 mars 2026, un article publié dans Nature Nanotechnology a présenté un processeur quantique au silicium utilisant un groupe de donneurs de phosphore. Les auteurs y rapportent la mise en œuvre d’un code logique [[4, 2, 2]], la préparation tolérante aux fautes d’états logiques et la caractérisation d’un ensemble universel de portes logiques à 1 et 2 qubits logiques. Ce résultat est important parce que les processeurs au silicium peuvent s’appuyer sur des procédés de fabrication proches de l’industrie des semi-conducteurs. Toutefois, démontrer les éléments nécessaires à des opérations logiques dans un petit processeur n’équivaut pas à disposer d’une machine de grande taille, ni à démontrer une correction d’erreurs tolérante aux fautes sur de longs calculs.',
+          'Ces deux résultats illustrent la diversité des architectures étudiées. Les circuits supraconducteurs cherchent à améliorer la correction d’erreurs en adaptant les séquences d’opérations aux contraintes du matériel. Les qubits de spin dans le silicium cherchent à exploiter des dispositifs compatibles avec les techniques de fabrication des puces. Les ions piégés, les atomes neutres et les photons suivent d’autres stratégies. Il n’existe pas encore de technologie universellement gagnante : les comparaisons doivent tenir compte de la fidélité des portes, de la connectivité, de la durée de cohérence, du rendement de fabrication, de la vitesse de mesure et du coût de l’ensemble du système.'
+        ],
+        example: {
+          statement: 'Un code logique [[4, 2, 2]] est rapporté dans une expérience sur silicium. Que représentent les nombres de cette notation ?',
+          calculation: 'Dans la notation d’un code quantique [[n, k, d]], n désigne le nombre de qubits physiques, k le nombre de qubits logiques encodés et d la distance du code.',
+          answer: 'Pour [[4, 2, 2]], le code utilise 4 qubits physiques pour encoder 2 qubits logiques et possède une distance 2. Cette notation décrit le code, pas à elle seule les performances globales du processeur.'
+        },
+        exercise: {
+          question: 'Quel est l’intérêt principal des circuits dynamiques par rapport à une séquence de correction strictement statique ?',
+          answer: 'Ils permettent d’alterner les constructions de circuits afin d’adapter les opérations, la connectivité et la gestion de certaines erreurs aux contraintes du matériel.'
+        },
+        exercises: [
+          {
+            question: 'Quel type de processeur est utilisé dans la démonstration de codes de surface dynamiques présentée par Google en janvier 2026 ?',
+            answer: 'Un processeur à qubits supraconducteurs.'
+          },
+          {
+            question: 'Quel matériau est au cœur du processeur logique décrit en mars 2026 ?',
+            answer: 'Le silicium, avec un groupe de donneurs de phosphore.'
+          },
+          {
+            question: 'La démonstration d’un ensemble universel de portes logiques prouve-t-elle qu’un ordinateur tolérant aux fautes à grande échelle est disponible ?',
+            answer: 'Non. Elle démontre des opérations logiques essentielles, mais pas encore une machine de grande taille capable de calculs longs et fiables.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Google Research — Dynamic surface codes open new avenues for quantum error correction (13 janvier 2026)',
+            url: 'https://research.google/blog/dynamic-surface-codes-open-new-avenues-for-quantum-error-correction/'
+          },
+          {
+            title: 'Nature Nanotechnology — Universal logical operations in a silicon quantum processor (23 mars 2026)',
+            url: 'https://www.nature.com/articles/s41565-026-02140-1'
+          }
+        ]
+      }
+    },
+    {
+      id: 'techno-informatique-quantique-correction-adaptative-autonome',
+      title: 'Juillet 2026 — Correction d’erreurs adaptative et mémoire quantique autonome',
+      field: 'Informatique quantique · 13 au 22 juillet 2026',
+      summary: 'Analyser comment les chercheurs tentent de maintenir la stabilité des qubits malgré les dérives du matériel et d’améliorer la mémoire logique avec moins de ressources.',
+      lesson: {
+        sections: [
+          'Le 13 juillet 2026, Nature Physics a publié une démonstration de correction d’erreurs pour un qubit logique encodé dans les états internes d’un seul ion atomique. Cette approche diffère des codes conventionnels qui répartissent généralement l’information logique entre plusieurs qubits physiques. Les chercheurs exploitent plusieurs niveaux internes de l’ion et un protocole de correction autonome. L’article rapporte une réduction des erreurs pouvant atteindre un facteur 2,2 et une augmentation de la durée de vie du qubit pouvant atteindre un facteur 1,5 par rapport au qubit non encodé. Ces facteurs sont les maxima rapportés dans les conditions étudiées ; ils ne doivent pas être interprétés comme des gains universels pour toutes les plateformes ou tous les types d’erreurs.',
+          'Le 22 juillet 2026, Google Research a présenté des travaux combinant apprentissage par renforcement et correction d’erreurs quantiques pour adapter continuellement le contrôle d’un processeur aux dérives de ses paramètres. Les qubits sont des systèmes physiques dont les fréquences, amplitudes et phases de commande peuvent évoluer au cours du temps. Ces dérives peuvent réduire la fidélité des opérations si le système n’est pas recalibré. L’approche décrite apprend à ajuster le contrôle en réponse aux changements observés, afin de maintenir une opération plus stable pendant des calculs prolongés. Il s’agit d’un résultat de recherche présenté par l’équipe Google ; il ne signifie pas qu’un ordinateur quantique sait apprendre librement ou corriger toutes les erreurs sans intervention humaine.',
+          'Ces deux travaux ciblent une difficulté centrale : la stabilité temporelle. La correction d’erreurs classique dans le domaine quantique détecte les erreurs au moyen de mesures indirectes, puis un décodeur estime les corrections à appliquer. Les stratégies autonomes cherchent à réduire le coût de ce processus ou à exploiter des degrés de liberté supplémentaires du matériel. Les stratégies adaptatives cherchent à compenser les variations lentes des composants et des signaux de commande. Pour atteindre la tolérance aux fautes, il faut combiner ces méthodes avec des opérations logiques fiables, des mesures rapides, un décodage suffisamment rapide et une architecture capable de fonctionner de manière répétée sans perdre l’information.'
+        ],
+        example: {
+          statement: 'Une expérience rapporte une durée de vie logique maximale de 1,5 fois celle du qubit non encodé. Si la durée de référence est de 20 millisecondes, quelle durée correspond à ce facteur ?',
+          calculation: 'Durée améliorée = 20 × 1,5 = 30 millisecondes.',
+          answer: 'La durée correspondante est de 30 millisecondes. Ce calcul illustre le facteur annoncé ; il ne prétend pas que la durée de référence de 20 millisecondes soit celle de l’expérience publiée.'
+        },
+        exercise: {
+          question: 'Pourquoi les dérives des paramètres de commande peuvent-elles perturber un calcul quantique ?',
+          answer: 'Parce que les opérations quantiques reposent sur des commandes physiques précises. Si les fréquences, amplitudes ou phases dérivent, les portes appliquées peuvent s’écarter des opérations voulues et accumuler des erreurs.'
+        },
+        exercises: [
+          {
+            question: 'Quelle particularité distingue l’approche publiée dans Nature Physics en juillet 2026 ?',
+            answer: 'Le qubit logique est encodé dans les états internes d’un seul ion atomique.'
+          },
+          {
+            question: 'Quelle technique d’intelligence artificielle Google associe-t-il à la correction d’erreurs dans ses travaux du 22 juillet 2026 ?',
+            answer: 'L’apprentissage par renforcement.'
+          },
+          {
+            question: 'La correction autonome sur un ion supprime-t-elle le besoin de correction d’erreurs dans les grands processeurs ?',
+            answer: 'Non. C’est une approche complémentaire et expérimentale ; son intégration dans des architectures plus grandes reste un sujet de recherche.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Nature Physics — Error correction of a logical qubit encoded in a single atomic ion (13 juillet 2026)',
+            url: 'https://www.nature.com/articles/s41567-026-03315-2'
+          },
+          {
+            title: 'Google Research — Towards a quantum computer that learns from its errors (22 juillet 2026)',
+            url: 'https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/'
+          }
+        ]
+      }
+    },
+    {
+      id: 'techno-informatique-quantique-calculs-logiques-verifiables',
+      title: 'Juillet à octobre 2026 — Calculs logiques vérifiables et baisse des erreurs',
+      field: 'Informatique quantique · 30 juillet au 19 octobre 2026',
+      summary: 'Étudier les méthodes qui cherchent à rendre les résultats quantiques vérifiables et les progrès annoncés dans la fidélité des mémoires logiques.',
+      lesson: {
+        sections: [
+          'Le 30 juillet 2026, IBM et des chercheurs de l’Université de Chicago ont annoncé une démonstration fondée sur des circuits quantiques encodés et vérifiables. Leur publication sur arXiv décrit une construction de circuits structurés qui associe des propriétés de difficulté de calcul à un encodage par codes quantiques et à des mesures de syndromes permettant de certifier la fidélité expérimentale. Le manuscrit rapporte une expérience sur un circuit de 64 qubits, avec 76 qubits physiques utilisés pour l’encodage dans des codes spatio-temporels. Il rapporte une borne inférieure de fidélité de 0,349 avec un niveau de confiance de 95 %. L’entreprise a présenté cette expérience comme une démonstration d’avantage quantique vérifiable. Il convient cependant de préciser qu’il s’agit d’une annonce et d’un manuscrit scientifique disponible sur arXiv : l’affirmation d’avantage dépend de la définition du problème, des hypothèses de comparaison classique et de l’évaluation indépendante des méthodes de vérification.',
+          'L’enjeu scientifique dépasse le seul nombre de qubits. Une démonstration d’avantage quantique doit établir qu’un calcul est difficile à reproduire avec les meilleures méthodes classiques connues, tout en fournissant des raisons solides de croire que le résultat quantique est correct. Ces exigences sont difficiles à satisfaire simultanément : plus un circuit est complexe, plus sa simulation classique peut devenir coûteuse, mais plus la vérification directe du résultat peut devenir délicate. L’encodage logique et les mesures de syndromes peuvent aider à détecter certains défauts et à établir une borne de fidélité. Ils ne constituent pas une preuve absolue indépendante de toute hypothèse, mais renforcent la traçabilité expérimentale du calcul.',
+          'Le 19 octobre 2026, Quantinuum a annoncé que son système Helios avait atteint une fidélité de mémoire logique de 99,9995 %, soit cinq erreurs non corrigées par million d’opérations selon la métrique et les conditions décrites par l’entreprise. Quantinuum indique également que l’augmentation de la distance du code a réduit les erreurs de mémoire logique et de portes logiques dans ses essais. Ces résultats sont des données communiquées par le fabricant ; leur interprétation doit rester liée au protocole, au type de mémoire, aux opérations comptabilisées et aux conditions expérimentales. Une fidélité de mémoire logique ne doit pas être assimilée automatiquement à la fidélité de toutes les portes d’un ordinateur, ni à la probabilité de réussite d’un programme complet de grande taille.'
+        ],
+        example: {
+          statement: 'Une fidélité de mémoire logique de 99,9995 % correspond à quelle proportion d’erreurs selon la métrique complémentaire ?',
+          calculation: 'Taux d’erreur = 100 % − 99,9995 % = 0,0005 %. Sur 1 000 000 d’opérations, 0,0005 % × 1 000 000 = 5 opérations en moyenne selon cette métrique.',
+          answer: 'Cela correspond à 5 erreurs non corrigées par million d’opérations, conformément à la formulation de Quantinuum. Cette conversion ne permet pas de prédire directement le taux d’échec d’un programme arbitraire.'
+        },
+        exercise: {
+          question: 'Pourquoi une démonstration d’avantage quantique doit-elle aussi expliquer comment ses résultats sont vérifiés ?',
+          answer: 'Parce qu’un calcul difficile à simuler classiquement peut également être difficile à vérifier. Il faut donc apporter des garanties expérimentales ou des certificats crédibles pour établir que le résultat obtenu est fiable.'
+        },
+        exercises: [
+          {
+            question: 'Quel problème les circuits structurés de la publication IBM–Université de Chicago cherchent-ils à résoudre ?',
+            answer: 'Combiner la difficulté de calcul, la réduction des erreurs matérielles et la vérification de la fidélité du calcul quantique.'
+          },
+          {
+            question: 'Que signifie une fidélité de mémoire logique de 99,9995 % dans l’annonce de Quantinuum ?',
+            answer: 'Selon la métrique annoncée, elle correspond à cinq erreurs non corrigées par million d’opérations.'
+          },
+          {
+            question: 'Peut-on comparer directement la fidélité d’une mémoire logique à celle d’une porte logique ?',
+            answer: 'Non. Ce sont des métriques différentes qui doivent être interprétées selon les opérations, les protocoles et les conditions de mesure.'
+          }
+        ],
+        sources: [
+          {
+            title: 'IBM Newsroom — IBM and The University of Chicago Demonstrate Quantum Advantage (30 juillet 2026)',
+            url: 'https://newsroom.ibm.com/2026-07-30-ibm-and-the-university-of-chicago-demonstrate-quantum-advantage,-establishing-trusted-quantum-computation-on-logical-circuits'
+          },
+          {
+            title: 'arXiv — Sampling hard circuits with verifiably high fidelity (soumis le 28 juillet 2026, révisé le 2 septembre 2026)',
+            url: 'https://arxiv.org/abs/2607.25941'
+          },
+          {
+            title: 'Quantinuum — Closes In on One Million Error-Free Operations (19 octobre 2026)',
+            url: 'https://www.quantinuum.com/blog/quantinuum-closes-in-on-one-million-error-free-operations'
+          }
+        ]
+      }
+    },
+    {
+      id: 'techno-informatique-quantique-nighthawk-decodage-temps-reel',
+      title: 'Novembre à décembre 2026 — Mise à l’échelle des processeurs et décodage en temps réel',
+      field: 'Informatique quantique · 11 novembre au 2 décembre 2026',
+      summary: 'Faire le point sur les processeurs de nouvelle génération, les méthodes de décodage accélérées et les étapes encore nécessaires avant une informatique quantique tolérante aux fautes.',
+      lesson: {
+        sections: [
+          'Le 11 novembre 2026, IBM a annoncé Nighthawk r3, un processeur en développement annoncé avec 520 qubits programmables et une capacité visée de 10 000 opérations quantiques sur les circuits décrits par l’entreprise. IBM a également indiqué vouloir relier deux processeurs de cette génération en 2027 pour dépasser 1 000 qubits dans un système intégré. Ces éléments doivent être lus avec précision : l’annonce décrit un processeur qui sera construit et des objectifs de développement, tandis que Nighthawk r2 est le système présenté comme disponible à cette date. Le nombre de qubits programmables ne suffit pas à caractériser la qualité d’un ordinateur quantique ; la connectivité, les erreurs, le nombre d’opérations fiables, les temps de cycle et les capacités de correction sont tout aussi importants.',
+          'Le 1er décembre 2026, le MIT a présenté SOGRAND, une méthode de décodage destinée à améliorer la correction d’erreurs quantiques dans des calculs longs et complexes. Selon le compte rendu du MIT, la méthode estime des probabilités d’erreurs plutôt que de forcer immédiatement un choix définitif. Dans les simulations rapportées, elle a réduit le taux d’erreur de deux ordres de grandeur par rapport à une méthode de référence, tout en accélérant le décodage. Il s’agit de résultats de simulation rapportés dans le cadre de l’étude, et non de la démonstration que tous les processeurs quantiques existants bénéficient déjà de ce gain en fonctionnement réel. Un décodeur doit être suffisamment rapide et précis pour transformer les informations de syndrome en décisions de correction avant que les erreurs ne compromettent la suite du calcul.',
+          'Le 2 décembre 2026, Quantinuum a annoncé une expérience sur Helios combinant calcul logique, décodage en temps réel et accélération par GPU. L’entreprise décrit un calcul logique universel piloté par des décisions de correction suffisamment rapides pour influencer une computation encore en cours. Cette étape porte sur l’intégration de plusieurs couches : processeur quantique, système de contrôle, décodeur classique accéléré et opérations logiques. L’annonce est attribuée à Quantinuum et doit être comprise comme un résultat revendiqué par l’entreprise, associé à un nouvel article scientifique. Plus largement, le programme de la DARPA illustre la prudence nécessaire : en octobre 2026, l’agence expliquait que sa phase finale devait confronter les plans industriels à des preuves matérielles et à des essais, afin d’évaluer si les architectures proposées peuvent réellement atteindre une échelle utile.'
+        ],
+        example: {
+          statement: 'Une méthode de décodage réduit un taux d’erreur simulé de 2 % à 0,02 %. De combien le taux est-il divisé ?',
+          calculation: 'Facteur de réduction = 2 / 0,02 = 100. Le taux est divisé par 100, soit une réduction de deux ordres de grandeur.',
+          answer: 'Le taux est divisé par 100. Il s’agit d’un exemple numérique illustratif ; le résultat publié par le MIT doit être interprété selon son protocole de simulation et sa méthode de référence.'
+        },
+        exercise: {
+          question: 'Pourquoi le décodage en temps réel est-il indispensable pour une architecture quantique tolérante aux fautes ?',
+          answer: 'Parce que les informations de syndrome doivent être analysées assez rapidement pour que les corrections ou les décisions de contrôle influencent les opérations suivantes pendant que le calcul est encore en cours.'
+        },
+        exercises: [
+          {
+            question: 'Combien de qubits programmables IBM annonce-t-il pour Nighthawk r3 ?',
+            answer: '520 qubits programmables, selon l’annonce du 11 novembre 2026.'
+          },
+          {
+            question: 'SOGRAND a-t-il été présenté comme un gain déjà mesuré sur tous les ordinateurs quantiques commerciaux ?',
+            answer: 'Non. Le MIT rapporte des résultats de simulation ; leur généralisation à des machines et à des conditions expérimentales différentes doit être évaluée.'
+          },
+          {
+            question: 'Quel est le rôle du GPU dans l’annonce de Quantinuum du 2 décembre 2026 ?',
+            answer: 'Il accélère le décodage classique en temps réel afin que les décisions de correction puissent guider le calcul logique en cours.'
+          }
+        ],
+        sources: [
+          {
+            title: 'IBM Newsroom — Nighthawk r3 and plans to scale beyond 1,000 qubits (11 novembre 2026)',
+            url: 'https://newsroom.ibm.com/2026-11-11-ibm-quantum-nighthawk-demonstrates-new-levels-of-speed-and-quality,-with-plans-to-scale-beyond-1,000-qubits-in-2027'
+          },
+          {
+            title: 'MIT News — New study improves error correction in quantum systems (1 décembre 2026)',
+            url: 'https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201'
+          },
+          {
+            title: 'Quantinuum — Fault-tolerant quantum computation enabled by real-time GPU decoding (2 décembre 2026)',
+            url: 'https://quantinuum.gcs-web.com/news-releases/news-release-details/quantinuum-demonstrates-first-fault-tolerant-quantum-computation'
+          },
+          {
+            title: 'DARPA — Four more teams enter Quantum Benchmarking Initiative final stage (7 octobre 2026)',
+            url: 'https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage'
+          }
+        ]
+      }
+    }
+  ]
+},
+
 ]
