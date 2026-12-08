@@ -511,7 +511,7 @@ window.courseCatalog = [
 
 {
   id: 'techno-informatique-quantique',
-  title: 'Actualités informatique quantique : des corrections d’erreurs aux premiers calculs logiques vérifiables',
+  title: 'Actualités informatique quantique : décembre 2026',
   note: 'Six chapitres chronologiques couvrant des jalons documentés entre août 2024 et décembre 2026 : cryptographie post-quantique, correction d’erreurs, processeurs à ions piégés et supraconducteurs, qubits logiques, calculs vérifiables et décodage en temps réel. Les annonces industrielles sont explicitement distinguées des résultats publiés dans des articles scientifiques. Les performances annoncées ne signifient pas que les ordinateurs quantiques remplacent les ordinateurs classiques pour les usages courants.',
   chapters: [
     {
@@ -804,5 +804,621 @@ window.courseCatalog = [
     }
   ]
 },
+
+
+{
+  id: 'techno-vehicule-autonome',
+  title: 'Actualités véhicules autonomes : décembre 2026',
+  note: 'Six chapitres chronologiques consacrés à l’histoire récente, aux technologies, aux niveaux d’automatisation, aux cadres réglementaires et aux déploiements des véhicules autonomes. État documentaire arrêté au 8 décembre 2026. Les annonces d’entreprise sont identifiées comme telles et ne sont pas assimilées à des validations indépendantes. La conduite autonome reste dépendante de domaines opérationnels, de validations et de règles propres à chaque territoire.',
+  chapters: [
+    {
+      id: 'techno-vehicule-autonome-origines',
+      title: 'Les premières démonstrations modernes : des compétitions DARPA à la conduite urbaine (2004–2007)',
+      field: 'Technologie · Recherche robotique et mobilité automatisée · 2004–2007',
+      summary: 'Étudier le rôle des compétitions DARPA dans l’accélération de la recherche sur les véhicules sans conducteur, puis le passage de parcours désertiques contrôlés à des scénarios de circulation urbaine.',
+      lesson: {
+        sections: [
+          'Au début des années 2000, la conduite automatisée est un domaine de recherche mobilisant robotique, informatique, perception artificielle, localisation et commande des véhicules. Les démonstrations doivent résoudre simultanément plusieurs problèmes : détecter les obstacles, estimer la position du véhicule, construire une représentation de l’environnement et choisir une trajectoire compatible avec les contraintes physiques. Une démonstration réussie dans un environnement limité ne signifie toutefois pas que le système puisse circuler partout. La météo, les routes inconnues, les comportements humains et les situations rares rendent le problème beaucoup plus complexe.',
+          'Le DARPA Grand Challenge de 2004 constitue un jalon documenté. Organisée par l’agence américaine de recherche avancée de défense, l’épreuve demandait à des véhicules de parcourir de manière autonome un itinéraire désertique entre la Californie et le Nevada. Aucun participant n’a achevé le parcours. Cet échec est historiquement important : il a mis en évidence l’écart entre un prototype capable de se déplacer ponctuellement et un système capable de maintenir une conduite autonome fiable sur une longue distance.',
+          'Le 8 octobre 2005, une nouvelle édition du Grand Challenge marque un progrès net : cinq véhicules terminent le parcours désertique de 132 miles, soit environ 212 km. L’équipe de Stanford remporte l’épreuve. Le résultat démontre que des systèmes associant capteurs, calcul embarqué, cartographie et planification peuvent fonctionner sur un itinéraire défini. Il ne prouve pas encore une aptitude générale à conduire dans les villes ou sur toutes les routes.',
+          'En 2007, le DARPA Urban Challenge déplace la difficulté vers un environnement simulant la circulation urbaine. Les véhicules doivent notamment négocier des intersections, fusionner avec le trafic, dépasser et se garer, tout en interagissant avec d’autres véhicules autonomes et conduits par des humains. Six véhicules franchissent la ligne d’arrivée. Cette compétition constitue une étape majeure, car elle fait passer la démonstration d’un trajet isolé à des interactions routières plus proches des situations de circulation réelles.',
+          'Ces compétitions n’ont pas directement produit des voitures autonomes universelles. Leur contribution essentielle est d’avoir stimulé une communauté de recherche, favorisé l’intégration de technologies jusque-là étudiées séparément et fourni des scénarios mesurables pour comparer les systèmes. Elles rappellent aussi une règle fondamentale de l’ingénierie : une performance observée dans un domaine précis ne peut être extrapolée sans preuve à des environnements différents.'
+        ],
+        example: {
+          statement: 'En 2005, cinq véhicules ont terminé un parcours de 132 miles. Quelle distance cela représente-t-il approximativement en kilomètres ?',
+          calculation: '1 mile = 1,60934 km. 132 × 1,60934 = 212,43 km environ.',
+          answer: 'Le parcours représentait environ 212 km. Cette conversion décrit la longueur de l’épreuve, et non une autonomie maximale ou une performance généralisable à la circulation ordinaire.'
+        },
+        exercise: {
+          question: 'Pourquoi la réussite d’un véhicule sur un parcours désertique ne suffit-elle pas à démontrer qu’il peut conduire de manière autonome en ville ?',
+          answer: 'Parce que la ville ajoute des interactions complexes : intersections, autres usagers, règles de priorité, piétons, stationnement et comportements imprévisibles. Les capacités doivent être évaluées dans chaque domaine opérationnel pertinent.'
+        },
+        exercises: [
+          {
+            question: 'Quel a été le résultat du DARPA Grand Challenge de 2004 ?',
+            answer: 'Aucun véhicule n’a terminé le parcours prévu.'
+          },
+          {
+            question: 'Combien de véhicules ont achevé le parcours du Grand Challenge de 2005 ?',
+            answer: 'Cinq véhicules ont terminé le parcours de 132 miles.'
+          },
+          {
+            question: 'Quel changement majeur caractérise le DARPA Urban Challenge de 2007 ?',
+            answer: 'Les véhicules devaient évoluer dans un environnement urbain simulé et gérer des interactions de circulation, notamment les intersections, les dépassements et les insertions.'
+          }
+        ],
+        sources: [
+          { title: 'DARPA — Grand Challenge', url: 'https://www.darpa.mil/about/innovation-timeline/grand-challenge' },
+          { title: 'DARPA — The Grand Challenge: Ten Years Later', url: 'https://www.darpa.mil/news/2014/grand-challenge-ten-years-later' },
+          { title: 'DARPA — Urban Challenge', url: 'https://www.darpa.mil/about/innovation-timeline/darpa-urban-challenge' }
+        ]
+      }
+    },
+    {
+      id: 'techno-vehicule-autonome-technologies',
+      title: 'Les briques technologiques et la classification des niveaux d’automatisation (2008–2021)',
+      field: 'Technologie · Capteurs, intelligence artificielle, localisation et normes · 2008–2021',
+      summary: 'Comprendre l’architecture d’un véhicule automatisé et distinguer précisément les niveaux d’assistance et d’autonomie définis par la classification SAE.',
+      lesson: {
+        sections: [
+          'À mesure que les prototypes progressent, la recherche se concentre sur l’intégration de plusieurs fonctions. La perception repose sur des capteurs tels que les caméras, les radars et, selon les architectures, les capteurs lidar. Chaque technologie fournit des informations différentes : les caméras décrivent notamment les couleurs, les marquages et les panneaux ; les radars mesurent des distances et des vitesses relatives ; les lidars produisent des mesures géométriques de l’environnement. Aucun capteur n’est infaillible. La redondance et la fusion de données visent à améliorer la compréhension de la scène, sans supprimer toutes les incertitudes.',
+          'La localisation estime où se trouve le véhicule. Elle peut combiner les données satellitaires, les mesures inertielles, les informations des roues et la comparaison de l’environnement observé avec une carte. La cartographie haute définition, lorsqu’elle est utilisée, apporte des informations détaillées sur la géométrie des voies et certains éléments routiers. Elle ne remplace pas la perception en temps réel : les travaux, les obstacles temporaires et les changements de circulation exigent que le système observe continuellement son environnement.',
+          'La planification transforme la compréhension de la scène en décisions : suivre une voie, ralentir, s’arrêter, changer de direction ou choisir une trajectoire. La commande traduit ensuite ces décisions en actions sur la direction, l’accélération et le freinage. L’ensemble doit fonctionner avec des contraintes de temps réel et des mécanismes de sécurité. Un véhicule automatisé est donc un système cyberphysique : un logiciel prend des décisions qui agissent sur une machine physique évoluant dans un environnement ouvert.',
+          'La norme SAE J3016 fournit un vocabulaire commun en distinguant six niveaux, de 0 à 5. Les niveaux 0 à 2 correspondent à l’absence d’automatisation de conduite ou à des aides qui exigent une supervision humaine continue. Au niveau 1, le système peut assister soit la direction, soit la vitesse. Au niveau 2, il peut assister les deux simultanément, mais le conducteur reste chargé de surveiller la conduite et l’environnement. Le fait qu’un véhicule maintienne sa voie et sa vitesse ne signifie donc pas que le conducteur puisse détourner son attention.',
+          'Au niveau 3, le système assure la conduite dans des conditions définies, mais un conducteur doit pouvoir reprendre la conduite lorsqu’il est sollicité. Au niveau 4, le système peut gérer la conduite et la mise en sécurité dans son domaine opérationnel sans exiger une reprise par un conducteur. Ce domaine peut être limité à certaines zones, routes ou conditions. Le niveau 5 correspond à une automatisation complète dans toutes les conditions où un humain pourrait conduire. Cette distinction est essentielle : un service autonome de niveau 4 limité à une zone géographique n’est pas un véhicule universel de niveau 5.',
+          'La classification SAE décrit le rôle fonctionnel du système et celui de l’être humain ; elle ne constitue pas à elle seule une autorisation de circulation, une certification de sécurité ou une garantie de performance. Les conditions concrètes d’utilisation, les limites géographiques, les conditions météorologiques et les procédures de secours doivent être documentées séparément. La version SAE J3016 révisée en septembre 2026 conserve cette gradation de 0 à 5 et précise les responsabilités associées aux différents niveaux.'
+        ],
+        example: {
+          statement: 'Un véhicule contrôle simultanément sa vitesse et sa direction, mais le conducteur doit surveiller la route et rester prêt à intervenir. À quel niveau SAE cela correspond-il ?',
+          calculation: 'La commande longitudinale (vitesse) et la commande latérale (direction) sont toutes deux assistées. La supervision humaine reste permanente.',
+          answer: 'Il s’agit du niveau 2. La présence de deux fonctions automatisées ne transfère pas au système la responsabilité complète de la conduite.'
+        },
+        exercise: {
+          question: 'Quelle différence fondamentale sépare le niveau SAE 2 du niveau SAE 4 ?',
+          answer: 'Au niveau 2, le conducteur doit surveiller continuellement la conduite et reste responsable de l’exécution de la tâche. Au niveau 4, le système assume la conduite et la gestion du risque dans son domaine opérationnel, sans dépendre d’une reprise humaine pour se mettre en sécurité.'
+        },
+        exercises: [
+          {
+            question: 'Quel est le rôle principal du radar dans la perception d’un véhicule ?',
+            answer: 'Il permet notamment de mesurer la distance et la vitesse relative d’objets détectés.'
+          },
+          {
+            question: 'Un système de niveau 2 autorise-t-il le conducteur à cesser de surveiller la route ?',
+            answer: 'Non. La supervision humaine doit rester continue.'
+          },
+          {
+            question: 'Pourquoi le niveau 4 ne signifie-t-il pas nécessairement une conduite autonome partout ?',
+            answer: 'Parce que le niveau 4 est défini dans un domaine opérationnel déterminé, qui peut être limité à des zones et à des conditions précises.'
+          }
+        ],
+        sources: [
+          { title: 'SAE International — J3016_202609, Taxonomy and Definitions for Terms Related to Driving Automation Systems', url: 'https://saemobilus.sae.org/topics/electrical-electronics-and-avionics/automation/driving-automation/automated-driving-systems' },
+          { title: 'SAE International — J3016_202104, six niveaux d’automatisation', url: 'https://saemobilus.sae.org/standards/j3016_202104-taxonomy-definitions-terms-related-driving-automation-systems-road-motor-vehicles' },
+          { title: 'NHTSA — Automated Vehicle Safety', url: 'https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety' },
+          { title: 'NHTSA — Driver Assistance Technologies', url: 'https://www.nhtsa.gov/vehicle-safety/driver-assistance-technologies' }
+        ]
+      }
+    },
+    {
+      id: 'techno-vehicule-autonome-experimentations',
+      title: 'Des expérimentations aux premiers cadres d’exploitation et de sécurité (2016–2021)',
+      field: 'Technologie · Essais sur route, domaines opérationnels et sécurité · 2016–2021',
+      summary: 'Analyser le passage des prototypes de recherche aux essais et services encadrés, ainsi que les exigences de validation nécessaires avant toute exploitation sur route.',
+      lesson: {
+        sections: [
+          'À partir de la seconde moitié des années 2010, les projets de conduite automatisée cherchent de plus en plus à confronter leurs systèmes à des environnements routiers réels. Cette évolution oblige les concepteurs à dépasser les démonstrations ponctuelles. Ils doivent définir un domaine opérationnel précis, souvent désigné par l’acronyme ODD (Operational Design Domain). Celui-ci décrit les conditions dans lesquelles le système est conçu pour fonctionner : types de routes, zones géographiques, vitesses, météo, luminosité et autres paramètres pertinents.',
+          'L’évaluation ne peut pas se limiter au nombre de kilomètres parcourus. Une flotte peut accumuler une grande distance sans rencontrer certaines situations rares mais critiques. Les équipes utilisent donc des essais sur piste, des simulations, des scénarios reproduits et des tests sur route. La simulation permet de répéter des situations difficiles et de modifier des paramètres contrôlés ; les essais physiques vérifient le comportement réel du véhicule et de ses capteurs. Ces méthodes sont complémentaires et aucune ne suffit isolément à démontrer la sécurité dans toutes les circonstances.',
+          'La sécurité fonctionnelle concerne les risques liés aux défaillances des systèmes électriques et électroniques. Pour les véhicules automatisés, l’analyse doit également tenir compte des limites de perception et de décision même lorsque le matériel fonctionne comme prévu. Une caméra peut être éblouie, un marquage au sol peut être absent ou un objet peut être difficile à classer. La sécurité dépend donc de la capacité du système à reconnaître ses limites, à éviter les manœuvres non sûres et à atteindre un état de risque minimal lorsque son domaine opérationnel n’est plus respecté.',
+          'Les expérimentations ont aussi mis en évidence l’importance de la supervision à distance, de la maintenance et de l’intervention en cas d’incident. Un véhicule sans conducteur à bord peut néanmoins dépendre d’un centre opérationnel, d’équipes d’assistance et de procédures d’intervention. Il faut distinguer l’absence de conducteur dans l’habitacle de l’absence de toute intervention humaine dans l’organisation du service. L’exploitation autonome est donc autant une question de système technique que d’organisation et de responsabilité.',
+          'La période a également rendu nécessaire un vocabulaire réglementaire plus précis. Les autorités doivent déterminer quelles fonctions relèvent de l’assistance au conducteur et lesquelles constituent un système de conduite automatisée assumant l’ensemble de la tâche dynamique dans un domaine opérationnel. Cette distinction conditionne les exigences de contrôle, d’homologation, de responsabilité et d’information des utilisateurs. Elle explique pourquoi une fonction commerciale présentée comme avancée ne doit pas être qualifiée automatiquement de conduite autonome.',
+          'Les leçons de cette phase sont toujours pertinentes en 2026 : la sécurité ne se déduit ni d’une démonstration spectaculaire ni d’une promesse commerciale. Elle doit être étayée par des méthodes d’essai, une définition explicite des limites, une surveillance en service et une capacité démontrée à gérer les situations où le système ne peut plus poursuivre sa mission normalement.'
+        ],
+        example: {
+          statement: 'Un système automatisé est validé uniquement sur des routes urbaines cartographiées, dans une zone délimitée et sous certaines conditions météorologiques. Peut-on en déduire qu’il est validé sur autoroute ?',
+          calculation: 'Le domaine opérationnel testé comprend des routes urbaines et des conditions déterminées. L’autoroute n’est pas incluse dans les conditions décrites.',
+          answer: 'Non. La validation ne peut pas être extrapolée à un domaine opérationnel qui n’a pas été démontré. Il faut des analyses et des essais adaptés aux nouvelles conditions.'
+        },
+        exercise: {
+          question: 'Pourquoi les simulations et les essais sur route doivent-ils être utilisés de manière complémentaire ?',
+          answer: 'La simulation permet de répéter et contrôler des scénarios variés, tandis que les essais physiques vérifient le comportement du véhicule dans le monde réel. Leur combinaison offre une évaluation plus robuste que l’une ou l’autre méthode isolée.'
+        },
+        exercises: [
+          {
+            question: 'Que signifie ODD dans le domaine des véhicules automatisés ?',
+            answer: 'Operational Design Domain, ou domaine opérationnel de conception : l’ensemble des conditions dans lesquelles le système est conçu pour fonctionner.'
+          },
+          {
+            question: 'Le kilométrage parcouru suffit-il à prouver la sécurité d’un système autonome ?',
+            answer: 'Non. Il faut aussi évaluer les scénarios rencontrés, les situations rares, les limites du système et les procédures de sécurité.'
+          },
+          {
+            question: 'Un véhicule sans conducteur à bord fonctionne-t-il nécessairement sans aucune assistance humaine ?',
+            answer: 'Non. L’exploitation peut encore nécessiter une supervision à distance, une assistance opérationnelle et des équipes d’intervention.'
+          }
+        ],
+        sources: [
+          { title: 'NHTSA — Automated Vehicle Safety', url: 'https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety' },
+          { title: 'Commission européenne — Règlement délégué (UE) 2022/1426, définitions de l’ADS et du domaine opérationnel', url: 'https://eur-lex.europa.eu/eli/reg_impl/2022/1426/oj/eng' },
+          { title: 'SAE International — J3016_202609', url: 'https://saemobilus.sae.org/topics/electrical-electronics-and-avionics/automation/driving-automation/automated-driving-systems' }
+        ]
+      }
+    },
+    {
+      id: 'techno-vehicule-autonome-reglementation',
+      title: 'L’encadrement européen et la structuration des services autonomes (2022–2025)',
+      field: 'Technologie et réglementation · Homologation européenne et exploitation · 2022–2025',
+      summary: 'Étudier le règlement européen 2022/1426, ses usages couverts et la nécessité de relier homologation, domaine opérationnel, validation technique et exploitation réelle.',
+      lesson: {
+        sections: [
+          'Le 5 août 2022, la Commission européenne adopte le règlement d’exécution (UE) 2022/1426. Ce texte établit des procédures uniformes et des spécifications techniques pour l’homologation des systèmes de conduite automatisée de véhicules entièrement automatisés. Il ne déclare pas que tous les véhicules peuvent circuler sans conducteur : il définit un cadre d’approbation pour des catégories de véhicules et des usages déterminés. Le texte couvre notamment les véhicules conçus pour transporter des personnes ou des marchandises dans une zone prédéfinie, les trajets de type hub-to-hub et certaines fonctions de stationnement automatisé.',
+          'Le règlement définit un système de conduite automatisée (ADS) comme l’ensemble matériel et logiciel capable d’effectuer durablement la totalité de la tâche de conduite dynamique dans un domaine opérationnel spécifique. Cette définition est importante, car elle évite de confondre un système qui assiste un conducteur sur certaines fonctions avec un système qui assume l’ensemble de la conduite dans les conditions prévues. Elle relie aussi la capacité technique à un environnement d’utilisation explicitement délimité.',
+          'L’homologation suppose une démonstration structurée de la conformité. Le constructeur doit fournir des éléments permettant d’évaluer la conception, les performances, les scénarios pertinents et la gestion des risques. Le cadre européen s’inscrit dans une logique de validation du système, et non dans la simple vérification d’une fonction isolée. Les exigences techniques et les procédures doivent être lues dans le texte réglementaire lui-même, car les conditions varient selon le type de véhicule et le cas d’usage.',
+          'Entre 2022 et 2025, les services commerciaux de mobilité automatisée restent caractérisés par des périmètres géographiques et opérationnels déterminés. Le modèle du robotaxi repose généralement sur une flotte exploitée dans une zone définie, avec une gestion technique et opérationnelle du service. Il ne faut pas assimiler l’existence d’un service sans conducteur dans une ville à la disponibilité d’une voiture personnelle capable de conduire sans supervision sur tous les réseaux routiers.',
+          'La distinction entre homologation d’un véhicule, autorisation d’un service et règles nationales de circulation demeure fondamentale. Une homologation technique ne dispense pas automatiquement l’exploitant de respecter les obligations locales applicables au transport de personnes, à l’assurance, à la gestion des incidents et à la protection des usagers. Les cadres réglementaires évoluent à des rythmes différents selon les juridictions ; une autorisation obtenue dans un pays ne vaut pas autorisation universelle.',
+          'Cette période marque donc un changement institutionnel : la conduite automatisée n’est plus seulement évaluée comme une prouesse d’ingénierie. Elle devient un objet de réglementation, d’homologation et de gouvernance des services. Le défi consiste à permettre l’innovation sans considérer qu’une performance technique limitée suffit à garantir une sécurité adaptée à toutes les routes et à tous les usagers.'
+        ],
+        example: {
+          statement: 'Un constructeur veut homologuer un véhicule automatisé destiné à relier deux plateformes logistiques selon un trajet prédéfini. Ce cas d’usage figure-t-il dans le champ du règlement européen 2022/1426 ?',
+          calculation: 'Le règlement mentionne explicitement les véhicules entièrement automatisés de type hub-to-hub, conçus pour transporter des personnes ou des marchandises sur un itinéraire prédéfini avec des points de départ et d’arrivée fixes.',
+          answer: 'Oui, ce cas d’usage est prévu dans le champ du règlement. Cela ne signifie pas que le véhicule est automatiquement homologué : il doit satisfaire aux procédures et spécifications techniques applicables.'
+        },
+        exercise: {
+          question: 'Pourquoi une homologation technique ne doit-elle pas être confondue avec une autorisation universelle de circulation ?',
+          answer: 'Parce que l’homologation porte sur un véhicule et un système dans des conditions définies. Les autorisations d’exploitation, les règles de circulation et les obligations de service peuvent dépendre d’autres textes et des juridictions concernées.'
+        },
+        exercises: [
+          {
+            question: 'À quelle date le règlement européen 2022/1426 a-t-il été adopté ?',
+            answer: 'Le 5 août 2022.'
+          },
+          {
+            question: 'Que désigne un trajet hub-to-hub dans ce règlement ?',
+            answer: 'Un trajet automatisé sur un itinéraire prédéfini, avec des points de départ et d’arrivée fixes.'
+          },
+          {
+            question: 'L’homologation d’un ADS prouve-t-elle qu’il peut fonctionner sur toutes les routes et par toutes les conditions météorologiques ?',
+            answer: 'Non. Le système est évalué dans le cadre de ses usages et de son domaine opérationnel définis.'
+          }
+        ],
+        sources: [
+          { title: 'EUR-Lex — Règlement d’exécution (UE) 2022/1426', url: 'https://eur-lex.europa.eu/eli/reg_impl/2022/1426/oj/eng' },
+          { title: 'EUR-Lex — Version consolidée et historique du règlement 2022/1426', url: 'https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:32022R1426' },
+          { title: 'NHTSA — Automated Vehicle Safety', url: 'https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety' }
+        ]
+      }
+    },
+    {
+      id: 'techno-vehicule-autonome-cadre-2026',
+      title: 'Les évolutions réglementaires internationales et européennes de 2026',
+      field: 'Technologie et réglementation · Homologation ADS et harmonisation internationale · 2026',
+      summary: 'Présenter les changements réglementaires vérifiés en 2026, notamment le règlement européen 2026/481 et l’adoption par la CEE-ONU d’un cadre mondial consacré aux systèmes de conduite automatisée.',
+      lesson: {
+        sections: [
+          'Le 3 mars 2026, la Commission européenne adopte le règlement d’exécution (UE) 2026/481, qui modifie le règlement 2022/1426 relatif aux procédures uniformes et aux spécifications techniques d’homologation des systèmes de conduite automatisée de véhicules entièrement automatisés. Le texte est publié au Journal officiel de l’Union européenne le 4 mars 2026 et entre en vigueur le 24 mars 2026. Il s’agit d’une modification du cadre existant, et non de son remplacement par un régime entièrement nouveau. Pour connaître précisément les dispositions modifiées, il faut consulter le texte officiel et sa version consolidée.',
+          'Cette actualisation montre que la réglementation de la conduite automatisée est un processus évolutif. Les autorités doivent adapter les procédures d’approbation à la maturité des technologies et aux retours d’expérience. Les constructeurs, de leur côté, doivent suivre les versions applicables des textes et ne pas se fonder uniquement sur des résumés commerciaux ou des annonces. La conformité dépend du texte juridique en vigueur, de la catégorie du véhicule et du cas d’usage considéré.',
+          'Le 24 juin 2026, le Forum mondial de l’harmonisation des règlements concernant les véhicules de la CEE-ONU (WP.29) adopte un cadre réglementaire mondial consacré aux systèmes de conduite automatisée entièrement sans conducteur. Selon la CEE-ONU, ce cadre vise à harmoniser les exigences de sécurité et les méthodes de validation. Il met notamment l’accent sur un système de gestion de la sécurité, une justification documentée de la sécurité, des essais crédibles et un suivi continu en service. Cette adoption représente une étape importante vers des règles communes, mais elle ne signifie pas que chaque pays autorise immédiatement tous les véhicules autonomes sur son réseau.',
+          'La CEE-ONU indique que le cadre a reçu le soutien de grands marchés automobiles, notamment les États-Unis, la Chine, l’Union européenne, le Japon, le Canada et le Royaume-Uni. Il faut distinguer ce soutien politique et réglementaire de l’application concrète dans chaque territoire. L’entrée en vigueur internationale, les procédures nationales, les obligations d’homologation et les conditions d’exploitation doivent être examinées selon les dispositions juridiques effectivement applicables.',
+          'L’approche dite de safety case, ou dossier argumenté de sécurité, consiste à présenter une argumentation structurée appuyée par des preuves. Le constructeur ne se contente pas d’affirmer que le véhicule est sûr : il doit relier les objectifs de sécurité, les risques identifiés, les mesures de maîtrise, les essais et les résultats. Le suivi en service complète cette démonstration, car les conditions réelles peuvent révéler des situations qui n’avaient pas été suffisamment représentées lors des essais initiaux.',
+          'En décembre 2026, la conclusion raisonnable est donc celle d’une harmonisation progressive. Les textes adoptés créent des bases communes pour l’évaluation et l’approbation des ADS, mais ils ne suppriment ni les limites des domaines opérationnels ni la nécessité d’une mise en œuvre juridique et administrative. L’adoption d’une règle internationale ne doit pas être présentée comme une autorisation automatique de conduite autonome dans tous les pays.'
+        ],
+        example: {
+          statement: 'Le règlement européen 2026/481 a été adopté le 3 mars 2026 et est entré en vigueur le 24 mars 2026. Combien de jours séparent ces deux dates ?',
+          calculation: 'Du 3 mars au 24 mars 2026 : 24 − 3 = 21 jours.',
+          answer: '21 jours séparent la date d’adoption de la date d’entrée en vigueur indiquée par EUR-Lex.'
+        },
+        exercise: {
+          question: 'Pourquoi l’adoption d’un cadre mondial par la CEE-ONU ne signifie-t-elle pas que les véhicules autonomes sont immédiatement autorisés partout ?',
+          answer: 'Parce que l’adoption d’un règlement international doit être suivie de son entrée en vigueur et de sa mise en œuvre selon les règles applicables aux États et aux marchés concernés. Les autorisations et conditions nationales restent à vérifier.'
+        },
+        exercises: [
+          {
+            question: 'Quel texte européen le règlement 2026/481 modifie-t-il ?',
+            answer: 'Le règlement d’exécution (UE) 2022/1426.'
+          },
+          {
+            question: 'Quel organisme a adopté le cadre mondial sur les systèmes de conduite automatisée le 24 juin 2026 ?',
+            answer: 'Le Forum mondial de l’harmonisation des règlements concernant les véhicules de la CEE-ONU, connu sous le nom de WP.29.'
+          },
+          {
+            question: 'Que signifie l’approche safety case ?',
+            answer: 'Une démonstration argumentée de la sécurité, fondée sur des objectifs, des risques identifiés, des mesures de maîtrise et des preuves de validation.'
+          }
+        ],
+        sources: [
+          { title: 'EUR-Lex — Règlement d’exécution (UE) 2026/481 du 3 mars 2026', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202600481' },
+          { title: 'CEE-ONU — Adoption des premières règles mondiales pour les véhicules entièrement autonomes, 24 juin 2026', url: 'https://unece.org/sustainable-development/press/unece-adopts-first-ever-global-rules-allowing-fully-autonomous' },
+          { title: 'CEE-ONU — Groupe de travail sur les véhicules automatisés/autonomes et connectés', url: 'https://unece.org/transport/road-transport/working-party-automatedautonomous-and-connected-vehicles-introduction' },
+          { title: 'EUR-Lex — Règlement d’exécution (UE) 2022/1426, version consolidée', url: 'https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex:32022R1426' }
+        ]
+      }
+    },
+    {
+      id: 'techno-vehicule-autonome-actualites',
+      title: 'Déploiements, robotaxis et limites des systèmes en décembre 2026',
+      field: 'Technologie · Actualités industrielles, services autonomes et limites opérationnelles · 2026',
+      summary: 'Faire le point sur les annonces vérifiables de Waymo en 2026, son projet de déploiement à Munich, l’évolution des services américains et la distinction entre assistance supervisée et autonomie sans conducteur.',
+      lesson: {
+        sections: [
+          'En 2026, le déploiement commercial des véhicules autonomes se développe principalement sous la forme de services organisés dans des zones définies, plutôt que sous celle de voitures personnelles capables de conduire sans restriction. Les robotaxis sont des véhicules affectés à un service de transport, dont le fonctionnement dépend d’un domaine opérationnel, d’une flotte, d’une infrastructure de supervision et de procédures de prise en charge des incidents. Leur présence dans certaines villes ne permet pas de conclure que la conduite autonome généralisée est résolue.',
+          'Le 25 août 2026, Waymo annonce préparer l’arrivée de son service de transport autonome à Munich, en Allemagne. L’entreprise indique qu’elle commencera par cartographier les rues et effectuer des essais avec des spécialistes formés derrière le volant. Elle présente cette phase comme une validation progressive des conditions locales et annonce viser une ouverture commerciale vers la fin de 2027. Au 8 décembre 2026, cette annonce doit donc être décrite comme un projet en préparation, et non comme un service commercial déjà ouvert à Munich.',
+          'Dans une publication du 27 octobre 2026, Waymo annonce que les utilisateurs de San Antonio, San Diego et Tampa peuvent commander des trajets autonomes via son application, et mentionne notamment la desserte de l’aéroport international de San Antonio. Le 28 octobre 2026, l’entreprise annonce également une extension de son périmètre dans plusieurs zones, notamment Los Angeles, Nashville, Orlando, San Diego et la région de la baie de San Francisco. Ces informations proviennent de l’entreprise elle-même : elles documentent ses annonces de service, mais ne constituent pas à elles seules une évaluation indépendante de la sécurité ou de la qualité du service.',
+          'Waymo indique dans son annonce de Munich avoir dépassé 20 millions de trajets et servir des centaines de milliers de courses commerciales par semaine. Ces chiffres doivent être attribués explicitement à l’entreprise, car ils sont issus de sa communication. Ils donnent une indication de l’échelle revendiquée par l’opérateur, mais une analyse indépendante nécessiterait de connaître la période de comptage, la définition exacte d’un trajet, les zones concernées et les méthodes de vérification.',
+          'Il est important de ne pas confondre les services de niveau 4 exploités dans des zones limitées avec les systèmes d’assistance vendus sur des voitures particulières. Tesla décrit son système Full Self-Driving (Supervised) comme une fonction nécessitant une supervision active du conducteur et précise explicitement qu’il ne rend pas le véhicule entièrement autonome. Cette précision du constructeur est déterminante : malgré son nom commercial, le système ne doit pas être présenté comme un robotaxi sans conducteur ni comme une automatisation de niveau 4 ou 5.',
+          'La page Tesla consultée en décembre 2026 annonce le déploiement progressif de la version 15 de FSD (Supervised) et décrit des fonctions telles que la détection de certains obstacles, l’adaptation de la vitesse et la navigation personnalisée. Ces éléments décrivent des fonctions revendiquées par le fabricant. Ils ne changent pas la condition centrale affichée par Tesla : le conducteur doit rester attentif et responsable. La disponibilité varie selon les marchés, les véhicules, les versions logicielles et les autorisations réglementaires.',
+          'Les enjeux techniques restent considérables : perception des usagers vulnérables, travaux, météo, visibilité, comportements inhabituels, cybersécurité, mises à jour logicielles, maintenance et réponse aux incidents. L’exploitation à grande échelle exige également une surveillance de la performance dans le temps. Les annonces de nouveaux territoires démontrent une extension commerciale, mais elles ne démontrent ni une autonomie universelle ni une absence de risque.',
+          'Le bilan de décembre 2026 est donc contrasté. Les services sans conducteur se développent dans certains périmètres géographiques et les cadres réglementaires progressent. En parallèle, de nombreuses fonctions proposées aux automobilistes restent des aides supervisées. Le critère décisif n’est pas le nom commercial ou l’apparence du véhicule, mais la répartition réelle des responsabilités, le niveau d’automatisation reconnu et les conditions dans lesquelles le système est autorisé à fonctionner.'
+        ],
+        example: {
+          statement: 'Waymo annonce le 25 août 2026 viser une ouverture commerciale à Munich vers la fin de 2027. Au 8 décembre 2026, cette ouverture doit-elle être considérée comme déjà réalisée ?',
+          calculation: 'La date de l’annonce est le 25 août 2026. La date visée pour l’ouverture commerciale est postérieure au 8 décembre 2026 : la fin de l’année 2027.',
+          answer: 'Non. Au 8 décembre 2026, il s’agit d’un objectif annoncé pour une date future. La préparation et les essais ne doivent pas être confondus avec l’ouverture effective du service.'
+        },
+        exercise: {
+          question: 'Quelle différence faut-il faire entre un robotaxi opérant sans conducteur dans une zone définie et un véhicule équipé d’une assistance supervisée ?',
+          answer: 'Le robotaxi peut relever d’une automatisation de niveau 4 dans son domaine opérationnel autorisé, sans demander à un passager de conduire. Une assistance supervisée, comme FSD (Supervised) selon Tesla, exige que le conducteur reste attentif et responsable de la conduite.'
+        },
+        exercises: [
+          {
+            question: 'Que préparait Waymo à Munich selon son annonce du 25 août 2026 ?',
+            answer: 'La préparation d’un futur service de transport autonome, avec cartographie locale et essais progressifs avant une ouverture commerciale visée vers la fin de 2027.'
+          },
+          {
+            question: 'Waymo avait-il annoncé l’ouverture commerciale de son service à Munich pour décembre 2026 ?',
+            answer: 'Non. L’entreprise visait une ouverture commerciale vers la fin de 2027.'
+          },
+          {
+            question: 'FSD (Supervised) est-il présenté par Tesla comme un système qui rend le véhicule entièrement autonome ?',
+            answer: 'Non. Tesla précise que le système exige la supervision active du conducteur et ne rend pas le véhicule entièrement autonome.'
+          }
+        ],
+        sources: [
+          { title: 'Waymo — Servus München: Waymo is Coming to Germany, 25 août 2026', url: 'https://waymo.com/blog/2026/08/waymo-in-munich/' },
+          { title: 'Waymo — Blog officiel, annonces des 27 et 28 octobre 2026', url: 'https://waymo.com/blog/' },
+          { title: 'Tesla — Full Self-Driving (Supervised), page officielle', url: 'https://www.tesla.com/support/fsd' },
+          { title: 'Tesla — Présentation officielle de FSD (Supervised)', url: 'https://www.tesla.com/fsd' },
+          { title: 'NHTSA — Automated Vehicle Safety, niveaux et responsabilités', url: 'https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety' }
+        ]
+      }
+    }
+  ]
+},
+
+
+{
+  id: 'techno-gpu',
+  title: 'Actualités GPU : décembre 2026',
+  note: 'Six chapitres chronologiques consacrés aux annonces et déploiements GPU de janvier à décembre 2026. La branche couvre les accélérateurs pour intelligence artificielle et calcul scientifique, les infrastructures de centres de données ainsi que les cartes graphiques professionnelles. Les performances et calendriers annoncés par les fabricants sont attribués à leurs auteurs ; ils ne constituent pas automatiquement des résultats indépendants. État documentaire arrêté au 8 décembre 2026.',
+  chapters: [
+    {
+      id: 'techno-gpu-annonces-ces-2026',
+      title: 'CES 2026 : AMD présente sa feuille de route Instinct et l’infrastructure Helios (5 janvier 2026)',
+      field: 'Technologie · Accélérateurs GPU et infrastructures IA · 5 janvier 2026',
+      summary: 'Examiner les annonces AMD au CES 2026 : portefeuille Instinct MI400, GPU MI440X, aperçu de MI500 et architecture de rack Helios.',
+      lesson: {
+        sections: [
+          'Le 5 janvier 2026, à l’occasion du CES de Las Vegas, AMD présente plusieurs évolutions de son offre de calcul accéléré. L’annonce concerne principalement les GPU Instinct destinés aux centres de données, à l’entraînement et à l’inférence de modèles d’intelligence artificielle, ainsi qu’au calcul scientifique. Ces accélérateurs ne sont pas des cartes graphiques de jeu : ils sont conçus pour être intégrés à des serveurs et à des infrastructures de calcul où la mémoire, les communications entre GPU, l’alimentation et le refroidissement sont aussi importants que la puce elle-même.',
+          'AMD présente alors la gamme Instinct MI400 et introduit le MI440X, destiné notamment aux déploiements d’IA d’entreprise sur site. L’entreprise décrit une configuration pouvant intégrer huit GPU dans un format adapté aux infrastructures professionnelles. Elle présente également le MI430X pour des charges de calcul scientifique et de haute précision. Les références et les caractéristiques communiquées par le fabricant doivent être distinguées des disponibilités commerciales effectives : une présentation de gamme ou une annonce de produit ne signifie pas que tous les modèles sont immédiatement livrables.',
+          'AMD donne aussi un aperçu de Helios, une architecture d’infrastructure à l’échelle du rack associant des GPU Instinct MI455X, des processeurs EPYC de génération Venice, le réseau Pensando et la pile logicielle ROCm. Le concept de rack-scale signifie que le système est conçu comme un ensemble coordonné, et non comme une simple addition de cartes indépendantes. Les performances d’une telle infrastructure dépendent de la communication entre accélérateurs, de la capacité mémoire, de la distribution électrique, du refroidissement et de l’optimisation logicielle.',
+          'Enfin, AMD prévisualise la génération Instinct MI500, annoncée comme une famille de génération ultérieure prévue pour 2027. Les objectifs de performances et les caractéristiques de produits futurs doivent être considérés comme des projections de feuille de route tant que les produits ne sont pas commercialisés et évalués dans des conditions reproductibles. Une feuille de route peut évoluer et ne constitue pas une garantie contractuelle de disponibilité ou de performance.'
+        ],
+        example: {
+          statement: 'Une infrastructure comporte huit GPU dans un même serveur. Combien de GPU sont présents dans trois serveurs identiques ?',
+          calculation: '8 GPU par serveur × 3 serveurs = 24 GPU.',
+          answer: 'Les trois serveurs contiennent 24 GPU au total. Ce calcul ne permet pas, à lui seul, de déduire les performances : celles-ci dépendent aussi des interconnexions, de la mémoire, du logiciel et de la charge de travail.'
+        },
+        exercise: {
+          question: 'Pourquoi une infrastructure GPU à l’échelle du rack ne se résume-t-elle pas à installer davantage de cartes graphiques ?',
+          answer: 'Parce qu’il faut coordonner le calcul, la mémoire, les interconnexions, le réseau, l’alimentation, le refroidissement et les logiciels afin que les GPU puissent travailler efficacement ensemble.'
+        },
+        exercises: [
+          {
+            question: 'À quelle date AMD a-t-il présenté ses annonces Instinct au CES 2026 ?',
+            answer: 'Le 5 janvier 2026.'
+          },
+          {
+            question: 'À quel type de marché le MI440X est-il principalement destiné selon AMD ?',
+            answer: 'Aux déploiements d’IA d’entreprise, notamment sur site.'
+          },
+          {
+            question: 'Une feuille de route garantit-elle qu’un produit futur sera livré à la date et aux performances annoncées ?',
+            answer: 'Non. Une feuille de route décrit une intention ou une planification du fabricant, susceptible d’évoluer.'
+          }
+        ],
+        sources: [
+          {
+            title: 'AMD — AMD and its Partners Share Their Vision for AI Everywhere, for Everyone, 5 janvier 2026',
+            url: 'https://ir.amd.com/news-events/press-releases/detail/1272/amd-and-its-partners-share-their-vision-for-ai-everywhere-for-everyone-at-ces-2026'
+          },
+          {
+            title: 'AMD — Présentation officielle des annonces CES 2026',
+            url: 'https://newsroom.amd.com/news/amd-and-its-partners-share-their-vision-for-ai-ev.html'
+          },
+          {
+            title: 'AMD — Gamme Instinct MI400',
+            url: 'https://www.amd.com/en/products/accelerators/instinct/mi400.html'
+          }
+        ]
+      }
+    },
+    {
+      id: 'techno-gpu-helios-partenariats',
+      title: 'Juillet 2026 : Helios, MI455X et partenariats pour les centres de données IA (22–23 juillet 2026)',
+      field: 'Technologie · GPU pour centres de données et calcul à grande échelle · 22–23 juillet 2026',
+      summary: 'Étudier la présentation de Helios à l’échelle du rack, les annonces de partenariat et les enjeux de déploiement des accélérateurs MI450 et MI455X.',
+      lesson: {
+        sections: [
+          'Les 22 et 23 juillet 2026, AMD publie plusieurs annonces autour de ses accélérateurs Instinct et de l’infrastructure Helios. Le fabricant décrit Helios comme une plateforme rack-scale destinée à l’entraînement de grands modèles, à l’inférence à grande échelle et aux charges de calcul intensif. La plateforme combine les GPU Instinct MI455X, des processeurs EPYC de sixième génération, le logiciel ROCm et les technologies réseau Pensando. L’intérêt de cette approche est de traiter le serveur ou le rack comme une unité intégrée, afin de réduire les déséquilibres entre calcul, mémoire et transfert de données.',
+          'Le 22 juillet, AMD et Anthropic annoncent un partenariat stratégique prévoyant le déploiement pouvant atteindre 2 gigawatts de GPU Instinct de la série MI450 dans des systèmes Helios. Selon l’annonce, le déploiement du premier gigawatt devait commencer au premier semestre 2027. Cette formulation décrit un objectif de déploiement futur et non une capacité déjà installée en juillet 2026. Le chiffre exprimé en gigawatts correspond à une puissance électrique associée à l’infrastructure planifiée ; il ne désigne ni un nombre de GPU ni une mesure directe de puissance de calcul.',
+          'Le 23 juillet, AMD détaille également sa collaboration avec Meta. Les deux entreprises indiquent travailler sur l’infrastructure IA à plusieurs niveaux : GPU Instinct, processeurs EPYC, réseau, logiciels et systèmes en rack. AMD précise que Meta développe des déploiements couvrant plusieurs générations d’accélérateurs, depuis MI300X et MI350X jusqu’à une solution personnalisée basée sur MI450. Une conception personnalisée ne doit pas être assimilée automatiquement à un produit standard disponible dans le commerce : elle peut être adaptée aux besoins et à l’environnement d’un client particulier.',
+          'Les comparaisons de performances publiées par un fabricant doivent être lues avec attention. Un résultat de pointe en calcul FP4, par exemple, ne permet pas de conclure qu’un GPU sera plus rapide dans tous les modèles ou toutes les applications. Il faut connaître la précision numérique utilisée, la taille des modèles, le type de tâche, les conditions de mesure, le nombre de GPU et les logiciels employés. Les comparaisons entre infrastructures complètes doivent également prendre en compte le réseau, la mémoire et la consommation énergétique.'
+        ],
+        example: {
+          statement: 'Un projet annonce une capacité électrique maximale de 2 gigawatts, dont un premier gigawatt doit être déployé dans une première phase. Quelle fraction de la capacité totale représente cette première phase ?',
+          calculation: '1 GW ÷ 2 GW = 0,5, soit 50 %.',
+          answer: 'La première phase représente 50 % de la capacité électrique annoncée. Il s’agit d’un objectif de déploiement communiqué par les partenaires, et non d’une capacité dont l’installation complète serait déjà démontrée.'
+        },
+        exercise: {
+          question: 'Pourquoi faut-il connaître la précision numérique et la charge de travail avant de comparer deux GPU à partir d’un chiffre de performance ?',
+          answer: 'Parce que les performances varient selon le format numérique, le modèle, le logiciel, la mémoire et la nature de la tâche. Un résultat obtenu dans un test précis ne peut pas être généralisé à toutes les applications.'
+        },
+        exercises: [
+          {
+            question: 'Quels éléments AMD associe-t-il dans la plateforme Helios ?',
+            answer: 'Des GPU Instinct MI455X, des processeurs EPYC, le logiciel ROCm et des technologies réseau Pensando.'
+          },
+          {
+            question: 'Le partenariat AMD-Anthropic de juillet 2026 signifie-t-il que 2 GW de GPU étaient déjà installés à cette date ?',
+            answer: 'Non. L’annonce porte sur un déploiement pouvant atteindre 2 GW, avec une première phase annoncée pour 2027.'
+          },
+          {
+            question: 'Que mesure le gigawatt dans une annonce d’infrastructure ?',
+            answer: 'Une puissance électrique, et non un nombre de GPU ou une performance de calcul.'
+          }
+        ],
+        sources: [
+          {
+            title: 'AMD — AAI 2026: AMD Launches AMD Helios Rackscale Solution for Frontier AI, 23 juillet 2026',
+            url: 'https://newsroom.amd.com/news/aai-2026-helios-update/'
+          },
+          {
+            title: 'AMD — AMD and Anthropic Announce Strategic Partnership to Deploy up to 2 Gigawatts of AMD Instinct MI450 Series GPUs, 22 juillet 2026',
+            url: 'https://newsroom.amd.com/news/amd-anthropic-strategic-partnership/'
+          },
+          {
+            title: 'AMD — From EPYC to Helios: AMD and Meta are Scaling the Future of AI, 23 juillet 2026',
+            url: 'https://newsroom.amd.com/news/meta-ai-infrastructure-update/'
+          },
+          {
+            title: 'AMD — AMD and OpenAI: Collaborating Across Every Layer of the Stack, 23 juillet 2026',
+            url: 'https://newsroom.amd.com/news/aai-2026-openai-update/'
+          }
+        ]
+      }
+    },
+    {
+      id: 'techno-gpu-instinct-mi400-novembre',
+      title: 'MI400 en novembre : MI430X, MI455X et introduction du MI450X (12 novembre 2026)',
+      field: 'Technologie · GPU accélérateurs, IA et calcul scientifique · 12 novembre 2026',
+      summary: 'Détailler les nouvelles informations d’AMD sur les déclinaisons MI430X, MI455X et MI450X, en distinguant caractéristiques publiées et résultats revendiqués.',
+      lesson: {
+        sections: [
+          'Le 12 novembre 2026, AMD annonce de nouvelles informations concernant la famille Instinct MI400. Le communiqué porte sur trois orientations : le MI430X pour le calcul haute performance et les applications scientifiques, le MI455X intégré à l’infrastructure Helios et le MI450X présenté comme une option supplémentaire pour les clients Helios. Cette différenciation illustre la spécialisation croissante des accélérateurs : les besoins d’une simulation scientifique en double précision ne sont pas identiques à ceux d’un grand modèle de langage utilisé en inférence.',
+          'Le MI430X est présenté par AMD pour le calcul scientifique, le calcul haute performance et certaines charges d’intelligence artificielle nécessitant des calculs de haute précision. La capacité FP64, ou double précision, est importante dans de nombreux domaines scientifiques, notamment certaines simulations numériques. Il ne faut toutefois pas conclure qu’un accélérateur doté d’une forte capacité FP64 sera automatiquement le meilleur choix pour l’inférence de tous les modèles : les formats numériques et les architectures optimales dépendent de l’application.',
+          'AMD communique également des résultats de performance d’inférence pour le MI455X dans une configuration Helios. Ces résultats sont des mesures publiées par AMD. Pour les interpréter correctement, il faut consulter les conditions de test : modèles évalués, précision, nombre d’accélérateurs, configuration mémoire, logiciel et métrique retenue. Un résultat annoncé par le fabricant peut être utile pour comprendre le positionnement du produit, mais ne remplace pas une comparaison indépendante et reproductible entre plateformes.',
+          'Le MI450X est introduit comme une autre option de la série MI400 pour les clients Helios. La fiche produit AMD indique une date de lancement au 12 novembre 2026 et une architecture CDNA 5. Elle mentionne notamment 288 Go de mémoire HBM4 pour la configuration publiée. Les capacités mémoire sont particulièrement importantes pour les modèles d’IA volumineux, car elles influencent la taille des paramètres et des données pouvant être conservés à proximité du calcul. Elles ne suffisent cependant pas à prédire seules la vitesse réelle d’exécution.',
+          'La fiche technique du MI450X indique également des performances de pointe dans différents formats numériques. Ces valeurs doivent être associées à leur format précis : FP8, FP16 ou formats plus compacts ne représentent pas la même précision ni le même type de calcul. Les valeurs de pointe théoriques sont des maxima dans des conditions spécifiques ; elles ne sont pas équivalentes au débit soutenu d’une application réelle. La comparaison entre accélérateurs exige donc une méthodologie cohérente et des tests adaptés aux usages.'
+        ],
+        example: {
+          statement: 'La fiche AMD du MI450X indique 288 Go de mémoire HBM4. Combien de téraoctets décimaux cela représente-t-il ?',
+          calculation: '1 To = 1 000 Go. 288 Go ÷ 1 000 = 0,288 To.',
+          answer: '288 Go correspondent à 0,288 To en unités décimales. Cette conversion décrit la capacité mémoire annoncée, pas la quantité de mémoire réellement disponible pour un modèle après prise en compte des réservations système.'
+        },
+        exercise: {
+          question: 'Pourquoi faut-il distinguer les performances FP64 et FP8 lors de l’évaluation d’un accélérateur ?',
+          answer: 'FP64 et FP8 correspondent à des formats numériques de précision différente et à des usages différents. Le calcul scientifique peut nécessiter la double précision, tandis que certaines charges d’IA exploitent des formats plus compacts. Les chiffres ne sont donc pas directement interchangeables.'
+        },
+        exercises: [
+          {
+            question: 'À quelle date AMD a-t-il introduit le MI450X dans son communiqué ?',
+            answer: 'Le 12 novembre 2026.'
+          },
+          {
+            question: 'Quelle architecture est indiquée pour le MI450X ?',
+            answer: 'AMD CDNA 5.'
+          },
+          {
+            question: 'Les performances de pointe théoriques correspondent-elles nécessairement aux performances d’une application réelle ?',
+            answer: 'Non. Elles dépendent de conditions spécifiques et ne remplacent pas des mesures applicatives reproductibles.'
+          }
+        ],
+        sources: [
+          {
+            title: 'AMD Newsroom — AMD Advances the Instinct MI400 Series for AI and Scientific Computing, 12 novembre 2026',
+            url: 'https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/'
+          },
+          {
+            title: 'AMD — Fiche officielle du GPU Instinct MI450X',
+            url: 'https://www.amd.com/en/products/accelerators/instinct/mi400/mi450x.html'
+          },
+          {
+            title: 'AMD — Spécifications officielles des accélérateurs',
+            url: 'https://www.amd.com/en/products/specifications/accelerators.html'
+          },
+          {
+            title: 'AMD — Gamme Instinct MI400',
+            url: 'https://www.amd.com/en/products/accelerators/instinct/mi400.html'
+          }
+        ]
+      }
+    },
+    {
+      id: 'techno-gpu-deploiements-scientifiques',
+      title: 'Novembre 2026 : GPU AMD en production pour la recherche et les infrastructures IA (16–17 novembre 2026)',
+      field: 'Technologie · Supercalculateurs, IA scientifique et services cloud · 16–17 novembre 2026',
+      summary: 'Étudier l’ouverture du supercalculateur Lux aux chercheurs et le déploiement opérationnel de GPU MI350X par Neysa en Inde.',
+      lesson: {
+        sections: [
+          'Le 16 novembre 2026, AMD annonce que le supercalculateur Lux est ouvert aux utilisateurs scientifiques au Oak Ridge National Laboratory, aux États-Unis. Le système est construit par HPE et associe des processeurs AMD EPYC, des GPU Instinct MI355X, le réseau AMD Pensando et le logiciel ROCm. Il est destiné à combiner intelligence artificielle, modélisation et simulation de haute performance. Ce type de machine illustre l’informatique hétérogène : le processeur généraliste et les accélérateurs GPU coopèrent, chacun prenant en charge les tâches pour lesquelles il est le mieux adapté.',
+          'AMD indique que Lux figure au 14e rang de la liste TOP500 mentionnée dans son annonce. TOP500 classe les supercalculateurs à partir de résultats du benchmark LINPACK, qui mesure une catégorie définie de calcul en virgule flottante. Ce classement ne constitue pas une évaluation universelle de toutes les performances d’un système : les résultats sur l’IA, la mémoire, les simulations particulières ou l’efficacité énergétique peuvent suivre d’autres métriques. Il est donc important de préciser le benchmark lorsqu’un rang est cité.',
+          'Le 17 novembre 2026, AMD annonce le déploiement opérationnel d’un cluster d’accélérateurs Instinct MI350X chez Neysa, en Inde, dans l’infrastructure Tytan. Le système est présenté pour des charges de production en IA générative, entraînement, ajustement de modèles, inférence et calcul haute performance. L’annonce indique une disponibilité d’infrastructure dédiée, mais ne fournit pas à elle seule une mesure indépendante de la qualité de service, du taux d’utilisation ou des performances obtenues par chaque client.',
+          'Ces deux annonces montrent que l’évaluation d’un GPU ne peut pas être limitée à la fiche technique de la puce. Le résultat final dépend du serveur, des processeurs hôtes, de la mémoire, du réseau, du stockage, du refroidissement et de la pile logicielle. Les outils de programmation et bibliothèques d’optimisation influencent aussi la portabilité des applications et le temps nécessaire pour adapter un modèle à une architecture différente.',
+          'ROCm est la plateforme logicielle ouverte d’AMD pour le calcul GPU. Elle comprend des outils, bibliothèques et environnements permettant de développer et d’exécuter des applications accélérées. La disponibilité d’un GPU ne garantit pas que toutes les applications CUDA fonctionnent sans adaptation : les développeurs doivent vérifier la compatibilité des bibliothèques, des frameworks, des pilotes et des versions logicielles. L’écosystème logiciel est ainsi un facteur déterminant dans le choix d’un accélérateur.'
+        ],
+        example: {
+          statement: 'Un benchmark place un supercalculateur au rang 14 du classement TOP500. Peut-on en déduire qu’il est nécessairement le 14e meilleur système pour chaque application d’intelligence artificielle ?',
+          calculation: 'TOP500 utilise le benchmark LINPACK. Celui-ci mesure une charge de calcul définie et ne couvre pas toutes les applications possibles.',
+          answer: 'Non. Le rang TOP500 se rapporte au résultat du benchmark LINPACK. Les performances en IA, en simulation particulière ou en efficacité énergétique doivent être évaluées avec des métriques adaptées.'
+        },
+        exercise: {
+          question: 'Pourquoi les performances d’un GPU installé dans un supercalculateur peuvent-elles différer de celles déduites de sa seule fiche technique ?',
+          answer: 'Parce que le système complet dépend des processeurs hôtes, de la mémoire, du réseau, du stockage, du refroidissement, du logiciel et de la manière dont la charge de travail est répartie.'
+        },
+        exercises: [
+          {
+            question: 'Quel GPU AMD est mentionné dans la configuration du supercalculateur Lux ?',
+            answer: 'L’AMD Instinct MI355X.'
+          },
+          {
+            question: 'Quel benchmark est utilisé pour établir le classement TOP500 ?',
+            answer: 'LINPACK, qui mesure une charge définie de calcul en virgule flottante.'
+          },
+          {
+            question: 'Le déploiement de MI350X chez Neysa est-il présenté comme opérationnel dans l’annonce du 17 novembre ?',
+            answer: 'Oui. AMD indique que le déploiement sur l’infrastructure Neysa Tytan est opérationnel.'
+          }
+        ],
+        sources: [
+          {
+            title: 'AMD — Lux Supercomputer Opens to Scientific Users at Oak Ridge, 16 novembre 2026',
+            url: 'https://newsroom.amd.com/news/amd-powered-lux-supercomputer-opens-scientific-users/'
+          },
+          {
+            title: 'AMD — Neysa Scales AI Infrastructure in India with AMD Instinct MI350X GPUs on Tytan, 17 novembre 2026',
+            url: 'https://newsroom.amd.com/news/neysa-scales-ai-infrastructure-india/'
+          },
+          {
+            title: 'TOP500 — Liste officielle des supercalculateurs',
+            url: 'https://www.top500.org/lists/top500/'
+          },
+          {
+            title: 'AMD — Documentation ROCm',
+            url: 'https://rocm.docs.amd.com/'
+          }
+        ]
+      }
+    },
+    {
+      id: 'techno-gpu-nvidia-vera-rubin',
+      title: 'NVIDIA en décembre : Vera RTX PRO Server, Vera Rubin et calcul accéléré à l’échelle du système (1er décembre 2026)',
+      field: 'Technologie · GPU professionnels, serveurs IA et informatique accélérée · 1er décembre 2026',
+      summary: 'Analyser les annonces NVIDIA du GTC Washington : serveur Vera RTX PRO, plateforme Vera Rubin et projet d’infrastructure orbitale Kyber Galaxy.',
+      lesson: {
+        sections: [
+          'Le 1er décembre 2026, lors du GTC de Washington, NVIDIA annonce le Vera RTX PRO Server, une plateforme serveur associant des processeurs NVIDIA Vera à des GPU RTX PRO 6000 Blackwell Server Edition. Le système est destiné aux charges professionnelles et aux outils utilisés par des agents logiciels, notamment dans la simulation, la conception, le calcul scientifique et le traitement de données. Cette annonce illustre une évolution du rôle des GPU : ils ne servent pas uniquement au rendu graphique ou à l’entraînement de réseaux neuronaux, mais accélèrent également des bibliothèques spécialisées utilisées par des applications professionnelles.',
+          'NVIDIA annonce des configurations de serveur reposant sur son architecture modulaire MGX et des composants réseau tels que ConnectX et BlueField. La présence de processeurs, GPU, cartes réseau et unités de traitement de données dans un même système vise à réduire les goulots d’étranglement et à accélérer le déplacement des données. Le fabricant revendique jusqu’à 200 fois plus de performances que des serveurs reposant uniquement sur des processeurs x86 pour certains outils accélérés CUDA-X. Ce chiffre est une comparaison constructeur associée à une catégorie de tâches et ne signifie pas que toutes les applications sont 200 fois plus rapides.',
+          'Le même jour, NVIDIA présente la plateforme Vera Rubin et annonce sa disponibilité générale dans certaines instances et infrastructures Amazon EC2. Vera Rubin désigne une plateforme d’infrastructure accélérée, et non une seule carte graphique isolée. L’ensemble associe des composants de calcul, de mémoire, d’interconnexion et de réseau. Pour les centres de données, l’unité de comparaison pertinente est souvent le système complet ou le rack, car les performances d’un modèle distribué dépendent de la communication entre accélérateurs autant que de la puissance de calcul d’une puce individuelle.',
+          'NVIDIA annonce également Kyber Galaxy, une infrastructure Vera Rubin NVL72 adaptée à un projet de calcul orbital développé avec SpaceX. La société présente un objectif de lancement en 2027. Il s’agit d’un projet annoncé et non d’un centre de données orbital déjà en exploitation au 1er décembre 2026. L’intérêt technique évoqué concerne le traitement de données satellitaires et la possibilité d’effectuer davantage de calcul à proximité des sources de données. Les contraintes de rayonnement, de refroidissement, d’alimentation et de maintenance rendent toutefois ce contexte très différent d’un centre de données terrestre.',
+          'Le 1er décembre, NVIDIA annonce aussi une collaboration avec Cerebras autour de l’inférence dite désagrégée. La proposition sépare deux étapes : le traitement du prompt, ou préremplissage, et la génération successive des jetons. L’annonce initiale associe des racks NVIDIA GB300 NVL72 au traitement des prompts et des systèmes Cerebras CS-3 à la génération rapide des jetons, avec le logiciel NVIDIA Dynamo pour coordonner le flux. Cette architecture montre qu’une application d’IA peut répartir différentes phases de calcul sur des matériels distincts lorsque leurs caractéristiques sont complémentaires.',
+          'Ces annonces doivent être replacées dans le contexte du marché : les performances annoncées par NVIDIA sont des données de l’entreprise et les gains dépendent des logiciels, des modèles, des configurations et des tests. La disponibilité générale d’une instance cloud signifie qu’un service est proposé aux clients concernés, mais ne signifie pas que chaque configuration physique est accessible sans restriction dans toutes les régions. Les capacités et conditions commerciales doivent être vérifiées auprès du fournisseur cloud.'
+        ],
+        example: {
+          statement: 'NVIDIA annonce un serveur pouvant accueillir huit GPU RTX PRO 6000 Blackwell Server Edition. Combien de GPU représentent cinq serveurs configurés de cette manière ?',
+          calculation: '8 GPU par serveur × 5 serveurs = 40 GPU.',
+          answer: 'Cinq serveurs de huit GPU représentent 40 GPU. Cette addition ne permet pas de déduire le débit d’un modèle distribué, qui dépend aussi des interconnexions et du parallélisme logiciel.'
+        },
+        exercise: {
+          question: 'Pourquoi le chiffre « jusqu’à 200 fois plus rapide » annoncé pour le Vera RTX PRO Server ne doit-il pas être généralisé à tous les logiciels ?',
+          answer: 'Parce qu’il se rapporte à des outils accélérés CUDA-X et à un protocole de comparaison précis avec des serveurs CPU x86. D’autres applications peuvent présenter des profils de calcul différents et obtenir des gains très différents.'
+        },
+        exercises: [
+          {
+            question: 'Quels GPU sont intégrés au Vera RTX PRO Server annoncé le 1er décembre 2026 ?',
+            answer: 'Des NVIDIA RTX PRO 6000 Blackwell Server Edition.'
+          },
+          {
+            question: 'Quel est le rôle annoncé de Kyber Galaxy ?',
+            answer: 'Adapter une infrastructure Vera Rubin NVL72 à un projet de calcul orbital développé avec SpaceX, dont le lancement est annoncé pour 2027.'
+          },
+          {
+            question: 'Quelle différence existe-t-il entre le préremplissage et la génération dans l’inférence désagrégée ?',
+            answer: 'Le préremplissage traite le prompt d’entrée ; la génération produit ensuite les jetons de sortie de manière successive.'
+          }
+        ],
+        sources: [
+          {
+            title: 'NVIDIA Newsroom — NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX, 1er décembre 2026',
+            url: 'https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex'
+          },
+          {
+            title: 'NVIDIA — Vera RTX PRO Server',
+            url: 'https://www.nvidia.com/en-us/data-center/products/rtx-pro-server/'
+          },
+          {
+            title: 'NVIDIA Newsroom — NVIDIA and US Technology Leaders Make Agents Faster and Safer, 1er décembre 2026',
+            url: 'https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer/'
+          },
+          {
+            title: 'NVIDIA — NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, 1er décembre 2026',
+            url: 'https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/'
+          },
+          {
+            title: 'NVIDIA Newsroom — Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference, 1er décembre 2026',
+            url: 'https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference'
+          }
+        ]
+      }
+    },
+    {
+      id: 'techno-gpu-intel-arc-pro-b65',
+      title: 'Intel Arc Pro B65 Super : une carte professionnelle renforcée pour les charges graphiques et l’inférence IA (3 décembre 2026)',
+      field: 'Technologie · GPU professionnel et inférence locale · 3 décembre 2026',
+      summary: 'Étudier la carte Intel Arc Pro B65 Super, ses caractéristiques publiées, son positionnement par rapport à la B65 standard et les limites des comparaisons de performances IA.',
+      lesson: {
+        sections: [
+          'Le 3 décembre 2026, Intel annonce la carte graphique professionnelle Arc Pro B65 Super. Elle s’adresse aux stations de travail et à certains usages d’intelligence artificielle locale, notamment l’inférence. Intel indique que la carte conserve 20 cœurs Xe2 et 32 Go de mémoire GDDR6, avec une bande passante mémoire annoncée pouvant atteindre 608 Go/s. Ces caractéristiques la positionnent sur un segment différent des accélérateurs de centres de données de très grande taille : une carte de station de travail doit notamment tenir compte de la compatibilité avec les logiciels professionnels, des contraintes d’intégration et du refroidissement dans un poste de travail.',
+          'La différence principale avec la version Arc Pro B65 standard concerne la fréquence graphique maximale annoncée : jusqu’à 2,75 GHz pour la B65 Super contre 2,4 GHz pour la B65. Intel indique également que les conceptions partenaires peuvent atteindre une puissance totale de carte de 260 W, contre 200 W pour la B65 standard. Les 20 cœurs Xe2 et les 32 Go de GDDR6 sont identiques dans les caractéristiques mises en avant. Une fréquence plus élevée peut augmenter les performances dans certaines charges, mais elle peut aussi accroître les besoins énergétiques et thermiques.',
+          'Intel annonce que la B65 Super peut atteindre jusqu’à 91 % des performances d’inférence IA de l’Arc Pro B70 dans sa suite de tests. Le fabricant précise que ce résultat est une moyenne géométrique calculée sur plusieurs modèles, tailles de contexte et niveaux de concurrence, avec une configuration de test déterminée. Cette précision est importante : le résultat ne signifie pas que la B65 Super fournit 91 % des performances de la B70 dans chaque application, ni que la différence sera identique avec tous les modèles et logiciels.',
+          'La carte est commercialisée par l’intermédiaire de partenaires fabricants de cartes additionnelles, ou AIB. Intel indique une disponibilité à partir du 3 décembre 2026 et précise que le prix dépend de la configuration finale du partenaire. Il n’existe donc pas un prix unique à déduire de l’annonce. Les fréquences, la puissance, le système de refroidissement et les connecteurs peuvent varier selon les modèles partenaires, ce qui impose de consulter la fiche du produit effectivement proposé.',
+          'Cette annonce rappelle que le marché GPU ne se limite pas à la compétition entre accélérateurs géants pour centres de données. Les cartes professionnelles peuvent servir à la visualisation, à la création de contenu, à la conception assistée par ordinateur et à l’exécution locale de modèles. Le choix dépend de la mémoire disponible, des pilotes, des applications prises en charge, de la consommation, du bruit, du format de la carte et du coût total de possession. Une carte plus rapide dans un test IA ne sera pas nécessairement le meilleur choix pour un logiciel graphique particulier.'
+        ],
+        example: {
+          statement: 'Intel annonce une fréquence maximale de 2,75 GHz pour la B65 Super contre 2,4 GHz pour la B65 standard. Quel est l’écart de fréquence en MHz ?',
+          calculation: '2,75 GHz − 2,4 GHz = 0,35 GHz. 0,35 GHz × 1 000 = 350 MHz.',
+          answer: 'L’écart annoncé est de 350 MHz. Cela ne permet pas de calculer directement un gain de performance identique dans toutes les applications.'
+        },
+        exercise: {
+          question: 'Pourquoi le résultat « jusqu’à 91 % des performances de la B70 » doit-il être accompagné de la description du protocole de test ?',
+          answer: 'Parce qu’il s’agit d’un résultat obtenu sur une suite de tests et des conditions précises. Les performances peuvent varier selon les modèles, les tailles de contexte, la concurrence, les logiciels et les paramètres utilisés.'
+        },
+        exercises: [
+          {
+            question: 'Combien de mémoire GDDR6 Intel annonce-t-il pour l’Arc Pro B65 Super ?',
+            answer: '32 Go de GDDR6.'
+          },
+          {
+            question: 'Quelle fréquence graphique maximale Intel annonce-t-il pour la B65 Super ?',
+            answer: 'Jusqu’à 2,75 GHz.'
+          },
+          {
+            question: 'Intel annonce-t-il un prix de vente unique pour toutes les cartes partenaires ?',
+            answer: 'Non. Le prix varie selon la configuration et le modèle du partenaire AIB.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Intel Newsroom — Intel Launches New Intel Arc Pro B65 Super Workstation Graphics Card, 3 décembre 2026',
+            url: 'https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html'
+          },
+          {
+            title: 'Intel — Famille de cartes graphiques professionnelles Arc Pro',
+            url: 'https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc/pro.html'
+          }
+        ]
+      }
+    }
+  ]
+},
+
+
 
 ]
