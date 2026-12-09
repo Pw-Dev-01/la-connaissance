@@ -1419,6 +1419,350 @@ window.courseCatalog = [
   ]
 },
 
+{
+  "id": "techno-informatique",
+  "title": "Actualités des composants informatiques : décembre 2026",
+  "note": "Six chapitres consacrés aux évolutions documentées des processeurs CPU, des GPU et accélérateurs IA, de la mémoire RAM, des SSD, des disques durs HDD et des technologies de fabrication et d’interconnexion. La période étudiée va du 01/01/2026 au 09/12/2026. Les annonces sont distinguées selon leur statut : commercialisation, production, expédition, échantillonnage, démonstration ou développement. Les performances annoncées par les fabricants sont des données constructeur et ne constituent pas une comparaison indépendante.",
+  "chapters": [
+    {
+      "id": "processeurs-techno-informatique",
+      "title": "Processeurs CPU : architectures, calcul hybride et accélération locale de l’IA",
+      "field": "Technologie · Processeurs x86, CPU de serveur, SoC et NPU · Janvier à novembre 2026",
+      "summary": "Étudier les évolutions des processeurs pour ordinateurs, stations de travail et centres de données. Le chapitre distingue les cœurs CPU généralistes, les accélérateurs IA intégrés et les architectures destinées aux serveurs.",
+      "lesson": {
+        "sections": [
+          "Un processeur central (CPU, Central Processing Unit) exécute les instructions générales d’un système informatique. Ses performances dépendent notamment de l’architecture, du nombre de cœurs, de la fréquence, de la mémoire cache, de la bande passante mémoire, de la consommation et du logiciel. Une fréquence plus élevée ne garantit pas à elle seule une meilleure performance : les comparaisons doivent porter sur des charges de travail identiques, avec des configurations et des limites de puissance comparables. En 2026, les fabricants développent aussi des processeurs intégrant un NPU (Neural Processing Unit), une unité spécialisée dans certains calculs d’intelligence artificielle. Le CPU, le GPU et le NPU sont complémentaires : ils ne réalisent pas exactement les mêmes tâches et leur intérêt dépend du logiciel utilisé.",
+          "Le 05/01/2026, AMD a présenté les processeurs embarqués Ryzen AI Embedded P100 et X100. AMD décrit une combinaison de cœurs CPU Zen 5, de graphiques RDNA 3.5 et d’un NPU XDNA 2. La série P100 annoncée au lancement comprend des configurations de 4 à 6 cœurs CPU et une capacité annoncée pouvant atteindre 50 TOPS pour le NPU. TOPS signifie trillions d’opérations par seconde dans la convention anglo-saxonne, mais ce chiffre théorique ne suffit pas à mesurer la vitesse réelle d’une application d’IA. Ces composants visent notamment les systèmes embarqués, l’automobile et l’automatisation industrielle ; ils ne doivent pas être confondus avec des processeurs de PC de bureau classiques.",
+          "Le 02/03/2026, AMD a annoncé l’extension de la famille Ryzen AI 400 et Ryzen AI PRO 400 pour les PC et stations de travail. Le constructeur met en avant l’exécution locale de certaines fonctions d’IA et un NPU pouvant atteindre 50 TOPS dans la communication consacrée à cette gamme. Le calcul local peut réduire la dépendance à un service distant et limiter l’envoi de certaines données, mais cela dépend de l’application, de ses réglages et de la politique de traitement des données. La présence d’un NPU ne signifie pas que tous les modèles d’IA peuvent fonctionner intégralement sur le PC : la mémoire disponible, la puissance, la précision numérique et l’optimisation logicielle restent déterminantes.",
+          "Le 22/04/2026, AMD a annoncé la commercialisation du Ryzen 9 9950X3D2 Dual Edition. La société le présente comme son premier processeur de bureau doté de 2 ensembles de mémoire cache 3D V-Cache, avec 208 Mo de cache total annoncés et une architecture Zen 5. La mémoire cache est une mémoire très rapide située dans le processeur ou à proximité immédiate de ses unités de calcul. Augmenter sa capacité peut réduire certains accès à la RAM, notamment dans les programmes sensibles à la latence et aux accès répétitifs. Le gain réel varie toutefois selon les jeux et applications : une grande quantité de cache ne garantit pas une amélioration uniforme dans tous les logiciels.",
+          "Le 10/11/2026, AMD a annoncé la disponibilité générale de sa 6e génération de processeurs serveur EPYC SP7 fondés sur l’architecture Zen 6. L’annonce concerne le marché des centres de données, où les CPU assurent l’exécution des systèmes, des services, des bases de données, de la virtualisation et de tâches préparatoires ou complémentaires aux accélérateurs IA. Les systèmes équipés de ces processeurs sont annoncés comme expédiés par les principaux fabricants de serveurs. Il faut distinguer cette disponibilité générale de la disponibilité immédiate de chaque configuration chez chaque intégrateur ou fournisseur cloud. Pour les processeurs Intel, la salle de presse du fabricant publiait également en 2026 des actualités sur les plateformes Core Ultra et les usages informatiques avec IA ; les références et dates de lancement doivent être vérifiées sur les fiches produits propres à chaque modèle.",
+          "Pour comparer correctement des CPU en 2026, il faut relever au minimum le nombre de cœurs et de threads, la génération d’architecture, la fréquence de base et maximale, la taille du cache, la puissance thermique configurée, le type de mémoire pris en charge, les lignes PCI Express et les fonctions d’accélération. Les mesures de performance doivent être associées à un protocole publié : logiciel, version, durée, système de refroidissement, mémoire et limite de puissance. Les chiffres TOPS des NPU, les fréquences maximales et les résultats internes des constructeurs ne sont pas directement interchangeables. Une comparaison sérieuse sépare les performances CPU classiques, les performances GPU et les performances NPU."
+        ],
+        "example": {
+          "statement": "Un constructeur annonce un NPU de 50 TOPS. Que permet de conclure cette donnée ?",
+          "calculation": "TOPS est une mesure de débit théorique d’opérations. Elle ne décrit pas, à elle seule, la latence, la précision, la consommation ni la performance d’un modèle précis.",
+          "answer": "On peut conclure que le fabricant annonce une capacité théorique maximale de 50 TOPS dans les conditions définies par sa méthode. On ne peut pas en déduire qu’une application sera 50 fois plus rapide, ni comparer directement ce chiffre à celui d’un autre NPU sans connaître les précisions numériques et les conditions de mesure."
+        },
+        "exercise": {
+          "question": "Pourquoi un NPU intégré à un processeur ne remplace-t-il pas systématiquement le CPU et le GPU ?",
+          "answer": "Le CPU traite les instructions générales, le GPU convient aux traitements fortement parallèles et le NPU accélère certains calculs d’IA. Le logiciel doit aussi être conçu pour utiliser l’unité concernée."
+        },
+        "exercises": [
+          {
+            "question": "Quelle architecture AMD est citée pour les processeurs EPYC de 6e génération annoncés en novembre 2026 ?",
+            "answer": "Zen 6."
+          },
+          {
+            "question": "À quoi sert principalement la mémoire cache d’un CPU ?",
+            "answer": "À conserver temporairement des données et instructions fréquemment utilisées afin de réduire certains accès à la mémoire principale."
+          },
+          {
+            "question": "Une fréquence maximale plus élevée suffit-elle à désigner le meilleur processeur ?",
+            "answer": "Non. L’architecture, le nombre de cœurs, le cache, la puissance, la mémoire, le refroidissement et le logiciel influencent aussi les résultats."
+          }
+        ],
+        "sources": [
+          {
+            "title": "AMD Newsroom — Ryzen AI Embedded, 05/01/2026",
+            "url": "https://newsroom.amd.com/news/amd-introduces-ryzen-ai-embedded-processor-portfol/"
+          },
+          {
+            "title": "AMD Newsroom — Ryzen AI 400 Series, 02/03/2026",
+            "url": "https://newsroom.amd.com/news/amd-gives-consumers-and-businesses-more-ai-pc-opti/"
+          },
+          {
+            "title": "AMD Newsroom — Ryzen 9 9950X3D2 Dual Edition, 22/04/2026",
+            "url": "https://newsroom.amd.com/news/amd-launches-ryzen-9-9950x3d2-dual-edition-processor/"
+          },
+          {
+            "title": "AMD Newsroom — 6th Gen EPYC, 10/11/2026",
+            "url": "https://newsroom.amd.com/news/6th-gen-epyc-lead-ai-enterprise-computing/"
+          },
+          {
+            "title": "Intel Newsroom — actualités officielles des produits et plateformes",
+            "url": "https://www.intel.com/content/www/us/en/newsroom/home.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "disques-hdd-techno-informatique",
+      "title": "Disques durs HDD : enregistrement HAMR, densité surfacique et stockage massif",
+      "field": "Technologie · Disques magnétiques, HAMR et centres de données · Mars 2026",
+      "summary": "Expliquer pourquoi les disques durs restent utilisés pour le stockage massif et comment l’enregistrement magnétique assisté par chaleur augmente la densité des données.",
+      "lesson": {
+        "sections": [
+          "Un disque dur HDD (Hard Disk Drive) stocke les données sur des plateaux magnétiques en rotation. Une tête de lecture-écriture se déplace au-dessus de la surface pour lire ou modifier les informations. Contrairement à un SSD, un HDD comporte des pièces mécaniques ; son temps d’accès dépend notamment de la rotation des plateaux et du déplacement de la tête. Les HDD restent pertinents dans les centres de données et les systèmes d’archivage en raison de leur coût par téraoctet et de leur capacité élevée. Les SSD sont généralement plus rapides pour les accès aléatoires et les latences faibles, tandis que les HDD sont adaptés aux volumes importants de données qui ne nécessitent pas la même réactivité.",
+          "La densité surfacique correspond à la quantité de données enregistrées sur une surface donnée du support magnétique. Augmenter cette densité permet de stocker davantage de données sans augmenter proportionnellement le nombre ou la taille des plateaux. Toutefois, réduire la taille des zones magnétiques rend leur écriture plus difficile et exige une meilleure précision du système de lecture-écriture. Les fabricants développent donc des technologies de têtes, de matériaux, de contrôle et d’enregistrement afin de poursuivre l’augmentation des capacités tout en maintenant la fiabilité.",
+          "HAMR signifie Heat-Assisted Magnetic Recording, ou enregistrement magnétique assisté par chaleur. Le principe consiste à chauffer très brièvement une petite zone du support pendant l’écriture afin de faciliter la modification de son état magnétique. Le chauffage est localisé et temporaire ; il ne s’agit pas de chauffer l’ensemble du disque. Cette technique permet d’utiliser des matériaux plus stables qui peuvent conserver des bits plus petits, ce qui favorise l’augmentation de la densité. Le système nécessite une intégration précise entre la source laser, la tête, les matériaux du plateau et l’électronique de commande.",
+          "Le 03/03/2026, Seagate a annoncé que sa plateforme Mozaic 4+ fondée sur HAMR était qualifiée et en production chez 2 fournisseurs hyperscale. L’entreprise indiquait des capacités allant jusqu’à 44 To et plus de 4 To par plateau pour cette génération. Seagate précisait que les disques avaient commencé à être expédiés en volume à ces clients hyperscale. Ces informations décrivent l’état annoncé par le fabricant pour des déploiements spécifiques ; elles ne signifient pas que chaque modèle de 44 To est immédiatement disponible dans tous les magasins ou pour tous les marchés. La feuille de route vers 10 To par plateau et des capacités de disque plus élevées est une trajectoire annoncée, pas une capacité déjà commercialisée à cette date.",
+          "La technologie HAMR doit être évaluée sur plusieurs critères : capacité totale, densité par plateau, taux d’erreur, fiabilité à long terme, consommation, vibrations, température, performances de lecture-écriture et coût d’exploitation. Dans un centre de données, la densité de stockage par rack est importante, car elle influe sur l’espace, l’alimentation et le refroidissement. Les disques de grande capacité peuvent réduire le nombre d’unités nécessaires pour stocker un volume donné, mais la performance globale dépend aussi du nombre de disques, de leur organisation en grappes, du réseau et des mécanismes de redondance.",
+          "Les technologies HDD et SSD répondent donc à des besoins complémentaires. Les SSD sont adaptés aux données sollicitées fréquemment, aux bases de données sensibles à la latence et aux traitements nécessitant de nombreux accès rapides. Les HDD sont utiles pour conserver de très grands volumes de données à un coût par capacité généralement plus bas. Les architectures de stockage combinent souvent plusieurs niveaux : mémoire vive pour les données immédiatement utilisées, SSD pour les accès rapides et HDD pour les données volumineuses ou moins fréquemment consultées. Le choix dépend du coût total, de la fréquence d’accès, des exigences de disponibilité et du temps de restauration acceptable."
+        ],
+        "example": {
+          "statement": "Un disque dur HAMR est annoncé avec une capacité de 44 To. Que faut-il vérifier avant de comparer cette capacité à celle d’un autre HDD ?",
+          "calculation": "Il faut vérifier la capacité commercialisée du modèle exact, le nombre de plateaux, la technologie d’enregistrement, le format, l’interface et le marché visé.",
+          "answer": "Il faut comparer des modèles réellement identifiés et disponibles dans le même contexte. Une capacité maximale annoncée pour une plateforme ou un client hyperscale ne prouve pas que toutes les variantes sont commercialisées au détail."
+        },
+        "exercise": {
+          "question": "Pourquoi les HDD restent-ils utiles malgré la vitesse supérieure des SSD ?",
+          "answer": "Ils permettent de stocker de très grandes capacités à un coût par téraoctet généralement avantageux, notamment pour les données peu sollicitées et les centres de données."
+        },
+        "exercises": [
+          {
+            "question": "Que signifie HAMR ?",
+            "answer": "Heat-Assisted Magnetic Recording, ou enregistrement magnétique assisté par chaleur."
+          },
+          {
+            "question": "Quelle capacité maximale Seagate a-t-il annoncée pour Mozaic 4+ en mars 2026 ?",
+            "answer": "Jusqu’à 44 To pour les disques de cette plateforme annoncés dans le communiqué."
+          },
+          {
+            "question": "Le chauffage HAMR concerne-t-il tout le plateau pendant l’écriture ?",
+            "answer": "Non. Le principe repose sur le chauffage très localisé et temporaire de la zone écrite."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Seagate — Mozaic 4+ et disques HAMR jusqu’à 44 To, 03/03/2026",
+            "url": "https://www.seagate.com/stories/articles/seagate-delivers-industrys-highest-capacity-hard-drives-with-next-generation-mozaic-4/"
+          },
+          {
+            "title": "Seagate — explication de la plateforme Mozaic et de la densité, 03/03/2026",
+            "url": "https://www.seagate.com/blog/as-data-grows-mozaic-keeps-scaling-with-it/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ssd-nand-techno-informatique",
+      "title": "SSD et mémoire NAND : PCIe 6.0, NVMe et stockage à très haut débit",
+      "field": "Technologie · SSD client et entreprise, NAND 3D, NVMe et PCI Express · Juillet à décembre 2026",
+      "summary": "Examiner les progrès des SSD, les interfaces PCIe 6.0, les contrôleurs, la mémoire NAND et les usages du stockage flash dans les infrastructures IA.",
+      "lesson": {
+        "sections": [
+          "Un SSD (Solid State Drive) stocke les données dans de la mémoire flash NAND et ne comporte pas de plateaux magnétiques en rotation. Un SSD comprend généralement des puces NAND, un contrôleur, un micrologiciel et parfois une mémoire tampon. Le contrôleur organise les accès, la correction d’erreurs, la gestion des blocs, l’usure et la traduction entre adresses logiques et emplacements physiques. La mémoire NAND s’use au fil des cycles d’écriture et d’effacement ; les contrôleurs utilisent donc des mécanismes de répartition de l’usure, de correction d’erreurs et de remplacement de blocs défectueux. Les performances dépendent du type de NAND, du nombre de canaux, du contrôleur, de la capacité, du cache, de la température et de la charge de travail.",
+          "NVMe est un protocole de communication conçu pour les supports de stockage non volatils, notamment les SSD connectés via PCI Express. PCIe fournit la liaison physique et le débit entre le périphérique et le système ; NVMe définit la manière dont les commandes de stockage sont organisées. Les générations successives de PCIe augmentent le débit potentiel, mais le SSD, le contrôleur, le nombre de lignes, la plateforme et le logiciel doivent tous être compatibles. Installer un SSD PCIe 6.0 sur une plateforme plus ancienne ne permet pas de bénéficier automatiquement de la vitesse maximale de l’interface de nouvelle génération.",
+          "Le 08/07/2026, Samsung a annoncé la production de masse du SSD professionnel PM1763 fondé sur PCIe 6.0. Le constructeur indique l’utilisation de sa 9e génération de V-NAND et d’un contrôleur gravé en 4 nm. Pour la version de 16 To, Samsung annonce des débits séquentiels pouvant atteindre 28 400 Mo/s en lecture et 21 900 Mo/s en écriture. Ces chiffres sont des performances maximales annoncées pour une configuration précise ; ils ne correspondent pas nécessairement aux débits soutenus sur toute la capacité ou dans des accès aléatoires. Le produit vise les serveurs IA et le calcul haute performance, pas le remplacement direct de tous les SSD grand public.",
+          "Le 04/08/2026, Kioxia a annoncé la série GP1, un SSD PCIe 6.0 utilisant sa mémoire XL-FLASH de 2e génération. Le fabricant annonce jusqu’à 10 millions d’IOPS en lecture aléatoire et indique une conception orientée vers les accès directs des GPU et les infrastructures IA. IOPS signifie opérations d’entrée-sortie par seconde. Cette mesure est utile pour caractériser certaines charges de petits accès aléatoires, mais elle ne doit pas être confondue avec un débit séquentiel en Mo/s ou Go/s. Kioxia indiquait que les échantillons d’évaluation seraient disponibles pour certains clients à la fin de 2026 : il faut donc distinguer l’annonce, l’échantillonnage et une commercialisation générale.",
+          "La mémoire NAND 3D empile verticalement des couches de cellules afin d’augmenter la densité de stockage. Les générations récentes améliorent notamment le nombre de couches, la densité, la vitesse d’interface et la gestion des cellules. Les cellules TLC stockent 3 bits par cellule et les cellules QLC 4 bits par cellule ; augmenter le nombre de bits par cellule permet d’accroître la densité, mais rend la gestion des niveaux de tension plus complexe et peut influencer l’endurance et les performances. Les résultats varient selon le contrôleur, le cache, le micrologiciel et la stratégie du fabricant. Il serait donc incorrect de déduire la durée de vie d’un SSD uniquement à partir du type TLC ou QLC.",
+          "Les SSD d’entreprise sont évalués selon des critères différents des SSD destinés aux PC personnels : latence, endurance en écritures, cohérence des performances, protection contre les pertes d’alimentation, capacité, gestion thermique et disponibilité. Dans les centres de données, les SSD rapides peuvent stocker les données fréquemment consultées ou servir de niveau intermédiaire entre mémoire vive et stockage massif. Pour les charges d’IA, ils peuvent notamment accueillir des données et des caches de grande taille, mais ils ne remplacent pas la mémoire DRAM ou HBM pour les données qui doivent être accessibles avec une latence beaucoup plus faible.",
+          "Le refroidissement devient important à mesure que les débits et la densité augmentent. Samsung mentionne une optimisation pour le refroidissement liquide dans le contexte du PM1763 destiné aux serveurs. Cela ne signifie pas que tous les SSD PCIe 6.0 exigent un refroidissement liquide : le besoin dépend de la consommation, de l’environnement, du flux d’air, de la charge et des limites thermiques du produit. Une installation doit suivre les recommandations du fabricant et vérifier la compatibilité du dissipateur, du boîtier et de la plateforme."
+        ],
+        "example": {
+          "statement": "Un SSD annonce 10 millions d’IOPS en lecture aléatoire. Que mesure cette valeur ?",
+          "calculation": "IOPS signifie opérations d’entrée-sortie par seconde. La valeur dépend notamment de la taille des blocs, de la profondeur de file, du nombre de threads et du profil de lecture utilisé.",
+          "answer": "Elle mesure le nombre d’opérations d’accès par seconde dans les conditions du test annoncé. Elle ne donne pas directement le débit séquentiel en Mo/s et ne garantit pas la même performance dans toutes les applications."
+        },
+        "exercise": {
+          "question": "Quelle différence existe-t-il entre PCIe et NVMe ?",
+          "answer": "PCIe est une interconnexion matérielle ; NVMe est un protocole de commande de stockage conçu pour les mémoires non volatiles et généralement utilisé sur PCIe."
+        },
+        "exercises": [
+          {
+            "question": "Quelle génération de PCI Express utilise le Samsung PM1763 annoncé en juillet 2026 ?",
+            "answer": "PCIe 6.0."
+          },
+          {
+            "question": "Que signifie IOPS ?",
+            "answer": "Input/Output Operations Per Second, soit opérations d’entrée-sortie par seconde."
+          },
+          {
+            "question": "Un SSD PCIe 6.0 fonctionne-t-il nécessairement à son débit maximal sur une carte mère PCIe 4.0 ?",
+            "answer": "Non. La liaison négocie une génération prise en charge par les deux côtés et le débit est limité par la plateforme."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Samsung Newsroom — production de masse du PM1763, 08/07/2026",
+            "url": "https://news.samsung.com/global/samsung-begins-mass-production-of-pm1763-ssd-optimized-for-next-generation-ai-infrastructure"
+          },
+          {
+            "title": "Kioxia — SSD PCIe 6.0 GP1, 04/08/2026",
+            "url": "https://apac.kioxia.com/en-apac/business/news/2026/20260804-1.html"
+          },
+          {
+            "title": "Micron — actualités et portefeuille SSD",
+            "url": "https://www.micron.com/about/press/news"
+          }
+        ]
+      }
+    },
+    {
+      "id": "memoire-ram-techno-informatique",
+      "title": "Mémoire RAM : DDR5, HBM4, modules haute capacité et interconnexion CXL",
+      "field": "Technologie · DRAM, DDR5, HBM, LPDDR et CXL · Septembre à décembre 2026",
+      "summary": "Analyser la mémoire vive des PC et serveurs, la mémoire HBM des accélérateurs et les solutions CXL qui permettent d’étendre ou de partager la capacité mémoire.",
+      "lesson": {
+        "sections": [
+          "La mémoire vive DRAM conserve temporairement les données nécessaires aux programmes en cours d’exécution. La DDR5 est une génération de mémoire système utilisée dans de nombreux ordinateurs et serveurs récents. Les performances d’un sous-système mémoire dépendent de la fréquence de transfert, de la largeur du bus, du nombre de canaux, des latences, du contrôleur mémoire et de la configuration des modules. Les débits annoncés en MT/s représentent des transferts par seconde et ne sont pas exactement une fréquence d’horloge exprimée en MHz. La capacité, la vitesse et la compatibilité doivent être vérifiées ensemble : le processeur et la carte mère imposent des limites qui peuvent empêcher un module d’atteindre sa vitesse commerciale maximale.",
+          "Le 15/09/2026, Micron a annoncé la démonstration d’un module serveur DDR5 RDIMM de 512 Go, avec des vitesses annoncées pouvant atteindre 9 200 MT/s. Le fabricant attribue cette densité à des innovations de packaging vertical des puces mémoire. Micron précise que des validations sont conduites sur plusieurs plateformes serveur, notamment avec AMD et Intel. Une démonstration ou une validation sur des plateformes ne signifie pas que tous les serveurs existants acceptent ce module. Les RDIMM sont des modules enregistrés destinés principalement aux serveurs et stations de travail compatibles ; ils ne sont pas interchangeables avec les DIMM non enregistrés de tous les PC de bureau.",
+          "Le 12/10/2026, Marvell a annoncé les expanseurs mémoire Structera X de 2e génération compatibles CXL 3.2, avec six canaux mémoire DDR4 ou DDR5 selon la variante. Le fabricant annonce une connectivité PCIe 6.0 et des capacités maximales par contrôleur allant jusqu’à 9 To de DDR4 ou 6 To de DDR5. Ces produits sont destinés aux infrastructures de centres de données et à l’extension de mémoire pour les charges d’inférence IA. Marvell indiquait un échantillonnage prévu au 1er trimestre 2027 pour cette nouvelle génération : il s’agit donc d’une annonce et d’un calendrier prévisionnel, pas d’une disponibilité commerciale générale au 09/12/2026.",
+          "CXL (Compute Express Link) est une interconnexion permettant à des processeurs et à des dispositifs compatibles d’accéder à des ressources mémoire de manière cohérente selon les capacités de la plateforme. L’objectif est notamment de mieux utiliser la mémoire, d’augmenter la capacité disponible et, dans certains systèmes, de partager des ressources entre plusieurs hôtes. CXL ne transforme pas toute mémoire distante en mémoire identique à la DRAM locale : la latence, la bande passante, la topologie, la sécurité et le support logiciel diffèrent. Les gains dépendent de l’application et de la façon dont les données sont placées entre mémoire locale et mémoire étendue.",
+          "Le 01/12/2026, Micron a annoncé l’échantillonnage de modules DDR5 CSODIMM et CUDIMM de 64 Go basés sur sa technologie DRAM 1-gamma. La société indique un débit initial de 8 000 MT/s et des grades de vitesse prévus pouvant atteindre 9 200 MT/s. Ces modules visent notamment les PC et stations de travail pour lesquels la capacité mémoire peut limiter l’exécution de modèles d’IA locaux. Le terme « échantillonnage » signifie que des unités sont fournies à des partenaires pour évaluation ; il ne signifie pas nécessairement que tous les consommateurs peuvent acheter immédiatement les modules dans le commerce.",
+          "La HBM (High Bandwidth Memory) est une mémoire DRAM empilée en plusieurs couches et reliée par des connexions verticales. Elle est placée très près du processeur ou de l’accélérateur afin de fournir une bande passante élevée avec une empreinte physique limitée. Micron présente en 2026 la HBM4, avec des produits de 12 couches et des échantillons de 16 couches selon les annonces et les étapes de qualification. Les valeurs de bande passante et d’efficacité publiées par un fournisseur doivent être lues avec la configuration exacte et le produit de comparaison. La HBM est distincte de la DDR5 : elle répond à des besoins différents et n’est pas un remplacement direct des barrettes DIMM classiques.",
+          "Le 07/12/2026, Penguin Solutions a annoncé une carte mémoire CXL utilisant des modules DDR4. Cette approche vise à réutiliser des stocks ou des équipements DDR4 dans des infrastructures compatibles, notamment lorsque la disponibilité et le coût de la mémoire récente deviennent des contraintes. Il s’agit d’une annonce de fournisseur ; la pertinence dépend de la validation système, du support CXL, des performances attendues et des exigences de fiabilité. Enfin, la DDR6 a fait l’objet d’une présentation préliminaire en novembre 2026, mais les informations publiques consultées ne permettent pas de la décrire comme une génération de modules grand public largement commercialisée au 09/12/2026. Les caractéristiques en développement ne doivent pas être traitées comme une spécification finale."
+        ],
+        "example": {
+          "statement": "Un serveur utilise un module mémoire annoncé à 9 200 MT/s. Que représente cette unité ?",
+          "calculation": "MT/s signifie millions de transferts par seconde. 9 200 MT/s correspond à 9 200 millions de transferts par seconde pour l’interface considérée.",
+          "answer": "Il s’agit d’un débit de transfert, pas d’une capacité mémoire. La capacité se mesure en Go ou To ; le débit de transfert se mesure en MT/s."
+        },
+        "exercise": {
+          "question": "Pourquoi la HBM est-elle particulièrement utile aux accélérateurs IA ?",
+          "answer": "Elle fournit une bande passante mémoire très élevée grâce à des puces DRAM empilées et placées à proximité de l’accélérateur."
+        },
+        "exercises": [
+          {
+            "question": "Quelle capacité Micron a-t-il annoncée pour son module DDR5 RDIMM démontré le 15/09/2026 ?",
+            "answer": "512 Go."
+          },
+          {
+            "question": "Que signifie CXL ?",
+            "answer": "Compute Express Link."
+          },
+          {
+            "question": "Un échantillon de mémoire est-il nécessairement un produit disponible à grande échelle ?",
+            "answer": "Non. Il est destiné à l’évaluation ou à la qualification par des partenaires et clients."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Micron — module DDR5 RDIMM de 512 Go, 15/09/2026",
+            "url": "https://investors.micron.com/news/press-release/2026/Micron-Advances-Memory-Innovation-With-the-Worlds-First-Ultra-Dense-Module-for-Next-Generation-Servers/default.aspx"
+          },
+          {
+            "title": "Marvell — expanseurs mémoire CXL 3.2, 12/10/2026",
+            "url": "https://www.marvell.com/company/newsroom/marvell-structera-x-cxl-3-2-memory-expanders-ai-inference.html"
+          },
+          {
+            "title": "Micron — DDR5 64 Go 1-gamma, 01/12/2026",
+            "url": "https://www.micron.com/about/press/news/micron-expands-ai-pc-memory-portfolio"
+          },
+          {
+            "title": "Micron — présentation technique HBM4",
+            "url": "https://www.micron.com/products/memory/hbm/hbm4"
+          },
+          {
+            "title": "Penguin Solutions — carte mémoire DDR4 compatible CXL, 07/12/2026",
+            "url": "https://ir.penguinsolutions.com/files/doc_news/Penguin-Solutions-Introduces-CXL-Enabled-DDR4-Module-to-Help-Address-Memory-Shortages-in-AI-Data-Centers-e44bf446e-2026.pdf"
+          },
+          {
+            "title": "TechPowerUp — compte rendu de la présentation préliminaire JEDEC DDR6, 18/11/2026",
+            "url": "https://www.techpowerup.com/354995/jedec-previews-next-generation-ddr6-dram"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fabrication-interconnexions-techno-informatique",
+      "title": "Fabrication des semi-conducteurs : packaging avancé, interconnexions et infrastructures IA",
+      "field": "Technologie · Gravure, assemblage 2.5D/3D, interconnexions, alimentation et refroidissement · 2026",
+      "summary": "Relier les innovations des composants aux procédés industriels qui les rendent possibles : fabrication des puces, assemblage avancé, interconnexion mémoire-processeur et contraintes énergétiques.",
+      "lesson": {
+        "sections": [
+          "Un composant informatique moderne est le résultat de plusieurs étapes industrielles : conception du circuit, fabrication des transistors sur une tranche de silicium, découpe, assemblage dans un boîtier, tests et qualification. La finesse de gravure est un indicateur de génération de procédé, mais elle ne décrit pas à elle seule la qualité d’une puce. Les performances dépendent également de l’architecture, des bibliothèques de conception, des matériaux, de la densité, des interconnexions, du rendement de fabrication et de la gestion thermique. Les appellations commerciales des nœuds de fabrication ne correspondent pas nécessairement à une dimension physique unique mesurable sur chaque transistor.",
+          "Le packaging avancé regroupe les techniques permettant de connecter plusieurs puces dans un même ensemble. Les architectures dites chiplet répartissent les fonctions entre plusieurs petites puces spécialisées plutôt que de tout intégrer dans un seul grand circuit. Cette approche peut améliorer le rendement de fabrication, faciliter la réutilisation de blocs et permettre de combiner des procédés différents. Elle crée toutefois des défis d’interconnexion : les échanges entre chiplets doivent offrir une bande passante suffisante, une latence maîtrisée, une consommation limitée et une fiabilité adaptée. Les connexions verticales, les interposeurs et les ponts de silicium font partie des techniques employées selon les produits.",
+          "Les systèmes d’IA augmentent la demande en calcul, mémoire, stockage et réseau. Un accélérateur ne fonctionne pas isolément : il dépend de la mémoire HBM ou DDR, des SSD, des interfaces PCIe ou d’autres liens spécialisés, de l’alimentation et du refroidissement. Le débit utile du système peut être limité par le composant le plus contraignant. Par exemple, un accélérateur très puissant peut attendre les données si la mémoire ou le réseau ne suit pas. C’est pourquoi les concepteurs cherchent à rapprocher la mémoire du calcul, à augmenter la bande passante et à organiser les données en plusieurs niveaux.",
+          "Le 12/10/2026, Marvell a présenté une génération d’expanseurs mémoire CXL 3.2 avec connectivité PCIe 6.0. Cette annonce illustre le rapprochement entre les technologies de mémoire, d’interconnexion et de calcul. Le fabricant annonce la possibilité de connecter plusieurs hôtes et de mutualiser une capacité mémoire importante selon la configuration. Les valeurs maximales annoncées par Marvell dépendent du modèle et de l’architecture utilisée. Le produit de nouvelle génération devait entrer en phase d’échantillonnage au 1er trimestre 2027 ; au 09/12/2026, il ne faut donc pas le présenter comme déjà largement déployé.",
+          "Le 03/12/2026, SEMI a rapporté une hausse annuelle de 45 % des facturations mondiales d’équipements de fabrication de semi-conducteurs au 3e trimestre 2026, pour atteindre 48,84 milliards de dollars américains. Les facturations d’équipements reflètent les ventes des fournisseurs d’outils de production aux fabricants de puces ; elles ne sont pas équivalentes à la valeur des ventes de processeurs, de mémoire ou de cartes graphiques. Cette donnée fournit un indicateur de l’investissement industriel dans la capacité de production, notamment dans un contexte de demande soutenue par les infrastructures d’IA.",
+          "La densification des composants augmente la quantité de chaleur à extraire dans certaines configurations. Les systèmes peuvent utiliser des dissipateurs, des ventilateurs, des chambres à vapeur ou des boucles de refroidissement liquide direct. Le refroidissement liquide peut améliorer l’extraction thermique à forte densité, mais il nécessite une conception adaptée, des contrôles de fuite, une maintenance et une infrastructure compatible. Le refroidissement ne doit pas être séparé de l’alimentation électrique : les choix de tension, de conversion de puissance, de distribution et de rendement influencent la consommation et la stabilité de l’ensemble.",
+          "Les progrès matériels doivent enfin être évalués à l’échelle du système. Une puce plus rapide peut exiger davantage de mémoire, de puissance et de refroidissement ; une mémoire plus rapide peut demander un contrôleur et un circuit imprimé adaptés ; un SSD plus performant peut nécessiter une plateforme PCIe récente. Les critères de choix incluent donc la compatibilité, le coût total, la disponibilité, la fiabilité, la consommation, les performances mesurées et la durée de support. Les annonces industrielles doivent être datées et qualifiées selon leur statut réel : prototype, démonstration, échantillon, qualification, production ou livraison."
+        ],
+        "example": {
+          "statement": "Un communiqué annonce une technologie de packaging avancé et un échantillonnage prévu au 1er trimestre 2027. Peut-on dire que les produits sont déjà disponibles en décembre 2026 ?",
+          "calculation": "Il faut distinguer la date d’annonce, la période d’échantillonnage, la qualification client, le début de production et la livraison commerciale.",
+          "answer": "Non. Un échantillonnage prévu au 1er trimestre 2027 est une étape future par rapport au 09/12/2026. Il ne prouve pas une disponibilité commerciale en décembre 2026."
+        },
+        "exercise": {
+          "question": "Pourquoi le packaging avancé est-il devenu important pour les processeurs et accélérateurs modernes ?",
+          "answer": "Il permet d’intégrer et de connecter plusieurs puces spécialisées, parfois issues de procédés différents, afin d’augmenter les capacités tout en maîtrisant les contraintes de fabrication et d’interconnexion."
+        },
+        "exercises": [
+          {
+            "question": "Que désigne le terme chiplet ?",
+            "answer": "Une petite puce spécialisée qui constitue un élément d’un circuit intégré assemblé avec d’autres puces dans un même boîtier."
+          },
+          {
+            "question": "Les facturations d’équipements de fabrication sont-elles identiques aux ventes de processeurs ?",
+            "answer": "Non. Elles concernent les équipements industriels achetés par les fabricants de semi-conducteurs."
+          },
+          {
+            "question": "Pourquoi faut-il considérer le refroidissement lors du choix d’un accélérateur ?",
+            "answer": "La température influence le fonctionnement et la stabilité ; le système doit pouvoir évacuer la chaleur produite dans les conditions de charge prévues."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Marvell — expanseurs mémoire CXL 3.2 et PCIe 6.0, 12/10/2026",
+            "url": "https://www.marvell.com/company/newsroom/marvell-structera-x-cxl-3-2-memory-expanders-ai-inference.html"
+          },
+          {
+            "title": "SEMI — facturations mondiales d’équipements au 3e trimestre 2026, 03/12/2026",
+            "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-45-percent-year-over-year-in-q3-2026-semi-reports"
+          },
+          {
+            "title": "Intel Newsroom — actualités officielles sur les technologies et la fabrication",
+            "url": "https://www.intel.com/content/www/us/en/newsroom/home.html"
+          },
+          {
+            "title": "Micron — technologies DRAM, NAND et packaging",
+            "url": "https://www.micron.com/about"
+          }
+        ]
+      }
+    },
+    {
+      "id": "graphiques-techno-informatique",
+      "title": "GPU et accélérateurs IA : calcul parallèle, mémoire graphique et stations de travail",
+      "field": "Technologie · Cartes graphiques, accélérateurs et calcul parallèle · Janvier à décembre 2026",
+      "summary": "Comprendre le rôle des GPU dans le rendu graphique, le calcul parallèle et l’intelligence artificielle, puis examiner une annonce professionnelle vérifiable de décembre 2026.",
+      "lesson": {
+        "sections": [
+          "Un GPU (Graphics Processing Unit) est un processeur spécialisé dans l’exécution d’un grand nombre d’opérations en parallèle. Il a d’abord été conçu pour accélérer le rendu graphique, mais il est également utilisé pour le calcul scientifique, l’apprentissage automatique et l’inférence de modèles d’IA. Un GPU ne se résume pas à sa fréquence ou au nombre de ses unités de calcul : l’architecture, la mémoire vidéo, la bande passante, les pilotes, les bibliothèques de calcul et la compatibilité logicielle jouent un rôle majeur. Les GPU de jeu, les GPU professionnels et les accélérateurs de centres de données peuvent partager des principes techniques, tout en étant conçus pour des contraintes différentes.",
+          "La mémoire graphique dédiée, souvent de type GDDR, stocke les textures, les images, les données géométriques et les tenseurs utilisés par les applications. Sa capacité et sa bande passante déterminent en partie la taille des données traitables et la vitesse à laquelle elles peuvent être transférées. Une carte graphique avec davantage de mémoire n’est pas automatiquement plus rapide : le nombre d’unités de calcul, l’architecture, les fréquences, la bande passante et le logiciel comptent également. Dans les systèmes d’IA, la capacité mémoire peut être aussi importante que la puissance de calcul, car les paramètres du modèle, les activations et les données intermédiaires doivent être stockés pendant l’exécution.",
+          "Le 03/12/2026, Intel a annoncé la carte professionnelle Arc Pro B65 Super. La fiche de lancement indique 20 cœurs Xe2, 32 Go de mémoire GDDR6 et une bande passante mémoire annoncée jusqu’à 608 Go/s. La fréquence graphique maximale annoncée peut atteindre 2,75 GHz, contre 2,4 GHz pour la configuration Arc Pro B65 standard mentionnée dans le communiqué. Intel annonce également des conceptions partenaires pouvant atteindre 260 W de puissance totale de carte. Il s’agit d’une annonce de produit professionnel orienté stations de travail et charges d’IA ; ces caractéristiques ne permettent pas, à elles seules, de conclure à une supériorité générale face à toutes les cartes concurrentes.",
+          "Intel indique que la B65 Super peut atteindre jusqu’à 91 % des performances d’inférence IA de l’Arc Pro B70 dans sa suite de tests interne. Cette valeur est une comparaison constructeur limitée aux modèles, tailles de contexte, niveaux de concurrence et conditions de test indiqués dans le communiqué. Elle ne doit pas être présentée comme une mesure universelle de performance. Pour comparer des GPU, il faut connaître les modèles utilisés, la précision numérique, la taille des lots, la longueur de contexte, la mémoire utilisée, le logiciel et le système complet. Une performance d’inférence ne représente pas nécessairement la performance en jeu, en rendu 3D ou en entraînement de modèles.",
+          "Les accélérateurs IA de centre de données sont souvent conçus autour d’un ensemble associant GPU ou accélérateur spécialisé, mémoire à haute bande passante, interconnexion rapide et refroidissement adapté. La mémoire HBM est empilée au voisinage du processeur afin d’offrir une bande passante élevée. Les systèmes multi-accélérateurs doivent aussi échanger rapidement des données entre composants et avec la mémoire système. L’efficacité globale dépend donc de l’équilibre entre calcul, mémoire, réseau, stockage, alimentation et dissipation thermique. Ajouter des accélérateurs sans dimensionner les autres éléments peut laisser une partie de la puissance théorique inutilisée.",
+          "En pratique, le choix d’un GPU doit partir de l’usage : jeux, conception assistée par ordinateur, rendu, montage vidéo, calcul scientifique, entraînement ou inférence IA. Il faut ensuite vérifier la mémoire nécessaire, les formats numériques pris en charge, les pilotes certifiés, les bibliothèques disponibles, la consommation, le refroidissement, les dimensions physiques et la compatibilité avec le système. Les chiffres annoncés par un fabricant doivent être conservés avec leur contexte de mesure. Une comparaison indépendante exige des tests reproductibles réalisés sur les mêmes logiciels et avec des paramètres identiques."
+        ],
+        "example": {
+          "statement": "Une carte graphique possède 32 Go de GDDR6 et une bande passante annoncée de 608 Go/s. Ces deux données mesurent-elles la même chose ?",
+          "calculation": "La capacité mémoire s’exprime en Go et indique la quantité de données pouvant être stockée. La bande passante s’exprime en Go/s et indique un débit de transfert théorique.",
+          "answer": "Non. Les 32 Go décrivent la capacité de stockage de la mémoire graphique ; les 608 Go/s décrivent son débit maximal annoncé. Une capacité élevée ne signifie pas automatiquement une bande passante élevée."
+        },
+        "exercise": {
+          "question": "Pourquoi la capacité de mémoire vidéo est-elle importante pour les modèles d’IA ?",
+          "answer": "Elle détermine en partie la quantité de paramètres, de données et de résultats intermédiaires pouvant rester en mémoire pendant l’exécution du modèle."
+        },
+        "exercises": [
+          {
+            "question": "Quelle mémoire équipe l’Intel Arc Pro B65 Super annoncée le 03/12/2026 ?",
+            "answer": "32 Go de GDDR6."
+          },
+          {
+            "question": "Quelle différence existe-t-il entre entraînement et inférence ?",
+            "answer": "L’entraînement ajuste les paramètres d’un modèle à partir de données ; l’inférence utilise un modèle déjà entraîné pour produire une sortie."
+          },
+          {
+            "question": "Peut-on comparer directement deux chiffres de TOPS provenant de fiches techniques différentes ?",
+            "answer": "Pas sans vérifier les précisions numériques, les conditions de mesure, les unités de calcul et les charges de travail concernées."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Intel Newsroom — Arc Pro B65 Super, 03/12/2026",
+            "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
+          },
+          {
+            "title": "AMD Newsroom — annonces Ryzen, graphiques et logiciels à CES 2026",
+            "url": "https://ir.amd.com/news-events/press-releases/detail/1270/amd-expands-ai-leadership-across-client-graphics-and-software-with-new-ryzen-ryzen-ai-and-amd-rocm-announcements-at-ces-2026"
+          }
+        ]
+      }
+    }
+  ]
+},
 
 
 ]
