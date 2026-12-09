@@ -3211,4 +3211,1229 @@ window.courseCatalog = [
   ]
 },
 
+
+{
+  id: 'peinture-Monet',
+sortYear: '1874',
+  title: 'Claude Monet : La beauté impressionniste',
+  note: 'Six chapitres consacrés à la vie de Claude Monet, à sa formation, à la naissance de l’impressionnisme, à ses grandes séries, à Giverny et à son héritage. Son prénom d’état civil est Oscar-Claude Monet. Les dates des œuvres peuvent varier légèrement selon les catalogues ; les repères retenus ici sont ceux des institutions citées.',
+  chapters: [
+    {
+      id: 'biographie-peinture-Monnet',
+      title: 'Biographie : les premières années et la formation de Claude Monet',
+      field: 'Peinture · France · 1840-1865',
+      summary: 'Découvrir les origines de Monet, son enfance au Havre, ses premiers dessins, ses rencontres décisives avec Eugène Boudin et Johan Barthold Jongkind, puis son apprentissage artistique à Paris.',
+      lesson: {
+        sections: [
+          'Oscar-Claude Monet naît à Paris le 14 novembre 1840. Sa famille s’installe au Havre en 1845 : c’est dans cette ville portuaire de Normandie qu’il grandit et découvre les paysages maritimes qui nourriront durablement son regard. Adolescent, il se fait remarquer par ses caricatures, qu’il vend notamment à des habitants de la région. Cette première pratique lui apprend à observer les visages, les attitudes et les caractères. Elle ne constitue pas encore une formation complète de peintre, mais elle révèle déjà son goût pour le dessin et l’observation directe.',
+          'Vers 1856-1858, Monet rencontre Eugène Boudin, peintre normand qui l’encourage à travailler devant le motif, c’est-à-dire directement dans le paysage plutôt que de tout reconstruire en atelier. Boudin lui fait comprendre l’importance du ciel, des variations atmosphériques et de la lumière changeante. Monet découvre ainsi que le paysage n’est jamais identique d’un instant à l’autre. Cette expérience est fondamentale : elle prépare sa future méthode impressionniste, fondée sur l’observation attentive des effets momentanés de la lumière.',
+          'Monet séjourne à Paris à partir de 1859-1860, puis fréquente l’Académie Suisse. Après son service militaire en Algérie en 1861-1862, il revient en France et rejoint l’atelier de Charles Gleyre à Paris. Il y rencontre notamment Pierre-Auguste Renoir, Frédéric Bazille et Alfred Sisley. Il connaît également l’influence du peintre néerlandais Johan Barthold Jongkind, dont les paysages renforcent son intérêt pour les effets atmosphériques. Monet ne suit pas une formation académique longue et régulière : il construit progressivement sa pratique au contact des artistes, des paysages et des expériences de plein air.',
+          'Au milieu des années 1860, Monet cherche à faire reconnaître ses œuvres par le Salon officiel, principale exposition artistique parisienne. Deux paysages sont acceptés en 1865. En 1866, La Femme à la robe verte, portrait de Camille Doncieux, reçoit un accueil favorable. Mais ses ambitions se heurtent souvent aux refus du jury et aux difficultés financières. Ses recherches s’éloignent peu à peu des sujets historiques ou mythologiques valorisés par l’enseignement académique : il privilégie les scènes contemporaines, les figures dans la nature et les paysages observés directement.'
+        ],
+        example: {
+          statement: 'Pourquoi la rencontre avec Eugène Boudin est-elle considérée comme une étape essentielle dans la formation de Monet ?',
+          calculation: 'Il faut relier cette rencontre à la méthode de travail que Monet développera ensuite : observation directe du paysage, peinture en plein air et attention aux changements de lumière et d’atmosphère.',
+          answer: 'Boudin l’encourage à peindre directement devant la nature. Cette expérience contribue à former son regard et annonce une caractéristique majeure de sa peinture : saisir les effets changeants de la lumière.'
+        },
+        exercise: {
+          question: 'Quel rôle Eugène Boudin a-t-il joué dans la formation artistique de Claude Monet ?',
+          answer: 'Il l’a encouragé à peindre en plein air et à observer directement les paysages ainsi que les variations de lumière et d’atmosphère.'
+        },
+        exercises: [
+          {
+            question: 'Dans quelle ville Monet passe-t-il une grande partie de son enfance après 1845 ?',
+            answer: 'Au Havre, en Normandie.'
+          },
+          {
+            question: 'Quels peintres Monet rencontre-t-il dans l’atelier de Charles Gleyre ?',
+            answer: 'Notamment Auguste Renoir, Frédéric Bazille et Alfred Sisley.'
+          },
+          {
+            question: 'Que signifie peindre en plein air ?',
+            answer: 'Peindre à l’extérieur, directement devant le paysage ou le sujet observé.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée d’Orsay — Claude Monet',
+            url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/claude-monet-18495'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — Claude Monet (1840–1926)',
+            url: 'https://www.metmuseum.org/essays/claude-monet-1840-1926'
+          },
+          {
+            title: 'Maison et jardins de Claude Monet à Giverny — Chronologie',
+            url: 'https://claudemonetgiverny.fr/decouvrir/chronologie/chronologie/'
+          },
+          {
+            title: 'National Gallery of Art — Claude Monet',
+            url: 'https://www.nga.gov/artists/1726-claude-monet'
+          }
+        ]
+      }
+    },
+    {
+      id: 'vie-famille-peinture-Monnet',
+      title: 'Vie personnelle : Camille, les difficultés financières et les années de déplacement',
+      field: 'Peinture · Vie personnelle et contexte historique · 1865-1883',
+      summary: 'Comprendre la vie familiale de Monet, son mariage avec Camille Doncieux, les années de guerre, ses déménagements et le rôle des marchands et collectionneurs dans sa carrière.',
+      lesson: {
+        sections: [
+          'À partir du milieu des années 1860, Camille Doncieux partage la vie de Monet et devient l’un de ses modèles importants. Leur premier fils, Jean, naît en 1867. Le couple se marie en 1870. Camille apparaît dans plusieurs tableaux, dont La Femme à la robe verte et des scènes de vie familiale. La représentation de Camille ne doit pas être réduite à son rôle de modèle : elle appartient à la vie quotidienne de l’artiste et traverse avec lui des années marquées par l’incertitude matérielle et les déplacements.',
+          'La guerre franco-prussienne de 1870-1871 pousse Monet à quitter la France. Il séjourne à Londres, où il retrouve Camille Pissarro et entre en relation avec le marchand d’art Paul Durand-Ruel. Ce dernier joue un rôle majeur dans la diffusion de la peinture impressionniste en achetant et en présentant les œuvres de Monet et de ses contemporains. Monet découvre également les paysages londoniens et s’intéresse aux effets de brouillard et de lumière. Après son passage aux Pays-Bas, il revient en France et s’installe à Argenteuil à la fin de 1871.',
+          'À Argenteuil, Monet peint la Seine, les ponts, les voiliers, les jardins et les loisirs modernes. La ville lui offre un terrain d’observation où les paysages naturels côtoient les signes de la modernisation. Cette période est particulièrement importante pour la mise au point de sa touche fragmentée et de ses couleurs lumineuses. Elle correspond aussi aux premières expositions impressionnistes organisées indépendamment du Salon officiel. Malgré une activité intense, Monet connaît des difficultés financières et dépend en partie du soutien de proches, de collectionneurs et de marchands.',
+          'En 1878, la famille s’installe à Vétheuil. Leur second fils, Michel, naît la même année. Camille, gravement malade, meurt le 5 septembre 1879. Cette disparition constitue une épreuve personnelle majeure. Monet continue cependant à peindre et représente notamment le paysage de Vétheuil et les environs de la Seine. À partir de cette période, Alice Hoschedé et ses enfants vivent avec Monet et sa famille. Après plusieurs changements de résidence, le groupe s’installe à Giverny en 1883. Ces années montrent que la trajectoire artistique de Monet s’est construite dans un contexte familial complexe, de deuils et d’instabilité économique.'
+        ],
+        example: {
+          statement: 'Quel rôle Paul Durand-Ruel joue-t-il dans la carrière de Monet ?',
+          calculation: 'On distingue le travail de création du peintre et le travail de diffusion du marchand : achat d’œuvres, organisation de leur présentation et mise en relation avec des collectionneurs.',
+          answer: 'Durand-Ruel soutient Monet en achetant et en promouvant ses tableaux. Son action contribue à faire connaître la peinture impressionniste au-delà du cercle initial des artistes.'
+        },
+        exercise: {
+          question: 'Pourquoi les années 1870 sont-elles à la fois importantes et difficiles pour Monet ?',
+          answer: 'Elles sont importantes pour le développement de sa peinture et les premières expositions impressionnistes, mais difficiles en raison de la guerre, des déplacements, des difficultés financières et de la maladie puis de la mort de Camille.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Monet épouse-t-il Camille Doncieux ?',
+            answer: 'En 1870.'
+          },
+          {
+            question: 'Dans quelle ville Monet s’installe-t-il à la fin de 1871 ?',
+            answer: 'À Argenteuil.'
+          },
+          {
+            question: 'En quelle année Monet arrive-t-il à Giverny ?',
+            answer: 'En 1883.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Fondation Monet à Giverny — Monet à Giverny : sa vie, sa famille et son héritage',
+            url: 'https://fondationmonetgiverny.com/en/histoire-de-monet-a-giverny/'
+          },
+          {
+            title: 'Maison et jardins de Claude Monet à Giverny — Chronologie',
+            url: 'https://claudemonetgiverny.fr/decouvrir/chronologie/chronologie/'
+          },
+          {
+            title: 'National Gallery of Art — Claude Monet',
+            url: 'https://www.nga.gov/artists/1726-claude-monet'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — Claude Monet (1840–1926)',
+            url: 'https://www.metmuseum.org/essays/claude-monet-1840-1926'
+          }
+        ]
+      }
+    },
+    {
+      id: 'impressionnisme-peinture-Monnet',
+      title: 'La naissance de l’impressionnisme et la révolution du regard',
+      field: 'Histoire de l’art · Impressionnisme · 1872-1886',
+      summary: 'Étudier Impression, soleil levant, l’exposition de 1874, l’origine du terme impressionnisme et les principes picturaux qui distinguent la démarche de Monet.',
+      lesson: {
+        sections: [
+          'L’impressionnisme se développe dans la seconde moitié du XIXe siècle, dans un contexte de transformation des villes, des transports, des loisirs et des pratiques artistiques. Plusieurs peintres souhaitent s’affranchir des sujets historiques et des règles académiques qui dominent les expositions officielles. Ils privilégient des sujets contemporains, les paysages, les scènes de loisirs et les effets fugitifs de la lumière. Il ne s’agit pas d’un groupe parfaitement homogène : les artistes associés à l’impressionnisme conservent des sensibilités, des techniques et des parcours différents.',
+          'En 1872, Monet peint au Havre Impression, soleil levant, tableau représentant le port au petit matin. L’œuvre est présentée lors de la première exposition collective indépendante organisée en 1874 dans les anciens ateliers du photographe Nadar, à Paris. Le critique Louis Leroy reprend le mot « impression » du titre pour tourner en dérision les artistes exposés. Le terme, d’abord polémique, est ensuite adopté et devient le nom du mouvement. Le tableau est aujourd’hui conservé au musée Marmottan Monet. Il est important de retenir que l’œuvre est datée de 1872 par le musée, même si certaines publications anciennes ont indiqué 1873.',
+          'La peinture de Monet repose sur une observation attentive de la lumière et de l’atmosphère. Les formes ne sont pas toujours délimitées par des contours précis : elles sont suggérées par des touches visibles, des contrastes de couleurs et des rapports de valeurs. La touche peut sembler rapide ou fragmentée, mais elle répond à une recherche construite. Monet cherche à rendre l’effet visuel ressenti à un instant donné, plutôt qu’à décrire chaque détail de manière uniforme. La couleur et la lumière deviennent ainsi des éléments essentiels de la composition.',
+          'La peinture en plein air est importante dans cette démarche, mais elle n’explique pas à elle seule l’impressionnisme. Les artistes peuvent préparer certaines compositions en atelier, reprendre une toile et travailler à partir de plusieurs études. Monet observe les changements du ciel, les reflets sur l’eau, les variations saisonnières et les transformations de la lumière. Ses tableaux ne sont donc pas de simples reproductions instantanées : ils traduisent une expérience visuelle élaborée par le travail pictural.',
+          'Monet participe à plusieurs expositions impressionnistes, mais il ne faut pas confondre sa carrière avec une adhésion permanente à un programme collectif strict. Les relations entre les artistes évoluent et les participations varient selon les éditions. Monet demeure néanmoins l’une des figures centrales du mouvement, notamment parce que son œuvre explore avec constance les relations entre perception, couleur, atmosphère et temps.'
+        ],
+        example: {
+          statement: 'Comment le titre Impression, soleil levant a-t-il contribué à donner son nom au mouvement impressionniste ?',
+          calculation: 'Le tableau est présenté en 1874. Le critique Louis Leroy utilise le mot « impression » dans un article satirique consacré à l’exposition. Le terme est ensuite repris pour désigner le groupe artistique.',
+          answer: 'Le titre du tableau a fourni le mot que Louis Leroy a utilisé dans sa critique de 1874. Le terme, initialement moqueur, a progressivement été adopté pour nommer le mouvement.'
+        },
+        exercise: {
+          question: 'Quelle est la principale recherche picturale de Monet dans ses paysages impressionnistes ?',
+          answer: 'Rendre les effets changeants de la lumière et de l’atmosphère à travers la couleur, les touches visibles et l’observation du motif.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année a lieu la première exposition impressionniste ?',
+            answer: 'En 1874.'
+          },
+          {
+            question: 'Quel critique emploie le terme « impressionnistes » dans un article satirique en 1874 ?',
+            answer: 'Louis Leroy.'
+          },
+          {
+            question: 'Où est aujourd’hui conservé Impression, soleil levant ?',
+            answer: 'Au musée Marmottan Monet, à Paris.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée Marmottan Monet — Impression, soleil levant',
+            url: 'https://www.marmottan.fr/notice/4014/'
+          },
+          {
+            title: 'Musée de l’Orangerie — Claude Monet',
+            url: 'https://www.musee-orangerie.fr/fr/articles/claude-monet-105461'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — Claude Monet (1840–1926)',
+            url: 'https://www.metmuseum.org/essays/claude-monet-1840-1926'
+          },
+          {
+            title: 'National Gallery, Londres — Claude Monet',
+            url: 'https://www.nationalgallery.org.uk/artists/claude-monet'
+          }
+        ]
+      }
+    },
+    {
+      id: 'oeuvres-peinture-Monnet',
+      title: 'Les grandes œuvres : paysages, modernité et séries picturales',
+      field: 'Peinture · Œuvres majeures · 1865-1900',
+      summary: 'Analyser les œuvres majeures de Monet, de Femmes au jardin aux vues de la gare Saint-Lazare, des meules, des peupliers et de la cathédrale de Rouen.',
+      lesson: {
+        sections: [
+          'Les œuvres des années 1860 montrent Monet en recherche. Femmes au jardin, peint en 1866-1867, témoigne de son intérêt pour les figures en extérieur et pour les effets de lumière sur les vêtements, les feuillages et le sol. Le tableau est ambitieux par son format et par la place accordée aux personnages dans un jardin. Monet souhaite le présenter au Salon, mais l’œuvre n’y est pas acceptée. Elle révèle néanmoins son désir de faire du plein air un véritable principe de composition, et non un simple décor ajouté à une scène de genre.',
+          'À Argenteuil, Monet représente fréquemment la Seine et les transformations de la vie moderne. Le Pont d’Argenteuil et les vues de voiliers associent le paysage, les loisirs et les infrastructures contemporaines. En 1877, il peint plusieurs vues de la gare Saint-Lazare. La vapeur, les structures métalliques, les locomotives et la lumière filtrée par la verrière deviennent des motifs picturaux. Monet ne se contente pas de célébrer le progrès technique : il étudie comment la fumée, la vapeur et l’architecture modifient la perception de l’espace.',
+          'Dans les années 1890, Monet approfondit le principe de la série. Il peint plusieurs tableaux représentant un même motif, mais dans des conditions différentes. Les Meules, réalisées principalement autour de 1890-1891, permettent d’observer les variations de lumière et de saison sur une forme stable. Les Peupliers explorent également les changements d’atmosphère et les rythmes verticaux du paysage. La répétition du sujet n’est pas une répétition mécanique : elle permet de comparer des états visuels distincts.',
+          'La série des Cathédrales de Rouen, travaillée principalement au début des années 1890 et présentée en exposition en 1895, constitue une étape majeure. Monet peint la façade à différents moments et sous des éclairages variés. La pierre semble changer de couleur selon l’heure, le temps et la lumière. Le monument, pourtant stable, devient le support d’une recherche sur la perception. Les tableaux ne visent pas seulement à documenter l’architecture : ils rendent visible l’instabilité de l’apparence.',
+          'Ces séries modifient la manière de comprendre un sujet en peinture. Au lieu de choisir une seule représentation considérée comme définitive, Monet multiplie les versions et montre que le regard dépend du moment, de l’éclairage et des conditions atmosphériques. Cette méthode donne une place centrale au temps dans l’image. Elle annonce aussi certaines recherches de l’art moderne, où la série, la variation et l’expérience visuelle deviennent des principes structurants.'
+        ],
+        example: {
+          statement: 'Pourquoi Monet peint-il plusieurs versions des Meules ou de la cathédrale de Rouen ?',
+          calculation: 'Le motif reste reconnaissable tandis que changent l’heure, la saison, la météo et l’intensité de la lumière. Comparer les tableaux permet d’étudier ces transformations.',
+          answer: 'Monet utilise un même motif pour analyser les variations de lumière et d’atmosphère. La série montre que l’apparence d’un objet dépend des conditions dans lesquelles il est observé.'
+        },
+        exercise: {
+          question: 'Qu’est-ce qui caractérise une série dans la peinture de Monet ?',
+          answer: 'Plusieurs tableaux représentent un même motif dans des conditions différentes afin d’étudier les variations de lumière, de couleur et d’atmosphère.'
+        },
+        exercises: [
+          {
+            question: 'Quel lieu moderne Monet représente-t-il dans sa série de 1877 ?',
+            answer: 'La gare Saint-Lazare, à Paris.'
+          },
+          {
+            question: 'Quel élément architectural Monet étudie-t-il dans sa série commencée au début des années 1890 ?',
+            answer: 'La façade de la cathédrale de Rouen.'
+          },
+          {
+            question: 'Quel est l’intérêt artistique de répéter un même motif ?',
+            answer: 'Cela permet de comparer les effets de la lumière, du temps et de l’atmosphère sur un sujet stable.'
+          }
+        ],
+        sources: [
+          {
+            title: 'The Metropolitan Museum of Art — Claude Monet (1840–1926)',
+            url: 'https://www.metmuseum.org/essays/claude-monet-1840-1926'
+          },
+          {
+            title: 'National Gallery of Art — Claude Monet',
+            url: 'https://www.nga.gov/artists/1726-claude-monet'
+          },
+          {
+            title: 'Maison et jardins de Claude Monet à Giverny — Chronologie',
+            url: 'https://claudemonetgiverny.fr/decouvrir/chronologie/chronologie/'
+          },
+          {
+            title: 'Musée d’Orsay — Claude Monet',
+            url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/claude-monet-18495'
+          }
+        ]
+      }
+    },
+    {
+      id: 'giverny-peinture-Monnet',
+      title: 'Giverny : le jardin comme œuvre et l’univers des Nymphéas',
+      field: 'Peinture · Giverny · 1883-1926',
+      summary: 'Étudier l’installation de Monet à Giverny, la création du jardin d’eau, les inspirations japonaises, les Nymphéas et les grands panneaux conçus pour l’Orangerie.',
+      lesson: {
+        sections: [
+          'Monet s’installe à Giverny le 29 avril 1883. Il loue d’abord une maison avec jardin, puis achète la propriété en 1890. Il y vit jusqu’à sa mort en 1926. Giverny n’est pas seulement un lieu de résidence : Monet transforme progressivement son environnement en espace de création. Il organise le jardin de fleurs, choisit les plantations, aménage les perspectives et fait évoluer les espaces selon ses projets. Le jardin devient à la fois un sujet de peinture et un milieu qu’il façonne lui-même.',
+          'À partir de 1893, Monet aménage un jardin d’eau sur une parcelle située de l’autre côté de la route et du chemin de fer. Il fait creuser un bassin, détourner un bras de l’Epte et construire un pont japonais. Les nénuphars, les saules, les reflets et les plantes aquatiques forment un ensemble visuel changeant. Le jardin est inspiré en partie par l’intérêt de Monet pour l’art et les estampes japonaises, très présentes dans sa collection. Il ne s’agit toutefois pas d’une simple reproduction d’un jardin japonais : Monet compose son propre paysage et le transforme au fil des années.',
+          'Les Nymphéas deviennent progressivement le sujet central de sa peinture. Monet observe la surface de l’eau, où se superposent les fleurs, les feuilles, les reflets du ciel et les silhouettes végétales. L’espace paraît parfois perdre ses repères habituels : la ligne d’horizon peut disparaître et le regard se concentre sur la surface. Les tableaux ne décrivent pas seulement des plantes aquatiques ; ils explorent les relations entre profondeur, reflet, couleur et perception.',
+          'À partir de la fin des années 1890, Monet développe ce thème sur de nombreux formats. Il travaille encore davantage à partir de 1914, malgré les difficultés liées à la Première Guerre mondiale et à sa santé. Il conçoit de grands panneaux décoratifs destinés à un espace spécialement aménagé au musée de l’Orangerie, à Paris. Le projet est pensé comme un ensemble immersif : les compositions enveloppent le visiteur et donnent l’impression d’un paysage continu. Monet offre à l’État les panneaux monumentaux dans le contexte de l’après-guerre ; le musée de l’Orangerie les présente dans deux salles ovales conçues pour leur installation.',
+          'Le jardin et les tableaux forment ainsi un dialogue permanent. Monet aménage le lieu pour produire des motifs qu’il observe ensuite sous des lumières différentes. La nature n’est ni un simple décor ni un sujet passif : elle devient un environnement de recherche. Giverny permet à Monet de pousser très loin son étude de la couleur, des reflets et de la perception, jusqu’à des compositions qui s’éloignent parfois de la représentation traditionnelle du paysage.'
+        ],
+        example: {
+          statement: 'En quoi le jardin d’eau de Giverny est-il essentiel à la création des Nymphéas ?',
+          calculation: 'Le jardin fournit à Monet un motif qu’il a lui-même aménagé. Il peut observer les mêmes plantes et la même surface d’eau sous des éclairages et des conditions atmosphériques variables.',
+          answer: 'Le jardin d’eau est à la fois un espace conçu par Monet et sa principale source d’observation pour les Nymphéas. Il lui permet d’étudier les reflets, les couleurs et les changements de lumière.'
+        },
+        exercise: {
+          question: 'Pourquoi peut-on dire que le jardin de Giverny est lui-même une création artistique de Monet ?',
+          answer: 'Parce qu’il en organise les plantations, les perspectives, le bassin et les éléments architecturaux afin de composer un environnement visuel qui nourrit directement sa peinture.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Monet s’installe-t-il à Giverny ?',
+            answer: 'En 1883.'
+          },
+          {
+            question: 'À partir de quelle année commence-t-il l’aménagement du jardin d’eau ?',
+            answer: 'À partir de 1893.'
+          },
+          {
+            question: 'Dans quel musée parisien les grands panneaux des Nymphéas sont-ils installés ?',
+            answer: 'Au musée de l’Orangerie.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Fondation Monet à Giverny — Monet à Giverny : sa vie, sa famille et son héritage',
+            url: 'https://fondationmonetgiverny.com/en/histoire-de-monet-a-giverny/'
+          },
+          {
+            title: 'Maison et jardins de Claude Monet à Giverny — Chronologie',
+            url: 'https://claudemonetgiverny.fr/decouvrir/chronologie/chronologie/'
+          },
+          {
+            title: 'Musée de l’Orangerie — Claude Monet',
+            url: 'https://www.musee-orangerie.fr/fr/articles/claude-monet-105461'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — Claude Monet (1840–1926)',
+            url: 'https://www.metmuseum.org/essays/claude-monet-1840-1926'
+          }
+        ]
+      }
+    },
+    {
+      id: 'heritage-peinture-Monnet',
+      title: 'Les dernières années, la postérité et l’héritage artistique de Monet',
+      field: 'Peinture · Dernières années et postérité · 1900-1926 et après',
+      summary: 'Comprendre les voyages tardifs, les problèmes de vue, la poursuite du travail sur les Nymphéas, la donation à l’État et l’influence durable de Monet sur l’art moderne.',
+      lesson: {
+        sections: [
+          'Au début du XXe siècle, Monet poursuit ses recherches en voyageant et en travaillant sur de nouveaux motifs. Il peint notamment des vues de Londres, de Venise et de son environnement à Giverny. Dans ses séries tardives, il continue d’étudier les effets de la lumière, de la brume et des reflets. Il ne faut donc pas considérer les Nymphéas comme une rupture soudaine : ils prolongent des recherches commencées bien plus tôt sur la perception, la couleur et les transformations de l’atmosphère.',
+          'La cataracte affecte progressivement la vision de Monet. Elle est diagnostiquée dans les années 1910 et modifie sa perception des couleurs et des contrastes. Cette difficulté a des conséquences sur son travail, mais il continue à peindre et subit des opérations de la cataracte en 1923. Les changements visibles dans certaines toiles tardives doivent être étudiés en tenant compte de cette situation, sans attribuer automatiquement chaque choix de couleur à sa maladie : Monet reste un artiste qui expérimente et retravaille ses compositions.',
+          'La Première Guerre mondiale marque profondément les dernières années de Monet. Il poursuit le projet monumental des Nymphéas et souhaite que ces œuvres soient offertes à la France. Le don est préparé pendant la guerre et l’après-guerre ; l’installation est conçue avec l’aide de son ami Georges Clemenceau et des institutions publiques. Monet meurt à Giverny le 5 décembre 1926. Les salles des Nymphéas du musée de l’Orangerie ouvrent au public en 1927, après sa mort.',
+          'L’héritage de Monet ne se limite pas à la popularité de ses tableaux. Son travail a profondément renouvelé la peinture de paysage en plaçant au premier plan l’expérience visuelle, les variations de lumière et la transformation d’un motif par le temps. Ses séries ont montré qu’un sujet pouvait être étudié à travers de multiples états plutôt que fixé dans une image unique. Ses grands panneaux décoratifs ont également contribué à élargir les possibilités de la peinture en créant une relation enveloppante entre l’œuvre, l’espace architectural et le spectateur.',
+          'Monet est aujourd’hui représenté dans les collections de nombreux musées et son œuvre fait l’objet d’études historiques et artistiques. Son importance tient à la fois à son rôle dans l’impressionnisme et à l’évolution de sa peinture vers des compositions de plus en plus libres. Les Nymphéas ont notamment été rapprochés de certaines recherches de l’art du XXe siècle, mais il convient de parler d’influence et de résonance plutôt que de faire de Monet le créateur direct de tous les mouvements abstraits ultérieurs.'
+        ],
+        example: {
+          statement: 'Pourquoi les grands panneaux des Nymphéas occupent-ils une place particulière dans l’histoire de l’art ?',
+          calculation: 'Il faut considérer à la fois leur grande échelle, leur installation dans deux salles ovales conçues pour elles et leur manière de transformer l’expérience du spectateur.',
+          answer: 'Ils créent un environnement pictural continu autour du visiteur. La peinture dépasse ainsi le tableau isolé pour organiser une expérience visuelle liée à l’espace architectural.'
+        },
+        exercise: {
+          question: 'Quel est l’apport majeur de Monet à l’évolution de la peinture moderne ?',
+          answer: 'Il a placé l’observation de la lumière, de la couleur, de l’atmosphère et du temps au cœur de la peinture, notamment grâce à ses séries et à ses grands ensembles décoratifs.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Monet meurt-il ?',
+            answer: 'En 1926, à Giverny.'
+          },
+          {
+            question: 'Quel problème de santé affecte sa perception visuelle dans les dernières années ?',
+            answer: 'La cataracte, diagnostiquée dans les années 1910.'
+          },
+          {
+            question: 'En quelle année les salles des Nymphéas de l’Orangerie ouvrent-elles au public ?',
+            answer: 'En 1927.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée de l’Orangerie — Claude Monet',
+            url: 'https://www.musee-orangerie.fr/fr/articles/claude-monet-105461'
+          },
+          {
+            title: 'Fondation Monet à Giverny — Monet à Giverny : sa vie, sa famille et son héritage',
+            url: 'https://fondationmonetgiverny.com/en/histoire-de-monet-a-giverny/'
+          },
+          {
+            title: 'Museum of Modern Art — Claude Monet',
+            url: 'https://www.moma.org/artists/4058-claude-monet'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — Claude Monet (1840–1926)',
+            url: 'https://www.metmuseum.org/essays/claude-monet-1840-1926'
+          }
+        ]
+      }
+    }
+  ]
+},
+
+
+{
+  id: 'peinture-Picasso',
+  sortYear: 1881,
+  title: 'Pablo Picasso : La naissance du Cubisme',
+  note: 'Six chapitres consacrés à la biographie de Pablo Picasso, à sa formation en Espagne, à ses périodes bleue et rose, à la naissance du cubisme avec Georges Braque, aux recherches cubistes analytiques et synthétiques, à ses œuvres majeures dont Guernica, et à son héritage. Les catégories de périodes sont des repères historiographiques : les évolutions de Picasso ne sont pas des ruptures parfaitement étanches.',
+  chapters: [
+    {
+      id: 'naissance-peinture-Picasso',
+      title: 'Naissance, enfance et formation artistique en Espagne',
+      field: 'Peinture · Espagne · 1881-1900',
+      summary: 'Découvrir les origines de Picasso, son milieu familial, ses premières années à Málaga et La Corogne, sa formation académique à Barcelone et Madrid, puis ses premiers contacts avec les milieux artistiques modernes.',
+      lesson: {
+        sections: [
+          'Pablo Ruiz Picasso naît le 25 octobre 1881 à Málaga, en Andalousie. Son père, José Ruiz Blasco, est peintre, professeur de dessin et conservateur de musée ; sa mère est María Picasso López. L’environnement familial place très tôt le dessin et la peinture au cœur de son quotidien. Picasso commence à peindre enfant, avec l’encouragement de son père. Son nom d’artiste, Pablo Picasso, reprend le nom de famille de sa mère. Les récits biographiques rapportent souvent une précocité exceptionnelle, mais il est plus rigoureux de la comprendre à partir de faits documentés : une initiation précoce au dessin, un apprentissage encadré par son père et une formation artistique institutionnelle dès l’adolescence.',
+          'En 1891, sa famille s’installe à La Corogne, en Galice, où son père enseigne. Picasso suit des cours de dessin et de beaux-arts et réalise ses premières peintures à l’huile. En 1895, la famille déménage à Barcelone après la mort de sa jeune sœur Conchita. Picasso est admis à l’école des beaux-arts de La Llotja, où son père enseigne également. Cette formation lui donne une maîtrise solide du dessin d’après modèle, de la composition et des techniques académiques. Elle explique en partie pourquoi, même lorsqu’il remettra en cause la représentation traditionnelle, il conservera une grande maîtrise des procédés classiques.',
+          'En 1897, Picasso poursuit ses études à l’Académie royale des beaux-arts de San Fernando, à Madrid. Il réalise notamment Science et Charité, tableau de grande dimension qui témoigne de son aptitude à traiter un sujet narratif selon les conventions académiques. Il ne reste toutefois pas durablement dans le cadre scolaire madrilène et revient à Barcelone. Cette période lui permet de connaître les collections du musée du Prado et de mesurer l’importance des maîtres anciens, tout en se rapprochant de jeunes artistes et d’écrivains qui souhaitent renouveler la culture espagnole.',
+          'À la fin des années 1890, Picasso fréquente le café Els Quatre Gats, lieu de rencontre de la vie artistique et intellectuelle barcelonaise. Il y découvre les débats autour du modernisme catalan, de l’art européen et des nouvelles formes d’expression. En 1900, il se rend pour la première fois à Paris, à l’occasion de l’Exposition universelle, et y découvre directement la scène artistique de la capitale française. Ce déplacement marque une étape décisive : Paris devient progressivement un centre essentiel de sa carrière, même si Barcelone reste importante dans sa formation et dans son imaginaire.'
+        ],
+        example: {
+          statement: 'Pourquoi la formation académique de Picasso est-elle importante pour comprendre ses innovations ultérieures ?',
+          calculation: 'Il faut mettre en relation ses apprentissages du dessin, de la composition et de la représentation naturaliste avec les déformations et les fragmentations qu’il expérimentera ensuite.',
+          answer: 'Picasso connaît très bien les règles traditionnelles de la représentation avant de les transformer. Le cubisme n’est donc pas le résultat d’une incapacité à représenter le réel, mais une recherche volontaire menée par un artiste techniquement formé.'
+        },
+        exercise: {
+          question: 'Dans quelles villes espagnoles Picasso reçoit-il une partie essentielle de sa formation artistique avant son installation à Paris ?',
+          answer: 'À La Corogne, à Barcelone et à Madrid.'
+        },
+        exercises: [
+          {
+            question: 'À quelle date et dans quelle ville Pablo Picasso naît-il ?',
+            answer: 'Le 25 octobre 1881, à Málaga, en Espagne.'
+          },
+          {
+            question: 'Quel est le métier du père de Picasso, José Ruiz Blasco ?',
+            answer: 'Il est peintre et professeur de dessin ; il exerce également des fonctions de conservateur de musée.'
+          },
+          {
+            question: 'Quel café barcelonais Picasso fréquente-t-il à la fin des années 1890 ?',
+            answer: 'Els Quatre Gats, lieu de rencontre des artistes et intellectuels de Barcelone.'
+          }
+        ],
+        sources: [
+          { title: 'Musée national Picasso-Paris — Frise chronologique', url: 'https://www.museepicassoparis.fr/fr/biographie-picasso/frise-chronologique/' },
+          { title: 'Guggenheim — Pablo Picasso, biographie', url: 'https://www.guggenheim.org/artwork/artist/Pablo-Picasso' },
+          { title: 'National Gallery of Art — Pablo Picasso', url: 'https://www.nga.gov/artists/1783-pablo-picasso' },
+          { title: 'Museo Nacional Thyssen-Bornemisza — Pablo Picasso', url: 'https://www.museothyssen.org/en/collection/artists/picasso-pablo' }
+        ]
+      }
+    },
+    {
+      id: 'vie-periodes-peinture-Picasso',
+      title: 'Vie personnelle et périodes bleue et rose',
+      field: 'Peinture · Paris et Barcelone · 1901-1906',
+      summary: 'Étudier les événements personnels et les rencontres qui accompagnent les périodes bleue et rose, ainsi que les sujets, les couleurs et les choix de représentation caractéristiques de ces années.',
+      lesson: {
+        sections: [
+          'Au début du XXe siècle, Picasso partage son temps entre Paris et Barcelone avant de s’installer durablement à Paris en 1904. En 1901, la mort de son ami Carlos Casagemas constitue un événement douloureux qui coïncide avec l’apparition de la période bleue. Cette appellation désigne une phase de création, principalement située entre 1901 et 1904, où dominent les bleus, les bleus-verts et des tonalités froides. Picasso représente souvent des personnes pauvres, isolées ou marginalisées : mendiants, aveugles, mères et enfants. Les figures sont allongées, les attitudes recueillies et les espaces dépouillés. La couleur contribue à construire une atmosphère de solitude et de gravité.',
+          'Parmi les œuvres importantes de cette période figurent La Vie (1903), conservée au Cleveland Museum of Art, et plusieurs portraits ou scènes de personnages démunis. La Vie associe des figures humaines à une composition énigmatique, dont l’interprétation a fait l’objet de nombreuses études. Il convient de ne pas réduire toute la période bleue à un simple journal intime : les expériences personnelles de Picasso comptent, mais ses choix artistiques s’inscrivent aussi dans des traditions symbolistes et dans une attention plus large aux conditions sociales des personnes représentées.',
+          'En 1904, Picasso s’installe au Bateau-Lavoir, bâtiment d’ateliers situé à Montmartre, à Paris. Il y rencontre ou fréquente plusieurs artistes, écrivains et poètes, dont Guillaume Apollinaire et Max Jacob. Il noue également une relation avec Fernande Olivier, qui devient un modèle important de ses œuvres. À partir de 1904-1905, sa palette évolue vers des roses, des ocres et des tons plus chauds. Cette période rose, généralement située autour de 1904-1906, présente notamment des artistes de cirque, des arlequins, des acrobates et des familles de saltimbanques. Les personnages sont souvent représentés dans des compositions plus ouvertes et avec une tonalité moins sombre que dans les tableaux bleus.',
+          'Les périodes bleue et rose sont des repères utiles pour comprendre l’évolution de Picasso, mais elles ne doivent pas être considérées comme deux styles absolument séparés. Les thèmes, les couleurs et les formes se transforment progressivement. Le Portrait de Gertrude Stein, commencé en 1905 et achevé en 1906, annonce déjà des simplifications du visage et du volume qui prendront une importance majeure dans les recherches suivantes. Les échanges avec les collectionneurs Leo et Gertrude Stein, ainsi que la découverte de différentes traditions artistiques, contribuent à élargir son vocabulaire plastique.'
+        ],
+        example: {
+          statement: 'Quelles différences générales peut-on observer entre la période bleue et la période rose ?',
+          calculation: 'On compare les gammes chromatiques, les sujets et l’atmosphère dominante, sans oublier que les transitions entre périodes sont progressives.',
+          answer: 'La période bleue privilégie des tons froids et des figures souvent pauvres ou isolées, dans une atmosphère mélancolique. La période rose utilise davantage les roses et les ocres et représente notamment des artistes de cirque. Ces caractéristiques sont des tendances, non des règles absolues.'
+        },
+        exercise: {
+          question: 'Pourquoi les appellations « période bleue » et « période rose » sont-elles utiles pour étudier Picasso ?',
+          answer: 'Elles permettent de repérer des ensembles d’œuvres présentant des dominantes de couleurs, des sujets et des atmosphères caractéristiques dans l’évolution de sa peinture.'
+        },
+        exercises: [
+          {
+            question: 'Quel événement personnel est associé au début de la période bleue ?',
+            answer: 'La mort de son ami Carlos Casagemas en 1901.'
+          },
+          {
+            question: 'Quels personnages Picasso représente-t-il fréquemment pendant la période rose ?',
+            answer: 'Des artistes de cirque, des arlequins, des acrobates et des saltimbanques.'
+          },
+          {
+            question: 'Dans quel atelier de Montmartre Picasso s’installe-t-il en 1904 ?',
+            answer: 'Au Bateau-Lavoir.'
+          }
+        ],
+        sources: [
+          { title: 'Musée national Picasso-Paris — Frise chronologique', url: 'https://www.museepicassoparis.fr/fr/biographie-picasso/frise-chronologique/' },
+          { title: 'Guggenheim — Pablo Picasso, biographie', url: 'https://www.guggenheim.org/artwork/artist/Pablo-Picasso' },
+          { title: 'National Gallery of Art — Pablo Picasso', url: 'https://www.nga.gov/artists/1783-pablo-picasso' },
+          { title: 'Fondation MAPFRE — Pablo Picasso', url: 'https://www.fundacionmapfre.org/en/art-and-culture/collections/pablo-picasso/' }
+        ]
+      }
+    },
+    {
+      id: 'naissance-cubisme-peinture-Picasso',
+      title: 'La naissance du cubisme : Les Demoiselles d’Avignon et Georges Braque',
+      field: 'Histoire de l’art · Cubisme · 1906-1909',
+      summary: 'Comprendre les recherches qui conduisent Picasso vers le cubisme, le rôle de Les Demoiselles d’Avignon, les échanges avec Georges Braque et la remise en question de la perspective traditionnelle.',
+      lesson: {
+        sections: [
+          'Vers 1906-1907, Picasso remet progressivement en question les conventions de la représentation occidentale. Il simplifie les volumes, accentue les structures géométriques et explore des formes inspirées de plusieurs traditions artistiques. Les sculptures ibériques anciennes et les objets d’Afrique et d’Océanie qu’il découvre dans le contexte des collections et musées parisiens font partie des références étudiées par les historiens. Il faut toutefois distinguer l’analyse historique de ces sources de toute généralisation : ces objets proviennent de cultures différentes et ne constituent pas une influence unique ou uniforme. Leur appropriation par les artistes européens doit aussi être replacée dans le contexte colonial de l’époque.',
+          'En 1907, Picasso achève Les Demoiselles d’Avignon, grande toile représentant cinq figures féminines dans un espace fortement fragmenté. Les corps et les visages sont construits par des formes anguleuses ; plusieurs points de vue semblent coexister et la profondeur traditionnelle est volontairement perturbée. L’œuvre, aujourd’hui conservée au Museum of Modern Art de New York, est souvent considérée comme un jalon majeur vers le cubisme. Son statut exact fait cependant l’objet de débats : certains historiens la présentent comme le point de départ du cubisme, tandis que d’autres soulignent qu’elle précède la mise au point collective et plus systématique du langage cubiste par Picasso et Braque.',
+          'Georges Braque joue un rôle essentiel dans l’élaboration du cubisme. Après avoir découvert Les Demoiselles d’Avignon, il engage un dialogue artistique avec Picasso. Entre 1908 et 1914 environ, les deux peintres travaillent sur des problèmes proches : comment représenter un objet sans dépendre d’un point de vue unique ? Comment rendre visibles plusieurs faces d’un même volume sur une surface plane ? Comment faire de la structure du tableau autre chose qu’une fenêtre ouverte sur une scène réaliste ? Leur collaboration est particulièrement intense, même si chacun conserve une personnalité et des solutions propres.',
+          'Le cubisme ne consiste pas simplement à transformer les objets en cubes. Le terme vient d’une remarque critique sur les formes géométrisées dans les œuvres de Braque et a été popularisé dans les débats artistiques de l’époque. La démarche consiste à reconstruire la représentation : les objets sont décomposés en plans, les volumes sont aplatis ou réorganisés et l’espace devient moins profond au sens classique. Le tableau montre ainsi la manière dont un objet peut être pensé et perçu sous plusieurs angles, plutôt que de reproduire une apparence optique unique.',
+          'Cette transformation est décisive dans l’histoire de l’art moderne. Picasso et Braque ne renoncent pas nécessairement à représenter des objets reconnaissables : ils modifient les moyens par lesquels ces objets sont rendus visibles. Le cubisme ouvre ainsi de nouvelles possibilités pour la peinture, le dessin, la sculpture et les arts graphiques. Il influence rapidement d’autres artistes européens, mais il ne faut pas attribuer à Picasso seul l’invention d’un mouvement qui s’est construit dans un dialogue avec Braque et dans un contexte artistique plus large.'
+        ],
+        example: {
+          statement: 'Pourquoi Les Demoiselles d’Avignon est-elle considérée comme une œuvre déterminante dans l’évolution vers le cubisme ?',
+          calculation: 'On observe la fragmentation des figures, la géométrisation des formes, les ruptures de perspective et la construction inhabituelle de l’espace.',
+          answer: 'La toile rompt avec une représentation unifiée et naturaliste du corps et de l’espace. Elle constitue un jalon majeur vers le cubisme, même si son classement exact dans le mouvement reste discuté par les historiens de l’art.'
+        },
+        exercise: {
+          question: 'Quel changement fondamental le cubisme introduit-il dans la représentation de l’espace ?',
+          answer: 'Il abandonne l’obligation d’un point de vue unique et peut présenter plusieurs faces ou perspectives d’un objet dans une même composition.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Picasso peint-il Les Demoiselles d’Avignon ?',
+            answer: 'En 1907.'
+          },
+          {
+            question: 'Quel artiste travaille étroitement avec Picasso dans l’élaboration du cubisme ?',
+            answer: 'Georges Braque.'
+          },
+          {
+            question: 'Les Demoiselles d’Avignon est-elle unanimement classée comme une œuvre cubiste pleinement constituée ?',
+            answer: 'Non. Elle est généralement considérée comme un jalon fondateur ou précurseur, mais son statut exact fait l’objet de discussions historiques.'
+          }
+        ],
+        sources: [
+          { title: 'MoMA — Les Demoiselles d’Avignon, 1907', url: 'https://www.moma.org/collection/works/79766' },
+          { title: 'National Gallery of Art — Pablo Picasso', url: 'https://www.nga.gov/artists/1783-pablo-picasso' },
+          { title: 'Musée national Picasso-Paris — Frise chronologique', url: 'https://www.museepicassoparis.fr/fr/biographie-picasso/frise-chronologique/' },
+          { title: 'Museo Nacional Thyssen-Bornemisza — Pablo Picasso', url: 'https://www.museothyssen.org/en/collection/artists/picasso-pablo' }
+        ]
+      }
+    },
+    {
+      id: 'developpement-cubisme-peinture-Picasso',
+      title: 'Cubisme analytique et cubisme synthétique : décomposer et reconstruire le réel',
+      field: 'Peinture · Cubisme analytique et synthétique · 1909-1914',
+      summary: 'Approfondir les deux grandes phases du cubisme, leurs procédés formels, les papiers collés, les matériaux introduits dans les œuvres et les différences entre analyse et synthèse.',
+      lesson: {
+        sections: [
+          'Le cubisme analytique se développe principalement autour de 1909-1911. Picasso et Braque choisissent souvent des sujets relativement simples : instruments de musique, bouteilles, tables, portraits ou natures mortes. Les objets sont décomposés en plans géométriques qui se chevauchent et se répondent. La profondeur est réduite et la perspective traditionnelle perd son rôle dominant. Les couleurs sont fréquemment limitées à des bruns, des gris, des noirs et des ocres. Cette palette relativement sobre permet de concentrer l’attention sur les structures, les volumes et les relations entre les plans.',
+          'Dans le cubisme analytique, l’objet peut devenir difficile à identifier au premier regard. Le spectateur doit reconstruire mentalement le motif à partir d’indices dispersés : un fragment de manche, une courbe, une lettre, une ligne ou un changement de tonalité. Les contours ne séparent plus nettement la figure du fond. Le tableau ne cherche donc pas à imiter la vision ordinaire ; il propose une organisation intellectuelle et plastique de ce qui est observé. Cette démarche explique pourquoi certaines œuvres cubistes paraissent presque abstraites, sans être nécessairement dépourvues de sujet.',
+          'À partir de 1912, Picasso et Braque expérimentent le cubisme synthétique. Au lieu de multiplier uniquement les fragments picturaux, ils reconstruisent des formes plus lisibles à l’aide de signes, de surfaces colorées et de matériaux rapportés. Picasso réalise notamment des papiers collés : il introduit dans ses compositions des morceaux de papier imprimé, de papier peint ou d’autres matériaux. Nature morte à la chaise cannée, réalisée en 1912, associe peinture, toile cirée imprimée et corde. Cette œuvre est particulièrement importante parce qu’elle brouille les frontières entre peinture, collage et objet réel.',
+          'Les papiers collés transforment la définition même du tableau. Un morceau de journal peut représenter un journal, mais il est aussi réellement du papier imprimé. Un fragment de papier peint peut suggérer une surface décorative tout en restant un matériau concret. Le tableau ne se limite donc plus à produire l’illusion d’une matière : il intègre directement des éléments matériels. Cette pratique ouvre des possibilités nouvelles pour l’art du XXe siècle, notamment dans le collage, l’assemblage et les recherches sur les relations entre image et réalité.',
+          'Les termes « analytique » et « synthétique » sont des catégories utilisées par l’histoire de l’art pour décrire des tendances importantes, mais ils ne doivent pas être compris comme des cases rigides. Les œuvres peuvent mêler fragmentation et reconstruction. À partir de 1914, les trajectoires de Picasso et de Braque évoluent dans des contextes différents, notamment avec la Première Guerre mondiale. Picasso continue d’explorer le cubisme tout en développant d’autres langages figuratifs et sculpturaux. Le cubisme n’est donc pas une recette unique, mais un ensemble de recherches sur la forme, l’espace, le signe et la matérialité.'
+        ],
+        example: {
+          statement: 'Quelle différence principale distingue le cubisme analytique du cubisme synthétique ?',
+          calculation: 'Le cubisme analytique décompose le motif en nombreux plans fragmentés. Le cubisme synthétique reconstruit des formes par des signes plus lisibles, des aplats et parfois des matériaux collés.',
+          answer: 'L’analytique privilégie la décomposition du motif et une palette souvent réduite. Le synthétique combine des formes plus simplifiées, des couleurs plus variées et des matériaux réels, notamment dans les papiers collés.'
+        },
+        exercise: {
+          question: 'Pourquoi les papiers collés de Picasso constituent-ils une innovation importante ?',
+          answer: 'Ils introduisent directement des matériaux préexistants dans l’œuvre et remettent en question la séparation entre représentation peinte et réalité matérielle.'
+        },
+        exercises: [
+          {
+            question: 'Autour de quelles années le cubisme analytique se développe-t-il principalement ?',
+            answer: 'Autour de 1909 à 1911.'
+          },
+          {
+            question: 'À partir de quelle année Picasso et Braque expérimentent-ils les papiers collés ?',
+            answer: 'À partir de 1912.'
+          },
+          {
+            question: 'Quel matériau réel est intégré dans Nature morte à la chaise cannée ?',
+            answer: 'Une toile cirée imprimée, associée notamment à de la peinture et à une corde.'
+          }
+        ],
+        sources: [
+          { title: 'MoMA — Analytic and Synthetic Cubism', url: 'https://www.moma.org/collection/terms/cubism/analytic-and-synthetic-cubism' },
+          { title: 'MoMA — Nature morte à la chaise cannée', url: 'https://www.moma.org/collection/works/79018' },
+          { title: 'National Gallery of Art — Pablo Picasso', url: 'https://www.nga.gov/artists/1783-pablo-picasso' },
+          { title: 'Guggenheim — Pablo Picasso, biographie', url: 'https://www.guggenheim.org/artwork/artist/Pablo-Picasso' }
+        ]
+      }
+    },
+    {
+      id: 'oeuvres-engagement-peinture-Picasso',
+      title: 'Œuvres majeures et engagement : de la modernité à Guernica',
+      field: 'Peinture · Œuvres majeures et histoire politique · 1914-1945',
+      summary: 'Explorer la diversité de la production de Picasso après les premières années cubistes, ses recherches figuratives et sculpturales, puis la création de Guernica dans le contexte de la guerre civile espagnole.',
+      lesson: {
+        sections: [
+          'Après les premières années du cubisme, Picasso ne conserve pas un style unique. Il travaille la peinture, le dessin, la sculpture, la gravure et les arts décoratifs. En 1917, il se rend en Italie avec Jean Cocteau pour participer à la création du ballet Parade, dont les décors et costumes témoignent de son intérêt pour les collaborations entre arts visuels et spectacle vivant. En 1918, il épouse la danseuse Olga Khokhlova. Au cours des années 1920, certaines œuvres renouent avec des figures monumentales et des formes plus classiques, tandis que d’autres explorent des déformations expressives et des associations proches du surréalisme. Cette coexistence de langages est une caractéristique essentielle de sa carrière.',
+          'Picasso poursuit également ses expérimentations sculpturales et graphiques. Il ne faut donc pas limiter son importance à la seule peinture cubiste. Il réalise des assemblages, des constructions, des sculptures en matériaux variés et des séries de gravures. Son travail témoigne d’une grande liberté dans le choix des techniques et des sujets. Les variations stylistiques ne correspondent pas nécessairement à une succession simple de périodes : plusieurs manières de représenter peuvent coexister au cours d’une même décennie.',
+          'En 1936, la guerre civile espagnole éclate. Picasso est nommé directeur honoraire du musée du Prado par le gouvernement républicain. En 1937, il reçoit la commande d’une grande peinture destinée au pavillon espagnol de l’Exposition internationale de Paris. Après le bombardement de la ville basque de Guernica, le 26 avril 1937, il transforme son projet et réalise une composition monumentale dénonçant la violence de la guerre. La toile, peinte en noir, blanc et gris, associe figures humaines et animales dans une scène de souffrance et de désorganisation. Elle ne constitue pas un reportage documentaire au sens strict : elle transforme un événement historique en une image symbolique de la destruction et de la vulnérabilité des civils.',
+          'Guernica est achevée en 1937 et présentée au pavillon espagnol de l’Exposition internationale de Paris. L’œuvre mesure environ 349 cm de haut sur 777 cm de large. Sa composition combine des références à la tradition de la peinture d’histoire et des procédés modernes de fragmentation. Le cheval, le taureau, les figures humaines et la lumière de la lampe ont suscité de nombreuses interprétations. Il est prudent de ne pas imposer une signification unique à chaque élément : Picasso a laissé des déclarations et des indications, mais l’œuvre conserve une complexité symbolique qui ne se réduit pas à un dictionnaire de symboles.',
+          'Après sa présentation, Guernica voyage dans plusieurs pays et est conservée au Museum of Modern Art de New York pendant plusieurs décennies. Picasso souhaite que le tableau ne soit pas transféré en Espagne tant que les libertés démocratiques n’y sont pas rétablies. L’œuvre revient en Espagne en 1981, puis est transférée en 1992 au Museo Nacional Centro de Arte Reina Sofía, à Madrid, où elle est conservée aujourd’hui. Son parcours matériel et politique fait partie intégrante de son histoire : le tableau est à la fois une œuvre majeure de l’art moderne et un symbole international de la dénonciation de la guerre.'
+        ],
+        example: {
+          statement: 'Pourquoi Guernica est-elle considérée comme une œuvre à la fois artistique et politique ?',
+          calculation: 'Il faut relier son contexte de création en 1937, le bombardement de Guernica, sa destination pour le pavillon espagnol et les choix formels qui transforment l’événement en image symbolique.',
+          answer: 'Picasso réalise Guernica à la suite du bombardement de la ville basque pendant la guerre civile espagnole. Par sa composition monumentale, son langage symbolique et son parcours historique, l’œuvre dénonce la violence de la guerre et est devenue un symbole de la souffrance des civils.'
+        },
+        exercise: {
+          question: 'Quel événement historique déclenche la transformation du projet de Picasso en Guernica ?',
+          answer: 'Le bombardement de la ville basque de Guernica, le 26 avril 1937, pendant la guerre civile espagnole.'
+        },
+        exercises: [
+          {
+            question: 'Pour quel événement et quel lieu Guernica est-elle commandée en 1937 ?',
+            answer: 'Pour le pavillon espagnol de l’Exposition internationale de Paris.'
+          },
+          {
+            question: 'Quelles sont les couleurs dominantes de Guernica ?',
+            answer: 'Le noir, le blanc et différentes nuances de gris.'
+          },
+          {
+            question: 'Dans quel musée Guernica est-elle aujourd’hui conservée ?',
+            answer: 'Au Museo Nacional Centro de Arte Reina Sofía, à Madrid.'
+          }
+        ],
+        sources: [
+          { title: 'Museo Reina Sofía — Guernica, notice de l’œuvre', url: 'https://www.museoreinasofia.es/en/collections/artwork/guernica-0/' },
+          { title: 'Museo Reina Sofía — Rethinking Guernica', url: 'https://guernica.museoreinasofia.es/en' },
+          { title: 'Musée national Picasso-Paris — Guerre d’Espagne et Occupation', url: 'https://www.museepicassoparis.fr/fr/biographie-picasso/guerre-d-espagne-et-occupation/' },
+          { title: 'Musée national Picasso-Paris — Texte de salle Guernica', url: 'https://www.museepicassoparis.fr/fr/_textes/guernica/' }
+        ]
+      }
+    },
+    {
+      id: 'heritage-peinture-Picasso',
+      title: 'Dernières années, diversité de l’œuvre et héritage artistique',
+      field: 'Peinture · Dernières années et postérité · 1945-1973 et après',
+      summary: 'Comprendre la vie et la production de Picasso après 1945, ses travaux dans le Sud de la France, ses dernières recherches et la place durable de son œuvre dans l’histoire de l’art du XXe siècle.',
+      lesson: {
+        sections: [
+          'Après la Seconde Guerre mondiale, Picasso s’installe progressivement dans le Sud de la France et développe une production particulièrement variée. Il travaille la peinture, la céramique, la sculpture, la gravure et le dessin. À partir de 1946, il découvre l’atelier Madoura à Vallauris et s’engage fortement dans la céramique. Cette pratique lui permet d’explorer les rapports entre volume, décor, surface et usage. Il transforme des formes de vaisselle et des objets en supports d’invention artistique. La céramique n’est donc pas une activité secondaire, mais un domaine important de son œuvre tardive.',
+          'Picasso continue également de dialoguer avec l’histoire de l’art. Il reprend et transforme des compositions de grands maîtres, notamment dans la série des Ménines, inspirée du tableau de Diego Velázquez. Réalisée en 1957, cette série comprend cinquante-huit œuvres selon le décompte du musée Picasso de Barcelone. Picasso ne cherche pas à copier simplement le tableau ancien : il en analyse l’organisation, les personnages, les rapports d’échelle et les possibilités de variation. Cette démarche montre comment un artiste moderne peut faire de l’histoire de l’art un terrain d’expérimentation personnelle.',
+          'En 1961, Picasso épouse Jacqueline Roque et s’installe avec elle à Mougins, dans la propriété de Notre-Dame-de-Vie. Malgré son âge, il continue à produire de nombreuses peintures, dessins et gravures. Ses dernières œuvres sont souvent caractérisées par une grande liberté de geste, des couleurs affirmées et une rapidité d’exécution apparente. Elles reprennent des thèmes présents depuis longtemps dans son travail : le peintre et son modèle, les couples, les figures masculines, les musiciens et les références aux maîtres anciens. Picasso meurt à Mougins le 8 avril 1973.',
+          'L’héritage de Picasso est considérable parce que son œuvre a contribué à transformer les possibilités de la représentation au XXe siècle. Avec Georges Braque, il participe à l’élaboration du cubisme, qui remet en question la perspective unique et la représentation illusionniste. Ses papiers collés ouvrent de nouvelles voies au collage et à l’intégration de matériaux réels dans l’œuvre. Ses recherches en sculpture, en céramique et en gravure montrent qu’un artiste peut circuler librement entre plusieurs disciplines. Son influence s’exerce sur de nombreux mouvements et artistes, sans que l’on puisse réduire toute l’art moderne à son seul apport.',
+          'L’étude de Picasso exige enfin une approche historique nuancée. Son œuvre est immense et comporte des transformations, des contradictions et des aspects parfois difficiles à interpréter. Sa place dans l’histoire de l’art ne doit pas empêcher l’analyse critique de ses relations personnelles, de ses représentations des femmes et des contextes culturels dans lesquels il a puisé des formes. Reconnaître son rôle majeur dans la modernité artistique signifie aussi examiner les conditions historiques de sa création, les sources qu’il a mobilisées et les débats que son œuvre continue de susciter.'
+        ],
+        example: {
+          statement: 'Pourquoi la production de Picasso après 1945 ne peut-elle pas être réduite à une simple répétition de ses recherches cubistes ?',
+          calculation: 'On compare les domaines artistiques qu’il explore, les techniques employées et les sujets repris ou transformés au cours de cette période.',
+          answer: 'Après 1945, Picasso développe notamment la céramique, la sculpture, la gravure et de nouvelles séries picturales. Il revisite aussi les maîtres anciens et transforme ses propres thèmes. Son œuvre tardive témoigne donc d’une recherche continue et plurielle.'
+        },
+        exercise: {
+          question: 'En quoi l’héritage de Picasso dépasse-t-il la seule invention du cubisme ?',
+          answer: 'Il concerne également le collage, la sculpture, la céramique, la gravure, les collaborations avec le spectacle vivant et la liberté avec laquelle il transforme les traditions artistiques.'
+        },
+        exercises: [
+          {
+            question: 'Dans quelle ville Picasso meurt-il le 8 avril 1973 ?',
+            answer: 'À Mougins, dans le sud de la France.'
+          },
+          {
+            question: 'Avec quelle pratique artistique Picasso développe-t-il un travail important à Vallauris après 1946 ?',
+            answer: 'La céramique, notamment dans le cadre de l’atelier Madoura.'
+          },
+          {
+            question: 'Quel peintre ancien inspire la série des Ménines réalisée par Picasso en 1957 ?',
+            answer: 'Diego Velázquez.'
+          }
+        ],
+        sources: [
+          { title: 'Musée national Picasso-Paris — Les dernières années de Picasso', url: 'https://www.museepicassoparis.fr/fr/biographie-picasso/dernieres-annees/' },
+          { title: 'Musée national Picasso-Paris — Frise chronologique', url: 'https://www.museepicassoparis.fr/fr/biographie-picasso/frise-chronologique/' },
+          { title: 'National Gallery of Art — Pablo Picasso', url: 'https://www.nga.gov/artists/1783-pablo-picasso' },
+          { title: 'Guggenheim — Pablo Picasso, biographie', url: 'https://www.guggenheim.org/artwork/artist/Pablo-Picasso' }
+        ]
+      }
+    }
+  ]
+},
+
+
+{
+  id: 'peinture-Gauguin',
+  sortYear: 1848,
+  title: 'Paul Gauguin : Le Postimpressionnisme',
+  note: 'Six chapitres consacrés à la vie de Paul Gauguin, à ses débuts impressionnistes, à la construction du synthétisme et du cloisonnisme, à ses échanges avec Vincent van Gogh, à ses séjours en Polynésie et à son héritage. Les dates des périodes artistiques sont des repères indicatifs : les styles se chevauchent. L’étude des œuvres polynésiennes tient compte du contexte colonial et du caractère souvent construit ou idéalisé des représentations de Gauguin.',
+  chapters: [
+    {
+      id: 'biographie-peinture-Gauguin',
+      title: 'Biographie : enfance, voyages et premiers choix artistiques',
+      field: 'Peinture · France, Pérou et voyages maritimes · 1848-1874',
+      summary: 'Découvrir la naissance de Gauguin, son enfance au Pérou, ses années dans la marine marchande, puis son entrée progressive dans le monde de la peinture.',
+      lesson: {
+        sections: [
+          'Eugène Henri Paul Gauguin naît à Paris le 7 juin 1848. Son père, Clovis Gauguin, est journaliste ; sa mère, Aline Chazal, est issue d’une famille liée à l’écrivaine et militante Flora Tristan. En 1849, la famille entreprend un voyage vers le Pérou, où vivent des membres de la famille maternelle. Clovis meurt pendant la traversée. Paul passe une partie de sa petite enfance à Lima avec sa mère et sa sœur, avant le retour de la famille en France en 1855. Cette expérience familiale et géographique nourrit plus tard son imaginaire du voyage, mais il faut distinguer les souvenirs réels de son enfance des récits qu’il construira ensuite sur ses origines.',
+          'Après son retour en France, Gauguin grandit notamment à Orléans et reçoit une éducation qui ne le destine pas encore à une carrière de peintre. À l’âge adulte, il choisit la marine marchande et voyage sur différentes routes maritimes. Il sert ensuite dans la marine française. Ces années lui font connaître plusieurs ports et régions du monde, mais elles ne doivent pas être confondues avec une formation artistique : Gauguin ne suit pas le parcours académique classique d’un peintre formé dans une école des beaux-arts.',
+          'En 1871, après la fin de son service maritime, Gauguin travaille à Paris comme employé dans le secteur financier, notamment comme agent de change. Il se marie avec Mette-Sophie Gad en 1873 ; le couple aura cinq enfants. À cette époque, la peinture est d’abord une activité pratiquée en parallèle de son emploi. Il fréquente des amateurs et collectionneurs d’art et commence à acheter des œuvres modernes. Sa situation professionnelle lui permet initialement de participer à la vie artistique parisienne sans dépendre de la peinture pour vivre.',
+          'La rencontre avec Camille Pissarro est déterminante. Gauguin se rapproche de lui au début des années 1870 et bénéficie de ses conseils. Il expose au Salon en 1876, puis participe aux expositions impressionnistes à partir de 1879. Il apprend à travailler la couleur et à observer les paysages contemporains, tout en cherchant progressivement une voie personnelle. Son entrée dans la peinture se fait donc relativement tard par rapport à plusieurs artistes de sa génération, mais son évolution sera rapide et très diversifiée.'
+        ],
+        example: {
+          statement: 'Pourquoi les premières années de Gauguin sont-elles importantes pour comprendre son parcours artistique ?',
+          calculation: 'Il faut distinguer trois étapes : ses expériences de voyage et de vie, son activité professionnelle dans la finance, puis son apprentissage de la peinture au contact de Pissarro et des impressionnistes.',
+          answer: 'Elles montrent que Gauguin ne vient pas d’une formation artistique académique. Ses voyages, sa pratique de collectionneur et sa rencontre avec Pissarro précèdent son engagement progressif dans la peinture.'
+        },
+        exercise: {
+          question: 'Quel événement marque le début de l’enfance de Gauguin au Pérou ?',
+          answer: 'Le voyage de sa famille vers le Pérou en 1849, au cours duquel son père meurt pendant la traversée.'
+        },
+        exercises: [
+          {
+            question: 'À quelle date et dans quelle ville Paul Gauguin naît-il ?',
+            answer: 'Le 7 juin 1848, à Paris.'
+          },
+          {
+            question: 'Quel peintre impressionniste joue un rôle important dans ses débuts artistiques ?',
+            answer: 'Camille Pissarro.'
+          },
+          {
+            question: 'Quel métier Gauguin exerce-t-il à Paris avant de se consacrer pleinement à la peinture ?',
+            answer: 'Il travaille dans le secteur financier comme employé puis agent de change.'
+          }
+        ],
+        sources: [
+          { title: 'Musée d’Orsay — Paul Gauguin (1848-1903)', url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/paul-gauguin-13270' },
+          { title: 'The Metropolitan Museum of Art — Paul Gauguin (1848–1903)', url: 'https://www.metmuseum.org/essays/paul-gauguin-1848-1903' },
+          { title: 'The Guggenheim — Paul Gauguin', url: 'https://www.guggenheim.org/artwork/artist/paul-gauguin' },
+          { title: 'National Gallery, Londres — Paul Gauguin', url: 'https://www.nationalgallery.org.uk/artists/paul-gauguin' }
+        ]
+      }
+    },
+    {
+      id: 'impressionnisme-peinture-Gauguin',
+      title: 'Les débuts impressionnistes et la rupture avec la vie bourgeoise',
+      field: 'Peinture · Impressionnisme et évolution personnelle · 1874-1886',
+      summary: 'Étudier les premières expositions de Gauguin, son rapport à Pissarro, sa décision de devenir peintre à plein temps et ses recherches en Normandie, en Bretagne et dans les environs de Paris.',
+      lesson: {
+        sections: [
+          'Dans les années 1870, Gauguin participe à la vie artistique parisienne tout en conservant son emploi dans la finance. Il collectionne des œuvres modernes et se rapproche des artistes impressionnistes. Sous l’influence de Pissarro, il peint des paysages, des jardins et des scènes de la vie quotidienne. Ses premières œuvres témoignent d’un intérêt pour la touche visible, les effets de lumière et la peinture de plein air. Il expose avec les impressionnistes à plusieurs reprises entre 1879 et 1886, ce qui l’inscrit dans le mouvement sans signifier qu’il en adopte durablement toutes les méthodes.',
+          'La crise financière de 1882 fragilise sa situation professionnelle. Gauguin décide alors de faire de la peinture son activité principale. Ce choix entraîne des difficultés économiques importantes pour son foyer. En 1884, il s’installe avec sa famille à Copenhague, ville où son épouse Mette possède des attaches familiales, mais il ne parvient pas à y établir une activité commerciale satisfaisante. Il revient à Paris en 1885 et poursuit sa carrière de peintre. Sa décision de quitter la finance marque un tournant décisif, mais elle s’accompagne de tensions familiales et matérielles qu’il ne faut pas minimiser.',
+          'En 1886, Gauguin séjourne à Pont-Aven, en Bretagne. Le village attire des artistes séduits par ses paysages, ses traditions locales et la possibilité de travailler à l’écart de Paris. Gauguin y rencontre notamment Émile Bernard et d’autres peintres qui cherchent à simplifier les formes et à renforcer l’autonomie de la couleur. La Bretagne devient pour lui un lieu d’expérimentation artistique. Les scènes bretonnes ne sont cependant pas de simples relevés ethnographiques : elles sont souvent recomposées selon les intentions symboliques et décoratives des artistes.',
+          'À mesure qu’il avance, Gauguin s’éloigne de l’impressionnisme fondé sur l’observation des effets lumineux immédiats. Il veut donner davantage de poids à la mémoire, à l’imagination, aux émotions et à l’organisation décorative du tableau. La couleur peut ainsi être choisie pour sa force expressive plutôt que pour reproduire exactement la couleur observée. Cette évolution prépare le synthétisme, qui associera formes simplifiées, aplats de couleur et composition structurée.'
+        ],
+        example: {
+          statement: 'En quoi la décision de Gauguin de quitter son emploi financier transforme-t-elle sa carrière ?',
+          calculation: 'Avant 1882, son revenu professionnel et la peinture coexistent. Après la crise financière, il choisit de dépendre davantage de son activité artistique, avec des conséquences économiques et familiales.',
+          answer: 'Cette décision fait de la peinture son activité principale et accélère son engagement artistique. Elle entraîne aussi une précarité financière et des changements importants dans sa vie familiale.'
+        },
+        exercise: {
+          question: 'Quelle différence générale apparaît entre les recherches impressionnistes de Gauguin et ses recherches ultérieures ?',
+          answer: 'Il passe progressivement de l’observation des effets lumineux à une peinture où la mémoire, l’imagination, les formes simplifiées et la couleur expressive occupent une place plus importante.'
+        },
+        exercises: [
+          {
+            question: 'Quel événement économique contribue à la décision de Gauguin de se consacrer à la peinture ?',
+            answer: 'La crise financière de 1882, qui fragilise son activité dans le secteur de la Bourse.'
+          },
+          {
+            question: 'Dans quelle ville danoise Gauguin s’installe-t-il avec sa famille en 1884 ?',
+            answer: 'À Copenhague.'
+          },
+          {
+            question: 'Quel village breton devient un lieu important de ses recherches artistiques à partir de 1886 ?',
+            answer: 'Pont-Aven.'
+          }
+        ],
+        sources: [
+          { title: 'The National Gallery, Londres — Paul Gauguin', url: 'https://www.nationalgallery.org.uk/artists/paul-gauguin' },
+          { title: 'The Metropolitan Museum of Art — Paul Gauguin (1848–1903)', url: 'https://www.metmuseum.org/essays/paul-gauguin-1848-1903' },
+          { title: 'Musée d’Orsay — Paul Gauguin', url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/paul-gauguin-13270' },
+          { title: 'Museo Nacional Thyssen-Bornemisza — Paul Gauguin', url: 'https://www.museothyssen.org/en/collection/artists/gauguin-paul' }
+        ]
+      }
+    },
+    {
+      id: 'synthetisme-peinture-Gauguin',
+      title: 'Pont-Aven, synthétisme et cloisonnisme : inventer une nouvelle peinture',
+      field: 'Peinture · Synthétisme et symbolisme · 1886-1890',
+      summary: 'Comprendre les innovations de Gauguin et de son entourage à Pont-Aven, la simplification des formes, les aplats de couleur, les contours marqués et la dimension symbolique des images.',
+      lesson: {
+        sections: [
+          'À Pont-Aven, Gauguin travaille avec des artistes qui cherchent à dépasser la représentation naturaliste. Émile Bernard joue un rôle essentiel dans l’élaboration de formes simplifiées et de compositions aux contours marqués. Les échanges entre Bernard et Gauguin sont complexes : chacun développe ses propres solutions et la question de la priorité de certaines inventions a fait l’objet de débats historiques. Il est donc plus exact de parler d’un milieu d’expérimentation commun que d’attribuer toute l’invention du synthétisme à un seul artiste.',
+          'Le synthétisme vise à réunir plusieurs éléments dans une image organisée : l’apparence du motif, le sentiment éprouvé par l’artiste et la construction décorative de la composition. Les formes sont simplifiées, les détails secondaires supprimés et les couleurs posées en aplats relativement uniformes. Le tableau ne cherche plus nécessairement à reproduire la profondeur et les nuances exactes de la nature. Il propose une interprétation visuelle condensée, où chaque couleur et chaque contour participent à l’équilibre général.',
+          'Le cloisonnisme désigne une manière de construire l’image avec des zones de couleurs séparées par des contours sombres ou nettement dessinés. Le terme évoque les compartiments d’un vitrail ou d’un émail. Il est associé aux recherches d’Émile Bernard et de Louis Anquetin, puis à l’environnement artistique dans lequel Gauguin travaille. Le cloisonnisme et le synthétisme sont liés, mais ne sont pas strictement synonymes : le premier insiste sur la séparation des zones colorées par des contours, tandis que le second désigne une démarche plus générale de synthèse des formes, des sensations et des idées.',
+          'La Vision après le sermon (1888) constitue une œuvre majeure de cette évolution. Gauguin y représente des Bretonnes en coiffe qui semblent contempler une scène biblique imaginée après un sermon. Une grande diagonale sépare les figures du premier plan de la lutte de Jacob avec l’ange. Les couleurs sont volontairement éloignées du naturalisme : le sol rouge devient un élément majeur de la composition. Le tableau montre que la peinture peut représenter une vision intérieure ou religieuse plutôt qu’un événement directement observé.',
+          'Le Christ jaune (1889) prolonge ces recherches. Le Christ est représenté dans un paysage breton, avec des formes simplifiées et une couleur jaune dominante. L’œuvre associe un motif religieux à un environnement contemporain de l’artiste. Gauguin ne cherche pas à reconstruire fidèlement une scène historique : il organise une image symbolique à travers la couleur, les lignes et les volumes. Ces œuvres contribuent à la naissance d’un langage postimpressionniste qui influencera notamment les Nabis et d’autres artistes attachés à la valeur expressive de la surface peinte.'
+        ],
+        example: {
+          statement: 'Pourquoi La Vision après le sermon est-elle considérée comme une œuvre importante du synthétisme ?',
+          calculation: 'On observe la simplification des formes, la grande surface rouge, les contours nets et la juxtaposition d’une scène réelle avec une vision religieuse imaginée.',
+          answer: 'L’œuvre synthétise observation, imagination et organisation décorative. Ses couleurs non naturalistes et ses formes simplifiées montrent que la peinture peut exprimer une vision intérieure plutôt que copier directement le monde visible.'
+        },
+        exercise: {
+          question: 'Quelle est la différence entre le synthétisme et le cloisonnisme ?',
+          answer: 'Le synthétisme est une démarche générale qui combine formes simplifiées, sensations et idées dans une composition. Le cloisonnisme désigne plus précisément des zones colorées séparées par des contours marqués.'
+        },
+        exercises: [
+          {
+            question: 'Quel peintre est un interlocuteur important de Gauguin à Pont-Aven ?',
+            answer: 'Émile Bernard.'
+          },
+          {
+            question: 'En quelle année Gauguin peint-il La Vision après le sermon ?',
+            answer: 'En 1888.'
+          },
+          {
+            question: 'Quel élément de composition est particulièrement frappant dans La Vision après le sermon ?',
+            answer: 'La grande surface rouge du sol, qui sépare visuellement le groupe des Bretonnes de la scène biblique.'
+          }
+        ],
+        sources: [
+          { title: 'Musée d’Orsay — Paul Gauguin', url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/paul-gauguin-13270' },
+          { title: 'The Metropolitan Museum of Art — Paul Gauguin (1848–1903)', url: 'https://www.metmuseum.org/essays/paul-gauguin-1848-1903' },
+          { title: 'The National Gallery, Londres — Paul Gauguin', url: 'https://www.nationalgallery.org.uk/artists/paul-gauguin' },
+          { title: 'Grand Palais — Gauguin l’alchimiste, dossier pédagogique', url: 'https://www.grandpalais.fr/sites/default/files/dossier_pedagogique_exposition_gauguin_grandpalaisrmn_2017.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'arles-peinture-Gauguin',
+      title: 'Arles et Vincent van Gogh : une collaboration artistique difficile',
+      field: 'Peinture · Provence · 1888-1889',
+      summary: 'Étudier le séjour de Gauguin à Arles auprès de Vincent van Gogh, leurs échanges artistiques, leurs divergences et les conséquences de cette expérience sur leurs parcours.',
+      lesson: {
+        sections: [
+          'En octobre 1888, Gauguin rejoint Vincent van Gogh à Arles, dans le sud de la France. Van Gogh souhaite créer une communauté d’artistes dans la Maison jaune et espère que Gauguin participera à ce projet. Les deux peintres travaillent ensemble pendant plusieurs semaines, échangent sur leurs méthodes et réalisent des œuvres inspirées de leur environnement provençal. Leur rencontre est importante pour l’histoire de l’art, car elle met en présence deux artistes qui accordent à la couleur une fonction expressive, mais qui possèdent des tempéraments et des conceptions de la peinture différents.',
+          'Gauguin privilégie souvent la mémoire, l’imagination et la construction synthétique de l’image, tandis que Van Gogh travaille fréquemment à partir de motifs observés directement et d’une touche très visible. Cette distinction ne doit pas être transformée en opposition absolue : les deux artistes expérimentent et peuvent utiliser des méthodes proches. Ils discutent de la composition, des couleurs et du rôle de l’imagination. Leur dialogue contribue à préciser leurs choix individuels, même si leurs relations personnelles deviennent rapidement tendues.',
+          'Les désaccords entre les deux peintres s’aggravent à la fin de l’année 1888. Le séjour commun prend fin en décembre, après une crise grave de Van Gogh. Gauguin quitte Arles et retourne à Paris. Les circonstances précises de certains événements de cette période ont été discutées par les historiens ; il faut éviter de présenter comme certaines des versions simplifiées ou romancées. Ce qui est établi, c’est que les deux artistes ne poursuivent pas leur vie commune à Arles et que leur collaboration reste brève.',
+          'Cette rencontre est devenue célèbre, parfois au détriment de la complexité des œuvres. Gauguin ne doit pas être présenté uniquement comme le compagnon de Van Gogh, pas plus que Van Gogh ne doit être réduit à cet épisode. Le séjour d’Arles constitue une étape dans la carrière de Gauguin, qui poursuit ensuite ses recherches synthétiques et prépare son premier voyage en Polynésie. Il révèle aussi les difficultés concrètes de la vie artistique à la fin du XIXe siècle : dépendance économique, isolement, rivalités, désaccords esthétiques et recherche d’un milieu de travail favorable.'
+        ],
+        example: {
+          statement: 'Pourquoi la rencontre entre Gauguin et Van Gogh à Arles est-elle importante pour l’histoire de l’art ?',
+          calculation: 'On examine la durée du séjour, les échanges sur la couleur et la composition, ainsi que les différences de méthode entre les deux peintres.',
+          answer: 'Elle met en contact deux artistes majeurs qui cherchent à dépasser le naturalisme par la couleur et l’expression personnelle. Leur collaboration, bien que brève et difficile, permet de mieux comprendre leurs recherches respectives.'
+        },
+        exercise: {
+          question: 'Quelle différence générale distingue souvent les méthodes de Gauguin et de Van Gogh à cette période ?',
+          answer: 'Gauguin accorde une place importante à la mémoire, à l’imagination et à la construction synthétique ; Van Gogh travaille souvent à partir de l’observation directe et d’une touche très expressive. Cette distinction reste une tendance générale, pas une règle absolue.'
+        },
+        exercises: [
+          {
+            question: 'En quel mois et en quelle année Gauguin rejoint-il Van Gogh à Arles ?',
+            answer: 'En octobre 1888.'
+          },
+          {
+            question: 'Quel projet Van Gogh associe-t-il à la Maison jaune ?',
+            answer: 'La création d’une communauté ou d’un atelier collectif d’artistes.'
+          },
+          {
+            question: 'La collaboration entre Gauguin et Van Gogh à Arles est-elle durable ?',
+            answer: 'Non. Elle dure seulement quelques semaines et prend fin en décembre 1888.'
+          }
+        ],
+        sources: [
+          { title: 'Van Gogh Museum — Van Gogh et Gauguin à Arles', url: 'https://www.vangoghmuseum.nl/en/art-and-stories/stories/van-gogh-and-gauguin' },
+          { title: 'The Guggenheim — Paul Gauguin', url: 'https://www.guggenheim.org/artwork/artist/paul-gauguin' },
+          { title: 'The National Gallery, Londres — Paul Gauguin', url: 'https://www.nationalgallery.org.uk/artists/paul-gauguin' },
+          { title: 'The Metropolitan Museum of Art — Paul Gauguin (1848–1903)', url: 'https://www.metmuseum.org/essays/paul-gauguin-1848-1903' }
+        ]
+      }
+    },
+    {
+      id: 'polynesie-peinture-Gauguin',
+      title: 'Tahiti et les Marquises : œuvres, imaginaire et contexte colonial',
+      field: 'Peinture · Polynésie française · 1891-1903',
+      summary: 'Étudier les deux séjours de Gauguin à Tahiti, son installation aux Marquises, ses tableaux majeurs et les écarts entre ses représentations idéalisées et les réalités historiques de la Polynésie coloniale.',
+      lesson: {
+        sections: [
+          'En 1891, Gauguin quitte la France pour Tahiti. Il espère y trouver un environnement qui lui permettrait de renouveler son art, loin de ce qu’il considère comme les conventions de la société européenne. Son départ est aussi rendu possible par la vente de plusieurs œuvres. Il arrive dans une île déjà intégrée à l’empire colonial français : Tahiti n’est pas une société isolée du monde européen. Les transformations politiques, religieuses, économiques et culturelles liées à la colonisation ont profondément marqué la vie locale avant son arrivée. Il est donc inexact de présenter l’île comme un paradis intact ou un monde resté en dehors de l’histoire.',
+          'Les tableaux réalisés pendant le premier séjour utilisent des couleurs franches, des formes simplifiées et des compositions décoratives. Gauguin représente des paysages, des figures féminines, des scènes de la vie quotidienne et des motifs liés à des croyances qu’il interprète à partir de sources diverses. Parmi les œuvres connues figurent Ia Orana Maria (1891) et des compositions réalisées au cours de son séjour. Ces images ne sont pas des documents ethnographiques neutres : elles combinent observation, imagination, références religieuses européennes et motifs polynésiens réinterprétés par l’artiste.',
+          'Gauguin revient en France en 1893, puis repart pour Tahiti en 1895. Son deuxième séjour est marqué par des difficultés financières et de santé. Il continue à peindre et à produire des sculptures, des gravures et des textes. En 1897-1898, il réalise D’où venons-nous ? Que sommes-nous ? Où allons-nous ?, une grande composition qui rassemble plusieurs figures et motifs symboliques. Le titre prend la forme de questions sur l’existence humaine. L’œuvre ne possède pas une interprétation unique et définitive : elle doit être étudiée comme une composition complexe, où se mêlent références culturelles, méditations personnelles et invention plastique.',
+          'En 1901, Gauguin quitte Tahiti pour s’installer à Hiva Oa, dans l’archipel des Marquises. Il y poursuit son travail jusqu’à sa mort, le 8 mai 1903, à Atuona. Sa santé est fragile et ses dernières années sont également marquées par des conflits avec les autorités coloniales. Son comportement envers des habitantes locales, dont certaines étaient très jeunes, et ses relations avec le système colonial font aujourd’hui l’objet d’un examen critique. Une présentation rigoureuse de son œuvre ne doit ni effacer ces réalités ni réduire toute son activité artistique à sa biographie personnelle.',
+          'Les œuvres polynésiennes de Gauguin ont exercé une influence considérable par leur couleur, leurs formes simplifiées et leur dimension symbolique. Cependant, son regard est celui d’un artiste européen installé dans un territoire colonisé. Il construit souvent une image idéalisée de la Polynésie, nourrie par ses attentes et par des représentations européennes de l’ailleurs. Les tableaux renseignent donc autant sur la vision de Gauguin et sur l’art de son époque que sur les sociétés qu’ils semblent représenter. Les confronter aux recherches historiques et aux voix polynésiennes permet une lecture plus complète et plus juste.'
+        ],
+        example: {
+          statement: 'Pourquoi faut-il distinguer les tableaux tahitiens de Gauguin d’une description documentaire de la Polynésie ?',
+          calculation: 'Il faut prendre en compte le contexte colonial, les attentes personnelles de l’artiste, ses références culturelles et la part d’imagination présente dans ses compositions.',
+          answer: 'Gauguin transforme ce qu’il observe en images personnelles et souvent idéalisées. Ses tableaux ne décrivent donc pas objectivement la société polynésienne ; ils témoignent aussi de ses fantasmes, de ses choix esthétiques et du contexte colonial.'
+        },
+        exercise: {
+          question: 'Pourquoi le contexte colonial est-il indispensable pour étudier les œuvres de Gauguin en Polynésie ?',
+          answer: 'Parce que Tahiti et les Marquises faisaient partie d’un espace soumis à la domination coloniale française. Ce contexte influence les conditions de vie, les relations de pouvoir et le regard européen de Gauguin sur les populations locales.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Gauguin effectue-t-il son premier départ pour Tahiti ?',
+            answer: 'En 1891.'
+          },
+          {
+            question: 'Quel est le titre de la grande composition réalisée en 1897-1898 ?',
+            answer: 'D’où venons-nous ? Que sommes-nous ? Où allons-nous ?'
+          },
+          {
+            question: 'Sur quelle île des Marquises Gauguin s’installe-t-il en 1901 ?',
+            answer: 'À Hiva Oa, où il meurt à Atuona en 1903.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Paul Gauguin (1848–1903)', url: 'https://www.metmuseum.org/essays/paul-gauguin-1848-1903' },
+          { title: 'MoMA — Paul Gauguin', url: 'https://www.moma.org/artists/2098-paul-gauguin' },
+          { title: 'National Gallery of Australia — Paul Gauguin', url: 'https://nga.gov.au/learn/learning-resources/appropriation-and-reclamation/paul-gauguin/' },
+          { title: 'The Guggenheim — Paul Gauguin', url: 'https://www.guggenheim.org/artwork/artist/paul-gauguin' },
+          { title: 'National Gallery of Art — Gauguin: Maker of Myth, dossier', url: 'https://www.nga.gov/sites/default/files/2025-07/gauguin_brochure.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'heritage-peinture-Gauguin',
+      title: 'Dernières années, héritage et place dans le postimpressionnisme',
+      field: 'Histoire de l’art · Postimpressionnisme et héritage · 1903 et après',
+      summary: 'Comprendre la mort de Gauguin, la réception posthume de ses œuvres et son influence sur le symbolisme, les Nabis, le fauvisme et l’expressionnisme.',
+      lesson: {
+        sections: [
+          'Paul Gauguin meurt le 8 mai 1903 à Atuona, sur l’île de Hiva Oa, dans les Marquises. Il laisse une œuvre qui comprend peintures, dessins, gravures, sculptures, céramiques et écrits. Sa carrière n’a pas connu une reconnaissance uniforme de son vivant. Certaines œuvres ont été remarquées par des artistes, des critiques et des collectionneurs, mais sa situation matérielle est restée souvent difficile. Après sa mort, les expositions et les publications contribuent à construire sa réputation internationale.',
+          'Gauguin est généralement associé au postimpressionnisme, terme utilisé pour regrouper plusieurs artistes qui prolongent et dépassent certaines recherches impressionnistes à la fin du XIXe siècle. Il ne s’agit pas d’un mouvement doté d’un programme unique. Gauguin s’en distingue par l’usage expressif de la couleur, la simplification des formes, les compositions décoratives et l’importance accordée aux symboles. Il développe ainsi une peinture qui ne cherche pas seulement à rendre les effets optiques de la nature, mais aussi à exprimer des idées, des émotions et des visions intérieures.',
+          'Son influence se fait sentir chez les Nabis, notamment dans l’importance accordée à la surface du tableau, à la couleur et à l’organisation décorative. Ses recherches contribuent également à préparer certaines évolutions du fauvisme et de l’expressionnisme, où la couleur peut s’éloigner de la reproduction naturaliste pour acquérir une fonction expressive autonome. Il faut cependant éviter les filiations trop directes : les artistes du XXe siècle ont aussi d’autres sources et développent leurs propres recherches.',
+          'L’héritage de Gauguin doit aujourd’hui être étudié de manière critique. Son apport formel à la peinture moderne est important, mais ses représentations des peuples non européens s’inscrivent dans un contexte de domination coloniale et dans des catégories parfois dévalorisantes. Il a aussi construit une image de lui-même en artiste « sauvage », qui mélange éléments autobiographiques, stratégie de promotion et imaginaire européen. L’histoire de l’art contemporaine examine donc à la fois ses innovations plastiques, les conditions de production de ses œuvres et les conséquences de son regard sur les cultures qu’il a représentées.',
+          'Comprendre Gauguin suppose finalement de tenir ensemble deux dimensions : la puissance novatrice de son langage pictural et les limites historiques de sa vision du monde. Ses œuvres ont contribué à libérer la couleur de sa fonction descriptive et à renforcer la dimension symbolique de la peinture. Mais elles ne peuvent être lues comme des témoignages transparents sur les sociétés de Bretagne ou de Polynésie. Une étude approfondie confronte les tableaux aux archives, aux contextes historiques et aux recherches actuelles afin de mieux distinguer l’invention artistique, la construction d’un mythe personnel et les réalités sociales.'
+        ],
+        example: {
+          statement: 'Pourquoi Gauguin est-il considéré comme une figure majeure du postimpressionnisme ?',
+          calculation: 'On examine son éloignement progressif de la peinture impressionniste, son utilisation expressive de la couleur, la simplification des formes et la place du symbole dans ses compositions.',
+          answer: 'Gauguin transforme la couleur et la forme en moyens d’expression personnelle et symbolique. Ses recherches contribuent au renouvellement de la peinture moderne et influencent plusieurs courants du début du XXe siècle.'
+        },
+        exercise: {
+          question: 'Pourquoi l’héritage de Gauguin doit-il être étudié à la fois sur le plan artistique et sur le plan historique ?',
+          answer: 'Parce que ses innovations picturales ont marqué l’art moderne, tandis que ses représentations des cultures non européennes doivent être replacées dans le contexte colonial et dans la construction de son propre personnage d’artiste.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Gauguin meurt-il ?',
+            answer: 'En 1903.'
+          },
+          {
+            question: 'Quelles caractéristiques plastiques contribuent à son importance dans le postimpressionnisme ?',
+            answer: 'La couleur expressive, les formes simplifiées, les compositions décoratives et la dimension symbolique.'
+          },
+          {
+            question: 'Pourquoi le terme postimpressionnisme ne désigne-t-il pas un mouvement parfaitement homogène ?',
+            answer: 'Parce qu’il regroupe des artistes aux démarches différentes qui dépassent chacun, à leur manière, certaines limites de l’impressionnisme.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Paul Gauguin (1848–1903)', url: 'https://www.metmuseum.org/essays/paul-gauguin-1848-1903' },
+          { title: 'MoMA — Paul Gauguin', url: 'https://www.moma.org/artists/2098-paul-gauguin' },
+          { title: 'Musée d’Orsay — Paul Gauguin', url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/paul-gauguin-13270' },
+          { title: 'Museo Nacional Thyssen-Bornemisza — Paul Gauguin', url: 'https://www.museothyssen.org/en/collection/artists/gauguin-paul' },
+          { title: 'The National Gallery, Londres — Paul Gauguin', url: 'https://www.nationalgallery.org.uk/artists/paul-gauguin' }
+        ]
+      }
+    }
+  ]
+},
+
+
+
+{
+  id: 'peinture-cezanne',
+  sortYear: 1839,
+  title: 'Paul Cézanne : Le père de l’art moderne',
+  note: 'Six chapitres consacrés à la vie de Paul Cézanne (1839-1906), à sa formation à Aix-en-Provence et à Paris, à ses relations avec les impressionnistes, à la construction de son langage pictural, à ses grandes séries et à son influence sur l’art moderne. Les dates de certaines œuvres sont approximatives, car plusieurs tableaux ont été travaillés pendant plusieurs années.',
+  chapters: [
+    {
+      id: 'biographie-peinture-cezanne',
+      title: 'Biographie : enfance provençale, formation et vocation artistique',
+      field: 'Biographie · Aix-en-Provence et Paris · 1839-1866',
+      summary: 'Découvrir les origines familiales de Cézanne, son amitié avec Émile Zola, ses études de droit et son choix difficile de devenir peintre.',
+      lesson: {
+        sections: [
+          'Paul Cézanne naît le 19 janvier 1839 à Aix-en-Provence, dans le sud de la France. Son père, Louis-Auguste Cézanne, exerce d’abord le métier de chapelier puis devient banquier. Cette situation donne à la famille une aisance matérielle qui jouera un rôle important dans la vie du peintre : malgré les désaccords avec son fils, le père lui apporte longtemps un soutien financier. Sa mère, Anne-Élisabeth-Honorine Aubert, appartient également à son environnement familial proche. Cézanne grandit dans une ville et une région dont les paysages, la lumière et les reliefs resteront des sujets essentiels de son œuvre.',
+          'Au collège Bourbon, aujourd’hui collège Mignet, Cézanne se lie d’amitié avec Émile Zola et Baptistin Baille. Les trois jeunes gens partagent leur intérêt pour la littérature, la nature et les promenades dans la campagne aixoise. Cette amitié avec Zola est particulièrement importante : devenu écrivain, celui-ci encourage Cézanne à poursuivre sa vocation artistique. Leur relation se transformera toutefois au fil des années et prendra ses distances dans les années 1880. Il faut donc distinguer l’amitié de jeunesse, bien documentée, de la relation plus complexe qu’ils entretiennent à l’âge adulte.',
+          'Cézanne suit des cours à l’école municipale gratuite de dessin d’Aix à partir de 1857 environ. À la demande de son père, il entreprend ensuite des études de droit, mais cette voie ne correspond pas à ses aspirations. Il abandonne progressivement les études juridiques et se rend à Paris en 1861 pour tenter de devenir peintre. Il fréquente notamment l’Académie Suisse, un atelier privé où les artistes peuvent travailler d’après le modèle vivant sans suivre le cursus académique traditionnel. Il y rencontre plusieurs artistes et découvre directement les débats artistiques de la capitale. Son admission à l’École des beaux-arts lui est refusée : cet échec ne met pas fin à son projet, mais contribue à son parcours indépendant.'
+        ],
+        example: {
+          statement: 'Cézanne est né en 1839 et arrive à Paris en 1861. Combien d’années séparent ces 2 repères ?',
+          calculation: '1861 - 1839 = 22',
+          answer: 'Les 2 repères sont séparés de 22 ans. Il s’agit d’une différence entre années civiles, et non de son âge exact au jour de son arrivée.'
+        },
+        exercise: {
+          question: 'Pourquoi le soutien financier de son père a-t-il compté dans les débuts de Cézanne ?',
+          answer: 'Parce que ses premières œuvres rencontrent peu de succès et qu’il ne dispose pas encore de revenus réguliers tirés de la peinture.'
+        },
+        exercises: [
+          {
+            question: 'Dans quelle ville Paul Cézanne est-il né ?',
+            answer: 'À Aix-en-Provence, le 19 janvier 1839.'
+          },
+          {
+            question: 'Quel écrivain fut son ami pendant sa jeunesse ?',
+            answer: 'Émile Zola, rencontré au collège à Aix-en-Provence.'
+          },
+          {
+            question: 'Pourquoi Cézanne abandonne-t-il les études de droit ?',
+            answer: 'Il souhaite se consacrer à la peinture, qui correspond davantage à sa vocation.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Institut national d’histoire de l’art — Cézanne, Paul',
+            url: 'https://agorha.inha.fr/ark:/54721/7ff15fa8-4483-4a1d-9b2c-7cd691ad579e'
+          },
+          {
+            title: 'Musée Granet — Paul Cézanne en quelques dates',
+            url: 'https://www.museegranet-aixenprovence.fr/fileadmin/user_upload/Fiches_1er_degre_CEZ_au_MG.pdf'
+          },
+          {
+            title: 'MoMA — Paul Cézanne',
+            url: 'https://www.moma.org/artists/1053-paul-cezanne'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — Paul Cézanne (1839–1906)',
+            url: 'https://www.metmuseum.org/essays/paul-cezanne-1839-1906'
+          }
+        ]
+      }
+    },
+    {
+      id: 'impressionnisme-peinture-cezanne',
+      title: 'Les années impressionnistes : Pissarro, travail en plein air et premières expositions',
+      field: 'Histoire de l’art · Impressionnisme · 1865-1877',
+      summary: 'Comprendre les échanges de Cézanne avec Camille Pissarro, sa participation aux expositions impressionnistes et sa transformation progressive de la couleur.',
+      lesson: {
+        sections: [
+          'Dans les années 1860, Cézanne peint des scènes puissantes, souvent sombres, avec une matière épaisse et des contrastes marqués. Il admire des artistes plus anciens et modernes, notamment Eugène Delacroix, Gustave Courbet et Édouard Manet. Certaines œuvres de cette période sont exécutées au couteau à palette, outil qui permet de déposer ou de déplacer la peinture en couches épaisses. Les sujets sont variés : portraits, scènes imaginaires, compositions religieuses ou littéraires et études de figures. Cette première manière est très différente des paysages lumineux qui caractériseront une partie de sa maturité.',
+          'La rencontre et le travail avec Camille Pissarro constituent une étape décisive. À partir du début des années 1870, Cézanne peint avec lui dans la région de Pontoise et d’Auvers-sur-Oise. Pissarro l’encourage à observer les effets de la lumière, à travailler directement devant le paysage et à éclaircir sa palette. Cézanne adopte certaines pratiques impressionnistes, mais ne se contente pas de reproduire les variations fugitives de l’atmosphère. Il cherche aussi à donner aux paysages une organisation stable, construite par les rapports entre les couleurs et les volumes. Son évolution ne consiste donc pas à devenir simplement un impressionniste parmi d’autres.',
+          'Cézanne participe à la première exposition impressionniste de 1874, organisée à Paris par un groupe d’artistes indépendants, puis à celle de 1877. Sa présence dans ces expositions le rattache historiquement au mouvement, même si sa peinture conserve des objectifs personnels. Les réactions critiques sont souvent défavorables et son travail reste difficile à vendre. La collaboration avec Pissarro lui a néanmoins permis de renouveler sa manière de peindre : les touches deviennent plus fragmentées, les couleurs plus claires et la représentation de l’espace davantage fondée sur les relations entre les plans. Il poursuit ensuite ses recherches sans se soumettre à une école unique.'
+        ],
+        example: {
+          statement: 'Cézanne participe à la première exposition impressionniste en 1874, puis à une autre en 1877. Quel intervalle sépare ces 2 années ?',
+          calculation: '1877 - 1874 = 3',
+          answer: 'Les 2 expositions sont séparées de 3 ans. Cette chronologie montre que Cézanne a participé à plusieurs manifestations du groupe sans adopter durablement toutes ses orientations.'
+        },
+        exercise: {
+          question: 'Quelle contribution Camille Pissarro apporte-t-il à l’évolution de Cézanne ?',
+          answer: 'Il l’encourage à peindre en plein air, à observer directement la nature et à employer une palette plus claire.'
+        },
+        exercises: [
+          {
+            question: 'Quel peintre accompagne et conseille Cézanne dans les années 1870 ?',
+            answer: 'Camille Pissarro.'
+          },
+          {
+            question: 'En quelle année a lieu la première exposition impressionniste à laquelle Cézanne participe ?',
+            answer: 'En 1874.'
+          },
+          {
+            question: 'Cézanne cherche-t-il uniquement à saisir les impressions fugitives de la lumière ?',
+            answer: 'Non. Il cherche aussi à construire durablement les formes et les volumes par les rapports de couleurs.'
+          }
+        ],
+        sources: [
+          {
+            title: 'The Metropolitan Museum of Art — Paul Cézanne (1839–1906)',
+            url: 'https://www.metmuseum.org/essays/paul-cezanne-1839-1906'
+          },
+          {
+            title: 'Museo Nacional Thyssen-Bornemisza — Paul Cézanne',
+            url: 'https://www.museothyssen.org/en/collection/artists/cezanne-paul'
+          },
+          {
+            title: 'National Gallery, London — Paul Cézanne',
+            url: 'https://www.nationalgallery.org.uk/artists/paul-cezanne'
+          },
+          {
+            title: 'Musée Granet — Paul Cézanne en quelques dates',
+            url: 'https://www.museegranet-aixenprovence.fr/fileadmin/user_upload/Fiches_1er_degre_CEZ_au_MG.pdf'
+          }
+        ]
+      }
+    },
+    {
+      id: 'technique-peinture-cezanne',
+      title: 'Une peinture nouvelle : couleur, volume, composition et regard',
+      field: 'Analyse artistique · Technique picturale · Années 1870-1890',
+      summary: 'Étudier la méthode de Cézanne : touches constructives, simplification des formes, rapports de couleurs et remise en question de la perspective traditionnelle.',
+      lesson: {
+        sections: [
+          'Cézanne veut dépasser ce qu’il considère comme les limites d’une peinture uniquement fondée sur l’impression instantanée. Il cherche à rendre perceptible la structure des choses : le volume d’une pomme, l’inclinaison d’une table, la profondeur d’un paysage ou l’équilibre d’un groupe de personnages. Pour cela, il travaille lentement, revient sur ses tableaux et ajuste les couleurs les unes par rapport aux autres. La peinture devient une recherche sur la manière dont la vision organise le monde. Cette méthode explique en partie les nombreuses versions d’un même sujet et les différences entre des œuvres pourtant consacrées au même motif.',
+          'Sa touche dite constructive joue un rôle central. Au lieu de modeler systématiquement chaque objet par un dégradé régulier d’ombre et de lumière, Cézanne juxtapose des touches de couleurs qui contribuent ensemble à faire apparaître les volumes. Des touches obliques, verticales ou horizontales structurent les surfaces et relient les objets à leur environnement. La couleur n’est donc pas seulement un revêtement appliqué sur un dessin déjà établi : elle participe à la construction du dessin, de la profondeur et de la forme. Dans ses natures mortes, les fruits, les tissus, les récipients et les meubles sont organisés par ces relations chromatiques.',
+          'L’espace cézannien ne respecte pas toujours une perspective géométrique unique. Dans certaines natures mortes, les bords d’une table semblent changer d’orientation et les objets paraissent observés selon plusieurs points de vue. Ces décalages ne doivent pas être considérés automatiquement comme des erreurs : ils témoignent d’une recherche visant à rendre compte de la perception et des relations entre les éléments du tableau. Cézanne simplifie aussi les formes en volumes lisibles, souvent rapprochés de formes géométriques. Cette démarche a fortement intéressé les artistes du début du XXe siècle, notamment ceux qui ont développé le cubisme, même si Cézanne n’a pas lui-même peint des tableaux cubistes.'
+        ],
+        example: {
+          statement: 'Dans une nature morte, une pomme semble ronde sans être entourée d’un contour uniforme. Quel procédé peut expliquer cet effet ?',
+          calculation: 'Observation des touches voisines : les variations de teintes et leur juxtaposition construisent progressivement le volume.',
+          answer: 'Cézanne peut faire sentir le volume par des rapports de couleurs et des touches successives, plutôt que par un contour noir ou un dégradé classique appliqué de façon uniforme.'
+        },
+        exercise: {
+          question: 'Pourquoi parle-t-on de touche constructive à propos de Cézanne ?',
+          answer: 'Parce que ses touches de couleur construisent activement les formes, les volumes et l’organisation de l’espace au lieu de simplement remplir des surfaces.'
+        },
+        exercises: [
+          {
+            question: 'Quel rôle la couleur joue-t-elle dans la peinture mûre de Cézanne ?',
+            answer: 'Elle sert à construire les formes, les volumes et les relations spatiales.'
+          },
+          {
+            question: 'La perspective de Cézanne est-elle toujours conforme à un point de fuite unique ?',
+            answer: 'Non. Certaines compositions présentent des orientations et des points de vue qui ne coïncident pas avec une perspective classique unique.'
+          },
+          {
+            question: 'Cézanne a-t-il lui-même été un peintre cubiste ?',
+            answer: 'Non. Ses recherches ont préparé certaines évolutions du cubisme, mais il appartient au XIXe siècle et n’a pas pratiqué le cubisme comme mouvement.'
+          }
+        ],
+        sources: [
+          {
+            title: 'The Metropolitan Museum of Art — Paul Cézanne (1839–1906)',
+            url: 'https://www.metmuseum.org/essays/paul-cezanne-1839-1906'
+          },
+          {
+            title: 'MoMA — Paul Cézanne',
+            url: 'https://www.moma.org/artists/1053-paul-cezanne'
+          },
+          {
+            title: 'Princeton University Art Museum — Cézanne teacher resource',
+            url: 'https://artmuseum.princeton.edu/files/_attachments_pages/cezanne_teacher_resource_final.pdf'
+          },
+          {
+            title: 'National Gallery, London — Paul Cézanne',
+            url: 'https://www.nationalgallery.org.uk/artists/paul-cezanne'
+          }
+        ]
+      }
+    },
+    {
+      id: 'oeuvres-peinture-cezanne',
+      title: 'Les grandes œuvres : paysages, natures mortes, portraits et joueurs de cartes',
+      field: 'Œuvres majeures · Provence · Années 1870-1890',
+      summary: 'Explorer les principaux genres pratiqués par Cézanne et comprendre comment ses motifs récurrents deviennent des laboratoires de composition.',
+      lesson: {
+        sections: [
+          'Le paysage est l’un des grands domaines de recherche de Cézanne. Il peint notamment L’Estaque, près de Marseille, les environs d’Aix et la montagne Sainte-Victoire, qu’il représente à de nombreuses reprises. La montagne n’est pas seulement un sujet pittoresque : elle lui permet d’étudier la stabilité des masses, les plans successifs, les variations atmosphériques et les relations entre les tons bleus, verts et ocres. Les maisons, les arbres et les reliefs sont souvent simplifiés en ensembles de formes qui s’emboîtent. Les tableaux ne cherchent pas nécessairement à reproduire chaque détail du paysage ; ils proposent une organisation picturale de ce que l’artiste observe.',
+          'Les natures mortes occupent également une place essentielle. Cézanne peint des pommes, des poires, des pichets, des assiettes, des tissus et des objets ordinaires. Ces motifs lui permettent de contrôler la disposition des éléments et de reprendre longuement les mêmes problèmes de volume, de couleur et de perspective. Dans certaines compositions, la table semble inclinée ou les objets paraissent légèrement déplacés par rapport à leur position attendue. Ces choix mettent en évidence la construction du tableau. La série des Joueurs de cartes, réalisée au cours des années 1890, montre une autre recherche : des personnages absorbés dans une activité calme deviennent des formes équilibrées, organisées par les gestes, les vêtements et les masses du décor.',
+          'Cézanne peint aussi des portraits et des autoportraits, ainsi que plusieurs séries de baigneurs et de baigneuses. Les figures sont souvent disposées en groupes et intégrées à une architecture de troncs, de branches, de ciel et de sol. Dans les grandes compositions de baigneurs, le corps humain n’est pas isolé du paysage : il participe à la structure générale de l’image. Les personnages sont fréquemment construits à partir de souvenirs, d’études et de modèles, plutôt que peints uniquement d’après des poses prises sur le vif. Ces œuvres montrent que Cézanne ne se limite pas à la nature morte ou au paysage : il applique ses recherches de construction à des sujets complexes.'
+        ],
+        example: {
+          statement: 'Le Metropolitan Museum of Art date sa version des Joueurs de cartes de 1890-1892. Pourquoi ce sujet est-il adapté aux recherches de Cézanne ?',
+          calculation: 'Le sujet réunit des figures immobiles, des gestes précis, des objets et un espace intérieur organisé.',
+          answer: 'La scène permet d’étudier l’équilibre des personnages, les volumes, les lignes et les rapports entre les formes. Le sujet ordinaire devient ainsi un problème de composition picturale.'
+        },
+        exercise: {
+          question: 'Pourquoi Cézanne peint-il si souvent la montagne Sainte-Victoire et les pommes ?',
+          answer: 'Ces motifs récurrents lui permettent de reprendre et d’approfondir ses recherches sur la couleur, la forme, le volume et l’organisation de l’espace.'
+        },
+        exercises: [
+          {
+            question: 'Quel paysage provençal revient fréquemment dans l’œuvre de Cézanne ?',
+            answer: 'La montagne Sainte-Victoire, près d’Aix-en-Provence.'
+          },
+          {
+            question: 'Quel sujet représente la série des Joueurs de cartes ?',
+            answer: 'Des hommes réunis autour d’une table et absorbés dans une partie de cartes.'
+          },
+          {
+            question: 'Quels sont les 3 grands genres parmi les sujets récurrents de Cézanne ?',
+            answer: 'Les paysages, les natures mortes et les portraits ; il peint également des scènes de baigneurs.'
+          }
+        ],
+        sources: [
+          {
+            title: 'The Metropolitan Museum of Art — Paul Cézanne (1839–1906)',
+            url: 'https://www.metmuseum.org/essays/paul-cezanne-1839-1906'
+          },
+          {
+            title: 'MoMA — Paul Cézanne',
+            url: 'https://www.moma.org/artists/1053-paul-cezanne'
+          },
+          {
+            title: 'Musée Granet — Paul Cézanne en quelques dates et repères dans sa création',
+            url: 'https://www.museegranet-aixenprovence.fr/fileadmin/user_upload/Fiches_1er_degre_CEZ_au_MG.pdf'
+          },
+          {
+            title: 'Philadelphia Museum of Art — Cézanne and Beyond',
+            url: 'https://www.philamuseum.org/exhibitions/cezanne-and-beyond'
+          }
+        ]
+      }
+    },
+    {
+      id: 'provence-peinture-cezanne',
+      title: 'La Provence et les dernières années : le Jas de Bouffan, les Lauves et les grands chantiers',
+      field: 'Biographie et création · Aix-en-Provence · 1886-1906',
+      summary: 'Suivre le retour durable de Cézanne en Provence, son installation aux Lauves, son travail sur la Sainte-Victoire et l’achèvement de ses grandes compositions.',
+      lesson: {
+        sections: [
+          'Après des années partagées entre Paris et le Midi, Cézanne s’ancre de plus en plus en Provence. La mort de son père en 1886 modifie sa situation familiale et matérielle. La même année, il épouse Hortense Fiquet, sa compagne depuis 1869 et la mère de leur fils Paul, né en 1872. La famille et les relations personnelles du peintre restent parfois compliquées, et Cézanne mène souvent une existence retirée. Il travaille dans différents lieux de la région aixoise, notamment au Jas de Bouffan, propriété familiale qui a servi de décor et de sujet à plusieurs tableaux. Il ne faut toutefois pas imaginer une retraite totalement coupée du monde artistique : il reste en contact avec des marchands, des collectionneurs et des artistes.',
+          'En 1895, le marchand Ambroise Vollard organise à Paris une exposition personnelle importante de ses œuvres. Cette présentation contribue à faire connaître sa peinture auprès d’artistes et de collectionneurs, même si sa reconnaissance publique reste progressive. Cézanne continue à travailler avec une exigence extrême, reprenant les mêmes motifs et laissant parfois certaines zones de ses tableaux inachevées. Il réalise des huiles et des aquarelles, et poursuit ses séries de paysages, de natures mortes et de baigneurs. Sa méthode est fondée sur l’observation prolongée, la répétition et la recherche d’un équilibre entre sensation visuelle et construction.',
+          'Au début des années 1900, Cézanne fait construire un atelier sur la colline des Lauves, au nord d’Aix. De là, il peut travailler sur des vues de la montagne Sainte-Victoire. Il poursuit ses grandes compositions de baigneurs et ses paysages jusqu’à la fin de sa vie. Le 15 octobre 1906, alors qu’il peint en extérieur, il est surpris par un orage et tombe malade. Il meurt à Aix-en-Provence le 22 octobre 1906, selon la notice de l’Institut national d’histoire de l’art ; le Musée Granet situe son décès dans la nuit du 22 au 23 octobre. Cette différence de formulation ne change pas le repère chronologique généralement retenu : octobre 1906.'
+        ],
+        example: {
+          statement: 'Cézanne naît en 1839 et meurt en 1906. Quelle est la différence entre ces 2 années ?',
+          calculation: '1906 - 1839 = 67',
+          answer: 'La différence entre les années est de 67 ans. Son âge exact au décès était de 67 ans, puisqu’il était né en janvier et mort en octobre.'
+        },
+        exercise: {
+          question: 'Pourquoi l’atelier des Lauves est-il important dans les dernières années de Cézanne ?',
+          answer: 'Il lui offre un lieu de travail adapté à ses recherches et un point de vue privilégié sur les paysages de la montagne Sainte-Victoire.'
+        },
+        exercises: [
+          {
+            question: 'Quel marchand organise une importante exposition personnelle de Cézanne en 1895 ?',
+            answer: 'Ambroise Vollard, marchand d’art à Paris.'
+          },
+          {
+            question: 'Quel est le nom de l’atelier construit par Cézanne au début des années 1900 ?',
+            answer: 'L’atelier des Lauves, à Aix-en-Provence.'
+          },
+          {
+            question: 'En quelle année Cézanne meurt-il ?',
+            answer: 'En 1906, à Aix-en-Provence.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée Granet — Paul Cézanne en quelques dates',
+            url: 'https://www.museegranet-aixenprovence.fr/fileadmin/user_upload/Fiches_1er_degre_CEZ_au_MG.pdf'
+          },
+          {
+            title: 'Institut national d’histoire de l’art — Cézanne, Paul',
+            url: 'https://agorha.inha.fr/ark:/54721/7ff15fa8-4483-4a1d-9b2c-7cd691ad579e'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — Paul Cézanne (1839–1906)',
+            url: 'https://www.metmuseum.org/essays/paul-cezanne-1839-1906'
+          },
+          {
+            title: 'Städel Museum — Paul Cézanne',
+            url: 'https://sammlung.staedelmuseum.de/en/person/cezanne-paul'
+          }
+        ]
+      }
+    },
+    {
+      id: 'heritage-peinture-cezanne',
+      title: 'Héritage : pourquoi Cézanne est considéré comme un précurseur de l’art moderne',
+      field: 'Histoire de l’art · Postimpressionnisme et modernité · 1906 et après',
+      summary: 'Évaluer la portée des recherches de Cézanne et comprendre leur réception par les artistes du XXe siècle, notamment les cubistes et les fauves.',
+      lesson: {
+        sections: [
+          'Cézanne est aujourd’hui souvent présenté comme un précurseur majeur de l’art moderne. Cette formule ne signifie pas qu’il aurait inventé seul la peinture du XXe siècle, ni que les artistes modernes auraient tous suivi directement ses méthodes. Elle souligne plutôt l’importance de ses recherches sur la structure du tableau. En donnant à la couleur un rôle essentiel dans la construction des volumes, en simplifiant les formes et en remettant en question la perspective traditionnelle, il ouvre des possibilités nouvelles. Il montre qu’un tableau peut organiser l’espace selon une logique propre, sans devoir imiter exactement la vision ordinaire.',
+          'Son influence est particulièrement importante pour les artistes associés au cubisme, notamment Pablo Picasso et Georges Braque, qui s’intéressent à la simplification géométrique des formes et à la pluralité des points de vue. Les peintres fauves retiennent également l’importance expressive de la couleur, même si leurs objectifs et leurs pratiques diffèrent de ceux de Cézanne. Le lien entre Cézanne et ces mouvements doit donc être compris comme une influence et un dialogue artistique, et non comme une identité de style. Cézanne reste un peintre du XIXe siècle, généralement rattaché au postimpressionnisme, tandis que le cubisme et le fauvisme se développent au début du XXe siècle.',
+          'La reconnaissance de Cézanne se construit progressivement, notamment grâce aux expositions, aux marchands et aux artistes qui défendent son travail. Après sa mort, sa peinture devient une référence pour réfléchir à la relation entre perception, couleur, forme et composition. Son importance tient autant à ses œuvres qu’à sa méthode : regarder longtemps, comparer les sensations, reprendre les motifs et construire le tableau par des relations internes. Le titre de « père de l’art moderne » est donc une formule historique et critique, pas un titre officiel ni une affirmation selon laquelle il serait l’unique origine de la modernité. Il désigne la place décisive qu’il occupe dans l’évolution de la peinture occidentale.'
+        ],
+        example: {
+          statement: 'Un artiste du début du XXe siècle simplifie les objets en volumes géométriques après avoir étudié les œuvres de Cézanne. Que peut-on conclure ?',
+          calculation: 'Comparer les formes simplifiées, la construction de l’espace et les rapports de couleurs permet d’identifier des rapprochements artistiques.',
+          answer: 'On peut parler d’une influence ou d’un dialogue avec les recherches de Cézanne, mais il faut étudier les œuvres pour établir précisément la nature de ce lien.'
+        },
+        exercise: {
+          question: 'En quoi les recherches de Cézanne ont-elles contribué à l’émergence de l’art moderne ?',
+          answer: 'Elles ont renouvelé la construction des formes, de l’espace et des volumes par la couleur, ouvrant des pistes reprises et transformées par plusieurs mouvements du XXe siècle.'
+        },
+        exercises: [
+          {
+            question: 'À quel grand courant artistique rattache-t-on généralement Cézanne ?',
+            answer: 'Au postimpressionnisme.'
+          },
+          {
+            question: 'Quels artistes cubistes sont souvent associés à l’héritage de Cézanne ?',
+            answer: 'Pablo Picasso et Georges Braque, entre autres.'
+          },
+          {
+            question: 'L’expression « père de l’art moderne » signifie-t-elle que Cézanne a créé seul tous les mouvements modernes ?',
+            answer: 'Non. C’est une formule qui souligne son influence majeure, sans en faire l’unique origine de l’art moderne.'
+          }
+        ],
+        sources: [
+          {
+            title: 'The Metropolitan Museum of Art — Paul Cézanne (1839–1906)',
+            url: 'https://www.metmuseum.org/essays/paul-cezanne-1839-1906'
+          },
+          {
+            title: 'MoMA — Paul Cézanne',
+            url: 'https://www.moma.org/artists/1053-paul-cezanne'
+          },
+          {
+            title: 'National Gallery, London — Paul Cézanne',
+            url: 'https://www.nationalgallery.org.uk/artists/paul-cezanne'
+          },
+          {
+            title: 'National Galleries of Scotland — Paul Cézanne',
+            url: 'https://www.nationalgalleries.org/art-and-artists/artists/paul-cezanne'
+          }
+        ]
+      }
+    }
+  ]
+},
+
+
 ]
