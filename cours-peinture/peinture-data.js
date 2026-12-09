@@ -4435,5 +4435,564 @@ sortYear: '1874',
   ]
 },
 
+{
+  id: 'peinture-delacroix',
+  sortYear: 1798,
+  title: 'Eugène Delacroix : la couleur, les compositions dynamiques et les sujets historiques ou littéraires',
+  note: 'Six chapitres consacrés à la vie d’Eugène Delacroix (1798-1863), à sa formation, au romantisme, à sa pratique de la couleur et de la composition, à ses grandes œuvres, à son voyage en Afrique du Nord et à ses commandes monumentales. Les dates distinguent, lorsque cela est utile, la réalisation d’une œuvre et sa présentation au Salon. Les interprétations historiques sont signalées comme telles.',
+  chapters: [
+    {
+      id: 'biographie-delacroix',
+      title: 'Biographie : enfance, vie personnelle et parcours artistique',
+      field: 'Peinture · France · 1798-1863',
+      summary: 'Retracer les grandes étapes de la vie de Delacroix, de sa naissance à sa reconnaissance officielle, sans réduire son parcours à ses seules œuvres célèbres.',
+      lesson: {
+        sections: [
+          'Eugène Delacroix naît le 26 avril 1798 à Charenton-Saint-Maurice, près de Paris, et meurt à Paris le 13 août 1863. Il appartient à une famille cultivée et grandit dans un milieu où les arts, la littérature et la vie intellectuelle occupent une place importante. La chronologie du musée national Eugène-Delacroix confirme sa naissance en 1798 et son décès en 1863. Il est aujourd’hui considéré comme l’une des figures majeures de la peinture romantique française du XIXe siècle.',
+          'En 1815, Delacroix entre dans l’atelier de Pierre-Narcisse Guérin, peintre néoclassique. Il y côtoie notamment Théodore Géricault. Cette formation lui donne une connaissance solide du dessin, de la construction des figures et des modèles anciens. Elle ne l’empêche pas de rechercher une peinture plus expressive, dans laquelle le mouvement, les contrastes et la force des sensations jouent un rôle essentiel. Il étudie également les maîtres anciens au Louvre et s’intéresse particulièrement à la peinture de Rubens.',
+          'Delacroix présente Dante et Virgile aux Enfers au Salon de 1822. Cette première participation publique importante marque le début de sa carrière reconnue. Il expose ensuite des œuvres ambitieuses qui suscitent des réactions parfois vives, notamment Scènes des massacres de Scio en 1824 et La Mort de Sardanapale, peinte en 1827 et présentée au Salon de 1827-1828. Ces expositions installent progressivement sa réputation d’artiste novateur, mais aussi de peintre dont les choix esthétiques divisent le public.',
+          'Après la révolution de Juillet 1830, Delacroix réalise La Liberté guidant le peuple, présentée au Salon de 1831. L’œuvre est achetée par l’État, mais son sujet politique conduit à une diffusion publique prudente. À partir de 1833, le peintre reçoit d’importantes commandes de décors pour des bâtiments publics. Ces travaux lui assurent une place durable dans la vie artistique officielle, tout en lui permettant de développer la peinture monumentale.',
+          'La vie de Delacroix est aussi celle d’un dessinateur, d’un graveur et d’un écrivain attentif à son propre travail. Son journal et sa correspondance témoignent de ses réflexions sur la peinture, la littérature, la musique et la création. En 1857, il s’installe rue de Furstemberg, à proximité de l’église Saint-Sulpice où il travaille à la décoration d’une chapelle. Il meurt dans son appartement en 1863. Son ancien logement et son atelier sont aujourd’hui le cœur du musée national Eugène-Delacroix.'
+        ],
+        example: {
+          statement: 'Delacroix naît en 1798 et meurt en 1863. Combien d’années séparent ces deux années ?',
+          calculation: '1863 - 1798 = 65. Cette différence entre les années civiles ne suffit pas à établir l’âge exact au décès sans tenir compte des dates complètes.',
+          answer: 'Les deux années sont séparées de 65 ans. Delacroix est mort à 65 ans, puisqu’il est né le 26 avril 1798 et décédé le 13 août 1863.'
+        },
+        exercise: {
+          question: 'Pourquoi l’entrée de Delacroix dans l’atelier de Pierre-Narcisse Guérin est-elle importante pour comprendre sa carrière ?',
+          answer: 'Elle lui apporte une formation académique au dessin et à la composition, tout en le plaçant au contact d’artistes et de modèles qui nourriront ensuite sa recherche personnelle.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Delacroix entre-t-il dans l’atelier de Pierre-Narcisse Guérin ?',
+            answer: 'En 1815.'
+          },
+          {
+            question: 'Quelle œuvre Delacroix présente-t-il au Salon de 1822 ?',
+            answer: 'Dante et Virgile aux Enfers.'
+          },
+          {
+            question: 'Dans quelle rue Delacroix s’installe-t-il en 1857 ?',
+            answer: 'Rue de Furstemberg, à Paris.'
+          }
+        ],
+        sources: [
+          { title: 'Musée national Eugène-Delacroix — Quelques repères chronologiques', url: 'https://application.musee-delacroix.fr/visiter-le-musee/c/0/i/70041629/quelques-reperes-chronologiques' },
+          { title: 'Musée national Eugène-Delacroix — Présentation du musée', url: 'https://application.musee-delacroix.fr/visiter-le-musee/i/70041053/presentation-du-musee-delacroix' },
+          { title: 'National Gallery — Eugène Delacroix (1798-1863)', url: 'https://www.nationalgallery.org.uk/artists/eugene-delacroix' },
+          { title: 'The Metropolitan Museum of Art — A Close Reappraisal for Delacroix', url: 'https://www.metmuseum.org/perspectives/delacroix-close-reappraisal' }
+        ]
+      }
+    },
+    {
+      id: 'formation-delacroix',
+      title: 'Formation et romantisme : les influences et le contexte artistique',
+      field: 'Histoire de l’art · Romantisme français · Début du XIXe siècle',
+      summary: 'Comprendre comment l’enseignement académique, les maîtres anciens, la littérature et le contexte politique contribuent à la formation du langage romantique de Delacroix.',
+      lesson: {
+        sections: [
+          'Le romantisme se développe en Europe à la fin du XVIIIe siècle et au début du XIXe siècle. En peinture, il accorde une place importante à l’imagination, aux émotions, à l’individu, à l’histoire contemporaine et aux forces de la nature. Il ne constitue pas un style unique appliqué de manière identique par tous les artistes. Au contraire, il rassemble des démarches variées qui contestent certaines règles académiques lorsqu’elles limitent l’expression et l’invention.',
+          'Delacroix est formé dans un cadre néoclassique auprès de Guérin, mais il s’écarte progressivement de la primauté accordée au contour net et à l’équilibre régulier. Il ne rejette pas pour autant l’étude des maîtres anciens ni la construction savante des tableaux. Il transforme cet héritage en donnant davantage de place à l’énergie des gestes, aux diagonales, aux contrastes de lumière et à la puissance expressive de la couleur. Le Metropolitan Museum souligne que son œuvre associe des sujets nouveaux, une composition théâtrale, une palette vibrante et une touche vigoureuse.',
+          'Théodore Géricault compte parmi les artistes importants de son environnement artistique. Son œuvre Le Radeau de la Méduse, présentée au Salon de 1819, montre qu’un événement récent peut devenir le sujet d’une grande peinture chargée d’émotion et de tension. Delacroix partage avec cette génération le désir de traiter des sujets qui frappent le spectateur, mais il développe une écriture picturale qui lui est propre. Il s’intéresse également à la peinture de Rubens, dont il admire la vitalité des corps, l’abondance des couleurs et le mouvement des compositions.',
+          'La littérature constitue une autre source majeure. Delacroix puise dans Dante, Shakespeare, Goethe, Byron et Walter Scott. Ces auteurs lui offrent des scènes dramatiques, des personnages confrontés à des choix extrêmes et des univers où se mêlent passion, tragédie, histoire et imaginaire. Il ne cherche pas toujours à illustrer littéralement un texte : il sélectionne un instant visuel capable de condenser une tension ou une émotion. Le tableau devient ainsi une interprétation personnelle de l’œuvre littéraire.',
+          'La comparaison avec Jean-Auguste-Dominique Ingres aide à situer les débats de l’époque, mais elle ne doit pas devenir une opposition simpliste entre deux artistes. Ingres et Delacroix héritent tous deux de la tradition classique, tout en proposant des choix différents. Le Metropolitan Museum rappelle que le romantisme français s’est construit en dialogue avec le néoclassicisme. Delacroix représente une voie dans laquelle l’intensité expressive, la liberté de traitement et l’originalité du peintre prennent une importance nouvelle.'
+        ],
+        example: {
+          statement: 'Un tableau de Delacroix représente un épisode littéraire en accentuant le mouvement, les émotions et les contrastes lumineux. Quels éléments permettent de le rapprocher du romantisme ?',
+          calculation: 'On identifie les caractéristiques observables : sujet littéraire, intensité émotionnelle, composition dynamique et effets expressifs de lumière et de couleur.',
+          answer: 'Ces éléments correspondent à plusieurs tendances du romantisme. Il faut toutefois analyser l’œuvre dans son contexte précis plutôt que de la classer à partir d’un seul indice.'
+        },
+        exercise: {
+          question: 'Pourquoi est-il inexact de présenter Delacroix comme un artiste qui aurait simplement rejeté toute tradition académique ?',
+          answer: 'Parce qu’il a reçu une formation académique, étudié les maîtres anciens et conservé des méthodes de construction savantes. Il transforme cet héritage au lieu de l’abandonner entièrement.'
+        },
+        exercises: [
+          {
+            question: 'Quel peintre dirige l’atelier dans lequel Delacroix se forme à partir de 1815 ?',
+            answer: 'Pierre-Narcisse Guérin.'
+          },
+          {
+            question: 'Quel peintre est l’auteur du Radeau de la Méduse, œuvre importante du romantisme français présentée en 1819 ?',
+            answer: 'Théodore Géricault.'
+          },
+          {
+            question: 'Cite deux écrivains dont Delacroix utilise les œuvres comme sources d’inspiration.',
+            answer: 'Par exemple Dante et Shakespeare. Il s’intéresse également à Goethe, Byron et Walter Scott.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Romanticism', url: 'https://www.metmuseum.org/it/essays/romanticism' },
+          { title: 'The Metropolitan Museum of Art — A Close Reappraisal for Delacroix', url: 'https://www.metmuseum.org/perspectives/delacroix-close-reappraisal' },
+          { title: 'National Gallery — Eugène Delacroix (1798-1863)', url: 'https://www.nationalgallery.org.uk/artists/eugene-delacroix' },
+          { title: 'Oxford Bibliographies — Eugène Delacroix, Nina M. Athanassoglou-Kallmyer', url: 'https://academic.oup.com/reference/62285/reference-article-abstract/552017360' }
+        ]
+      }
+    },
+    {
+      id: 'couleur-composition-delacroix',
+      title: 'La couleur et la composition : les fondements de son langage pictural',
+      field: 'Peinture · Technique picturale · Couleur, lumière et mouvement',
+      summary: 'Étudier le rôle de la couleur, des contrastes, de la touche et de l’organisation des figures dans la force expressive des tableaux de Delacroix.',
+      lesson: {
+        sections: [
+          'La couleur occupe une place essentielle dans la peinture de Delacroix. Elle ne sert pas uniquement à reproduire la teinte des objets : elle contribue à organiser l’espace, à différencier les plans, à créer une atmosphère et à transmettre une émotion. Les couleurs chaudes et froides peuvent être rapprochées ou opposées afin de produire des effets visuels. Leur intensité dépend aussi de leur environnement : une couleur paraît différente selon les teintes qui l’entourent.',
+          'Delacroix observe les effets de contraste entre les couleurs et accorde une grande attention à leurs relations. Les oppositions entre couleurs complémentaires, comme le rouge et le vert ou le bleu et l’orange, peuvent renforcer la vibration visuelle d’une surface. Il ne s’agit pas d’appliquer mécaniquement une formule : l’effet dépend des proportions, de la luminosité, de la saturation et de la disposition des couleurs dans l’ensemble du tableau. Les analyses du Metropolitan Museum consacrées aux Femmes d’Alger montrent précisément l’importance des interactions entre les teintes des vêtements, des étoffes et des objets.',
+          'La composition chez Delacroix est souvent construite pour conduire le regard. Les diagonales, les gestes, les regards et les mouvements des corps relient les différentes parties de la scène. Les personnages ne sont pas toujours disposés en rangées régulières : ils peuvent se chevaucher, se tourner ou se projeter dans plusieurs directions. Cette organisation crée une impression d’instabilité maîtrisée. Le spectateur perçoit un événement en train de se produire plutôt qu’une scène figée.',
+          'La lumière renforce cette organisation. Elle attire l’attention vers certains visages, gestes ou objets, tandis que des zones plus sombres créent de la profondeur et des oppositions dramatiques. Dans La Mort de Sardanapale, les rouges dominants, les corps entrelacés et les mouvements multiples participent à une scène volontairement tumultueuse. Dans Les Femmes d’Alger dans leur appartement, l’effet repose davantage sur les rapports de couleurs, les étoffes, les variations de lumière et une atmosphère intérieure plus retenue.',
+          'La touche picturale de Delacroix peut être énergique et visible, mais elle varie selon les œuvres et les moments de sa carrière. Il ne faut donc pas résumer toute sa technique à une peinture toujours rapide ou inachevée. Le Metropolitan Museum décrit une pratique où la vigueur de l’exécution et la fraîcheur de l’esquisse jouent un rôle important, tout en soulignant la diversité de ses genres et de ses matériaux. Son influence sur des artistes postérieurs tient notamment à cette attention portée aux relations entre couleur, matière et perception.'
+        ],
+        example: {
+          statement: 'Dans une composition, une zone orange est placée à proximité d’une zone bleue. Quel effet cette proximité peut-elle produire ?',
+          calculation: 'L’orange et le bleu sont généralement considérés comme des couleurs complémentaires dans le cercle chromatique traditionnel. Leur voisinage peut accentuer leur contraste visuel.',
+          answer: 'Le contraste peut rendre les deux zones plus vibrantes. L’effet réel dépend toutefois de la nuance, de la luminosité, de la saturation et de la surface occupée par chaque couleur.'
+        },
+        exercise: {
+          question: 'Comment la composition dynamique permet-elle de donner une impression de mouvement dans une peinture de Delacroix ?',
+          answer: 'Elle organise les gestes, les regards, les diagonales et les chevauchements de figures afin de guider le regard et de suggérer une action en cours.'
+        },
+        exercises: [
+          {
+            question: 'Quel est le rôle de la couleur au-delà de la simple représentation des objets ?',
+            answer: 'Elle structure l’espace, crée des contrastes, organise l’attention et contribue à l’atmosphère et à l’expression de l’œuvre.'
+          },
+          {
+            question: 'Cite deux moyens utilisés pour créer une composition dynamique.',
+            answer: 'Par exemple, les diagonales et les gestes des personnages. Les regards et les chevauchements de figures peuvent également participer au mouvement.'
+          },
+          {
+            question: 'Pourquoi faut-il éviter de réduire la technique de Delacroix à une touche toujours rapide ?',
+            answer: 'Parce que sa technique varie selon les œuvres, les sujets, les formats et les périodes de sa carrière.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — A Close Reappraisal for Delacroix', url: 'https://www.metmuseum.org/perspectives/delacroix-close-reappraisal' },
+          { title: 'The Metropolitan Museum of Art — Catalogue Delacroix', url: 'https://resources.metmuseum.org/resources/metpublications/pdf/Delacroix.pdf' },
+          { title: 'The Metropolitan Museum of Art — Notice des Femmes d’Alger dans le catalogue Delacroix', url: 'https://resources.metmuseum.org/resources/metpublications/pdf/Delacroix.pdf#page=303' },
+          { title: 'Musée du Louvre — La Mort de Sardanapale, notice des collections', url: 'https://collections.louvre.fr/ark:/53355/cl010065757' }
+        ]
+      }
+    },
+    {
+      id: 'oeuvres-majeures-delacroix',
+      title: 'Les grandes œuvres historiques et littéraires',
+      field: 'Peinture d’histoire · Littérature · Révolutions et tragédies',
+      summary: 'Analyser les œuvres qui ont établi la réputation de Delacroix et comprendre comment il transforme des événements historiques ou des récits en scènes picturales dramatiques.',
+      lesson: {
+        sections: [
+          'Dante et Virgile aux Enfers, peint en 1822 et présenté au Salon de la même année, s’inspire de la Divine Comédie de Dante. Le tableau montre les deux poètes dans une barque entourée de damnés. Delacroix choisit un épisode qui lui permet de représenter des corps en tension, une eau agitée et une atmosphère inquiétante. Dès cette première œuvre importante, la littérature lui fournit un sujet mais aussi un moyen d’explorer les émotions, les gestes et les effets de couleur.',
+          'Scènes des massacres de Scio, présentée au Salon de 1824, évoque les violences subies par la population grecque de l’île de Chios pendant la guerre d’indépendance grecque. Delacroix ne représente pas une victoire héroïque traditionnelle. Il montre des familles éprouvées, des personnages vulnérables et un paysage qui accentue le sentiment de désolation. L’œuvre fait entrer un événement contemporain dans le grand format de la peinture d’histoire et témoigne de l’intérêt romantique pour les souffrances humaines et les conflits de son temps.',
+          'La Mort de Sardanapale, peinte en 1827 et exposée au Salon de 1827-1828, s’inspire d’un récit associé au roi assyrien Sardanapale, transmis notamment par la tradition littéraire moderne. Le souverain, installé sur un vaste lit, domine une scène de destruction dans laquelle les personnages et les animaux sont pris dans un mouvement tumultueux. La composition, les rouges, les diagonales et l’accumulation des figures produisent une impression de chaos. Le sujet est traité comme une vision dramatique, et non comme une reconstitution documentaire de l’histoire assyrienne.',
+          'La Liberté guidant le peuple est peinte en 1830 après la révolution des 27, 28 et 29 juillet, dite les Trois Glorieuses, qui renverse Charles X et ouvre la voie au règne de Louis-Philippe. L’œuvre est présentée au Salon de 1831 et achetée par l’État. La femme qui brandit le drapeau tricolore est une figure allégorique de la Liberté, entourée de personnages appartenant à différentes catégories sociales. Delacroix associe des éléments reconnaissables de l’insurrection à une figure symbolique : le tableau n’est donc ni un reportage exact ni une pure scène mythologique, mais une construction politique et allégorique.',
+          'Delacroix poursuit son dialogue avec la littérature dans des œuvres inspirées de Shakespeare, de Goethe et d’autres écrivains. Il réalise notamment des lithographies pour illustrer Faust. Dans ces travaux, il ne se contente pas de traduire chaque phrase en image : il choisit des situations expressives et construit une atmosphère par les attitudes, les ombres et les contrastes. Cette liberté d’interprétation explique pourquoi ses œuvres littéraires peuvent être étudiées à la fois comme des images autonomes et comme des lectures personnelles de textes.'
+        ],
+        example: {
+          statement: 'La Liberté guidant le peuple représente la révolution de Juillet 1830. Pourquoi l’œuvre ne peut-elle pas être considérée comme un simple document photographique de l’événement ?',
+          calculation: 'On distingue les éléments historiques reconnaissables — barricade, drapeau tricolore, participants — de la figure allégorique qui personnifie la Liberté et de l’organisation construite de la scène.',
+          answer: 'Parce que Delacroix combine des références à un événement réel avec une allégorie et une composition artistique organisée. L’œuvre exprime une interprétation de la révolution plutôt qu’un relevé neutre de la réalité.'
+        },
+        exercise: {
+          question: 'Quelle différence essentielle existe entre le sujet de Scènes des massacres de Scio et celui de La Liberté guidant le peuple ?',
+          answer: 'La première insiste sur les souffrances de populations victimes d’un conflit, tandis que la seconde met en scène une insurrection et associe des acteurs historiques à une personnification allégorique de la Liberté.'
+        },
+        exercises: [
+          {
+            question: 'Quel texte inspire Dante et Virgile aux Enfers ?',
+            answer: 'La Divine Comédie de Dante.'
+          },
+          {
+            question: 'À quel événement historique La Liberté guidant le peuple fait-elle référence ?',
+            answer: 'À la révolution de Juillet 1830, appelée les Trois Glorieuses.'
+          },
+          {
+            question: 'En quelle année La Mort de Sardanapale est-elle peinte ?',
+            answer: 'En 1827. Elle est exposée au Salon de 1827-1828.'
+          }
+        ],
+        sources: [
+          { title: 'Musée national Eugène-Delacroix — Quelques repères chronologiques', url: 'https://application.musee-delacroix.fr/visiter-le-musee/c/0/i/70041629/quelques-reperes-chronologiques' },
+          { title: 'Musée du Louvre — Scènes des massacres de Scio, notice des collections', url: 'https://collections.louvre.fr/ark:/53355/cl010065870' },
+          { title: 'Musée du Louvre — Mort de Sardanapale, notice des collections', url: 'https://collections.louvre.fr/ark:/53355/cl010065757' },
+          { title: 'The Metropolitan Museum of Art — Romanticism', url: 'https://www.metmuseum.org/it/essays/romanticism' },
+          { title: 'National Gallery — Eugène Delacroix (1798-1863)', url: 'https://www.nationalgallery.org.uk/artists/eugene-delacroix' }
+        ]
+      }
+    },
+    {
+      id: 'voyage-orientalisme-delacroix',
+      title: 'Le voyage de 1832 et les œuvres inspirées du Maghreb',
+      field: 'Voyage artistique · Espagne, Maroc et Algérie · 1832',
+      summary: 'Étudier les effets du voyage de Delacroix en Afrique du Nord sur ses carnets, ses dessins, ses sujets et sa recherche de la couleur, en replaçant ces images dans leur contexte historique.',
+      lesson: {
+        sections: [
+          'En 1832, Delacroix accompagne une mission diplomatique française conduite auprès du sultan du Maroc. Le déplacement le mène en Espagne, au Maroc et à Alger. Ce voyage constitue une étape importante de sa carrière : il observe des paysages, des architectures, des vêtements, des objets et des scènes de la vie quotidienne qu’il consigne dans ses carnets et ses dessins. Le musée national Eugène-Delacroix présente ce voyage comme une expérience qui nourrit de nombreuses œuvres jusqu’à la fin de sa vie.',
+          'Les notes et les études réalisées pendant le voyage ne sont pas de simples souvenirs pittoresques. Delacroix s’intéresse aux formes, aux couleurs, aux matières, aux attitudes et aux effets de lumière. Les observations faites sur place lui fournissent un répertoire visuel qu’il réemploie ensuite dans son atelier. Il faut cependant distinguer les dessins pris pendant le voyage des tableaux achevés plus tard : une peinture inspirée d’un souvenir ou d’une étude n’est pas nécessairement la reproduction exacte d’une scène observée.',
+          'Les Femmes d’Alger dans leur appartement, daté de 1834, est l’une des œuvres majeures issues de cette expérience. Delacroix y représente un intérieur où plusieurs femmes sont réunies. Les étoffes, les accessoires, les attitudes et les rapports entre les couleurs occupent une place essentielle. Le tableau est conservé au musée du Louvre. Les études du Metropolitan Museum montrent que l’œuvre a été particulièrement remarquée pour sa matière picturale et les relations complexes entre les teintes.',
+          'Le terme « orientalisme » désigne un ensemble de représentations européennes de l’Orient, particulièrement présentes dans les arts et les lettres du XIXe siècle. Il ne décrit pas une réalité unique : il recouvre des images très diverses, produites dans des contextes historiques et politiques précis. Les œuvres de Delacroix doivent donc être étudiées à la fois pour leur intérêt pictural et pour le regard européen de leur époque. Elles ne donnent pas un accès transparent à l’ensemble des sociétés représentées et ne doivent pas être prises comme des descriptions générales de la vie au Maroc ou en Algérie.',
+          'Le voyage de 1832 ne transforme pas seulement les sujets de Delacroix. Il enrichit sa palette, son attention aux effets de lumière et sa manière de penser les relations entre les couleurs. Il continue à exploiter ces observations dans des peintures, des dessins et des études pendant plusieurs décennies. Une lecture rigoureuse consiste ainsi à distinguer trois niveaux : ce que l’artiste a effectivement observé et noté, ce qu’il a reconstruit dans l’atelier et ce que les historiens de l’art interprètent aujourd’hui à partir des œuvres et des archives.'
+        ],
+        example: {
+          statement: 'Une peinture réalisée en atelier en 1834 reprend des observations faites pendant un voyage en 1832. Pourquoi faut-il distinguer la date du voyage de celle du tableau ?',
+          calculation: '1834 - 1832 = 2. Deux années séparent les deux repères, mais la durée exacte du travail préparatoire ne peut pas être déduite de cette seule soustraction.',
+          answer: 'Le voyage correspond à une expérience d’observation et de collecte de motifs, tandis que la date du tableau correspond à la réalisation de l’œuvre achevée. Les deux étapes ne sont pas identiques.'
+        },
+        exercise: {
+          question: 'Pourquoi les œuvres orientalistes de Delacroix doivent-elles être étudiées en tenant compte de leur contexte historique ?',
+          answer: 'Parce qu’elles montrent des sociétés à travers le regard d’un artiste européen du XIXe siècle, dans un contexte marqué notamment par les relations politiques et coloniales entre l’Europe et l’Afrique du Nord. Elles sont des œuvres d’art et des constructions de représentation, pas des descriptions neutres de sociétés entières.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Delacroix effectue-t-il son voyage en Espagne et en Afrique du Nord ?',
+            answer: 'En 1832.'
+          },
+          {
+            question: 'Quelle œuvre célèbre inspirée de ce voyage est datée de 1834 ?',
+            answer: 'Les Femmes d’Alger dans leur appartement.'
+          },
+          {
+            question: 'Pourquoi un tableau inspiré d’un voyage n’est-il pas nécessairement un témoignage documentaire exact ?',
+            answer: 'Parce que l’artiste sélectionne, transforme et réorganise ses souvenirs, ses dessins et ses observations au moment de composer l’œuvre.'
+          }
+        ],
+        sources: [
+          { title: 'Musée national Eugène-Delacroix — Quelques repères chronologiques', url: 'https://application.musee-delacroix.fr/visiter-le-musee/c/0/i/70041629/quelques-reperes-chronologiques' },
+          { title: 'The Metropolitan Museum of Art — Delacroix, exposition et voyage de 1832', url: 'https://www.metmuseum.org/press-releases/delacroix-2018-exhibitions' },
+          { title: 'The Metropolitan Museum of Art — Catalogue Delacroix, notice des Femmes d’Alger', url: 'https://resources.metmuseum.org/resources/metpublications/pdf/Delacroix.pdf#page=303' },
+          { title: 'Musée national Eugène-Delacroix — Présentation du musée et des collections', url: 'https://application.musee-delacroix.fr/visiter-le-musee/i/70041053/presentation-du-musee-delacroix' }
+        ]
+      }
+    },
+    {
+      id: 'decors-heritage-delacroix',
+      title: 'Les décors monumentaux, les dernières années et l’héritage artistique',
+      field: 'Peinture monumentale · Commandes publiques · 1833-1863 et postérité',
+      summary: 'Découvrir les grands chantiers décoratifs de Delacroix, son travail à Saint-Sulpice, ses dernières années et l’influence durable de sa peinture.',
+      lesson: {
+        sections: [
+          'À partir de 1833, Delacroix reçoit des commandes importantes pour décorer des bâtiments publics. Il travaille notamment au Palais Bourbon, à la bibliothèque du Palais du Luxembourg et à l’église Saint-Sulpice. Ces chantiers exigent de penser la peinture à grande échelle, en relation avec l’architecture et avec la place du spectateur. Ils l’amènent à concevoir des ensembles décoratifs dans lesquels les figures, les scènes et les couleurs doivent fonctionner à distance comme dans le détail.',
+          'La décoration de la bibliothèque du Palais Bourbon fait partie de ses grands travaux officiels. Delacroix y développe un programme de peinture lié aux grandes figures et aux domaines de la civilisation. Ces décors montrent qu’il ne se limite pas aux tableaux de chevalet destinés au Salon. La peinture monumentale lui permet de réunir composition, narration, symboles et architecture dans un projet d’ensemble.',
+          'À l’église Saint-Sulpice, Delacroix réalise la décoration de la chapelle des Saints-Anges. Le chantier, commencé en 1849 et achevé en 1861, comprend notamment Jacob luttant avec l’ange, Héliodore chassé du Temple et Saint Michel terrassant le démon. Ces compositions religieuses mobilisent des sujets bibliques et une mise en scène dramatique. Elles témoignent de la continuité de son intérêt pour les corps en mouvement, les oppositions lumineuses et les scènes à forte intensité visuelle.',
+          'Dans ses dernières années, Delacroix continue à travailler malgré une santé fragile. Il s’installe rue de Furstemberg en 1857, dans un appartement associé à un atelier donnant sur un jardin. Le lieu conserve aujourd’hui des traces matérielles de son activité et permet de comprendre les conditions concrètes de son travail. Il meurt le 13 août 1863. Le musée national Eugène-Delacroix ouvre en 1932 dans l’appartement et l’atelier où il a vécu durant les dernières années de sa vie.',
+          'L’héritage de Delacroix est important pour l’histoire de la peinture moderne. Son intérêt pour les relations entre les couleurs, la liberté de la touche, l’expressivité du mouvement et la capacité de la peinture à transmettre une sensation a été étudié par de nombreux artistes et historiens. Il est souvent considéré comme une référence pour des peintres postérieurs, notamment dans les débats sur la couleur et la peinture expressive. Il faut toutefois éviter de présenter l’histoire de l’art comme une chaîne d’influences automatiques : chaque artiste postérieur sélectionne et transforme certains aspects de son œuvre.',
+          'Delacroix laisse une production très variée : peintures d’histoire, scènes littéraires, portraits, paysages, dessins, aquarelles, lithographies et décors monumentaux. Cette diversité explique pourquoi il ne peut être résumé à La Liberté guidant le peuple. Son importance tient autant à ses œuvres les plus célèbres qu’à la cohérence de ses recherches sur la couleur, la composition, le récit et les possibilités expressives de la peinture.'
+        ],
+        example: {
+          statement: 'Le décor de la chapelle des Saints-Anges à Saint-Sulpice est commencé en 1849 et achevé en 1861. Combien d’années séparent ces deux dates ?',
+          calculation: '1861 - 1849 = 12.',
+          answer: 'Les deux dates sont séparées de 12 ans. Ce calcul donne l’écart entre les années indiquées et non le nombre exact de jours de travail consacrés au chantier.'
+        },
+        exercise: {
+          question: 'En quoi les commandes monumentales modifient-elles les conditions de travail de Delacroix par rapport à un tableau de chevalet ?',
+          answer: 'Elles l’obligent à concevoir des compositions de grande dimension en relation avec l’architecture, la distance de vision et la circulation du spectateur, souvent dans le cadre d’un programme décoratif global.'
+        },
+        exercises: [
+          {
+            question: 'À partir de quelle année Delacroix reçoit-il des commandes importantes de décors publics ?',
+            answer: 'À partir de 1833.'
+          },
+          {
+            question: 'Quelle chapelle de Paris Delacroix décore-t-il entre 1849 et 1861 ?',
+            answer: 'La chapelle des Saints-Anges de l’église Saint-Sulpice.'
+          },
+          {
+            question: 'En quelle année le musée national Eugène-Delacroix ouvre-t-il au public ?',
+            answer: 'En 1932.'
+          }
+        ],
+        sources: [
+          { title: 'Musée national Eugène-Delacroix — Quelques repères chronologiques', url: 'https://application.musee-delacroix.fr/visiter-le-musee/c/0/i/70041629/quelques-reperes-chronologiques' },
+          { title: 'Musée national Eugène-Delacroix — Présentation du musée', url: 'https://application.musee-delacroix.fr/visiter-le-musee/i/70041053/presentation-du-musee-delacroix' },
+          { title: 'National Gallery — Eugène Delacroix (1798-1863)', url: 'https://www.nationalgallery.org.uk/artists/eugene-delacroix' },
+          { title: 'The Metropolitan Museum of Art — A Close Reappraisal for Delacroix', url: 'https://www.metmuseum.org/perspectives/delacroix-close-reappraisal' }
+        ]
+      }
+    }
+  ]
+},
+
+{
+  id: 'peinture-manet',
+  sortYear: 1832,
+  title: 'Édouard Manet : la représentation de la société contemporaine',
+  note: 'Six chapitres consacrés à Édouard Manet (1832-1883), à sa biographie, à sa formation artistique, à la représentation de la société moderne, à ses innovations picturales, à ses œuvres majeures et à son héritage dans l’histoire de l’art. Une attention particulière est portée au Paris du XIXe siècle, aux transformations de la vie urbaine, aux loisirs, aux portraits et aux débats artistiques. Manet est un précurseur de la modernité picturale, mais il ne participe pas aux expositions impressionnistes officielles.',
+  chapters: [
+    {
+      id: 'biographie-manet',
+      title: 'Biographie : enfance, formation artistique, vie personnelle et carrière',
+      field: 'Histoire de l’art · France · 1832-1883',
+      summary: 'Découvrir la vie d’Édouard Manet, son milieu familial, sa formation auprès de Thomas Couture, ses relations artistiques et les grandes étapes de sa carrière jusqu’à sa mort en 1883.',
+      lesson: {
+        sections: [
+          'Édouard Manet naît le 23 janvier 1832 à Paris, dans une famille bourgeoise. Son père, Auguste Manet, exerce des fonctions importantes dans l’administration de la Justice. Sa mère, Eugénie-Désirée Fournier, appartient également à un milieu familial cultivé. Manet grandit donc dans un environnement relativement privilégié, éloigné des conditions matérielles de nombreux artistes de son époque. Son éducation ne le destine pas initialement à devenir peintre : sa famille envisage pour lui une carrière plus conventionnelle, notamment dans la marine ou l’administration.',
+          'Adolescent, Manet souhaite entrer dans la marine. Il tente à deux reprises le concours d’admission à l’École navale, sans succès. Il effectue ensuite un voyage au Brésil en 1848-1849 à bord d’un navire-école. Cette expérience maritime lui permet de découvrir d’autres paysages et de réaliser des dessins. À son retour, ses parents acceptent finalement qu’il poursuive une carrière artistique. Cet épisode marque une orientation décisive de son existence : il abandonne progressivement les ambitions professionnelles imaginées pour lui par sa famille afin de se consacrer à la peinture.',
+          'En 1850, Manet entre dans l’atelier de Thomas Couture, peintre reconnu et représentant de l’enseignement académique. Il y reste jusqu’en 1856. Cette formation lui permet d’étudier le dessin, la composition, la figure humaine et les méthodes traditionnelles de la peinture. Parallèlement, il travaille au Louvre, où il copie des œuvres de maîtres anciens. Il admire notamment les peintres espagnols Diego Velázquez et Francisco de Goya, ainsi que les grands maîtres italiens et flamands. Ces références deviennent importantes dans la construction de son langage pictural.',
+          'Après avoir quitté l’atelier de Couture, Manet voyage en Europe et approfondit son étude des collections artistiques. Il développe progressivement une peinture personnelle qui associe l’héritage des anciens maîtres à des sujets contemporains. Ses premières présentations au Salon officiel rencontrent des succès inégaux. En 1861, Le Chanteur espagnol obtient une mention honorable. Cependant, les années suivantes sont marquées par des refus et des controverses. En 1863, Le Déjeuner sur l’herbe est présenté au Salon des refusés, puis Olympia provoque une vive réaction lors du Salon de 1865.',
+          'La vie personnelle de Manet est notamment liée à Suzanne Leenhoff, pianiste néerlandaise qui donne des leçons de musique aux membres de sa famille. Ils se marient en 1863. Manet entretient également des relations avec de nombreux artistes, écrivains et critiques, parmi lesquels Charles Baudelaire, Émile Zola, Edgar Degas et Berthe Morisot. Ces rencontres participent à son insertion dans les milieux intellectuels et artistiques parisiens. Il conserve toutefois une ambition personnelle : être reconnu par les institutions artistiques officielles, en particulier le Salon.',
+          'À partir de la fin des années 1870, sa santé se détériore progressivement. Malgré ses difficultés physiques, il poursuit son activité artistique et réalise notamment Un bar aux Folies-Bergère, achevé en 1882 et présenté au Salon de cette même année. Le 20 avril 1883, il subit une amputation de la jambe gauche. Il meurt à Paris le 30 avril 1883, à l’âge de 51 ans. Son parcours est celui d’un artiste qui a profondément renouvelé la peinture française sans avoir fondé lui-même un mouvement artistique organisé.'
+        ],
+        example: {
+          statement: 'Manet naît en 1832 et meurt en 1883. Quel âge a-t-il au moment de sa mort ?',
+          calculation: '1883 - 1832 = 51. Il faut vérifier les dates exactes : sa naissance a lieu le 23 janvier et son décès le 30 avril.',
+          answer: 'Édouard Manet meurt à 51 ans. Les deux dates complètes confirment qu’il avait déjà célébré son anniversaire en 1883.'
+        },
+        exercise: {
+          question: 'Pourquoi la formation de Manet auprès de Thomas Couture est-elle importante pour comprendre son évolution artistique ?',
+          answer: 'Elle lui apporte une formation académique solide et une connaissance des conventions picturales traditionnelles. Manet peut ensuite transformer ces acquis en développant une peinture plus libre dans le traitement des sujets, des couleurs et des surfaces.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Édouard Manet naît-il et dans quelle ville ?',
+            answer: 'Il naît le 23 janvier 1832 à Paris.'
+          },
+          {
+            question: 'Quel peintre dirige l’atelier dans lequel Manet se forme entre 1850 et 1856 ?',
+            answer: 'Thomas Couture.'
+          },
+          {
+            question: 'Pourquoi Manet ne doit-il pas être présenté comme un participant aux expositions impressionnistes officielles ?',
+            answer: 'Parce qu’il n’a participé à aucune des expositions impressionnistes organisées à partir de 1874. Il a entretenu des relations étroites avec les impressionnistes, mais a continué à privilégier le Salon officiel.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Édouard Manet (1832–1883)', url: 'https://www.metmuseum.org/fr/essays/edouard-manet-1832-1883' },
+          { title: 'Musée d’Orsay — Édouard Manet, répertoire des artistes', url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/edouard-manet-17551' },
+          { title: 'National Gallery of Art — Édouard Manet', url: 'https://www.nga.gov/artists/1506-edouard-manet' },
+          { title: 'Guggenheim — Édouard Manet', url: 'https://www.guggenheim.org/artwork/artist/edouard-manet' }
+        ]
+      }
+    },
+    {
+      id: 'societe-manet',
+      title: 'La société contemporaine : Paris, la bourgeoisie et la vie moderne',
+      field: 'Histoire de l’art · Société française · Second Empire et début de la Troisième République',
+      summary: 'Comprendre comment Manet renouvelle les sujets de la peinture en représentant les individus, les lieux, les loisirs et les transformations de la société française du XIXe siècle.',
+      lesson: {
+        sections: [
+          'Au XIXe siècle, la société française connaît de profondes transformations économiques, politiques et culturelles. Le Second Empire, dirigé par Napoléon III entre 1852 et 1870, correspond à une période de développement industriel, d’expansion des transports et de transformation des grandes villes. Paris connaît notamment d’importants travaux d’urbanisme conduits sous l’autorité du préfet Georges-Eugène Haussmann. Les boulevards, les gares, les nouveaux espaces commerciaux et les lieux de divertissement modifient progressivement les habitudes de la population. Ces transformations constituent un contexte essentiel pour comprendre les sujets de la peinture moderne.',
+          'Manet choisit fréquemment des sujets issus de son environnement contemporain. Il représente des hommes et des femmes de son époque, des artistes, des musiciens, des personnages élégants, des travailleurs et des lieux de sociabilité. Il ne cherche pas systématiquement à raconter un événement historique ou religieux. Il accorde au contraire une importance nouvelle à des situations ordinaires qui deviennent dignes d’une grande peinture. Cette orientation participe au renouvellement des sujets artistiques et contribue à faire entrer la vie moderne dans les collections et les expositions officielles.',
+          'La bourgeoisie occupe une place importante dans son univers pictural. Manet représente des individus appartenant à des milieux sociaux variés, notamment dans des portraits et des scènes d’intérieur. Ses personnages apparaissent souvent dans des situations familières : lecture, conversation, promenade ou activité de loisir. Ces représentations permettent d’observer les vêtements, les attitudes, les accessoires et les signes matériels de la société urbaine. Elles témoignent aussi de la place croissante accordée à l’individu et à son apparence dans la culture visuelle du XIXe siècle.',
+          'Les lieux de divertissement constituent un autre aspect important de la modernité. Les cafés, les concerts, les théâtres, les spectacles et les établissements de loisirs attirent une population urbaine diversifiée. Dans Un bar aux Folies-Bergère, peint en 1882, Manet représente un établissement parisien consacré au divertissement. La serveuse se trouve derrière un comptoir tandis qu’un miroir reflète la foule et l’espace de l’établissement. Le tableau ne montre donc pas seulement un lieu de consommation : il propose également une réflexion sur la solitude, les relations sociales et l’expérience de la foule moderne.',
+          'Les transformations des transports inspirent également l’artiste. Le Chemin de fer, peint en 1873, montre une femme assise devant une grille et une jeune fille observant la fumée d’un train. Le chemin de fer appartient aux grandes nouveautés techniques du XIXe siècle et transforme les déplacements, les échanges et la perception des distances. Manet ne construit pas une scène héroïque autour de cette innovation : il représente plutôt une situation quotidienne dans laquelle la modernité technique apparaît en arrière-plan. L’œuvre associe ainsi la présence humaine à un environnement profondément transformé.',
+          'La représentation de la société contemporaine chez Manet ne doit cependant pas être interprétée comme un programme politique uniforme. Ses tableaux ne dénoncent pas systématiquement les inégalités ou les transformations sociales. Certains présentent des situations ambiguës, des personnages silencieux ou des scènes dont le sens reste volontairement ouvert. Leur importance réside notamment dans la manière dont ils rendent visibles les expériences de la vie moderne sans imposer nécessairement une interprétation morale unique.'
+        ],
+        example: {
+          statement: 'Dans Le Chemin de fer, Manet représente une femme et une jeune fille devant une grille, avec la présence d’un train à l’arrière-plan. Quels éléments permettent de rattacher cette œuvre à la modernité du XIXe siècle ?',
+          calculation: 'On distingue les éléments représentés : personnages contemporains, infrastructure ferroviaire, fumée du train et environnement urbain.',
+          answer: 'La présence du chemin de fer renvoie au développement des transports modernes. Les personnages sont intégrés dans une scène de la vie quotidienne plutôt que dans un récit historique ou mythologique.'
+        },
+        exercise: {
+          question: 'Pourquoi la représentation des cafés, des gares et des lieux de divertissement constitue-t-elle une nouveauté importante dans la peinture de Manet ?',
+          answer: 'Parce qu’elle accorde une place centrale aux expériences ordinaires de la société contemporaine. Des lieux jusque-là peu représentés dans la grande peinture deviennent des sujets artistiques importants.'
+        },
+        exercises: [
+          {
+            question: 'Quel régime politique français correspond à une grande partie de la carrière de Manet ?',
+            answer: 'Le Second Empire, de 1852 à 1870.'
+          },
+          {
+            question: 'Quelle œuvre de Manet représente un établissement de divertissement parisien ?',
+            answer: 'Un bar aux Folies-Bergère, peint en 1882.'
+          },
+          {
+            question: 'Quel progrès technique est représenté dans Le Chemin de fer ?',
+            answer: 'Le développement du transport ferroviaire.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Édouard Manet (1832–1883)', url: 'https://www.metmuseum.org/fr/essays/edouard-manet-1832-1883' },
+          { title: 'The Courtauld — A Bar at the Folies-Bergère', url: 'https://courtauld.ac.uk/highlights/a-bar-at-the-folies-bergere/' },
+          { title: 'National Gallery of Art — The Railway, 1873', url: 'https://www.nga.gov/artworks/43624-railway' },
+          { title: 'Grand Palais — Édouard Manet', url: 'https://www.grandpalais.fr/en/node/944' }
+        ]
+      }
+    },
+    {
+      id: 'technique-manet',
+      title: 'La technique picturale : couleurs, lumière, touche et composition',
+      field: 'Peinture · Technique artistique · Réalisme et modernité picturale',
+      summary: 'Étudier les particularités de la peinture de Manet : aplats, contrastes, touche visible, rapports entre lumière et ombre, simplification des volumes et dialogue avec les maîtres anciens.',
+      lesson: {
+        sections: [
+          'La peinture de Manet se distingue par une manière particulière de traiter les surfaces et les couleurs. Contrairement à certaines pratiques académiques qui privilégient les transitions progressives entre les valeurs et les contours soigneusement fondus, Manet utilise fréquemment des contrastes plus directs. Les zones lumineuses et les zones sombres peuvent être juxtaposées sans dégradés très progressifs. Cette approche donne aux tableaux une présence visuelle forte et contribue à leur apparente simplicité, qui résulte pourtant de choix picturaux élaborés.',
+          'La touche de Manet est souvent visible. Les coups de pinceau ne sont pas toujours dissimulés sous une surface parfaitement lisse. Certaines parties sont construites par des touches relativement larges, tandis que d’autres comportent des détails plus précis. Cette variation permet de hiérarchiser les éléments de la composition. Il peut ainsi rendre un visage ou un objet avec une certaine précision tout en laissant un arrière-plan plus libre. La peinture ne cherche donc pas nécessairement à donner l’illusion uniforme d’une réalité parfaitement reproduite.',
+          'La couleur joue un rôle essentiel dans l’organisation de ses tableaux. Manet utilise notamment des oppositions entre les tons clairs et les tons foncés, ainsi que des associations de couleurs qui structurent la surface. Le noir occupe une place particulièrement importante dans plusieurs œuvres, notamment dans les vêtements, les arrière-plans et les contrastes de composition. Il ne doit pas être considéré comme une simple absence de couleur : chez Manet, les noirs peuvent devenir des éléments plastiques majeurs qui renforcent la présence des figures et l’équilibre général du tableau.',
+          'Les relations entre lumière et ombre sont souvent traitées de manière directe. Manet peut réduire les transitions tonales et accentuer les différences entre les surfaces éclairées et les parties sombres. Dans Le Déjeuner sur l’herbe, le contraste entre les figures et le décor végétal participe à l’impression de discontinuité de l’espace. Le Musée d’Orsay souligne que la peinture a été critiquée pour ses contrastes jugés brutaux et pour sa manière de voir par taches. Cette approche remet en question certaines conventions de la représentation académique.',
+          'La composition de Manet peut paraître simple, mais elle repose sur une organisation précise des figures, des lignes et des surfaces. Les personnages sont parfois placés frontalement, avec peu d’effets de profondeur traditionnelle. Les arrière-plans peuvent sembler comprimés ou partiellement aplatis. Dans Olympia, la figure principale occupe une place dominante et son regard établit un rapport direct avec le spectateur. Dans Le Chemin de fer, les barreaux de la grille organisent fortement l’espace et séparent les différents plans.',
+          'Manet entretient également un dialogue constant avec les peintres anciens. Il reprend des modèles iconographiques issus de Titien, de Raphaël, de Velázquez et de Goya, mais il les transforme en les confrontant à des sujets contemporains. Cette démarche explique pourquoi ses œuvres ne constituent pas une rupture totale avec le passé. Sa modernité repose plutôt sur une réinterprétation de la tradition, une nouvelle manière de construire l’image et une attention particulière aux apparences de son époque.'
+        ],
+        example: {
+          statement: 'Dans un tableau, un peintre place une figure vêtue de noir devant un arrière-plan clair. Quel effet cette opposition peut-elle produire ?',
+          calculation: 'On compare les valeurs lumineuses des deux surfaces : une zone sombre se distingue nettement d’une zone claire lorsque leurs valeurs sont suffisamment éloignées.',
+          answer: 'Le contraste renforce la visibilité de la figure et peut attirer le regard vers elle. Chez Manet, ce type d’opposition participe souvent à l’organisation de la composition.'
+        },
+        exercise: {
+          question: 'En quoi la touche visible et les contrastes directs de Manet contribuent-ils au renouvellement de la peinture ?',
+          answer: 'Ils rendent perceptible la construction matérielle du tableau, réduisent parfois l’illusion de profondeur traditionnelle et donnent une importance nouvelle aux surfaces colorées.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi le noir occupe-t-il une place importante dans la peinture de Manet ?',
+            answer: 'Parce qu’il constitue une valeur et une couleur structurantes, capables de renforcer les contrastes et d’organiser les surfaces picturales.'
+          },
+          {
+            question: 'Que signifie l’expression « voir par taches » dans le contexte de la peinture de Manet ?',
+            answer: 'Elle désigne une manière de construire l’image par des zones de couleur et de valeur visuellement distinctes plutôt que par des contours et des dégradés entièrement fondus.'
+          },
+          {
+            question: 'Manet abandonne-t-il complètement les références aux maîtres anciens ?',
+            answer: 'Non. Il reprend et transforme leurs compositions et leurs motifs pour les adapter à des sujets et à une sensibilité modernes.'
+          }
+        ],
+        sources: [
+          { title: 'Musée d’Orsay — Le Déjeuner sur l’herbe', url: 'https://www.musee-orsay.fr/fr/oeuvres/le-dejeuner-sur-lherbe-904' },
+          { title: 'Musée d’Orsay — Olympia', url: 'https://www.musee-orsay.fr/fr/oeuvres/olympia-712' },
+          { title: 'National Gallery of Art — Édouard Manet', url: 'https://www.nga.gov/artworks/provenance/1506-edouard-manet' },
+          { title: 'The Metropolitan Museum of Art — Édouard Manet (1832–1883)', url: 'https://www.metmuseum.org/fr/essays/edouard-manet-1832-1883' }
+        ]
+      }
+    },
+    {
+      id: 'oeuvres-manet',
+      title: 'Les œuvres majeures : Le Déjeuner sur l’herbe, Olympia et les grands tableaux',
+      field: 'Histoire de l’art · Peinture moderne · Œuvres majeures de 1860 à 1883',
+      summary: 'Analyser les œuvres les plus importantes de Manet, leurs sujets, leurs références artistiques, leur réception critique et leur place dans le renouvellement de la peinture du XIXe siècle.',
+      lesson: {
+        sections: [
+          'Le Déjeuner sur l’herbe, peint en 1863, constitue l’une des œuvres les plus célèbres de Manet. Le tableau représente deux hommes habillés accompagnés d’une femme nue dans un paysage. Une autre femme apparaît à l’arrière-plan près de l’eau. La scène ne possède pas de justification mythologique ou allégorique clairement identifiable qui expliquerait traditionnellement la nudité féminine. Cette situation contemporaine, associée à une manière de peindre jugée inhabituelle, provoque de nombreuses réactions. Refusée par le jury du Salon de 1863, l’œuvre est présentée au Salon des refusés sous le titre Le Bain.',
+          'La composition du Déjeuner sur l’herbe dialogue avec l’histoire de l’art. Manet s’inspire notamment du Concert champêtre, alors attribué à Giorgione et aujourd’hui généralement associé à Titien, ainsi que d’une gravure reprenant une composition de Raphaël. Il reprend donc des références anciennes tout en les transformant. Les personnages contemporains et l’absence de justification mythologique modifient profondément le sens du sujet. Le Musée d’Orsay souligne également que les contrastes entre lumière et ombre, ainsi que le traitement de l’espace, ont participé au scandale suscité par le tableau.',
+          'Olympia, peinte en 1863 et présentée au Salon de 1865, provoque une réaction encore plus violente. Le tableau représente une femme nue allongée sur un lit, accompagnée d’une servante portant un bouquet de fleurs. Le personnage principal regarde directement le spectateur. Manet reprend certains éléments de la tradition du nu féminin, notamment la Vénus d’Urbin de Titien, mais transforme la figure idéalisée en une femme contemporaine identifiable comme une courtisane. Cette représentation frontale et directe remet en question les conventions du nu académique. Le scandale tient autant au sujet qu’à la manière de peindre.',
+          'Le Fifre, réalisé en 1866, constitue une autre œuvre importante. Manet y représente un jeune musicien en uniforme devant un fond presque entièrement neutre. Le personnage semble isolé dans l’espace, sans décor détaillé ni profondeur traditionnelle fortement marquée. L’attention se concentre sur la silhouette, les contrastes de couleurs et la présence du personnage. Cette œuvre illustre la capacité de Manet à simplifier la composition tout en donnant une grande force visuelle à la figure humaine.',
+          'Le Balcon, peint vers 1868-1869, représente plusieurs personnages installés derrière une balustrade. Berthe Morisot, peintre et amie de Manet, figure parmi les modèles de cette composition. Le tableau associe les figures à un espace intérieur et extérieur dont la profondeur reste volontairement limitée. Les vêtements, les attitudes et les regards ne produisent pas nécessairement un récit unique. La scène donne plutôt à voir des individus réunis dans un même espace sans que leurs relations soient totalement explicitées.',
+          'L’Exécution de Maximilien constitue un autre exemple de l’intérêt de Manet pour les événements contemporains. L’artiste réalise plusieurs versions et études consacrées à l’exécution de l’empereur Maximilien du Mexique en 1867. Le tableau principal est peint entre 1867 et 1869. Manet s’inspire de l’événement historique, mais sa représentation ne constitue pas un reportage réalisé sur place. L’œuvre témoigne de son intérêt pour l’actualité politique et pour la manière dont la peinture peut traiter un événement récent.',
+          'Enfin, Un bar aux Folies-Bergère, achevé en 1882, est considéré comme le dernier grand tableau de Manet. Une serveuse se tient derrière un comptoir chargé de bouteilles et d’objets. Derrière elle, un grand miroir reflète la salle et ses visiteurs. Le reflet du personnage masculin et la disposition de certains éléments créent des ambiguïtés spatiales. La perspective ne correspond pas entièrement à une représentation géométrique conventionnelle. Le tableau transforme ainsi une scène de divertissement en une composition complexe sur le regard, la foule, les échanges et l’expérience de la vie moderne.'
+        ],
+        example: {
+          statement: 'Le Déjeuner sur l’herbe est peint en 1863 et présenté au Salon des refusés la même année. Pourquoi cette œuvre est-elle considérée comme une rupture importante dans l’histoire de la peinture ?',
+          calculation: 'On compare trois éléments : le sujet contemporain, les références aux maîtres anciens et le traitement pictural non conforme à plusieurs conventions académiques.',
+          answer: 'L’œuvre reprend des modèles anciens, mais transforme leur sens en représentant une femme nue dans un contexte contemporain sans justification mythologique. Son traitement de l’espace, de la lumière et des figures remet également en question les conventions artistiques de l’époque.'
+        },
+        exercise: {
+          question: 'Quelle différence fondamentale existe entre le nu traditionnel idéalisé et la représentation d’Olympia par Manet ?',
+          answer: 'Olympia est représentée comme une femme contemporaine, avec une présence directe et un regard adressé au spectateur. Elle ne se présente pas comme une déesse ou une figure mythologique destinée à justifier sa nudité.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Le Déjeuner sur l’herbe est-il présenté au Salon des refusés ?',
+            answer: 'En 1863, sous le titre Le Bain.'
+          },
+          {
+            question: 'Quelle œuvre ancienne constitue une référence majeure pour Olympia ?',
+            answer: 'La Vénus d’Urbin de Titien.'
+          },
+          {
+            question: 'Quelle est la dernière grande peinture de Manet, achevée en 1882 ?',
+            answer: 'Un bar aux Folies-Bergère.'
+          }
+        ],
+        sources: [
+          { title: 'Musée d’Orsay — Le Déjeuner sur l’herbe', url: 'https://www.musee-orsay.fr/fr/oeuvres/le-dejeuner-sur-lherbe-904' },
+          { title: 'Musée d’Orsay — Olympia', url: 'https://www.musee-orsay.fr/fr/oeuvres/olympia-712' },
+          { title: 'The Metropolitan Museum of Art — Édouard Manet (1832–1883)', url: 'https://www.metmuseum.org/fr/essays/edouard-manet-1832-1883' },
+          { title: 'The Courtauld — A Bar at the Folies-Bergère', url: 'https://courtauld.ac.uk/highlights/a-bar-at-the-folies-bergere/' },
+          { title: 'National Gallery of Art — Édouard Manet', url: 'https://www.nga.gov/artists/1506-edouard-manet' }
+        ]
+      }
+    },
+    {
+      id: 'vie-urbaine-manet',
+      title: 'Paris moderne : portraits, cafés, spectacles, loisirs et scènes quotidiennes',
+      field: 'Peinture · Vie urbaine · Société parisienne du XIXe siècle',
+      summary: 'Étudier la manière dont Manet représente les individus et les nouveaux espaces de sociabilité : cafés, concerts, rues, transports, spectacles et loisirs urbains.',
+      lesson: {
+        sections: [
+          'La ville moderne constitue un sujet majeur de la peinture de Manet. Paris est alors un centre culturel et économique en pleine transformation. Les boulevards, les cafés, les lieux de spectacle et les gares deviennent des espaces importants de la vie sociale. L’artiste observe les individus dans ces environnements et représente des situations qui ne correspondent pas nécessairement aux grands récits historiques de la peinture traditionnelle. Il s’intéresse aux apparences, aux attitudes, aux vêtements et aux relations entre les personnages.',
+          'Les portraits occupent une place essentielle dans sa production. Manet représente des membres de sa famille, des amis, des artistes, des écrivains et des personnalités de son époque. Le Portrait d’Émile Zola, réalisé en 1868, est particulièrement important. Zola défend publiquement Manet contre les critiques qui attaquent ses œuvres. Le portrait montre l’écrivain dans son environnement de travail, entouré de références culturelles et artistiques. Il témoigne de la proximité entre les deux hommes et de l’importance des relations entre peintres, écrivains et critiques dans la vie artistique du XIXe siècle.',
+          'Les cafés et les lieux de consommation sont également des espaces privilégiés pour observer la société moderne. Dans ses représentations de cafés-concerts et de scènes de divertissement, Manet s’intéresse aux comportements des spectateurs, aux musiciens et aux employés. Ces lieux réunissent des individus appartenant à des milieux différents. Ils permettent d’observer les nouvelles formes de sociabilité urbaine et les transformations des loisirs. L’artiste ne construit pas nécessairement un récit complet : il sélectionne une situation et laisse parfois le spectateur interpréter les relations entre les personnages.',
+          'Les scènes de loisirs en plein air montrent une autre dimension de la modernité. Dans des œuvres comme Argenteuil, peinte en 1874, Manet représente des personnages associés aux activités de détente au bord de l’eau. Il s’intéresse aux vêtements, aux bateaux, aux reflets et à l’environnement naturel transformé par les pratiques de loisirs. Il partage certains sujets avec les peintres impressionnistes, notamment Claude Monet, mais conserve une manière personnelle d’organiser la composition et de travailler la peinture.',
+          'Le Chemin de fer, peint en 1873, illustre l’intérêt de Manet pour les espaces de circulation et les nouvelles infrastructures. Une jeune femme assise tient un livre et un petit chien, tandis qu’une fillette observe les voies ferrées à travers une grille. La fumée du train occupe une grande partie de l’arrière-plan. Le tableau ne représente pas une scène spectaculaire : il montre une situation ordinaire associée à un environnement technique nouveau. La grille devient un élément majeur de la composition, séparant le spectateur de ce qui se déroule derrière elle.',
+          'Dans Un bar aux Folies-Bergère, Manet atteint une forme particulièrement complexe de représentation de la vie urbaine. La serveuse est isolée malgré la foule reflétée dans le miroir. Son regard ne permet pas de déterminer avec certitude ce qu’elle pense ou ressent. Le reflet du client et la disposition des bouteilles créent une relation spatiale ambiguë entre le personnage, le spectateur et l’espace du café-concert. La peinture ne se contente donc pas de montrer un lieu : elle interroge la manière dont les individus existent dans un monde urbain rempli de regards, de marchandises et de relations sociales.',
+          'Les femmes occupent une place importante dans cette représentation de la société moderne. Manet montre des femmes dans des situations variées : portraits, loisirs, spectacles, intérieurs et scènes de travail. Ces images doivent être étudiées dans le contexte social du XIXe siècle, marqué par des rapports de genre et des conventions de représentation particulières. Les personnages féminins ne possèdent pas tous le même statut ni la même fonction dans les tableaux. Il est donc nécessaire d’analyser chaque œuvre précisément, sans leur attribuer une signification sociale unique.'
+        ],
+        example: {
+          statement: 'Dans Un bar aux Folies-Bergère, une serveuse se trouve au premier plan devant un miroir qui reflète la foule. Quels éléments permettent de comprendre que le tableau représente la société urbaine moderne ?',
+          calculation: 'On identifie les éléments du décor : comptoir commercial, bouteilles, établissement de divertissement, clientèle et miroir reflétant la foule.',
+          answer: 'L’œuvre réunit des éléments caractéristiques des loisirs et de la consommation dans le Paris moderne. Le miroir permet également de représenter les relations entre l’individu et l’espace social.'
+        },
+        exercise: {
+          question: 'Pourquoi les scènes de cafés et de spectacles sont-elles importantes dans l’œuvre de Manet ?',
+          answer: 'Elles permettent de représenter les nouveaux espaces de sociabilité et les comportements de la société urbaine. Elles donnent à la vie quotidienne une place importante dans la peinture.'
+        },
+        exercises: [
+          {
+            question: 'Quel écrivain Manet représente-t-il dans un portrait célèbre réalisé en 1868 ?',
+            answer: 'Émile Zola.'
+          },
+          {
+            question: 'Quelle œuvre représente une femme et une fillette devant une grille, avec un train à l’arrière-plan ?',
+            answer: 'Le Chemin de fer, peint en 1873.'
+          },
+          {
+            question: 'Quel procédé visuel joue un rôle essentiel dans Un bar aux Folies-Bergère ?',
+            answer: 'Le miroir, qui reflète la foule et crée une organisation spatiale complexe.'
+          }
+        ],
+        sources: [
+          { title: 'National Gallery of Art — The Railway, 1873', url: 'https://www.nga.gov/artworks/43624-railway' },
+          { title: 'The Courtauld — A Bar at the Folies-Bergère', url: 'https://courtauld.ac.uk/highlights/a-bar-at-the-folies-bergere/' },
+          { title: 'The Metropolitan Museum of Art — Édouard Manet (1832–1883)', url: 'https://www.metmuseum.org/fr/essays/edouard-manet-1832-1883' },
+          { title: 'Musée d’Orsay — Édouard Manet, répertoire des artistes', url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/edouard-manet-17551' }
+        ]
+      }
+    },
+    {
+      id: 'heritage-manet',
+      title: 'Dernières années, reconnaissance et héritage dans l’histoire de l’art moderne',
+      field: 'Histoire de l’art · Peinture moderne · 1870-1883 et postérité',
+      summary: 'Comprendre les dernières années de Manet, ses relations avec les impressionnistes, son attachement au Salon officiel et son influence durable sur l’évolution de la peinture moderne.',
+      lesson: {
+        sections: [
+          'Durant les années 1870, Manet poursuit ses recherches sur la représentation de la vie contemporaine. Il travaille notamment à Argenteuil en 1874, où il peint des scènes associées aux loisirs et aux paysages de la région parisienne. Il rencontre et fréquente plusieurs artistes impressionnistes, dont Claude Monet, Edgar Degas, Pierre-Auguste Renoir et Camille Pissarro. Ces relations favorisent les échanges artistiques et les discussions sur les nouvelles possibilités de la peinture. Cependant, Manet conserve une position indépendante et ne rejoint pas officiellement le groupe des exposants impressionnistes.',
+          'La relation entre Manet et l’impressionnisme nécessite une distinction historique importante. Manet contribue au renouvellement de la peinture par ses sujets modernes, sa touche et ses recherches sur la couleur. Plusieurs impressionnistes le considèrent comme une référence majeure. Pourtant, il refuse de participer aux expositions collectives organisées par le groupe à partir de 1874. Il continue à présenter ses œuvres au Salon officiel, qui reste pour lui un moyen essentiel d’obtenir une reconnaissance institutionnelle. Il ne faut donc pas confondre son influence sur l’impressionnisme avec une appartenance formelle au mouvement.',
+          'La décennie 1870 est également marquée par une évolution de sa peinture. Certaines œuvres montrent une palette plus claire et un intérêt important pour les effets lumineux. Manet travaille aussi dans des formats variés et explore de nouveaux sujets. Ses tableaux représentent des personnages, des scènes de plein air, des portraits et des lieux de divertissement. Cette diversité montre qu’il ne suit pas une évolution stylistique unique et régulière : il adapte ses moyens picturaux aux sujets et aux problèmes visuels qu’il souhaite explorer.',
+          'À partir de la fin des années 1870, ses problèmes de santé deviennent plus importants. Malgré ces difficultés, il continue à peindre et présente Un bar aux Folies-Bergère au Salon de 1882. Cette œuvre constitue l’un de ses derniers grands tableaux. Elle résume plusieurs préoccupations de sa carrière : la représentation de la société contemporaine, les ambiguïtés du regard, les relations entre les personnages et les possibilités de la composition picturale. Manet meurt l’année suivante, le 30 avril 1883.',
+          'L’influence de Manet sur les générations suivantes est considérable. Il contribue à élargir les sujets dignes d’être représentés dans la grande peinture et remet en question certaines conventions de l’espace, du modelé et de la finition académique. Son œuvre montre qu’une peinture peut reprendre des modèles anciens tout en donnant une place centrale aux expériences contemporaines. Cette liberté intéresse de nombreux artistes, même si leurs recherches personnelles diffèrent profondément de celles de Manet.',
+          'Son héritage concerne également la manière de penser le rapport entre peinture et réalité. Manet ne se contente pas de reproduire fidèlement le monde visible. Il sélectionne des situations, organise les surfaces, simplifie certains volumes et construit des relations parfois ambiguës entre les personnages et le spectateur. Ses tableaux deviennent ainsi des espaces de réflexion sur la représentation elle-même. Il est aujourd’hui considéré comme l’un des grands précurseurs de l’art moderne, notamment parce qu’il a contribué à transformer les rapports entre tradition, modernité et liberté artistique.'
+        ],
+        example: {
+          statement: 'Manet entretient des relations avec les impressionnistes à partir des années 1870, mais ne participe pas à leurs expositions collectives. Quelle distinction faut-il établir ?',
+          calculation: 'On distingue deux critères : l’influence artistique exercée sur un mouvement et la participation institutionnelle aux expositions organisées par ce mouvement.',
+          answer: 'Manet est un précurseur et une référence importante pour les impressionnistes, mais il ne fait pas officiellement partie du groupe des exposants des expositions impressionnistes.'
+        },
+        exercise: {
+          question: 'Pourquoi Manet est-il considéré comme un précurseur de l’art moderne sans être classé comme un impressionniste au sens strict ?',
+          answer: 'Parce qu’il renouvelle les sujets, la composition et le traitement pictural, tout en conservant une démarche personnelle et en privilégiant le Salon officiel plutôt que les expositions collectives impressionnistes.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année a lieu la première exposition impressionniste officielle ?',
+            answer: 'En 1874.'
+          },
+          {
+            question: 'Pourquoi Manet continue-t-il à présenter ses œuvres au Salon officiel ?',
+            answer: 'Parce qu’il souhaite obtenir une reconnaissance institutionnelle et considère le Salon comme un moyen essentiel de faire connaître son travail.'
+          },
+          {
+            question: 'En quelle année Manet meurt-il ?',
+            answer: 'Le 30 avril 1883, à Paris.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Édouard Manet (1832–1883)', url: 'https://www.metmuseum.org/fr/essays/edouard-manet-1832-1883' },
+          { title: 'National Gallery of Art — Édouard Manet', url: 'https://www.nga.gov/artworks/provenance/1506-edouard-manet' },
+          { title: 'Guggenheim — Édouard Manet', url: 'https://www.guggenheim.org/artwork/artist/edouard-manet' },
+          { title: 'Musée d’Orsay — Édouard Manet, répertoire des artistes', url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/edouard-manet-17551' },
+          { title: 'National Gallery of Art — Paris 1874: The Impressionist Moment', url: 'https://www.nga.gov/exhibitions/paris-1874' }
+        ]
+      }
+    }
+  ]
+},
+
+
 
 ]
