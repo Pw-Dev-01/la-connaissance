@@ -5256,4 +5256,548 @@ sortYear: '1874',
   ]
 },
 
+{
+  id: 'peinture-rubens',
+  sortYear: 1577,
+  title: 'Pierre Paul Rubens : la peinture baroque, le mouvement et la puissance de la couleur',
+  note: 'Six chapitres consacrés à la vie et à l’œuvre de Pierre Paul Rubens (1577-1640). De sa formation à Anvers à son séjour italien, de son installation comme peintre de cour à son immense atelier, de ses grandes compositions religieuses et mythologiques à ses activités diplomatiques et à ses paysages tardifs. La branche étudie les caractéristiques de la peinture baroque flamande : mouvement, lumière, couleur, anatomie, composition dynamique et expression des émotions. Les dates des œuvres sont données selon les catalogues institutionnels et peuvent être approximatives.',
+  chapters: [
+    {
+      id: 'biographie-peinture-rubens-chapitre-1',
+      title: 'Pierre Paul Rubens : naissance, famille et contexte historique',
+      field: 'Peinture baroque flamande · Siegen et Anvers, 1577-1598',
+      summary: 'Découvrir les origines de Rubens, son environnement familial, les événements religieux et politiques qui marquent son enfance et les premières étapes de son parcours artistique.',
+      lesson: {
+        sections: [
+          'Pierre Paul Rubens naît le 28 juin 1577 à Siegen, en Westphalie, dans le Saint-Empire romain germanique. Son père, Jan Rubens, est un juriste originaire d’Anvers, et sa mère se nomme Maria Pijpelinckx. La famille a quitté les Pays-Bas espagnols dans un contexte de tensions religieuses et politiques. Cette situation explique que Rubens soit né hors de la ville à laquelle sa carrière sera ensuite profondément associée. Son enfance se déroule dans une période marquée par les conflits confessionnels et la révolte des provinces des Pays-Bas contre l’autorité espagnole.',
+          'Jan Rubens meurt en 1587. En 1589, Maria Pijpelinckx revient à Anvers avec ses enfants. Cette ville est alors un important centre économique, religieux et artistique des Pays-Bas méridionaux. Malgré les conséquences des conflits politiques et religieux, Anvers conserve une activité commerciale importante et attire des artistes, des commanditaires et des marchands. La ville possède une tradition picturale prestigieuse, notamment grâce à l’héritage de peintres comme Pieter Bruegel l’Ancien et aux générations d’artistes actifs dans les ateliers locaux.',
+          'Rubens reçoit une éducation relativement complète pour son époque. Il étudie notamment les langues, la littérature et la culture classique. Cette formation humaniste jouera un rôle essentiel dans son œuvre future. Il connaîtra les récits de la mythologie gréco-romaine, l’histoire antique et les textes religieux qui fourniront une grande partie des sujets de ses peintures. Sa maîtrise de plusieurs langues et sa culture générale lui permettront également de communiquer avec des souverains, des diplomates, des collectionneurs et des intellectuels européens.',
+          'Le contexte familial et culturel contribue donc à expliquer la personnalité professionnelle de Rubens. Il ne sera pas uniquement un peintre chargé de produire des tableaux. Il deviendra aussi un homme cultivé, un collectionneur, un concepteur de projets décoratifs et un diplomate. Son œuvre associera progressivement la tradition flamande du réalisme matériel, l’étude des maîtres italiens et une connaissance approfondie des récits antiques et chrétiens. Il faut cependant éviter de présenter son succès futur comme une conséquence automatique de son enfance : sa formation, ses rencontres et les commandes reçues jouent un rôle déterminant.'
+        ],
+        example: {
+          statement: 'Rubens naît en 1577 et sa famille revient à Anvers en 1589. Quel âge approximatif a-t-il lors de ce retour ?',
+          calculation: '1589 - 1577 = 12.',
+          answer: 'Rubens a environ 12 ans en 1589. Le calcul donne un âge approximatif fondé sur les années civiles.'
+        },
+        exercise: {
+          question: 'Pourquoi le contexte religieux et politique des Pays-Bas est-il important pour comprendre les premières années de Rubens ?',
+          answer: 'Sa famille quitte les Pays-Bas méridionaux dans un contexte de tensions religieuses. Rubens naît donc à Siegen avant de revenir à Anvers avec sa mère en 1589. Ces événements expliquent une partie de son parcours familial et géographique.'
+        },
+        exercises: [
+          {
+            question: 'Quelle est la date de naissance de Pierre Paul Rubens ?',
+            answer: 'Le 28 juin 1577.'
+          },
+          {
+            question: 'Dans quelle ville Rubens grandit-il après son retour avec sa mère ?',
+            answer: 'À Anvers, dans les Pays-Bas méridionaux.'
+          },
+          {
+            question: 'Quel rôle joue la culture classique dans la formation intellectuelle de Rubens ?',
+            answer: 'Elle lui apporte une connaissance de la littérature, de l’histoire et de la mythologie antiques, qui deviennent des références importantes dans ses compositions.'
+          }
+        ],
+        sources: [
+          { title: 'Rubenshuis — Biographie de Rubens', url: 'https://www.rubenshuis.be/fr/histoires/biographie-de-rubens' },
+          { title: 'Oxford Dictionary of National Biography — Rubens, Sir Peter Paul (1577-1640)', url: 'https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/582048366' },
+          { title: 'Rijksmuseum — Biographie de Peter Paul Rubens', url: 'https://www.rijksmuseum.nl/nl/collectie/object/Portret-van-Helena-Fourment-1614-1673--2717f8ba03f59bc59be05a3dfadd3095' },
+          { title: 'Smithsonian American Art Museum — Peter Paul Rubens', url: 'https://americanart.si.edu/artist/peter-paul-rubens-4176' }
+        ]
+      }
+    },
+    {
+      id: 'formation-peinture-rubens-chapitre-2',
+      title: 'La formation artistique à Anvers et les premières influences',
+      field: 'Peinture flamande · Formation et apprentissage, vers 1590-1600',
+      summary: 'Étudier l’apprentissage de Rubens auprès des maîtres anversois, son admission dans la guilde de Saint-Luc et les bases techniques et intellectuelles de son style.',
+      lesson: {
+        sections: [
+          'À Anvers, Rubens entreprend une formation artistique auprès de plusieurs peintres. Les biographies institutionnelles mentionnent notamment Tobias Verhaecht, Adam van Noort et Otto van Veen, également appelé Otto Venius. Ces maîtres lui transmettent les principes du dessin, de la composition, de la peinture d’histoire et de l’organisation du travail en atelier. Cette formation repose sur l’observation des modèles, l’étude des œuvres anciennes et l’apprentissage progressif des techniques picturales.',
+          'Otto van Veen joue un rôle particulièrement important dans sa formation intellectuelle. Son enseignement s’inscrit dans une tradition humaniste qui associe peinture, littérature, histoire et références classiques. Pour Rubens, le peintre d’histoire doit maîtriser son sujet avant même de commencer à peindre. Il doit connaître les personnages, les événements, les symboles et les récits afin de construire des compositions compréhensibles et expressives. Cette culture générale deviendra l’une des grandes forces de son œuvre.',
+          'En 1598, Rubens est reçu maître dans la guilde de Saint-Luc d’Anvers. Cette admission représente une étape professionnelle importante : elle lui permet d’exercer officiellement son activité dans le cadre réglementaire de la corporation des peintres. Il peut désormais développer sa propre production et préparer son départ vers l’Italie. À cette époque, la formation d’un artiste ne consiste pas seulement à apprendre à appliquer la couleur. Elle suppose aussi de savoir dessiner les figures humaines, préparer des compositions, étudier les proportions et organiser le travail nécessaire à la réalisation de grandes peintures.',
+          'Les premières années de Rubens révèlent déjà plusieurs orientations de sa carrière future. Il accorde une grande importance au dessin, à l’anatomie, à la composition et à la narration. Son ambition est celle d’un peintre d’histoire capable de traiter les grands sujets religieux, mythologiques et historiques. Il ne faut toutefois pas confondre son style mature avec ses premiers exercices : la monumentalité, les mouvements complexes et les effets de couleur qui caractériseront ses grandes œuvres se développent progressivement, notamment grâce à l’étude des maîtres italiens.'
+        ],
+        example: {
+          statement: 'Rubens devient maître dans la guilde de Saint-Luc en 1598. Sa naissance datant de 1577, quel est l’écart entre ces deux années ?',
+          calculation: '1598 - 1577 = 21.',
+          answer: 'Les deux années sont séparées de 21 ans. Rubens a environ 21 ans lorsqu’il accède au statut de maître.'
+        },
+        exercise: {
+          question: 'Pourquoi l’apprentissage auprès de plusieurs maîtres est-il important dans le parcours de Rubens ?',
+          answer: 'Il lui permet d’acquérir différentes compétences techniques et intellectuelles : dessin, composition, peinture, connaissance des récits classiques et organisation du travail artistique.'
+        },
+        exercises: [
+          {
+            question: 'Quels sont les trois peintres mentionnés parmi les maîtres de Rubens ?',
+            answer: 'Tobias Verhaecht, Adam van Noort et Otto van Veen.'
+          },
+          {
+            question: 'En quelle année Rubens devient-il maître dans la guilde de Saint-Luc d’Anvers ?',
+            answer: 'En 1598.'
+          },
+          {
+            question: 'Que signifie être reçu maître dans une guilde de peintres ?',
+            answer: 'Cela signifie obtenir un statut professionnel reconnu permettant d’exercer la peinture dans le cadre réglementaire de la corporation.'
+          }
+        ],
+        sources: [
+          { title: 'Rubenshuis — Biographie de Rubens', url: 'https://www.rubenshuis.be/fr/histoires/biographie-de-rubens' },
+          { title: 'Städel Museum — Peter Paul Rubens', url: 'https://sammlung.staedelmuseum.de/en/person/rubens-peter-paul' },
+          { title: 'National Gallery, Londres — Peter Paul Rubens', url: 'https://www.nationalgallery.org.uk/artists/peter-paul-rubens' },
+          { title: 'The Metropolitan Museum of Art — Rubens and Van Dyck', url: 'https://www.metmuseum.org/exhibitions/listings/2005/rubens-drawings' }
+        ]
+      }
+    },
+    {
+      id: 'italie-peinture-rubens-chapitre-3',
+      title: 'Le séjour italien : Renaissance, Antiquité et naissance d’un langage baroque',
+      field: 'Peinture européenne · Italie, 1600-1608',
+      summary: 'Comprendre comment l’étude de la Renaissance italienne, de la sculpture antique et des grands maîtres transforme la vision artistique de Rubens.',
+      lesson: {
+        sections: [
+          'Le 9 mai 1600, Rubens quitte Anvers pour l’Italie. Il y séjourne jusqu’en 1608. Ce voyage représente une étape essentielle de sa formation et de sa carrière. Il découvre directement les œuvres des grands maîtres de la Renaissance, notamment Léonard de Vinci, Raphaël, Michel-Ange et Titien. Il étudie également la sculpture antique, dont les corps idéalisés, les postures et les mouvements lui fournissent de nombreux modèles pour ses futures compositions. Il ne s’agit pas d’une simple imitation : Rubens assimile ces références et les transforme progressivement dans son propre langage pictural.',
+          'Rubens entre au service de Vincenzo Gonzaga, duc de Mantoue. Il est employé comme peintre de cour et bénéficie d’un environnement qui lui permet de travailler pour différents commanditaires. Mantoue est alors un centre artistique important. Rubens peut également voyager dans d’autres villes italiennes, notamment Venise, Rome et Gênes. Il y découvre des traditions picturales différentes. La couleur et les effets de matière de Titien, la monumentalité de Michel-Ange et la construction des compositions de Raphaël deviennent des références essentielles pour son développement artistique.',
+          'Durant son séjour italien, Rubens réalise plusieurs commandes religieuses et des portraits. À Rome, il travaille notamment pour des églises et découvre les grands ensembles de peinture religieuse. Il s’intéresse aux solutions permettant de rendre les personnages immédiatement lisibles dans des compositions monumentales. Les corps, les gestes et les expressions doivent être visibles depuis une certaine distance. La peinture devient ainsi un moyen de produire un effet visuel puissant dans l’espace architectural. Cette expérience prépare les grandes commandes religieuses qu’il réalisera ensuite à Anvers.',
+          'En 1603-1604, Rubens effectue une mission diplomatique en Espagne pour le duc de Mantoue. Il y réalise notamment des travaux pour le duc de Lerma et étudie les collections de peintures de la cour espagnole, dont des œuvres de Titien. Cette première expérience diplomatique annonce une dimension particulière de sa carrière : Rubens saura associer ses déplacements artistiques à des missions politiques. Il quitte finalement l’Italie en 1608 après avoir appris la maladie grave de sa mère. Son séjour italien aura profondément enrichi sa culture visuelle et constitué une base majeure de son style futur.'
+        ],
+        example: {
+          statement: 'Rubens séjourne en Italie de 1600 à 1608. Quelle est la durée séparant les deux années de départ et de retour ?',
+          calculation: '1608 - 1600 = 8.',
+          answer: 'La durée entre les deux repères annuels est de 8 ans.'
+        },
+        exercise: {
+          question: 'Comment le séjour italien transforme-t-il la peinture de Rubens ?',
+          answer: 'Il lui permet d’étudier directement la Renaissance italienne, la sculpture antique et les grands maîtres. Il enrichit ainsi son dessin, sa connaissance de l’anatomie, ses compositions monumentales et son utilisation de la couleur.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Rubens part-il pour l’Italie ?',
+            answer: 'En 1600.'
+          },
+          {
+            question: 'Quel duc devient son protecteur à Mantoue ?',
+            answer: 'Vincenzo Gonzaga, duc de Mantoue.'
+          },
+          {
+            question: 'Quel peintre italien influence particulièrement sa compréhension de la couleur ?',
+            answer: 'Titien, notamment par sa maîtrise de la couleur et de la matière picturale.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Rubens : Italy, 1600-1608', url: 'https://www.metmuseum.org/exhibitions/listings/2005/rubens-drawings' },
+          { title: 'Städel Museum — Peter Paul Rubens', url: 'https://sammlung.staedelmuseum.de/en/person/rubens-peter-paul' },
+          { title: 'National Gallery, Londres — Peter Paul Rubens', url: 'https://www.nationalgallery.org.uk/artists/peter-paul-rubens' },
+          { title: 'Oxford Dictionary of National Biography — Peter Paul Rubens', url: 'https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/582048366' }
+        ]
+      }
+    },
+    {
+      id: 'atelier-peinture-rubens-chapitre-4',
+      title: 'Le retour à Anvers : les grands retables et l’organisation de l’atelier',
+      field: 'Peinture baroque flamande · Anvers, 1608-1621',
+      summary: 'Étudier la création des grandes œuvres religieuses, l’affirmation du style baroque de Rubens et le fonctionnement de son atelier international.',
+      lesson: {
+        sections: [
+          'Rubens revient à Anvers en 1608. En 1609, il est nommé peintre de cour des archiducs Albert et Isabelle, gouverneurs des Pays-Bas méridionaux. Cette nomination lui offre une position particulièrement favorable. Il épouse également Isabella Brant en 1609. Il s’installe durablement dans la ville et développe un atelier qui devient progressivement l’un des centres artistiques les plus importants d’Europe. Les commandes viennent de l’Église, de la cour, des institutions religieuses, des familles nobles et de riches particuliers.',
+          'Parmi ses grandes réalisations religieuses figurent L’Érection de la Croix, généralement datée de 1610-1611, et La Descente de Croix, réalisée vers 1611-1614, pour la cathédrale Notre-Dame d’Anvers. Ces compositions montrent une nouvelle manière de traiter les épisodes religieux. Les personnages sont représentés dans des mouvements puissants, les corps s’organisent selon des diagonales et les gestes construisent une tension dramatique. La composition guide le regard vers l’action principale et rend le récit immédiatement perceptible. La monumentalité des figures donne à ces scènes une présence particulièrement forte dans l’espace de l’église.',
+          'La peinture baroque de Rubens se distingue par le mouvement, l’intensité des couleurs, les contrastes lumineux et la représentation expressive des corps. Les diagonales, les torsions et les gestes permettent de donner une impression d’action continue. Les personnages semblent parfois dépasser les limites de leur propre espace. La lumière met en valeur les volumes et accentue les différences entre les matières. Cette recherche ne signifie pas que toutes les œuvres de Rubens sont agitées : il sait également construire des scènes calmes, des portraits équilibrés et des paysages contemplatifs.',
+          'L’importance de son atelier constitue un élément essentiel de sa réussite. Rubens prépare souvent ses compositions par des dessins et des esquisses peintes, puis organise le travail avec ses collaborateurs. Les assistants peuvent intervenir dans la réalisation de certaines parties des tableaux, tandis que le maître conserve un rôle déterminant dans la conception, la supervision et parfois les retouches finales. Anthony van Dyck compte parmi les artistes importants associés à son atelier. Cette organisation permet de répondre à un nombre élevé de commandes et de produire des œuvres de très grandes dimensions. Il faut donc distinguer les tableaux entièrement exécutés par Rubens des productions auxquelles son atelier a participé.'
+        ],
+        example: {
+          statement: 'L’Érection de la Croix est généralement datée de 1610-1611. Combien d’années environ séparent son début de réalisation du retour de Rubens à Anvers en 1608 ?',
+          calculation: '1610 - 1608 = 2.',
+          answer: 'Environ 2 années séparent ces repères. La datation de l’œuvre couvre toutefois une période de réalisation et ne correspond pas à une date unique.'
+        },
+        exercise: {
+          question: 'Pourquoi l’organisation de l’atelier est-elle indispensable pour comprendre la production de Rubens ?',
+          answer: 'Parce que le nombre et la taille des commandes dépassent les possibilités d’un seul peintre. L’atelier permet de répartir les tâches, de préparer les compositions et de superviser plusieurs réalisations simultanément.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Rubens revient-il à Anvers ?',
+            answer: 'En 1608.'
+          },
+          {
+            question: 'Pour quelle cathédrale réalise-t-il L’Érection de la Croix et La Descente de Croix ?',
+            answer: 'Pour la cathédrale Notre-Dame d’Anvers.'
+          },
+          {
+            question: 'Quel peintre célèbre travaille dans l’environnement de l’atelier de Rubens ?',
+            answer: 'Anthony van Dyck.'
+          }
+        ],
+        sources: [
+          { title: 'Rubenshuis — Biographie de Rubens', url: 'https://www.rubenshuis.be/fr/histoires/biographie-de-rubens' },
+          { title: 'National Gallery, Londres — Peter Paul Rubens', url: 'https://www.nationalgallery.org.uk/artists/peter-paul-rubens' },
+          { title: 'The Metropolitan Museum of Art — Peter Paul Rubens and Anthony van Dyck', url: 'https://www.metmuseum.org/fr/essays/peter-paul-rubens-1577-1640-and-anthony-van-dyck-1599-1641-paintings' },
+          { title: 'Mauritshuis — Peter Paul Rubens', url: 'https://www.mauritshuis.nl/en/our-collection/our-masters/peter-paul-rubens' }
+        ]
+      }
+    },
+    {
+      id: 'commandes-peinture-rubens-chapitre-5',
+      title: 'Les grandes commandes européennes : mythologie, Marie de Médicis et diplomatie',
+      field: 'Peinture baroque et diplomatie européenne · 1620-1630',
+      summary: 'Comprendre la dimension internationale de Rubens à travers ses commandes royales, ses compositions mythologiques et son activité diplomatique entre les cours européennes.',
+      lesson: {
+        sections: [
+          'À partir des années 1620, Rubens devient un artiste de réputation internationale. Il travaille pour des souverains, des familles nobles et de grandes institutions religieuses. Sa culture classique lui permet de traiter des sujets mythologiques et allégoriques avec une grande liberté. Les récits antiques ne sont pas uniquement des illustrations littéraires : ils deviennent des moyens de représenter les passions humaines, le pouvoir, la beauté, la victoire ou les conflits. Son art associe la connaissance des textes à une imagination visuelle particulièrement développée.',
+          'Entre 1622 et 1625, Rubens réalise le cycle consacré à la vie de Marie de Médicis, destiné au palais du Luxembourg à Paris. Cette commande comprend 24 peintures retraçant la vie de la reine et certains épisodes de son règne. Les tableaux mélangent événements historiques, personnages réels, figures mythologiques et allégories. Rubens doit construire une représentation favorable de la reine tout en donnant aux événements politiques une dimension symbolique. Les divinités antiques et les personnifications permettent de transformer des faits historiques en scènes chargées de significations. Le cycle constitue l’un des grands exemples de peinture politique et décorative du XVIIe siècle.',
+          'Rubens poursuit parallèlement ses activités diplomatiques. En 1628, il se rend à Madrid pour une mission politique au service des autorités des Pays-Bas espagnols et rencontre Philippe IV. Il réalise des portraits de membres de la famille royale et étudie les collections espagnoles. En 1629, il part pour Londres, où il participe aux démarches diplomatiques liées aux relations entre l’Espagne et l’Angleterre. Charles Ier d’Angleterre lui accorde une distinction honorifique de chevalier en 1630. Son activité montre qu’un artiste de cour peut aussi devenir un intermédiaire culturel et politique, notamment grâce à sa connaissance des langues et des milieux dirigeants.',
+          'La fin des années 1620 est également une période personnelle difficile. Isabella Brant, sa première épouse, meurt en 1626. En 1630, Rubens épouse Hélène Fourment, issue d’une famille de marchands d’Anvers. Les portraits de cette période montrent un intérêt croissant pour les visages, les étoffes, les attitudes et les scènes de la vie privée. Les activités artistiques, diplomatiques et familiales se croisent donc dans son parcours. Il ne faut cependant pas confondre les commandes officielles et les œuvres personnelles : chacune répond à des fonctions et à des contextes différents.'
+        ],
+        example: {
+          statement: 'Le cycle de Marie de Médicis est réalisé entre 1622 et 1625 et comprend 24 peintures. Combien d’années séparent le début et la fin de cette période de réalisation ?',
+          calculation: '1625 - 1622 = 3.',
+          answer: 'La période s’étend sur 3 années entre les deux repères annuels et comprend 24 peintures.'
+        },
+        exercise: {
+          question: 'Comment Rubens utilise-t-il la mythologie dans le cycle de Marie de Médicis ?',
+          answer: 'Il associe les personnages historiques à des divinités et à des figures allégoriques. Cette association permet de donner une dimension symbolique aux événements politiques et de construire une représentation valorisante de la reine.'
+        },
+        exercises: [
+          {
+            question: 'Combien de peintures comprend le cycle de Marie de Médicis ?',
+            answer: '24 peintures.'
+          },
+          {
+            question: 'En quelle année Rubens se rend-il à Madrid dans le cadre de ses missions diplomatiques de la fin des années 1620 ?',
+            answer: 'En 1628.'
+          },
+          {
+            question: 'Quel souverain anglais lui accorde le titre de chevalier en 1630 ?',
+            answer: 'Charles Ier d’Angleterre.'
+          }
+        ],
+        sources: [
+          { title: 'Musée du Louvre — Cycle de Marie de Médicis', url: 'https://collections.louvre.fr/' },
+          { title: 'The Metropolitan Museum of Art — Rubens and Van Dyck', url: 'https://www.metmuseum.org/fr/essays/peter-paul-rubens-1577-1640-and-anthony-van-dyck-1599-1641-paintings' },
+          { title: 'Sénat français — Pierre-Paul Rubens et le cycle de Marie de Médicis', url: 'https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/les-musees-du-luxembourg-depuis-1750/pierre-paul-rubens.html' },
+          { title: 'National Gallery, Londres — Peter Paul Rubens', url: 'https://www.nationalgallery.org.uk/artists/peter-paul-rubens' },
+          { title: 'Museo Nacional Thyssen-Bornemisza — Peter Paul Rubens', url: 'https://www.museothyssen.org/en/collection/artists/rubens-peter-paul' }
+        ]
+      }
+    },
+    {
+      id: 'heritage-peinture-rubens-chapitre-6',
+      title: 'Les dernières années, les paysages et l’héritage du maître baroque',
+      field: 'Peinture baroque flamande · Anvers et Het Steen, 1630-1640',
+      summary: 'Étudier les dernières œuvres de Rubens, sa vie familiale, ses paysages, son influence sur la peinture européenne et la place de son atelier dans la diffusion du baroque.',
+      lesson: {
+        sections: [
+          'Après son mariage avec Hélène Fourment en 1630, Rubens poursuit ses commandes pour les cours européennes et les institutions religieuses. En 1635, il acquiert le domaine de Het Steen, situé près d’Elewijt, dans les environs d’Anvers. Cette propriété devient un lieu de résidence familiale et un environnement important pour sa peinture tardive. Il y observe les variations de la lumière, les changements atmosphériques, les champs, les chemins et les constructions rurales. Ces éléments nourrissent une production paysagère qui occupe une place particulièrement intéressante dans les dernières années de sa carrière.',
+          'Les paysages tardifs de Rubens se distinguent par leur attention à la nature et à la lumière. Contrairement aux grandes compositions religieuses et mythologiques, ils ne sont pas toujours dominés par une action humaine spectaculaire. Les arbres, les reliefs, les bâtiments et les étendues de campagne organisent l’espace. Les variations de couleur permettent de représenter les changements de temps et les distances. Rubens montre ainsi qu’il ne maîtrise pas seulement la représentation des corps et des scènes historiques : il possède également une véritable sensibilité pour le paysage et les phénomènes naturels.',
+          'Parmi les œuvres importantes de cette période figurent Les Trois Grâces, généralement datées des années 1630, Le Jardin d’amour et plusieurs compositions liées aux commandes de Philippe IV. Rubens participe également à la conception de la décoration du pavillon de chasse de la Torre de la Parada, près de Madrid, à partir de 1636. Ce vaste programme s’inspire notamment des Métamorphoses d’Ovide. Le maître conçoit des compositions et travaille avec des collaborateurs, dont certains réalisent une partie importante de l’exécution. Cette commande illustre une nouvelle fois la capacité de son atelier à produire des ensembles décoratifs complexes.',
+          'La santé de Rubens se détériore au cours de ses dernières années, notamment à cause de crises de goutte. Il meurt à Anvers le 30 mai 1640, à l’âge de 62 ans. Il laisse une œuvre considérable, constituée de peintures religieuses, de portraits, de scènes mythologiques, de paysages, de dessins et de compositions préparatoires. Son influence se prolonge bien au-delà de sa mort. Les peintres européens étudient sa manière de représenter les corps, le mouvement, les étoffes et la lumière. Ses compositions sont également diffusées par des gravures réalisées d’après ses tableaux. Rubens devient ainsi une référence majeure pour l’histoire de la peinture baroque et pour les générations d’artistes qui lui succèdent.'
+        ],
+        example: {
+          statement: 'Rubens achète Het Steen en 1635 et meurt en 1640. Quel est l’écart entre ces deux années ?',
+          calculation: '1640 - 1635 = 5.',
+          answer: 'Les deux événements sont séparés de 5 années civiles.'
+        },
+        exercise: {
+          question: 'En quoi les paysages tardifs de Rubens montrent-ils une évolution de ses préoccupations artistiques ?',
+          answer: 'Ils témoignent d’un intérêt important pour la nature, les variations atmosphériques, la lumière et l’organisation de l’espace rural. Le paysage devient un sujet à part entière, et non plus seulement un décor pour une scène historique ou mythologique.'
+        },
+        exercises: [
+          {
+            question: 'Quel domaine Rubens acquiert-il en 1635 ?',
+            answer: 'Le domaine de Het Steen, près d’Elewijt, dans les environs d’Anvers.'
+          },
+          {
+            question: 'Quel récit antique inspire une partie de la décoration de la Torre de la Parada ?',
+            answer: 'Les Métamorphoses d’Ovide.'
+          },
+          {
+            question: 'Quelle est la date de décès de Rubens ?',
+            answer: 'Le 30 mai 1640, à Anvers.'
+          }
+        ],
+        sources: [
+          { title: 'Rubenshuis — Biographie de Rubens', url: 'https://www.rubenshuis.be/fr/histoires/biographie-de-rubens' },
+          { title: 'National Gallery, Londres — Peter Paul Rubens', url: 'https://www.nationalgallery.org.uk/artists/peter-paul-rubens' },
+          { title: 'National Museum of Sweden — Peter Paul Rubens', url: 'https://collection.nationalmuseum.se/en/artists/artist/10576/' },
+          { title: 'Museo Nacional Thyssen-Bornemisza — Peter Paul Rubens', url: 'https://www.museothyssen.org/en/collection/artists/rubens-peter-paul' },
+          { title: 'Mauritshuis — Peter Paul Rubens', url: 'https://www.mauritshuis.nl/en/our-collection/our-masters/peter-paul-rubens' },
+          { title: 'Smithsonian American Art Museum — Peter Paul Rubens', url: 'https://americanart.si.edu/artist/peter-paul-rubens-4176' }
+        ]
+      }
+    }
+  ]
+},
+
+{
+  id: 'peinture-michel-ange',
+  sortYear: 1475,
+  title: 'Michel-Ange : les fresques de la Renaissance, la puissance du corps humain et la grandeur de l’art',
+  note: 'Six chapitres approfondis consacrés à Michelangelo Buonarroti (1475-1564), dit Michel-Ange. De sa naissance et de sa formation florentine à ses premières sculptures, de la voûte de la chapelle Sixtine au Jugement dernier, de ses réalisations architecturales à ses dernières œuvres. Cette branche étudie les techniques de la fresque, la représentation anatomique, la composition monumentale, les références bibliques et l’évolution de l’art de la Renaissance. Les dates des œuvres sont indiquées selon les catalogues institutionnels ; certaines datations sont approximatives.',
+  chapters: [
+    {
+      id: 'biographie-peinture-michel-ange-chapitre-1',
+      title: 'Michel-Ange : naissance, enfance et formation artistique à Florence',
+      field: 'Renaissance italienne · Caprese et Florence, 1475-1496',
+      summary: 'Découvrir les origines de Michel-Ange, son éducation, son apprentissage auprès de Domenico Ghirlandaio et son entrée dans le milieu artistique florentin sous la protection des Médicis.',
+      lesson: {
+        sections: [
+          'Michelangelo Buonarroti naît le 6 mars 1475 à Caprese, en Toscane, dans la République florentine. Son père, Ludovico di Leonardo Buonarroti Simoni, appartient à une famille florentine et exerce notamment des fonctions administratives. Michel-Ange grandit dans un contexte où Florence constitue l’un des principaux centres intellectuels et artistiques de la Renaissance italienne. La ville est marquée par le développement de l’humanisme, l’étude de l’Antiquité et le mécénat de grandes familles, notamment les Médicis. Ces conditions favorisent les échanges entre artistes, penseurs, commanditaires et collectionneurs.',
+          'En 1488, Michel-Ange entre dans l’atelier de Domenico Ghirlandaio comme apprenti. Il y découvre les méthodes de travail des peintres florentins, notamment le dessin préparatoire, l’organisation des compositions et la réalisation de fresques. La peinture murale exige une préparation rigoureuse : les surfaces doivent être organisées, les personnages dessinés et les différentes parties du décor planifiées avant l’application de la couleur. Cette expérience constitue une base importante pour son futur travail dans la chapelle Sixtine, même si Michel-Ange se consacrera principalement à la sculpture pendant une grande partie de sa carrière.',
+          'Michel-Ange fréquente ensuite l’environnement artistique des Médicis et le jardin de sculptures associé à leur palais. Il y étudie les œuvres antiques et rencontre un milieu intellectuel sensible à la philosophie humaniste et à la culture classique. Laurent de Médicis, dit Laurent le Magnifique, favorise la présence de jeunes artistes et de savants dans son entourage. Michel-Ange développe ainsi une connaissance approfondie de l’anatomie, des proportions et des modèles antiques. L’étude du corps humain devient un élément central de son langage artistique.',
+          'Sa formation ne se limite pas à la technique. Michel-Ange s’intéresse également à la poésie, à la religion et à la philosophie. Il écrit des sonnets et des textes poétiques tout au long de sa vie. Cette dimension intellectuelle est importante pour comprendre ses œuvres : ses personnages ne sont pas uniquement des figures anatomiques, mais des êtres chargés d’une dimension spirituelle et expressive. Son art cherche à associer la perfection formelle du corps à des questions plus profondes sur la création, la souffrance, la foi et la condition humaine.'
+        ],
+        example: {
+          statement: 'Michel-Ange naît en 1475 et entre dans l’atelier de Ghirlandaio en 1488. Quel est l’écart entre ces deux années ?',
+          calculation: '1488 - 1475 = 13.',
+          answer: 'Les deux années sont séparées de 13 ans. Michel-Ange a environ 13 ans au début de son apprentissage.'
+        },
+        exercise: {
+          question: 'Pourquoi la formation de Michel-Ange auprès de Ghirlandaio est-elle importante pour comprendre ses futures fresques ?',
+          answer: 'Elle lui apporte une expérience du dessin, de la composition et des techniques de peinture murale. Ces connaissances seront utiles lorsqu’il réalisera les grands ensembles de la chapelle Sixtine.'
+        },
+        exercises: [
+          {
+            question: 'Quelle est la date de naissance de Michel-Ange ?',
+            answer: 'Le 6 mars 1475.'
+          },
+          {
+            question: 'Quel peintre dirige son premier apprentissage connu ?',
+            answer: 'Domenico Ghirlandaio.'
+          },
+          {
+            question: 'Quelle famille joue un rôle important dans son environnement artistique florentin ?',
+            answer: 'La famille des Médicis, notamment sous Laurent le Magnifique.'
+          }
+        ],
+        sources: [
+          { title: 'National Gallery, Londres — Michelangelo, 1475-1564', url: 'https://www.nationalgallery.org.uk/artists/Michelangelo' },
+          { title: 'Museo Galileo — Michelangelo Buonarroti', url: 'https://catalogue.museogalileo.it/biography/MichelangeloBuonarroti.html' },
+          { title: 'The Metropolitan Museum of Art — Michelangelo', url: 'https://www.metmuseum.org/toah/hd/mich/hd_mich.htm' },
+          { title: 'Casa Buonarroti — Musée et archives consacrés à Michel-Ange', url: 'https://www.casabuonarroti.it/' }
+        ]
+      }
+    },
+    {
+      id: 'sculpture-peinture-michel-ange-chapitre-2',
+      title: 'Les premières grandes œuvres : la Pietà, le David et la maîtrise du corps humain',
+      field: 'Sculpture de la Renaissance · Rome et Florence, 1496-1508',
+      summary: 'Étudier les premières grandes réalisations de Michel-Ange et comprendre comment sa maîtrise de l’anatomie, du marbre et de l’expression humaine nourrit également sa peinture.',
+      lesson: {
+        sections: [
+          'En 1496, Michel-Ange se rend à Rome, où il découvre de nouvelles possibilités de travail auprès de commanditaires importants. Il y réalise notamment le Bacchus, sculpture représentant le dieu du vin dans une posture instable et naturaliste. L’œuvre montre son intérêt pour l’observation du corps, la représentation des muscles et la recherche d’un équilibre complexe dans la pierre. Cette période romaine lui permet également de travailler sur une commande majeure : la Pietà destinée à la basilique Saint-Pierre du Vatican.',
+          'La Pietà, réalisée vers 1498-1499, représente la Vierge Marie tenant le corps du Christ après la Crucifixion. La composition associe une structure pyramidale stable à une expression de douleur contenue. Le traitement du marbre permet de différencier les textures : la peau, les plis du vêtement et les volumes du corps possèdent des effets de matière distincts. Michel-Ange donne à la scène une dimension spirituelle en associant la beauté idéale des formes à la gravité du sujet religieux. La Pietà est également remarquable parce que Michel-Ange y a inscrit sa signature, fait généralement considéré comme exceptionnel dans sa production sculptée.',
+          'De retour à Florence en 1501, il reçoit la commande du David, réalisé entre 1501 et 1504. La statue représente le personnage biblique avant son affrontement avec Goliath. Contrairement aux représentations montrant le héros après sa victoire, Michel-Ange choisit un moment de tension et de préparation. Le corps est debout, le regard concentré, tandis que les muscles et les proportions rendent visible une énergie contenue. Le David devient une image importante de Florence, associée à la vigilance et à la liberté de la République. Sa taille monumentale et sa position dans l’espace public renforcent cette dimension civique.',
+          'Michel-Ange réalise également des œuvres peintes comme le Tondo Doni, généralement daté vers 1506-1508. Cette peinture circulaire représente la Sainte Famille et montre son intérêt pour les corps puissamment modelés, les couleurs franches et les compositions complexes. La peinture et la sculpture ne constituent donc pas deux domaines complètement séparés dans sa pratique. Il transpose dans la peinture sa connaissance du volume, de l’anatomie et de la construction tridimensionnelle. Cette approche sera particulièrement visible dans les figures de la chapelle Sixtine.'
+        ],
+        example: {
+          statement: 'Le David est réalisé entre 1501 et 1504. Combien d’années séparent le début et la fin de sa réalisation selon ces repères ?',
+          calculation: '1504 - 1501 = 3.',
+          answer: 'La période indiquée couvre 3 années entre les deux repères annuels.'
+        },
+        exercise: {
+          question: 'Pourquoi le David de Michel-Ange est-il différent de nombreuses représentations traditionnelles du héros biblique ?',
+          answer: 'Michel-Ange choisit de représenter David avant son combat contre Goliath. La statue exprime donc la concentration et la tension précédant l’action plutôt que la célébration d’une victoire déjà accomplie.'
+        },
+        exercises: [
+          {
+            question: 'Où se trouve la Pietà réalisée vers 1498-1499 ?',
+            answer: 'Dans la basilique Saint-Pierre du Vatican, à Rome.'
+          },
+          {
+            question: 'Quel épisode biblique est représenté par le David ?',
+            answer: 'Le moment précédant le combat entre David et Goliath.'
+          },
+          {
+            question: 'Quel élément de la sculpture influence la peinture de Michel-Ange ?',
+            answer: 'Sa connaissance du volume, de l’anatomie et de la construction tridimensionnelle des corps.'
+          }
+        ],
+        sources: [
+          { title: 'National Gallery, Londres — Michelangelo', url: 'https://www.nationalgallery.org.uk/artists/Michelangelo' },
+          { title: 'Museo Galileo — Michelangelo Buonarroti', url: 'https://catalogue.museogalileo.it/biography/MichelangeloBuonarroti.html' },
+          { title: 'Galleria dell’Accademia de Florence — David de Michel-Ange', url: 'https://www.galleriaaccademiafirenze.it/' },
+          { title: 'Musées du Vatican — Pietà de Michel-Ange', url: 'https://www.museivaticani.va/' },
+          { title: 'The Metropolitan Museum of Art — Michelangelo', url: 'https://www.metmuseum.org/toah/hd/mich/hd_mich.htm' }
+        ]
+      }
+    },
+    {
+      id: 'sistine-peinture-michel-ange-chapitre-3',
+      title: 'La voûte de la chapelle Sixtine : la création du monde et la grandeur de l’humanité',
+      field: 'Fresque de la Haute Renaissance · Vatican, 1508-1512',
+      summary: 'Analyser la commande de Jules II, l’organisation iconographique de la voûte, les neuf scènes de la Genèse et les difficultés techniques de la peinture monumentale.',
+      lesson: {
+        sections: [
+          'En 1508, le pape Jules II confie à Michel-Ange la décoration de la voûte de la chapelle Sixtine, au Vatican. Le contrat est signé le 8 mai 1508. Le projet initial prévoyait principalement la représentation des douze apôtres dans les pendentifs et des motifs décoratifs dans les autres espaces. Michel-Ange propose toutefois un programme beaucoup plus ambitieux, qui est accepté par le pape. Il organise une vaste composition comprenant neuf scènes centrales tirées du livre de la Genèse, des prophètes, des sibylles, des ancêtres du Christ et des figures nues appelées ignudi.',
+          'Les neuf scènes centrales forment une progression narrative. Elles évoquent la séparation de la lumière et des ténèbres, la création du Soleil et de la Lune, la séparation de la terre et des eaux, la création d’Adam, la création d’Ève, la tentation et l’expulsion du paradis, le sacrifice de Noé, le Déluge et l’ivresse de Noé. Les trois grands ensembles peuvent être compris comme une réflexion sur la création du monde, la création de l’humanité et l’entrée du péché dans l’histoire humaine. L’ensemble ne se limite donc pas à une succession d’illustrations bibliques : il construit un programme théologique organisé dans l’espace.',
+          'La Création d’Adam constitue l’une des images les plus célèbres de la Renaissance. Dieu s’approche d’Adam et tend son doigt vers lui. Les deux mains presque jointes organisent le centre de la composition et concentrent l’attention sur le passage de la vie au premier homme. Le corps d’Adam est représenté avec une anatomie puissante, mais sa posture reste encore passive. Dieu apparaît entouré de figures qui accompagnent son mouvement. La scène associe une représentation physique du corps humain à une signification spirituelle : l’homme reçoit son existence de son créateur.',
+          'Michel-Ange réalise la voûte selon la technique de la fresque. Le peintre applique les pigments dilués dans l’eau sur un enduit de chaux encore humide, appelé intonaco. La carbonatation de la chaux fixe progressivement les pigments dans la surface. Cette technique impose une organisation rigoureuse : le travail doit être réparti en journées correspondant aux surfaces préparées, appelées giornate. Le peintre doit donc anticiper ses gestes et maîtriser l’exécution. La voûte est achevée en octobre 1512 et inaugurée par Jules II le 1er novembre de la même année. Contrairement à une idée répandue, Michel-Ange ne peint pas simplement allongé sur le dos : il travaille sur un échafaudage spécialement conçu pour lui permettre de peindre en hauteur.'
+        ],
+        example: {
+          statement: 'La voûte de la chapelle Sixtine est peinte entre 1508 et 1512. Combien d’années séparent les deux repères ?',
+          calculation: '1512 - 1508 = 4.',
+          answer: 'La réalisation s’étend sur environ 4 années entre les repères chronologiques indiqués.'
+        },
+        exercise: {
+          question: 'Pourquoi la technique de la fresque exige-t-elle une préparation particulièrement rigoureuse ?',
+          answer: 'Parce que les pigments doivent être appliqués sur un enduit encore humide. Le peintre doit donc préparer les surfaces, organiser les journées de travail et exécuter chaque partie dans le temps où l’enduit conserve les conditions nécessaires à la fixation des pigments.'
+        },
+        exercises: [
+          {
+            question: 'Quel pape commande la décoration de la voûte de la chapelle Sixtine ?',
+            answer: 'Le pape Jules II.'
+          },
+          {
+            question: 'Combien de scènes centrales tirées de la Genèse Michel-Ange représente-t-il ?',
+            answer: 'Neuf scènes centrales.'
+          },
+          {
+            question: 'Comment appelle-t-on les jeunes figures nues qui encadrent les scènes principales ?',
+            answer: 'Les ignudi.'
+          }
+        ],
+        sources: [
+          { title: 'Musées du Vatican — La voûte de la chapelle Sixtine', url: 'https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html' },
+          { title: 'Musées du Vatican — Histoire de la chapelle Sixtine', url: 'https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html' },
+          { title: 'Vatican — Chapelle Sixtine', url: 'https://www.vatican.va/content/vatican/en/ra/cappella-sistina.html' },
+          { title: 'National Gallery, Londres — Michelangelo', url: 'https://www.nationalgallery.org.uk/artists/Michelangelo' }
+        ]
+      }
+    },
+    {
+      id: 'jugement-peinture-michel-ange-chapitre-4',
+      title: 'Le Jugement dernier : une vision monumentale de la fin des temps',
+      field: 'Fresque religieuse et Renaissance tardive · Vatican, 1536-1541',
+      summary: 'Étudier la grande fresque du mur d’autel, sa composition circulaire, ses figures en mouvement et les débats religieux et artistiques provoqués par sa représentation.',
+      lesson: {
+        sections: [
+          'Plus de vingt ans après l’achèvement de la voûte, Michel-Ange revient dans la chapelle Sixtine pour réaliser une nouvelle œuvre monumentale : Le Jugement dernier. Le projet est d’abord associé au pape Clément VII, puis sa réalisation est poursuivie sous le pontificat de Paul III. Le travail commence en 1536 et s’achève en 1541. Contrairement à la voûte, qui présente une succession de scènes bibliques organisées dans une architecture peinte, cette fresque couvre le mur situé derrière l’autel et rassemble une multitude de figures autour du Christ juge.',
+          'Au centre de la composition apparaît le Christ, représenté dans un mouvement puissant qui organise les groupes de personnages. À ses côtés se trouve la Vierge Marie, dont la posture est plus retenue. Autour d’eux, les saints et les élus participent à une vaste dynamique de mouvements ascendants et descendants. Les figures semblent prises dans une agitation générale : certaines montent vers le ciel, tandis que d’autres sont entraînées vers les régions inférieures. La composition exprime ainsi la séparation des destinées humaines au moment du jugement divin.',
+          'Michel-Ange donne une place essentielle au corps humain. Les personnages sont représentés avec des anatomies puissantes, des torsions complexes et des gestes expressifs. La nudité de nombreuses figures provoque des discussions dans le contexte religieux du XVIe siècle. Après la mort de Michel-Ange, certaines figures sont recouvertes de draperies par des interventions confiées notamment à Daniele da Volterra. Cette modification témoigne des tensions entre la liberté de représentation artistique et les normes religieuses et morales de l’époque. Il faut distinguer la conception originale de Michel-Ange des transformations postérieures.',
+          'La composition du Jugement dernier est différente de celle de la voûte. Elle donne une impression de mouvement continu et ne repose pas sur une architecture peinte aussi ordonnée que celle du plafond. Les personnages forment un ensemble dense qui attire le regard vers le Christ. Cette œuvre appartient à la période tardive de Michel-Ange et montre une conception plus dramatique de l’espace et de la condition humaine. La fresque fait également l’objet de travaux de conservation : les Musées du Vatican ont documenté une intervention d’entretien extraordinaire en 2026 destinée à retirer des dépôts de surface et à améliorer la lisibilité des couleurs.'
+        ],
+        example: {
+          statement: 'Le Jugement dernier est réalisé entre 1536 et 1541. Combien d’années séparent ces deux repères ?',
+          calculation: '1541 - 1536 = 5.',
+          answer: 'La réalisation couvre environ 5 années entre les deux repères chronologiques.'
+        },
+        exercise: {
+          question: 'En quoi la composition du Jugement dernier diffère-t-elle de celle de la voûte de la chapelle Sixtine ?',
+          answer: 'La voûte est organisée autour de neuf scènes bibliques intégrées dans une architecture peinte. Le Jugement dernier rassemble au contraire une multitude de personnages dans une composition globale dominée par le mouvement et la figure centrale du Christ.'
+        },
+        exercises: [
+          {
+            question: 'Quel pape poursuit la commande du Jugement dernier après Clément VII ?',
+            answer: 'Le pape Paul III.'
+          },
+          {
+            question: 'Entre quelles années Michel-Ange réalise-t-il Le Jugement dernier ?',
+            answer: 'Entre 1536 et 1541.'
+          },
+          {
+            question: 'Quel artiste intervient après la mort de Michel-Ange pour ajouter des draperies à certaines figures ?',
+            answer: 'Daniele da Volterra.'
+          }
+        ],
+        sources: [
+          { title: 'Vatican — Chapelle Sixtine et Jugement dernier', url: 'https://www.vatican.va/content/vatican/en/ra/cappella-sistina.html' },
+          { title: 'Musées du Vatican — Histoire de la chapelle Sixtine', url: 'https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html' },
+          { title: 'Vatican Museums — Entretien extraordinaire du Jugement dernier, 2026', url: 'https://www.vaticanstate.va/en/component/content/article/extraordinary-maintenance-of-the-last-judgment-in-the-sistine-chapel.html?Itemid=216&catid=50' },
+          { title: 'National Gallery, Londres — Michelangelo', url: 'https://www.nationalgallery.org.uk/artists/Michelangelo' }
+        ]
+      }
+    },
+    {
+      id: 'architecture-peinture-michel-ange-chapitre-5',
+      title: 'Michel-Ange architecte : Florence, les Médicis et la basilique Saint-Pierre',
+      field: 'Architecture de la Renaissance · Florence et Rome, 1518-1564',
+      summary: 'Comprendre comment Michel-Ange étend son activité à l’architecture, avec la chapelle des Médicis, la bibliothèque Laurentienne, le Capitole et la basilique Saint-Pierre.',
+      lesson: {
+        sections: [
+          'Michel-Ange ne se consacre pas uniquement à la peinture et à la sculpture. Il devient également un architecte majeur de la Renaissance. À Florence, il participe au projet de la basilique San Lorenzo et travaille notamment sur la Nouvelle Sacristie, destinée à accueillir les tombeaux de membres de la famille Médicis. Cette réalisation associe architecture et sculpture. Les tombeaux sont conçus comme des ensembles dans lesquels les statues, les éléments architecturaux et l’espace intérieur dialoguent. Les figures du Jour et de la Nuit, de l’Aurore et du Crépuscule illustrent cette association entre la représentation du corps humain et la réflexion sur le temps.',
+          'La bibliothèque Laurentienne constitue une autre réalisation importante de Michel-Ange à Florence. Commandée par les Médicis, elle est destinée à accueillir une collection de manuscrits. Son escalier monumental et l’organisation de son vestibule montrent une manière originale de travailler avec les éléments architecturaux. Les colonnes, les murs et les ouvertures semblent parfois contredire les attentes classiques de stabilité et de régularité. Cette liberté de composition annonce certaines recherches du maniérisme, mouvement qui développe les possibilités expressives des formes héritées de la Renaissance.',
+          'À Rome, Michel-Ange reçoit également la responsabilité de projets urbains et architecturaux. Il participe notamment à la transformation de la place du Capitole, sur la colline du même nom. Il conçoit une organisation spatiale qui articule les bâtiments autour d’une place et donne une nouvelle cohérence à cet espace central de la ville. Son intervention ne concerne donc pas seulement les édifices isolés : elle touche aussi la manière dont les bâtiments organisent la circulation et la perception de l’espace urbain.',
+          'En 1546, Michel-Ange prend une responsabilité majeure dans la construction de la basilique Saint-Pierre du Vatican, après la mort d’Antonio da Sangallo le Jeune. Il reprend et transforme les projets précédents, notamment ceux de Bramante, afin de donner une nouvelle cohérence à l’édifice. Il travaille particulièrement sur la conception de la coupole et sur l’organisation générale de la structure. Il meurt en 1564 avant l’achèvement de la coupole, qui sera réalisée après lui selon une conception issue de ses plans, avec des modifications apportées par ses successeurs. Son activité architecturale montre que sa maîtrise du volume et de l’espace dépasse largement le domaine de la sculpture.'
+        ],
+        example: {
+          statement: 'Michel-Ange prend une responsabilité majeure dans le chantier de Saint-Pierre en 1546 et meurt en 1564. Quel est l’écart entre ces deux années ?',
+          calculation: '1564 - 1546 = 18.',
+          answer: 'Les deux repères sont séparés de 18 années civiles.'
+        },
+        exercise: {
+          question: 'Comment l’expérience de Michel-Ange en sculpture influence-t-elle son architecture ?',
+          answer: 'Sa connaissance du volume, des proportions et de la perception des corps lui permet de concevoir les bâtiments comme des ensembles spatiaux puissants. Il accorde une grande importance aux masses, aux relations entre les éléments et à l’effet produit sur le spectateur.'
+        },
+        exercises: [
+          {
+            question: 'Quelle famille commande la Nouvelle Sacristie à Florence ?',
+            answer: 'La famille des Médicis.'
+          },
+          {
+            question: 'À quoi sert principalement la bibliothèque Laurentienne ?',
+            answer: 'À accueillir une collection de manuscrits liée aux Médicis.'
+          },
+          {
+            question: 'En quelle année Michel-Ange prend-il la responsabilité du chantier de la basilique Saint-Pierre ?',
+            answer: 'En 1546.'
+          }
+        ],
+        sources: [
+          { title: 'Museo Galileo — Michelangelo Buonarroti', url: 'https://catalogue.museogalileo.it/biography/MichelangeloBuonarroti.html' },
+          { title: 'Basilique Saint-Pierre — Histoire et architecture', url: 'https://www.basilicasanpietro.va/' },
+          { title: 'Museo Nazionale del Bargello — Michel-Ange et la sculpture florentine', url: 'https://bargellomusei.it/' },
+          { title: 'Casa Buonarroti — Michel-Ange', url: 'https://www.casabuonarroti.it/' },
+          { title: 'The Metropolitan Museum of Art — Michelangelo', url: 'https://www.metmuseum.org/toah/hd/mich/hd_mich.htm' }
+        ]
+      }
+    },
+    {
+      id: 'heritage-peinture-michel-ange-chapitre-6',
+      title: 'Les dernières œuvres, la spiritualité et l’héritage artistique de Michel-Ange',
+      field: 'Renaissance tardive · Rome, 1542-1564 et postérité',
+      summary: 'Étudier les dernières réalisations de Michel-Ange, ses recherches spirituelles, ses sculptures inachevées et son influence durable sur l’art occidental.',
+      lesson: {
+        sections: [
+          'Dans les dernières décennies de sa vie, Michel-Ange poursuit son activité artistique tout en approfondissant sa réflexion religieuse et spirituelle. Il réalise notamment les fresques de la chapelle Pauline au Vatican. La Conversion de saint Paul et Le Crucifiement de saint Pierre sont exécutés entre 1542 et 1550. Ces peintures présentent une organisation différente de celle de la chapelle Sixtine : les figures sont disposées dans des espaces complexes, les compositions privilégient les événements religieux et les personnages sont intégrés dans une narration fortement expressive. Ces œuvres montrent que Michel-Ange continue à expérimenter la peinture monumentale jusqu’à un âge avancé.',
+          'Ses dernières sculptures témoignent également d’une évolution de son rapport à la matière. La Pietà Bandini, commencée dans les années 1540 et retravaillée ensuite, représente le Christ soutenu par plusieurs figures. L’œuvre est aujourd’hui conservée au Museo dell’Opera del Duomo de Florence. La Pietà Rondanini, travaillée dans les dernières années de sa vie, demeure inachevée. Les formes sont plus allongées et les volumes moins définis que dans ses premières sculptures. Cette évolution ne doit pas être interprétée uniquement comme une perte de maîtrise : elle correspond aussi à une recherche expressive et spirituelle qui s’éloigne de la perfection anatomique classique.',
+          'Michel-Ange entretient des relations avec des intellectuels et des personnalités religieuses de son temps. Sa correspondance et ses poèmes témoignent d’une réflexion persistante sur la foi, la création, le temps et la mort. La poésie lui permet d’exprimer des préoccupations qui traversent également ses œuvres visuelles. Les dernières sculptures semblent parfois traduire une tension entre le corps matériel et une aspiration spirituelle. Il serait toutefois réducteur de donner une interprétation unique à ces œuvres : leur caractère inachevé et leur évolution au cours du travail rendent leur lecture particulièrement complexe.',
+          'Michel-Ange meurt à Rome le 18 février 1564, à l’âge de 88 ans. Son influence sur l’histoire de l’art est considérable. Il transforme la représentation du corps humain, renouvelle les possibilités de la fresque monumentale et développe une conception de l’espace architectural qui influence les générations suivantes. Les artistes de la Renaissance tardive et du maniérisme étudient ses figures complexes, ses torsions anatomiques et ses compositions puissantes. Son œuvre continue également d’être étudiée par les historiens de l’art, les restaurateurs et les institutions patrimoniales. Il est aujourd’hui considéré comme l’une des figures majeures de la Renaissance italienne.'
+        ],
+        example: {
+          statement: 'Michel-Ange naît en 1475 et meurt en 1564. Quel est l’écart entre ces deux années ?',
+          calculation: '1564 - 1475 = 89.',
+          answer: 'L’écart entre les années civiles est de 89 ans. Son âge exact au décès est de 88 ans, puisqu’il n’avait pas encore atteint son anniversaire du 6 mars.'
+        },
+        exercise: {
+          question: 'Pourquoi les dernières sculptures de Michel-Ange sont-elles importantes pour comprendre l’évolution de son art ?',
+          answer: 'Elles montrent une recherche plus expressive et spirituelle, avec des formes parfois allongées et des surfaces moins polies. Elles témoignent d’une évolution de sa conception du corps et de la matière par rapport à ses premières œuvres.'
+        },
+        exercises: [
+          {
+            question: 'Quelles sont les deux grandes fresques réalisées par Michel-Ange dans la chapelle Pauline ?',
+            answer: 'La Conversion de saint Paul et Le Crucifiement de saint Pierre.'
+          },
+          {
+            question: 'Où est conservée la Pietà Bandini ?',
+            answer: 'Au Museo dell’Opera del Duomo de Florence.'
+          },
+          {
+            question: 'À quelle date Michel-Ange meurt-il ?',
+            answer: 'Le 18 février 1564, à Rome.'
+          }
+        ],
+        sources: [
+          { title: 'Museo Galileo — Michelangelo Buonarroti', url: 'https://catalogue.museogalileo.it/biography/MichelangeloBuonarroti.html' },
+          { title: 'National Gallery, Londres — Michelangelo', url: 'https://www.nationalgallery.org.uk/artists/Michelangelo' },
+          { title: 'Musées du Vatican — Chapelle Sixtine', url: 'https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html' },
+          { title: 'Opera di Santa Maria del Fiore — Pietà Bandini', url: 'https://duomo.firenze.it/' },
+          { title: 'Casa Buonarroti — Michel-Ange', url: 'https://www.casabuonarroti.it/' },
+          { title: 'The Metropolitan Museum of Art — Michelangelo', url: 'https://www.metmuseum.org/toah/hd/mich/hd_mich.htm' }
+        ]
+      }
+    }
+  ]
+},
+
+
+
+
 ]
