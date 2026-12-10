@@ -6129,4 +6129,678 @@ sortYear: '1874',
     }
   ]
 },
+
+
+{
+  id: 'peinture-chagall',
+  sortYear: 1887,
+  title: 'Marc Chagall : Du surréalisme au Fauvisme',
+  note: 'Six chapitres consacrés à la vie, à la formation, aux œuvres et aux grandes périodes de Marc Chagall (1887-1985). Le titre évoque les rapports de son art avec plusieurs avant-gardes, mais ne décrit pas une succession historique du surréalisme au fauvisme : Chagall a développé un langage personnel, nourri de ses souvenirs de Vitebsk, de la culture juive, de la poésie, de la couleur et de recherches modernes. Les dates des œuvres peuvent varier légèrement selon les catalogues et les versions.',
+  chapters: [
+    {
+      id: 'origines-peinture-chagall',
+      title: 'Les origines de Marc Chagall et sa formation artistique',
+      field: 'Biographie · 1887-1910 · Vitebsk et Saint-Pétersbourg',
+      summary: 'Découvrir l’enfance de Chagall dans l’Empire russe, son environnement familial juif, ses premiers apprentissages et les débuts de sa formation de peintre.',
+      lesson: {
+        sections: [
+          'Marc Chagall naît le 7 juillet 1887 à Vitebsk, ville alors située dans l’Empire russe et aujourd’hui en Biélorussie. Son nom de naissance est généralement transcrit Moïche Zakharovitch Chagalov ou Moyshe Segal selon les sources et les systèmes de translittération. Il grandit dans une famille juive hassidique modeste, au sein d’une fratrie nombreuse. La vie quotidienne de Vitebsk, ses rues, ses maisons en bois, ses marchés, ses habitants, les fêtes et les traditions religieuses constituent une réserve durable de souvenirs visuels. Ces éléments réapparaîtront dans ses tableaux, parfois transformés par la mémoire et l’imagination plutôt que reproduits comme des scènes réalistes.',
+          'L’environnement culturel de son enfance joue un rôle essentiel. Les récits, les chants, les pratiques religieuses et les images de la communauté juive nourrissent son imaginaire. Les violons, les animaux domestiques, les personnages de la vie quotidienne et les scènes de fête deviennent des motifs récurrents. Il ne faut toutefois pas réduire toute son œuvre à une illustration de la religion : Chagall mêle des souvenirs personnels, des références bibliques, des émotions amoureuses et des inventions poétiques. Sa peinture transforme ainsi une expérience locale en un univers visuel qui peut être compris bien au-delà de son milieu d’origine.',
+          'Vers 1906, Chagall reçoit une première formation auprès du peintre Iouri Pen à Vitebsk. Il part ensuite à Saint-Pétersbourg, où il poursuit ses études dans plusieurs établissements et fréquente notamment l’école de Zvantseva, où enseigne Léon Bakst. Ce dernier est lié aux arts de la scène et aux Ballets russes. La formation de Chagall lui apporte des bases techniques, mais son parcours ne se limite pas à l’enseignement académique. Il cherche progressivement une manière de peindre capable de rendre les souvenirs, les émotions et les associations d’idées, sans se soumettre strictement aux règles de la perspective ou de la représentation fidèle.',
+          'Cette première période permet de comprendre pourquoi les œuvres ultérieures de Chagall paraissent souvent à la fois familières et irréelles. Les sujets viennent de son expérience, mais leur organisation peut défier la logique ordinaire : des personnages semblent flotter, les proportions changent et plusieurs moments ou lieux peuvent coexister dans une même composition. Il s’agit d’une liberté poétique construite progressivement, et non d’un simple manque de maîtrise du dessin. Les premières années de formation constituent donc le socle d’une œuvre dans laquelle la mémoire personnelle restera centrale jusqu’à la fin de sa vie.'
+        ],
+        example: {
+          statement: 'Chagall naît à Vitebsk en 1887 et commence sa formation artistique auprès de Iouri Pen vers 1906. Combien d’années séparent approximativement ces deux repères ?',
+          calculation: '1906 - 1887 = 19 années. Le calcul donne un écart entre les années civiles, et non un âge exact au mois près.',
+          answer: 'Environ 19 ans séparent son année de naissance du début de sa formation auprès de Iouri Pen.'
+        },
+        exercise: {
+          question: 'Pourquoi l’enfance de Chagall à Vitebsk est-elle importante pour comprendre ses tableaux ?',
+          answer: 'Parce que les paysages, les habitants, les traditions et les souvenirs de cette ville fournissent de nombreux motifs et thèmes à son imaginaire pictural.'
+        },
+        exercises: [
+          {
+            question: 'Dans quelle ville Marc Chagall est-il né ?',
+            answer: 'À Vitebsk, dans l’Empire russe, aujourd’hui en Biélorussie.'
+          },
+          {
+            question: 'Quel peintre lui donne une première formation artistique à Vitebsk ?',
+            answer: 'Iouri Pen.'
+          },
+          {
+            question: 'Quel artiste associé aux Ballets russes enseigne à l’école de Zvantseva ?',
+            answer: 'Léon Bakst.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée national Marc Chagall — Chronologie de Marc Chagall',
+            url: 'https://musees-nationaux-alpesmaritimes.fr/chagall/en/actualite/chronologie-de-marc-chagall'
+          },
+          {
+            title: 'Marc Chagall — Biographie officielle',
+            url: 'https://www.marcchagall.com/en/biography'
+          },
+          {
+            title: 'National Gallery of Art — Marc Chagall',
+            url: 'https://www.nga.gov/artists/1117-marc-chagall'
+          }
+        ]
+      }
+    },
+    {
+      id: 'paris-peinture-chagall',
+      title: 'Paris, les avant-gardes et la naissance d’un langage pictural personnel',
+      field: 'Histoire de l’art · 1911-1914 · Paris et La Ruche',
+      summary: 'Étudier la découverte de Paris, les contacts avec les artistes modernes et les œuvres majeures qui installent Chagall dans l’avant-garde européenne.',
+      lesson: {
+        sections: [
+          'En 1911, grâce à une aide financière obtenue par l’intermédiaire de connaissances et de mécènes, Chagall arrive à Paris. La capitale est alors un centre majeur de la création moderne. Il découvre les collections des musées, les galeries, les salons et les recherches de peintres qui remettent en question les conventions de la peinture. Il s’installe dans le milieu artistique de Montparnasse, notamment à La Ruche, résidence d’artistes où vivent ou travaillent plusieurs créateurs venus de différents pays. Cette expérience élargit considérablement ses références et lui permet de confronter ses idées à celles de l’avant-garde.',
+          'Chagall rencontre ou côtoie des artistes et des écrivains associés à la modernité, parmi lesquels Guillaume Apollinaire, Blaise Cendrars et Max Jacob. Il observe les recherches du cubisme, qui fragmente les formes et réorganise l’espace, ainsi que l’importance nouvelle accordée à la couleur par les mouvements modernes. Le fauvisme, associé notamment à Henri Matisse, contribue à rendre possible une couleur indépendante de la description exacte du réel. Ces influences ne font pas de Chagall un peintre strictement cubiste ou fauve : il emprunte certains moyens plastiques, puis les transforme pour construire son propre univers.',
+          'Peint en 1911, Moi et le village est l’une de ses œuvres les plus célèbres de cette période. La composition associe un visage humain, un animal, des souvenirs de la campagne et des formes géométriques. Les échelles et les relations spatiales ne correspondent pas à une perspective traditionnelle. L’œuvre ne raconte pas une scène unique de manière réaliste : elle rapproche des images liées à la mémoire, à l’identité et au monde rural. La couleur et la construction de l’espace révèlent l’assimilation de recherches modernes, tandis que les motifs demeurent profondément personnels.',
+          'D’autres œuvres de ces années, comme À ma fiancée (1911) et Hommage à Apollinaire, également connu sous le titre Adam et Ève (1911-1912), montrent la liberté de ses compositions. Chagall expose au Salon des Indépendants et au Salon d’Automne. En 1914, la galerie Der Sturm de Berlin organise une exposition importante de ses œuvres. Cette reconnaissance précoce confirme son inscription dans les réseaux artistiques européens. Il quitte ensuite Paris pour retourner à Vitebsk, pensant effectuer un séjour temporaire, mais le déclenchement de la Première Guerre mondiale l’empêche de revenir rapidement en France.'
+        ],
+        example: {
+          statement: 'Moi et le village est daté de 1911. Chagall arrive à Paris cette même année. Que montre ce rapprochement chronologique ?',
+          calculation: 'Les deux repères portent l’année 1911. La date seule ne permet pas de déterminer le mois exact de réalisation du tableau ni l’ordre précis des événements.',
+          answer: 'L’œuvre appartient à la première période parisienne de Chagall, mais il ne faut pas déduire de la seule année que le tableau a été peint après son installation à Paris.'
+        },
+        exercise: {
+          question: 'Pourquoi Moi et le village est-il une œuvre importante pour comprendre le style de Chagall ?',
+          answer: 'Parce qu’il associe des souvenirs de Vitebsk à une composition moderne, faite de formes simplifiées, de ruptures d’échelle et de couleurs expressives.'
+        },
+        exercises: [
+          {
+            question: 'Dans quelle résidence d’artistes Chagall s’installe-t-il à Paris ?',
+            answer: 'À La Ruche, dans le quartier de Montparnasse.'
+          },
+          {
+            question: 'Quel mouvement artistique contribue à renouveler la construction de l’espace dans ses œuvres parisiennes ?',
+            answer: 'Le cubisme, dont il reprend certains procédés sans devenir un peintre cubiste au sens strict.'
+          },
+          {
+            question: 'Dans quelle ville se tient sa première grande exposition personnelle en 1914 ?',
+            answer: 'À Berlin, à la galerie Der Sturm.'
+          }
+        ],
+        sources: [
+          {
+            title: 'MoMA — Marc Chagall et œuvres de la collection',
+            url: 'https://www.moma.org/artists/1055-marc-chagall'
+          },
+          {
+            title: 'Museo Nacional Thyssen-Bornemisza — Marc Chagall',
+            url: 'https://www.museothyssen.org/en/collection/artists/chagall-marc'
+          },
+          {
+            title: 'Philadelphia Museum of Art — Marc Chagall',
+            url: 'https://www.philamuseum.org/exhibitions/marc-chagall'
+          },
+          {
+            title: 'Marc Chagall — Biographie officielle',
+            url: 'https://www.marcchagall.com/en/biography'
+          }
+        ]
+      }
+    },
+    {
+      id: 'vitebsk-peinture-chagall',
+      title: 'Le retour en Russie, Bella et les années de Vitebsk',
+      field: 'Biographie et histoire · 1914-1922 · Première Guerre mondiale et Révolution russe',
+      summary: 'Comprendre le retour forcé de Chagall en Russie, son mariage avec Bella Rosenfeld, les bouleversements politiques et son engagement dans la vie artistique de Vitebsk.',
+      lesson: {
+        sections: [
+          'En 1914, Chagall quitte Paris pour Vitebsk. Il pense revenir rapidement en France, mais la Première Guerre mondiale éclate et rend le retour difficile. Il reste donc plusieurs années dans l’Empire russe, puis dans la Russie bouleversée par les révolutions de 1917. Cette période le rapproche de ses souvenirs d’enfance et de son environnement familial. Ses tableaux représentent notamment les rues de Vitebsk, les habitants, les fêtes et les scènes de la vie quotidienne. Les images ne sont pas de simples documents : elles transforment la ville réelle en un espace de mémoire où les personnages et les maisons peuvent sembler flotter ou se déplacer.',
+          'En 1915, Chagall épouse Bella Rosenfeld, qu’il avait rencontrée à Vitebsk avant son départ pour Paris. Bella devient une figure majeure de sa vie et de son œuvre. Leur fille Ida naît en 1916. Le couple et la famille apparaissent dans de nombreuses compositions, où l’amour est souvent exprimé par des figures en apesanteur, des rapprochements impossibles dans la réalité et des couleurs lumineuses. L’Anniversaire, généralement daté de 1915, illustre cette poésie amoureuse. Le tableau associe une scène intime à une représentation volontairement irréaliste du mouvement et de l’espace.',
+          'Après la Révolution, Chagall reçoit en 1918 une fonction officielle de commissaire aux beaux-arts pour la région de Vitebsk. Il participe à l’organisation de la vie artistique et fonde une école d’art, ouverte en 1919. Il souhaite favoriser un enseignement moderne et permettre à différents artistes d’expérimenter. Le projet rassemble des personnalités aux orientations esthétiques diverses. Les désaccords artistiques et institutionnels, notamment avec Kasimir Malevitch et ses partisans, deviennent importants. Chagall quitte finalement l’école en 1920, puis part pour Moscou, où il travaille notamment pour le Théâtre juif d’État.',
+          'Les années russes montrent que Chagall n’est pas seulement un peintre isolé dans son imaginaire. Il prend part aux institutions culturelles de son époque et cherche à transformer l’enseignement artistique. Mais les conflits politiques, les difficultés matérielles et les divergences esthétiques rendent sa situation incertaine. En 1922, il quitte définitivement la Russie soviétique avec sa famille et gagne Berlin. Cette rupture géographique ne signifie pas l’abandon de Vitebsk : la ville, Bella et les souvenirs de la culture juive continuent d’alimenter son œuvre pendant plusieurs décennies.'
+        ],
+        example: {
+          statement: 'Chagall est nommé commissaire aux beaux-arts en 1918 et fonde une école d’art à Vitebsk en 1919. Quel est l’écart entre ces deux années ?',
+          calculation: '1919 - 1918 = 1 année.',
+          answer: 'Une année sépare les deux repères chronologiques.'
+        },
+        exercise: {
+          question: 'Pourquoi Chagall quitte-t-il la Russie en 1922 ?',
+          answer: 'Il quitte définitivement la Russie soviétique avec sa famille dans un contexte de difficultés politiques et matérielles, puis s’installe d’abord à Berlin.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Chagall épouse-t-il Bella Rosenfeld ?',
+            answer: 'En 1915.'
+          },
+          {
+            question: 'Quel rôle officiel occupe-t-il à Vitebsk à partir de 1918 ?',
+            answer: 'Il devient commissaire aux beaux-arts pour la région de Vitebsk.'
+          },
+          {
+            question: 'Quel artiste est associé aux désaccords esthétiques qui contribuent à son départ de l’école de Vitebsk ?',
+            answer: 'Kasimir Malevitch.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée national Marc Chagall — Chronologie',
+            url: 'https://musees-nationaux-alpesmaritimes.fr/chagall/en/actualite/chronologie-de-marc-chagall'
+          },
+          {
+            title: 'Marc Chagall — Biographie officielle',
+            url: 'https://www.marcchagall.com/en/biography'
+          },
+          {
+            title: 'Centre Pompidou — Marc Chagall',
+            url: 'https://www.centrepompidou.fr/en/ressources/personne/c7pG96e'
+          }
+        ]
+      }
+    },
+    {
+      id: 'exil-peinture-chagall',
+      title: 'L’exil européen, les livres illustrés et la reconnaissance artistique',
+      field: 'Carrière et techniques · 1922-1939 · Berlin, Paris et voyages',
+      summary: 'Explorer le retour de Chagall à Paris, son travail de graveur et d’illustrateur, ses voyages et la manière dont son art évolue dans l’entre-deux-guerres.',
+      lesson: {
+        sections: [
+          'Après avoir quitté la Russie en 1922, Chagall séjourne à Berlin, où il approfondit notamment sa pratique de la gravure. Il revient à Paris en 1923 avec Bella et leur fille Ida. Le marchand et éditeur Ambroise Vollard lui propose de grands projets d’illustration. Chagall réalise entre 1923 et 1925 une importante suite d’eaux-fortes pour Les Âmes mortes de Nicolas Gogol. Il travaille ensuite sur les Fables de La Fontaine, à partir de 1926, puis sur des sujets bibliques. Ces commandes l’amènent à développer une relation étroite entre image et texte, sans renoncer à son univers imaginaire.',
+          'L’illustration exige une autre organisation du travail que la peinture à l’huile. Chagall doit traduire des récits, des personnages et des situations par des images capables de dialoguer avec le texte. La gravure lui permet de travailler les contrastes, les lignes, les textures et les valeurs. Il ne s’agit pas d’une activité secondaire : les livres illustrés occupent une place majeure dans sa carrière et contribuent à sa réputation internationale. Les projets autour de Gogol, de La Fontaine et de la Bible témoignent de son intérêt durable pour la littérature, les récits populaires et les textes religieux.',
+          'Durant les années 1930, Chagall voyage notamment en Palestine en 1931, à l’invitation liée au projet d’un livre biblique et à des échanges autour du musée de Tel-Aviv. Ce voyage nourrit son travail sur les sujets de l’Ancien Testament. Il poursuit parallèlement ses séjours et ses activités en France. Son œuvre associe alors de plus en plus ouvertement l’expérience personnelle, les récits bibliques et une inquiétude face à la montée de l’antisémitisme en Europe. En 1937, il obtient la nationalité française. La même année, le régime nazi classe certaines œuvres de Chagall parmi les œuvres dites « dégénérées », terme de propagande utilisé pour condamner l’art moderne et les artistes persécutés.',
+          'Il serait inexact de présenter Chagall comme un membre officiel du mouvement surréaliste. Ses images oniriques, ses associations inattendues et ses personnages en lévitation ont des affinités avec des préoccupations surréalistes, et il fréquente des écrivains liés à ces milieux. Toutefois, son œuvre conserve une dimension autobiographique, affective et spirituelle qui lui est propre. Il ne cherche pas simplement à représenter le rêve ou l’inconscient selon un programme collectif : il transforme des souvenirs, des récits et des émotions en images poétiques. Cette singularité explique pourquoi les historiens de l’art hésitent à le réduire à une seule école.'
+        ],
+        example: {
+          statement: 'Chagall réalise les eaux-fortes des Âmes mortes de Gogol entre 1923 et 1925. Combien d’années civiles cette période couvre-t-elle ?',
+          calculation: '1925 - 1923 = 2 années d’écart entre les bornes ; en comptant les années 1923, 1924 et 1925, la période touche 3 années civiles.',
+          answer: 'La période couvre 3 années civiles, de 1923 à 1925, même si l’écart entre les deux dates est de 2 ans.'
+        },
+        exercise: {
+          question: 'Pourquoi les livres illustrés sont-ils importants dans la carrière de Chagall ?',
+          answer: 'Ils développent sa pratique de la gravure et montrent sa capacité à interpréter visuellement des textes littéraires et bibliques.'
+        },
+        exercises: [
+          {
+            question: 'Quel marchand et éditeur commande à Chagall plusieurs grands projets d’illustration ?',
+            answer: 'Ambroise Vollard.'
+          },
+          {
+            question: 'Quel ouvrage de Gogol Chagall illustre-t-il par des eaux-fortes entre 1923 et 1925 ?',
+            answer: 'Les Âmes mortes.'
+          },
+          {
+            question: 'Pourquoi faut-il éviter de classer Chagall exclusivement parmi les surréalistes ?',
+            answer: 'Parce que ses images oniriques ont des affinités avec le surréalisme, mais que son art repose aussi sur la mémoire, les traditions juives, la littérature et une recherche personnelle.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée national Marc Chagall — Chronologie',
+            url: 'https://musees-nationaux-alpesmaritimes.fr/chagall/en/actualite/chronologie-de-marc-chagall'
+          },
+          {
+            title: 'Musée national Marc Chagall — Biographie',
+            url: 'https://musees-nationaux-alpesmaritimes.fr/chagall/en/biography-marc-chagall'
+          },
+          {
+            title: 'Museo Nacional Thyssen-Bornemisza — Marc Chagall',
+            url: 'https://www.museothyssen.org/en/collection/artists/chagall-marc'
+          },
+          {
+            title: 'YIVO Encyclopedia — Marc Chagall',
+            url: 'https://encyclopedia.yivo.org/article.aspx/Chagall_Marc'
+          }
+        ]
+      }
+    },
+    {
+      id: 'guerre-peinture-chagall',
+      title: 'La Seconde Guerre mondiale, l’exil américain et la perte de Bella',
+      field: 'Biographie et histoire · 1939-1948 · France et États-Unis',
+      summary: 'Étudier les persécutions antisémites, le départ de Chagall vers les États-Unis, les œuvres marquées par la guerre et la mort de Bella.',
+      lesson: {
+        sections: [
+          'À la fin des années 1930, la situation des Juifs d’Europe devient de plus en plus dangereuse. Chagall, qui est français depuis 1937, voit ses œuvres attaquées par la propagande nazie. La persécution ne relève pas seulement d’un débat esthétique : elle s’inscrit dans la politique antisémite du régime nazi. Après le début de la guerre, Chagall et sa famille se réfugient dans le sud de la France. L’occupation allemande et le danger de persécution rendent cependant leur situation intenable. En 1941, avec l’aide de Varian Fry et grâce à une invitation du Museum of Modern Art de New York, Chagall parvient à quitter l’Europe pour les États-Unis.',
+          'Installé à New York puis dans l’État de New York, Chagall continue de peindre dans un contexte d’exil. Les œuvres de guerre expriment la souffrance des populations persécutées et l’angoisse face à la destruction de communautés. La Crucifixion blanche, peinte en 1938 et conservée à l’Art Institute of Chicago, associe l’image du Christ crucifié à des scènes de violence contre les Juifs. Cette œuvre ne doit pas être interprétée comme une simple scène chrétienne : Chagall utilise ici la crucifixion comme une image de la souffrance et de la persécution. La guerre transforme ainsi profondément le ton de son travail, sans effacer les motifs de son enfance.',
+          'En 1942, Chagall travaille au Mexique aux décors et costumes du ballet Aleko, sur une musique de Piotr Ilitch Tchaïkovski. Cette expérience confirme l’importance de la scène et de la musique dans son œuvre. En 1944, Bella meurt aux États-Unis. Sa disparition constitue un choc majeur pour l’artiste et interrompt temporairement son activité de peintre. Bella avait été sa compagne depuis les années de Vitebsk et une présence récurrente dans ses tableaux. Son souvenir demeure ensuite au cœur de nombreuses œuvres, qui évoquent l’amour, l’absence et la mémoire.',
+          'Chagall reprend progressivement son travail et réalise notamment les décors et costumes de L’Oiseau de feu d’Igor Stravinsky pour le New York City Ballet, présentés en 1945. En 1948, il revient en France et s’installe à Orgeval. Son retour marque une nouvelle étape de sa carrière : il retrouve les milieux artistiques européens et développe de nouveaux projets de peinture, de gravure et de décor monumental. L’exil américain n’est donc pas une parenthèse sans conséquence ; il a profondément marqué ses thèmes et son expérience, tout en élargissant la diffusion internationale de son œuvre.'
+        ],
+        example: {
+          statement: 'Chagall arrive à New York en 1941 et revient en France en 1948. Quel est l’écart entre ces deux années ?',
+          calculation: '1948 - 1941 = 7 années.',
+          answer: 'Les deux repères sont séparés par 7 ans. Cette différence ne signifie pas que Chagall a passé exactement chaque jour de cette période dans une seule ville.'
+        },
+        exercise: {
+          question: 'Comment la Seconde Guerre mondiale transforme-t-elle les thèmes de la peinture de Chagall ?',
+          answer: 'Elle renforce la présence de la souffrance, de la persécution, de l’exil et de la mémoire, notamment dans les œuvres qui évoquent les communautés juives menacées.'
+        },
+        exercises: [
+          {
+            question: 'Qui aide Chagall à quitter la France en 1941 ?',
+            answer: 'Varian Fry, dans le cadre des opérations d’aide aux artistes et intellectuels menacés.'
+          },
+          {
+            question: 'En quelle année Bella Chagall meurt-elle ?',
+            answer: 'En 1944.'
+          },
+          {
+            question: 'Quel ballet de Stravinsky Chagall contribue-t-il à créer visuellement en 1945 ?',
+            answer: 'L’Oiseau de feu.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée national Marc Chagall — Biographie',
+            url: 'https://musees-nationaux-alpesmaritimes.fr/chagall/en/biography-marc-chagall'
+          },
+          {
+            title: 'Centre Pompidou — Marc Chagall',
+            url: 'https://www.centrepompidou.fr/en/ressources/personne/c7pG96e'
+          },
+          {
+            title: 'Marc Chagall — Biographie officielle',
+            url: 'https://www.marcchagall.com/en/biography'
+          },
+          {
+            title: 'The Jewish Museum — Chagall: A brief chronology',
+            url: 'https://thejewishmuseum.org/wp-content/uploads/2025/06/JM_Chagall_CurriculumGuide.pdf'
+          }
+        ]
+      }
+    },
+    {
+      id: 'oeuvres-peinture-chagall',
+      title: 'Les grandes œuvres, les vitraux et l’art monumental jusqu’à sa mort',
+      field: 'Œuvres et héritage · 1948-1985 · France, Israël, Europe et États-Unis',
+      summary: 'Découvrir la diversification des techniques de Chagall, ses grands ensembles décoratifs, le plafond de l’Opéra de Paris, les vitraux et son héritage artistique.',
+      lesson: {
+        sections: [
+          'À partir de son retour en France en 1948, Chagall s’engage dans une période de grande diversité technique. Il travaille la peinture, la gravure, la lithographie, la céramique, la sculpture, la mosaïque, les décors de théâtre et le vitrail. En 1950, il s’installe à Vence, dans le sud de la France, où la lumière et les paysages méditerranéens accompagnent une nouvelle phase de son travail. Il épouse Valentina, dite Vava, Brodsky en 1952. Les thèmes de l’amour, des fleurs, du cirque, de la musique et de la Bible restent présents, mais ils sont désormais développés dans des formats et des matériaux très variés.',
+          'Les vitraux occupent une place majeure dans cette dernière période. Chagall collabore avec le maître verrier Charles Marq et l’atelier Simon à Reims. Il conçoit notamment les vitraux de la synagogue du centre médical Hadassah à Jérusalem, inaugurés en 1962, puis des ensembles pour la cathédrale de Metz et d’autres édifices. Le vitrail lui permet de travailler la lumière comme une matière picturale : les couleurs traversées par le jour modifient l’atmosphère de l’architecture et donnent aux scènes une dimension spirituelle. Les thèmes bibliques et les symboles sont fréquents, mais Chagall ne limite pas son langage à une iconographie religieuse unique.',
+          'En 1962, André Malraux lui commande un nouveau plafond pour le Palais Garnier à Paris. L’œuvre est inaugurée le 23 septembre 1964. Réalisée sur des panneaux destinés à être installés au plafond, elle rend hommage à quatorze compositeurs, parmi lesquels Mozart, Debussy, Ravel et Tchaïkovski. Cette commande illustre le lien profond entre Chagall et la musique, déjà visible dans ses décors de ballet. Le plafond suscite des réactions contrastées, notamment parce qu’il introduit une création moderne dans un monument historique du XIXe siècle. Il devient néanmoins l’une des réalisations publiques les plus connues de l’artiste.',
+          'Le cycle du Message biblique, commencé au milieu des années 1950 et achevé en 1966, rassemble de grandes compositions inspirées de récits de la Bible. Chagall donne cet ensemble à l’État français ; le musée national Marc Chagall ouvre à Nice en 1973 pour présenter notamment ces œuvres. Il poursuit également ses commandes monumentales, ses mosaïques et ses projets pour des institutions culturelles. Il s’installe à Saint-Paul-de-Vence en 1966 et y travaille jusqu’à la fin de sa vie. Marc Chagall meurt le 28 mars 1985 à Saint-Paul-de-Vence, à l’âge de 97 ans. Son héritage tient autant à ses peintures célèbres qu’à cette capacité à faire dialoguer peinture, littérature, musique, architecture et lumière.'
+        ],
+        example: {
+          statement: 'Le plafond de l’Opéra Garnier est inauguré en 1964 et le musée national Marc Chagall ouvre à Nice en 1973. Quel est l’écart entre ces deux dates ?',
+          calculation: '1973 - 1964 = 9 années.',
+          answer: 'Neuf années séparent l’inauguration du plafond de l’Opéra et l’ouverture du musée national Marc Chagall à Nice.'
+        },
+        exercise: {
+          question: 'Pourquoi les vitraux de Chagall constituent-ils une étape importante de son œuvre ?',
+          answer: 'Ils lui permettent d’intégrer la couleur et la lumière à l’architecture, en faisant varier l’expérience des images selon la lumière qui traverse le verre.'
+        },
+        exercises: [
+          {
+            question: 'Qui commande à Chagall le plafond du Palais Garnier ?',
+            answer: 'André Malraux, alors ministre chargé des Affaires culturelles.'
+          },
+          {
+            question: 'En quelle année le plafond de l’Opéra de Paris est-il inauguré ?',
+            answer: 'Le 23 septembre 1964.'
+          },
+          {
+            question: 'Dans quelle ville se trouve le musée national Marc Chagall consacré notamment au Message biblique ?',
+            answer: 'À Nice.'
+          },
+          {
+            question: 'Où et quand Marc Chagall meurt-il ?',
+            answer: 'À Saint-Paul-de-Vence, le 28 mars 1985.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée national Marc Chagall — Chronologie',
+            url: 'https://musees-nationaux-alpesmaritimes.fr/chagall/en/actualite/chronologie-de-marc-chagall'
+          },
+          {
+            title: 'Marc Chagall — Le plafond de l’Opéra de Paris (1964)',
+            url: 'https://www.marcchagall.com/fr/decouverte/themes/musique/plafond-de-lopera-de-paris-1964'
+          },
+          {
+            title: 'Opéra national de Paris — Palais Garnier',
+            url: 'https://www.operadeparis.fr/en/about/theaters-and-workshops/palais-garnier'
+          },
+          {
+            title: 'National Gallery of Art — Marc Chagall',
+            url: 'https://www.nga.gov/artists/1117-marc-chagall'
+          }
+        ]
+      }
+    }
+  ]
+},
+
+
+{
+  id: 'peinture-renoir',
+  sortYear: 1841,
+  title: 'Auguste Renoir : Impressionniste et art moderne',
+  note: 'Six chapitres consacrés à la biographie de Pierre-Auguste Renoir (1841-1919), à sa formation, à sa participation au mouvement impressionniste, à son évolution vers une peinture plus classique, à ses grandes œuvres et à son héritage artistique. Le parcours distingue les différentes périodes de sa carrière et explique ses recherches sur la lumière, la couleur, le mouvement, les portraits, les nus et la sculpture.',
+  chapters: [
+    {
+      id: 'origines-peinture-renoir',
+      title: 'Les origines d’Auguste Renoir et ses premières années',
+      field: 'Biographie · 1841-1861 · Limoges et Paris',
+      summary: 'Découvrir l’enfance de Renoir, son milieu familial modeste, son apprentissage de peintre sur porcelaine et les premières étapes de sa vocation artistique.',
+      lesson: {
+        sections: [
+          'Pierre-Auguste Renoir naît le 25 février 1841 à Limoges, en Haute-Vienne. Il est le sixième enfant d’une famille de sept enfants. Son père, Léonard Renoir, exerce le métier de tailleur et sa mère, Marguerite Merlet, travaille comme couturière. En 1844, la famille s’installe à Paris dans l’espoir d’améliorer sa situation économique. Le jeune Renoir grandit ainsi dans un environnement urbain où les métiers artisanaux, les commerces et les activités populaires occupent une place importante. Ce contexte social contribue à expliquer l’intérêt qu’il portera plus tard aux scènes de la vie quotidienne, aux loisirs populaires et aux personnages de son époque.',
+          'Vers l’âge de 13 ans, Renoir devient apprenti peintre sur porcelaine dans un atelier parisien. Il apprend à décorer des objets en utilisant des motifs précis, des couleurs soigneusement préparées et une grande maîtrise du geste. Ce travail artisanal lui apporte une expérience technique importante : il découvre la relation entre les surfaces, les pigments, les contours et la composition décorative. Il suit également des cours de dessin à l’École gratuite de dessin, où il développe ses capacités d’observation. Cette première expérience professionnelle est fondamentale, car elle lui permet d’acquérir une véritable discipline picturale avant même son entrée dans les institutions artistiques.',
+          'L’industrialisation transforme progressivement la production de porcelaine et réduit les possibilités de travail dans certains ateliers traditionnels. Renoir comprend qu’il doit trouver une autre voie pour continuer à vivre de son talent. Il choisit alors de se consacrer à la peinture artistique. Ses premières influences sont variées : il admire notamment les grands maîtres anciens, mais découvre également les peintres modernes qui cherchent à représenter le monde contemporain. Son apprentissage artisanal lui a donné une solide connaissance des couleurs et des surfaces, qu’il pourra ensuite utiliser librement dans sa peinture.',
+          'Cette première période permet de comprendre une caractéristique essentielle de Renoir : son intérêt constant pour la beauté des formes, les couleurs lumineuses et les relations humaines. Contrairement à certains artistes qui commencent par rejeter complètement les traditions académiques, Renoir conservera tout au long de sa carrière une admiration pour les maîtres anciens. Il souhaite cependant représenter son époque avec une sensibilité nouvelle. La rencontre entre son apprentissage technique, son observation de la vie quotidienne et son intérêt pour la peinture ancienne prépare ainsi l’émergence de son style personnel.'
+        ],
+        example: {
+          statement: 'Renoir naît en 1841 et commence son apprentissage de peintre sur porcelaine vers 1854. Quel âge a-t-il approximativement au début de cet apprentissage ?',
+          calculation: '1854 - 1841 = 13 ans.',
+          answer: 'Renoir a environ 13 ans lorsqu’il commence son apprentissage de peintre sur porcelaine.'
+        },
+        exercise: {
+          question: 'Pourquoi l’apprentissage de Renoir dans un atelier de porcelaine est-il important pour sa carrière ?',
+          answer: 'Il lui apporte une expérience technique du dessin, de la couleur, des surfaces décoratives et de la précision du geste, qui contribue à sa formation de peintre.'
+        },
+        exercises: [
+          {
+            question: 'Dans quelle ville Renoir naît-il en 1841 ?',
+            answer: 'À Limoges, en France.'
+          },
+          {
+            question: 'Quel métier exerce-t-il avant de devenir peintre indépendant ?',
+            answer: 'Il travaille comme peintre décorateur sur porcelaine.'
+          },
+          {
+            question: 'En quelle année sa famille s’installe-t-elle à Paris ?',
+            answer: 'En 1844.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée d’Orsay — Auguste Renoir',
+            url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/auguste-renoir-35872'
+          },
+          {
+            title: 'The Frick Collection — Renoir, Impressionism, and Full-Length Painting : Chronology',
+            url: 'https://www.frick.org/sites/default/files/archivedsite/exhibitions/renoir/chronology.htm'
+          },
+          {
+            title: 'National Gallery, Londres — Pierre-Auguste Renoir',
+            url: 'https://www.nationalgallery.org.uk/artists/pierre-auguste-renoir'
+          }
+        ]
+      }
+    },
+    {
+      id: 'formation-peinture-renoir',
+      title: 'La formation artistique, les rencontres et les premières œuvres',
+      field: 'Formation artistique · 1861-1873 · Paris et environs',
+      summary: 'Étudier son passage dans l’atelier de Charles Gleyre, ses rencontres avec Monet, Bazille et Sisley, ainsi que ses premières recherches sur la lumière et la peinture en plein air.',
+      lesson: {
+        sections: [
+          'Vers 1861-1862, Renoir rejoint l’atelier du peintre Charles Gleyre à Paris, puis entre à l’École des beaux-arts en 1862. Il y rencontre plusieurs jeunes artistes qui vont jouer un rôle important dans l’histoire de la peinture moderne : Claude Monet, Frédéric Bazille et Alfred Sisley. Ces artistes partagent un intérêt croissant pour la représentation directe de la nature et de la vie contemporaine. Ils souhaitent s’éloigner des sujets exclusivement historiques ou mythologiques qui dominent encore une partie de la peinture officielle. Les échanges entre ces jeunes peintres favorisent une nouvelle manière de regarder le paysage et les effets changeants de la lumière.',
+          'Renoir et ses compagnons travaillent régulièrement en extérieur, notamment dans les environs de Paris et dans la forêt de Fontainebleau. Ils cherchent à observer les variations lumineuses selon l’heure, la saison et les conditions atmosphériques. La peinture en plein air leur permet de saisir des impressions visuelles plus immédiates que celles obtenues uniquement dans l’atelier. Renoir développe progressivement une palette plus claire et des touches plus libres. Il ne cherche pas toujours à délimiter précisément chaque objet : il privilégie souvent l’impression générale produite par la lumière et les couleurs.',
+          'En 1864, Renoir présente une première œuvre au Salon officiel, intitulée La Esmeralda, aujourd’hui détruite par l’artiste. Il continue à proposer des tableaux au Salon durant les années suivantes. En 1868, il obtient une reconnaissance avec Lise à l’ombrelle, œuvre qui montre son intérêt pour les figures humaines placées dans un environnement naturel. Le tableau témoigne encore d’une certaine précision dans le dessin, mais révèle déjà son attention aux effets de lumière sur les vêtements, la peau et la végétation.',
+          'En 1869, Renoir travaille avec Monet à La Grenouillère, établissement de loisirs situé sur les bords de la Seine. Les deux peintres étudient les reflets de l’eau, les mouvements des embarcations et les variations lumineuses. Leurs recherches annoncent certaines caractéristiques fondamentales de l’impressionnisme : des touches visibles, une observation directe de la nature et une attention particulière aux effets atmosphériques. Cette période est également marquée par des difficultés financières. Les artistes ne bénéficient pas encore d’une reconnaissance institutionnelle suffisante et doivent souvent compter sur les commandes, les ventes et l’aide de leurs proches.'
+        ],
+        example: {
+          statement: 'Renoir commence sa formation dans l’atelier de Charles Gleyre vers 1861-1862 et présente une œuvre au Salon en 1864. Quel est l’écart approximatif entre ces deux repères ?',
+          calculation: '1864 - 1862 = 2 années.',
+          answer: 'Environ 2 années séparent son entrée dans l’atelier de Gleyre de sa première participation au Salon officiel.'
+        },
+        exercise: {
+          question: 'Pourquoi les séances de peinture en plein air sont-elles importantes dans l’évolution de Renoir ?',
+          answer: 'Elles lui permettent d’étudier directement les changements de lumière, les reflets, les couleurs naturelles et les effets atmosphériques.'
+        },
+        exercises: [
+          {
+            question: 'Quel peintre dirige l’atelier que Renoir fréquente à Paris ?',
+            answer: 'Charles Gleyre.'
+          },
+          {
+            question: 'Quels artistes deviennent ses compagnons de formation et de recherche picturale ?',
+            answer: 'Claude Monet, Frédéric Bazille et Alfred Sisley.'
+          },
+          {
+            question: 'Quel tableau de Renoir est présenté au Salon en 1868 ?',
+            answer: 'Lise à l’ombrelle.'
+          }
+        ],
+        sources: [
+          {
+            title: 'The Guggenheim — Pierre-Auguste Renoir',
+            url: 'https://www.guggenheim.org/artwork/artist/pierre-auguste-renoir'
+          },
+          {
+            title: 'The Frick Collection — Chronology 1841-1886',
+            url: 'https://www.frick.org/sites/default/files/archivedsite/exhibitions/renoir/chronology.htm'
+          },
+          {
+            title: 'Musée de l’Orangerie — Auguste Renoir',
+            url: 'https://www.musee-orangerie.fr/en/articles/auguste-renoir-105463'
+          }
+        ]
+      }
+    },
+    {
+      id: 'impressionnisme-peinture-renoir',
+      title: 'Renoir et l’impressionnisme : la lumière, la couleur et la vie moderne',
+      field: 'Histoire de l’art · 1874-1879 · Naissance et développement de l’impressionnisme',
+      summary: 'Comprendre la participation de Renoir aux expositions impressionnistes, ses recherches sur la lumière et ses grandes scènes de loisirs et de vie parisienne.',
+      lesson: {
+        sections: [
+          'En 1874, Renoir participe à la première exposition impressionniste organisée à Paris dans les anciens locaux du photographe Nadar. Cette exposition réunit des artistes qui souhaitent présenter leurs œuvres en dehors du système traditionnel du Salon officiel. Le terme impressionnisme vient notamment du titre Impression, soleil levant de Claude Monet. Le mouvement ne constitue pas une école parfaitement organisée avec un programme unique : il rassemble des artistes aux démarches différentes, unis par leur volonté de renouveler la représentation du monde moderne, de la lumière et de la couleur.',
+          'Renoir participe à plusieurs expositions impressionnistes, notamment celles de 1874, 1876, 1877 et 1882. Il ne prend donc pas part à toutes les manifestations du groupe. Sa peinture s’intéresse particulièrement aux figures humaines, aux portraits, aux réunions sociales et aux loisirs urbains. Il représente des personnes dans des jardins, des cafés, des lieux de promenade ou des espaces de divertissement. Il utilise des couleurs lumineuses et des touches visibles pour suggérer les variations de la lumière naturelle. Les personnages ne sont pas uniquement des modèles isolés : ils appartiennent à un environnement social vivant.',
+          'En 1876, il réalise Le Bal du moulin de la Galette, aujourd’hui conservé au musée d’Orsay. Cette œuvre monumentale représente une foule réunie dans un établissement populaire de Montmartre. La lumière traverse les feuillages et produit des effets colorés sur les vêtements et les visages. Les personnages semblent engagés dans des conversations, des danses et des moments de détente. La composition donne l’impression d’un instant observé dans son mouvement naturel. Le tableau constitue un témoignage artistique de la vie parisienne de la fin du XIXe siècle, mais il ne s’agit pas d’une photographie : Renoir organise soigneusement les personnages et les effets lumineux pour créer une scène harmonieuse.',
+          'En 1876 également, Renoir peint Jeune fille à l’arrosoir, œuvre qui montre sa capacité à représenter une figure dans un jardin avec une grande fraîcheur de couleurs. En 1877, il participe à la troisième exposition impressionniste. À cette période, il connaît progressivement un succès plus important auprès de certains collectionneurs et amateurs. Il réalise des portraits et reçoit des commandes qui lui permettent de stabiliser sa situation financière. Cependant, son rapport au mouvement impressionniste devient plus complexe : il souhaite approfondir le dessin, la construction des corps et la composition, sans abandonner les recherches sur la lumière.'
+        ],
+        example: {
+          statement: 'Renoir participe à la première exposition impressionniste en 1874 et peint Le Bal du moulin de la Galette en 1876. Combien d’années séparent ces deux événements ?',
+          calculation: '1876 - 1874 = 2 années.',
+          answer: 'Deux années séparent la première exposition impressionniste de la réalisation du Bal du moulin de la Galette.'
+        },
+        exercise: {
+          question: 'Quelles sont les principales caractéristiques de la peinture impressionniste de Renoir ?',
+          answer: 'Une palette lumineuse, des touches visibles, l’observation des effets de lumière, la représentation de la vie moderne et une attention particulière aux figures humaines.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année a lieu la première exposition impressionniste ?',
+            answer: 'En 1874.'
+          },
+          {
+            question: 'Quel tableau célèbre Renoir réalise-t-il en 1876 à Montmartre ?',
+            answer: 'Le Bal du moulin de la Galette.'
+          },
+          {
+            question: 'Dans quel musée parisien est conservé Le Bal du moulin de la Galette ?',
+            answer: 'Au musée d’Orsay.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée d’Orsay — Auguste Renoir',
+            url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/auguste-renoir-35872'
+          },
+          {
+            title: 'National Gallery of Art — Auguste Renoir',
+            url: 'https://www.nga.gov/artists/1823-auguste-renoir'
+          },
+          {
+            title: 'Musée de l’Orangerie — Auguste Renoir',
+            url: 'https://www.musee-orangerie.fr/en/articles/auguste-renoir-105463'
+          },
+          {
+            title: 'The National Gallery, Londres — Pierre-Auguste Renoir',
+            url: 'https://www.nationalgallery.org.uk/artists/pierre-auguste-renoir'
+          }
+        ]
+      }
+    },
+    {
+      id: 'rupture-peinture-renoir',
+      title: 'La remise en question de l’impressionnisme et le retour au dessin classique',
+      field: 'Évolution artistique · 1880-1890 · Voyages en Italie et période ingresque',
+      summary: 'Analyser la transformation du style de Renoir, ses voyages en Italie, son admiration pour les maîtres anciens et sa recherche de formes plus structurées.',
+      lesson: {
+        sections: [
+          'À partir de la fin des années 1870, Renoir ressent progressivement les limites de certaines recherches impressionnistes. Il ne rejette pas complètement les découvertes du mouvement, mais souhaite donner davantage de solidité aux personnages et aux compositions. Il s’interroge sur la manière de représenter les volumes, les corps et les contours avec une construction plus affirmée. Son ambition est de concilier la modernité de la couleur et de la lumière avec la solidité de la peinture classique. Cette évolution marque une étape décisive dans sa carrière et explique la diversité de ses œuvres après 1880.',
+          'En 1881 et 1882, Renoir voyage en Italie et découvre directement plusieurs chefs-d’œuvre de la Renaissance. Il admire particulièrement Raphaël et les fresques de Pompéi. Il est impressionné par la construction des figures, la clarté des compositions et la maîtrise du dessin. Cette expérience le conduit à accorder une importance nouvelle aux contours et à la structure des corps. Il approfondit également son intérêt pour les nus féminins et les compositions monumentales. Son voyage ne provoque pas un simple retour à la peinture ancienne : il cherche plutôt à intégrer certaines qualités classiques à sa propre sensibilité moderne.',
+          'Les œuvres de cette période montrent une transformation visible. Les formes deviennent plus dessinées, les personnages sont davantage construits et les compositions peuvent paraître plus ordonnées. Cette phase est parfois appelée période ingresque, en référence à l’importance accordée au dessin et au contour, notamment dans la tradition de Jean-Auguste-Dominique Ingres. Renoir peint alors plusieurs études de figures féminines et développe ses recherches sur le corps humain. Il cherche une représentation plus stable et monumentale des personnages, tout en conservant une attention particulière aux nuances de la peau et aux harmonies colorées.',
+          'Les Grandes Baigneuses, réalisées entre 1884 et 1887, constituent l’un des exemples les plus importants de cette évolution. Renoir y représente plusieurs figures féminines dans un paysage. Les corps sont construits avec davantage de volume et les contours sont plus affirmés que dans certaines œuvres impressionnistes précédentes. L’artiste cherche à créer une composition durable, qui rappelle les grands nus de la tradition classique. Ce tableau montre qu’il ne souhaite pas être enfermé dans une seule école artistique. Sa démarche consiste à reprendre les acquis de l’impressionnisme tout en explorant de nouvelles solutions plastiques.'
+        ],
+        example: {
+          statement: 'Renoir effectue son voyage en Italie en 1881-1882 et réalise Les Grandes Baigneuses entre 1884 et 1887. Quelle période sépare le début du voyage du début de cette œuvre ?',
+          calculation: '1884 - 1881 = 3 années.',
+          answer: 'Environ 3 années séparent le début du voyage italien du début de la réalisation des Grandes Baigneuses.'
+        },
+        exercise: {
+          question: 'Pourquoi le voyage en Italie représente-t-il un tournant dans la carrière de Renoir ?',
+          answer: 'Il renforce son admiration pour la Renaissance, notamment Raphaël, et l’encourage à accorder davantage d’importance au dessin, aux contours, à la construction des corps et à la composition.'
+        },
+        exercises: [
+          {
+            question: 'Quel artiste de la Renaissance influence particulièrement Renoir après son voyage en Italie ?',
+            answer: 'Raphaël.'
+          },
+          {
+            question: 'Comment appelle-t-on parfois la période de recherche fondée sur le dessin et les contours plus affirmés ?',
+            answer: 'La période ingresque.'
+          },
+          {
+            question: 'Entre quelles années Renoir réalise-t-il Les Grandes Baigneuses ?',
+            answer: 'Entre 1884 et 1887.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Museo Nacional Thyssen-Bornemisza — Pierre-Auguste Renoir',
+            url: 'https://www.museothyssen.org/en/collection/artists/renoir-pierre-auguste'
+          },
+          {
+            title: 'National Gallery, Londres — Pierre-Auguste Renoir',
+            url: 'https://www.nationalgallery.org.uk/artists/pierre-auguste-renoir'
+          },
+          {
+            title: 'Musée de l’Orangerie — Auguste Renoir',
+            url: 'https://www.musee-orangerie.fr/en/articles/auguste-renoir-105463'
+          },
+          {
+            title: 'Musée d’Orsay — Auguste Renoir',
+            url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/auguste-renoir-35872'
+          }
+        ]
+      }
+    },
+    {
+      id: 'maturite-peinture-renoir',
+      title: 'La maturité artistique, les portraits, les nus et la vie familiale',
+      field: 'Biographie et œuvres · 1890-1906 · Reconnaissance et évolution stylistique',
+      summary: 'Étudier la reconnaissance de Renoir, sa vie familiale, ses grands portraits, ses scènes de genre et l’évolution de sa peinture vers une facture plus souple et colorée.',
+      lesson: {
+        sections: [
+          'À partir des années 1890, Renoir bénéficie d’une reconnaissance artistique et commerciale croissante. Ses œuvres intéressent davantage les collectionneurs et les marchands, notamment Paul Durand-Ruel. Il poursuit ses recherches sur les figures humaines, les portraits et les scènes de la vie quotidienne. Sa peinture évolue encore : après les compositions plus rigoureusement construites des années 1880, il développe une manière plus souple, dans laquelle les contours semblent parfois se fondre dans les couleurs. Il cherche à équilibrer le dessin, la lumière et la sensualité des formes, sans revenir exactement à son style des débuts impressionnistes.',
+          'La vie familiale occupe une place croissante dans son existence et dans son œuvre. Renoir rencontre Aline Charigot vers 1880. Elle devient sa compagne, puis son épouse en 1890. Leur premier fils, Pierre, naît en 1885, avant leur mariage. Jean naît en 1894 et Claude, surnommé Coco, en 1901. Les membres de sa famille apparaissent dans de nombreux tableaux. Renoir représente également Gabrielle Renard, qui entre au service de la famille en 1894 et devient un modèle important. Les scènes domestiques et les portraits témoignent de son intérêt pour les relations humaines, les gestes simples et les atmosphères intimes.',
+          'Parmi les œuvres majeures de cette période figure Le Déjeuner des canotiers, peint en 1880-1881. Le tableau représente un groupe d’amis réunis sur une terrasse de la Maison Fournaise, à Chatou, au bord de la Seine. Il associe portraits, nature morte, conversation et paysage. Renoir organise la composition autour de plusieurs groupes de personnages, tout en conservant une impression de spontanéité. Les couleurs, les vêtements et les jeux de lumière contribuent à créer une atmosphère de détente et de convivialité. Cette œuvre montre sa capacité à représenter simultanément des individus, un groupe social et un moment de vie.',
+          'Renoir peint aussi de nombreux nus féminins et des figures placées dans des paysages luxuriants. Il recherche une harmonie entre le corps, la végétation et la lumière. Ces représentations sont influencées par son admiration pour les traditions artistiques anciennes, mais elles conservent une approche moderne de la couleur et de la matière. À partir de la fin du XIXe siècle, son œuvre devient particulièrement recherchée. La diversité de ses tableaux montre qu’il ne se contente pas de répéter les formules impressionnistes : il continue à expérimenter et à renouveler sa manière de peindre.'
+        ],
+        example: {
+          statement: 'Le Déjeuner des canotiers est réalisé en 1880-1881. Jean Renoir naît en 1894. Combien d’années séparent approximativement le début de la réalisation du tableau de la naissance de Jean ?',
+          calculation: '1894 - 1880 = 14 années.',
+          answer: 'Environ 14 années séparent les deux repères chronologiques.'
+        },
+        exercise: {
+          question: 'Pourquoi les portraits et les scènes familiales occupent-ils une place importante dans l’œuvre de Renoir ?',
+          answer: 'Ils lui permettent d’explorer les relations humaines, les gestes quotidiens, les expressions, les couleurs et les harmonies entre les personnages et leur environnement.'
+        },
+        exercises: [
+          {
+            question: 'Qui est Aline Charigot dans la vie de Renoir ?',
+            answer: 'Sa compagne puis son épouse, rencontrée vers 1880 et épousée en 1890.'
+          },
+          {
+            question: 'En quelle année naît Jean Renoir ?',
+            answer: 'En 1894.'
+          },
+          {
+            question: 'Où se déroule la scène représentée dans Le Déjeuner des canotiers ?',
+            answer: 'Sur la terrasse de la Maison Fournaise, à Chatou, au bord de la Seine.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Musée d’Orsay — Renoir, père et fils : dossier de presse',
+            url: 'https://www.musee-orsay.fr/sites/default/files/exposition/booklet/2021-07/DP_renoir_pere_et_fils.pdf'
+          },
+          {
+            title: 'The Guggenheim — Pierre-Auguste Renoir',
+            url: 'https://www.guggenheim.org/artwork/artist/pierre-auguste-renoir'
+          },
+          {
+            title: 'Musée de l’Orangerie — Auguste Renoir',
+            url: 'https://www.musee-orangerie.fr/en/articles/auguste-renoir-105463'
+          },
+          {
+            title: 'Musée d’Orsay — Auguste Renoir',
+            url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/auguste-renoir-35872'
+          }
+        ]
+      }
+    },
+    {
+      id: 'heritage-peinture-renoir',
+      title: 'Les dernières années à Cagnes-sur-Mer, la sculpture et l’héritage de Renoir',
+      field: 'Dernière période et postérité · 1903-1919 · Cagnes-sur-Mer et Les Collettes',
+      summary: 'Découvrir l’installation de Renoir dans le Midi, ses problèmes de santé, ses recherches en sculpture, ses dernières peintures et son importance dans l’histoire de l’art moderne.',
+      lesson: {
+        sections: [
+          'À partir de 1903, Renoir séjourne régulièrement dans le sud de la France. Il recherche un climat plus favorable à sa santé et découvre les paysages lumineux de la Côte d’Azur. En 1907, il achète le domaine des Collettes à Cagnes-sur-Mer, où se trouve une oliveraie ancienne qu’il souhaite préserver. Il y fait construire une maison et organise son atelier. Cette propriété devient le principal lieu de travail de ses dernières années. Les paysages méditerranéens, les oliviers, les jardins et la lumière du Midi occupent désormais une place importante dans ses tableaux.',
+          'Durant cette période, Renoir souffre de plus en plus de rhumatismes inflammatoires, qui limitent progressivement ses mouvements. Malgré ses difficultés physiques, il continue à peindre avec une grande régularité. Ses œuvres tardives présentent souvent des couleurs intenses, des formes généreuses et des contours plus souples. Il représente sa famille, ses modèles, les fleurs, les fruits et les paysages environnants. Il cherche à préserver la liberté du geste et la richesse de la couleur malgré les contraintes imposées par sa maladie. Son activité artistique montre ainsi une détermination remarquable à poursuivre son travail jusqu’à la fin de sa vie.',
+          'La sculpture devient également une activité importante dans ses dernières années. Renoir collabore avec le jeune sculpteur Richard Guino, qui traduit en volume les idées et les indications du peintre. Cette collaboration permet à Renoir d’explorer la représentation du corps humain dans un autre matériau. Les œuvres sculptées prolongent ses recherches sur les formes, les volumes et les proportions. Il ne s’agit pas simplement d’une activité de remplacement de la peinture, mais d’une extension de ses préoccupations artistiques. Cette collaboration produit plusieurs sculptures importantes, notamment des figures féminines et des compositions inspirées de la tradition classique.',
+          'Renoir meurt le 3 décembre 1919 à Cagnes-sur-Mer, à l’âge de 78 ans. Il laisse une œuvre considérable, composée de peintures, de dessins, de gravures et de sculptures. Son parcours est essentiel pour comprendre l’évolution de la peinture française entre le XIXe et le XXe siècle. Il participe à la naissance de l’impressionnisme, mais refuse de rester enfermé dans une seule formule artistique. Il cherche toute sa vie à concilier la modernité de la lumière et de la couleur avec la solidité des formes héritée des maîtres anciens. Son influence se retrouve dans l’histoire de la peinture moderne, notamment dans l’importance accordée à la couleur, à la matière picturale et à la représentation du corps humain.'
+        ],
+        example: {
+          statement: 'Renoir achète le domaine des Collettes en 1907 et meurt en 1919. Quel est l’écart entre ces deux dates ?',
+          calculation: '1919 - 1907 = 12 années.',
+          answer: 'Douze années séparent l’achat du domaine des Collettes de sa mort en 1919.'
+        },
+        exercise: {
+          question: 'Pourquoi la période de Cagnes-sur-Mer est-elle importante dans la carrière de Renoir ?',
+          answer: 'Elle correspond à une période de grande activité artistique durant laquelle il poursuit sa peinture malgré ses problèmes de santé et développe également son travail de sculpture avec Richard Guino.'
+        },
+        exercises: [
+          {
+            question: 'Quel domaine Renoir achète-t-il en 1907 à Cagnes-sur-Mer ?',
+            answer: 'Le domaine des Collettes.'
+          },
+          {
+            question: 'Avec quel sculpteur Renoir collabore-t-il durant ses dernières années ?',
+            answer: 'Richard Guino.'
+          },
+          {
+            question: 'À quelle date Renoir meurt-il ?',
+            answer: 'Le 3 décembre 1919, à Cagnes-sur-Mer.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Ministère de la Culture — Le Musée Renoir à Cagnes-sur-Mer',
+            url: 'https://www.culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur/politique-et-actions-culturelles/le-label-maison-des-illustres-en-provence-alpes-cote-d-azur/le-musee-renoir-a-cagnes-sur-mer-06'
+          },
+          {
+            title: 'Musée des Beaux-Arts de Bordeaux — Pierre-Auguste Renoir',
+            url: 'https://www.musba-bordeaux.fr/pierre-auguste-renoir'
+          },
+          {
+            title: 'Pola Museum of Art — Pierre-Auguste Renoir',
+            url: 'https://www.polamuseum.or.jp/en/collection/artist/pickup/renoir/'
+          },
+          {
+            title: 'Musée d’Orsay — Auguste Renoir',
+            url: 'https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/auguste-renoir-35872'
+          },
+          {
+            title: 'National Gallery of Art — Auguste Renoir',
+            url: 'https://www.nga.gov/artists/1823-auguste-renoir'
+          }
+        ]
+      }
+    }
+  ]
+},
+
+
 ]
