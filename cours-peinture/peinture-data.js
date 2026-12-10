@@ -4993,6 +4993,267 @@ sortYear: '1874',
   ]
 },
 
-
+{
+  id: 'peinture-velasquez',
+  sortYear: 1599,
+  title: 'Diego Velázquez : la maîtrise de la lumière et sa capacité à représenter les apparences',
+  note: 'Six chapitres consacrés à la vie de Diego Rodríguez de Silva y Velázquez, à sa formation sévillane, à son ascension auprès de Philippe IV, à ses voyages en Italie, à ses principales œuvres et à son art de rendre les apparences. Les dates de certaines peintures sont approximatives ou discutées ; elles sont signalées comme telles lorsque les sources institutionnelles le précisent.',
+  chapters: [
+    {
+      id: 'biographie-peinture-velasquez-chapitre-1',
+      title: 'Naissance à Séville, formation et débuts artistiques',
+      field: 'Peinture baroque espagnole · Séville, 1599-1623',
+      summary: 'Étudier les origines de Velázquez, son apprentissage auprès de Francisco Pacheco et la construction d’un premier langage pictural fondé sur l’observation directe.',
+      lesson: {
+        sections: [
+          'Diego Rodríguez de Silva y Velázquez est baptisé à Séville le 6 juin 1599. Il grandit dans une ville majeure de l’Espagne du Siècle d’or, active par son commerce, ses institutions religieuses et sa vie artistique. Les documents biographiques permettent de situer son milieu familial, mais ne justifient pas de transformer chaque détail de son enfance en certitude psychologique. Son parcours est surtout connu à travers les archives, les œuvres conservées et les biographies anciennes, qu’il faut confronter aux recherches modernes.',
+          'Vers 1611, il entre en apprentissage dans l’atelier de Francisco Pacheco, peintre, théoricien et auteur d’un traité important sur les pratiques artistiques. Il y apprend le dessin, la préparation des supports, la peinture religieuse, le portrait et la représentation des objets. Il obtient en 1617 le droit d’exercer comme maître indépendant. En 1618, il épouse Juana Pacheco, fille de son maître. Ces étapes établissent son insertion dans le milieu professionnel sévillan et lui permettent de travailler pour une clientèle privée et religieuse.',
+          'Les premières œuvres connues montrent son intérêt pour les choses ordinaires : récipients, aliments, ustensiles, visages et gestes quotidiens. Les bodegones, scènes de cuisine ou de taverne, ne sont pas de simples descriptions anecdotiques. Ils donnent aux objets et aux personnes une présence matérielle forte. Dans Le Christ dans la maison de Marthe et Marie, généralement daté vers 1618, une scène domestique occupe le premier plan tandis qu’un épisode religieux apparaît dans une ouverture à l’arrière-plan. Cette construction associe observation du quotidien et récit sacré.',
+          'La lumière des œuvres sévillanes est souvent concentrée et contrastée. Les volumes émergent d’un fond sombre grâce à des éclairages précis ; les textures du métal, du verre, de la céramique ou de la peau sont différenciées par de petites variations de tons. Le rapprochement avec le naturalisme caravagesque est utile pour comprendre le contexte artistique, mais il ne faut pas réduire Velázquez à un imitateur de Caravage : dès ses débuts, il organise les objets et les figures selon une observation personnelle.'
+        ],
+        example: {
+          statement: 'Velázquez est baptisé en 1599 et devient maître indépendant en 1617. Combien d’années séparent ces deux repères ?',
+          calculation: '1617 - 1599 = 18. Il s’agit d’un écart entre années civiles, et non d’un âge exact au jour près.',
+          answer: 'Les deux repères sont séparés de 18 années civiles. Velázquez avait environ 18 ans en 1617.'
+        },
+        exercise: {
+          question: 'En quoi les bodegones des débuts de Velázquez renouvellent-ils la représentation du quotidien ?',
+          answer: 'Ils accordent une grande importance à la présence concrète des personnes et des objets, à leurs matières et à leur éclairage, au lieu de traiter le quotidien comme un simple décor secondaire.'
+        },
+        exercises: [
+          {
+            question: 'Dans quelle ville Velázquez est-il né ?',
+            answer: 'À Séville, en Espagne.'
+          },
+          {
+            question: 'Quel peintre a dirigé sa formation ?',
+            answer: 'Francisco Pacheco.'
+          },
+          {
+            question: 'Que désigne le terme bodegón dans l’étude de ses premières œuvres ?',
+            answer: 'Un type de scène représentant notamment des aliments, des ustensiles, des cuisines ou des situations de la vie quotidienne.'
+          }
+        ],
+        sources: [
+          { title: 'Archivo Histórico / PARES — Velázquez, Diego (1599-1660)', url: 'https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47219' },
+          { title: 'National Gallery, Londres — Diego Velázquez : biographie', url: 'https://www.nationalgallery.org.uk/artists/diego-velazquez' },
+          { title: 'The Metropolitan Museum of Art — Velázquez (1599–1660)', url: 'https://www.metmuseum.org/es/essays/velazquez-1599-1660' }
+        ]
+      }
+    },
+    {
+      id: 'cour-peinture-velasquez-chapitre-2',
+      title: 'L’arrivée à Madrid et l’ascension auprès de Philippe IV',
+      field: 'Peinture de cour · Madrid, à partir de 1623',
+      summary: 'Comprendre comment le portrait royal ouvre à Velázquez une carrière à la cour et transforme les fonctions sociales et politiques de la peinture.',
+      lesson: {
+        sections: [
+          'Velázquez se rend à Madrid en 1622, puis y revient en 1623. Il obtient alors l’occasion de peindre le jeune Philippe IV. La réussite de ce portrait contribue à sa nomination comme peintre du roi le 6 octobre 1623, date documentée par les sources historiques. Cette fonction lui assure une place durable dans l’entourage royal. Elle implique la réalisation de portraits du souverain et de sa famille, mais aussi des tableaux destinés aux résidences et aux collections de la monarchie.',
+          'Le portrait de cour n’a pas seulement pour fonction de ressembler au modèle. Il rend visible le rang, la continuité dynastique et l’autorité du souverain. Velázquez doit donc représenter les insignes, les vêtements, la posture et le visage avec suffisamment de précision pour produire une image officielle crédible. Il évite pourtant une idéalisation spectaculaire systématique : le visage de Philippe IV conserve souvent une présence individuelle, tandis que la sobriété du fond et du costume renforce la gravité de l’image.',
+          'L’accès aux collections royales est déterminant. Velázquez peut étudier des œuvres italiennes, notamment vénitiennes, dont celles de Titien, et observer des solutions de composition, de couleur et de matière. La visite de Pierre Paul Rubens à Madrid en 1628 constitue également un contact important. Ces rencontres et ces collections élargissent son horizon, sans faire disparaître les acquis de sa formation sévillane.',
+          'La carrière de Velázquez comprend aussi des charges administratives au sein de la maison royale. Il reçoit notamment des responsabilités liées à la garde-robe, puis devient gentilhomme de la chambre et participe à la gestion des travaux du palais. Ces fonctions accroissent son statut, mais réduisent progressivement le temps disponible pour peindre. Il faut donc comprendre sa carrière comme celle d’un artiste de cour dont le travail pictural est étroitement lié aux obligations institutionnelles.'
+        ],
+        example: {
+          statement: 'La nomination de Velázquez comme peintre du roi date du 6 octobre 1623. Quel est l’écart en années civiles avec son année de naissance, 1599 ?',
+          calculation: '1623 - 1599 = 24.',
+          answer: 'L’écart est de 24 années civiles. Cette soustraction ne donne pas son âge exact au jour de sa nomination.'
+        },
+        exercise: {
+          question: 'Pourquoi le portrait royal est-il à la fois une œuvre artistique et un instrument politique ?',
+          answer: 'Parce qu’il doit rendre le souverain reconnaissable tout en donnant à voir son rang, son autorité et la continuité de la dynastie.'
+        },
+        exercises: [
+          {
+            question: 'Quel souverain nomme Velázquez peintre de la cour en 1623 ?',
+            answer: 'Philippe IV d’Espagne.'
+          },
+          {
+            question: 'Quelle grande collection devient accessible à Velázquez à Madrid ?',
+            answer: 'La collection royale, qui comprend notamment des peintures italiennes et vénitiennes.'
+          },
+          {
+            question: 'Le rôle de Velázquez à la cour se limite-t-il à peindre ?',
+            answer: 'Non. Il assume aussi des charges de service et des responsabilités administratives dans la maison royale.'
+          }
+        ],
+        sources: [
+          { title: 'National Gallery, Londres — Diego Velázquez : biographie', url: 'https://www.nationalgallery.org.uk/artists/diego-velazquez' },
+          { title: 'The Metropolitan Museum of Art — Portrait de Philippe IV', url: 'https://www.metmuseum.org/art/collection/search/437873' },
+          { title: 'National Gallery of Art, Washington — Diego Velázquez', url: 'https://www.nga.gov/artists/1950-diego-velazquez' }
+        ]
+      }
+    },
+    {
+      id: 'italie-peinture-velasquez-chapitre-3',
+      title: 'Les voyages en Italie et la transformation de son langage pictural',
+      field: 'Peinture baroque européenne · Italie, 1629-1630 et 1649-1651',
+      summary: 'Analyser le rôle des voyages italiens dans l’évolution de la couleur, de la touche, de l’espace et de la culture artistique de Velázquez.',
+      lesson: {
+        sections: [
+          'Velázquez effectue un premier voyage en Italie en 1629-1630, avec l’autorisation de Philippe IV. Il visite plusieurs centres artistiques et étudie les œuvres de maîtres italiens. Ce déplacement lui permet d’observer directement des peintures qu’il connaissait jusque-là principalement par les collections accessibles en Espagne. Il ne s’agit pas d’une rupture absolue avec son style antérieur, mais d’une étape majeure dans l’élargissement de ses références et de ses moyens picturaux.',
+          'Après ce voyage, la peinture de Velázquez devient souvent plus libre dans le traitement de la matière. Les formes sont moins enfermées dans des contours uniformes ; des touches visibles suggèrent les reflets, les étoffes, les surfaces et les variations de lumière. L’effet peut sembler sommaire lorsqu’on observe la toile de très près, mais les touches se combinent à distance pour produire une impression cohérente. La peinture ne décrit donc pas chaque détail avec la même netteté : elle sélectionne les informations visuelles nécessaires à l’effet d’ensemble.',
+          'Le second voyage italien commence en 1649 et se prolonge jusqu’en 1651. Velázquez est chargé d’acquérir des œuvres pour la collection royale et profite de son séjour pour réaliser plusieurs portraits importants. À Rome, il peint notamment le portrait du pape Innocent X, généralement daté de 1650. La force de ce portrait repose sur la présence du modèle, la précision du regard, les rouges du vêtement et la modulation des carnations. L’œuvre montre sa capacité à produire une ressemblance psychologique sans recourir à une mise en scène excessive.',
+          'Le séjour romain est également lié au portrait de Juan de Pareja, peint en 1650. Les sources du Metropolitan Museum précisent que Pareja, homme d’origine africaine, était alors réduit en esclavage dans l’atelier et la maison de Velázquez depuis de nombreuses années. Velázquez signa des documents de libération qui prirent effet en 1654. Il importe de présenter ce fait historique sans effacer la réalité de l’esclavage ni supposer des sentiments ou des intentions que les documents ne permettent pas d’établir.'
+        ],
+        example: {
+          statement: 'Le premier voyage italien est daté de 1629-1630 et le second de 1649-1651. Quel intervalle sépare leurs années de départ ?',
+          calculation: '1649 - 1629 = 20.',
+          answer: 'Les années de départ sont séparées de 20 ans. Les séjours eux-mêmes couvrent plusieurs mois ou années selon le voyage.'
+        },
+        exercise: {
+          question: 'Comment la touche libre de Velázquez peut-elle renforcer l’impression de réalité ?',
+          answer: 'Des touches visibles et parfois rapides suggèrent les effets de lumière et de matière. À distance, elles s’unissent dans l’œil du spectateur et donnent une impression convaincante de présence.'
+        },
+        exercises: [
+          {
+            question: 'Quel est l’un des objectifs du premier voyage de Velázquez en Italie ?',
+            answer: 'Étudier directement les œuvres et les pratiques des grands centres artistiques italiens.'
+          },
+          {
+            question: 'En quelle année est peint le portrait de Juan de Pareja ?',
+            answer: 'En 1650.'
+          },
+          {
+            question: 'Quand la liberté de Juan de Pareja prend-elle effet selon le Metropolitan Museum ?',
+            answer: 'En 1654, après la signature des documents de libération à Rome.'
+          }
+        ],
+        sources: [
+          { title: 'National Gallery, Londres — Diego Velázquez : biographie', url: 'https://www.nationalgallery.org.uk/artists/diego-velazquez' },
+          { title: 'The Metropolitan Museum of Art — Juan de Pareja, 1650', url: 'https://www.metmuseum.org/art/collection/search/437869' },
+          { title: 'Museo Thyssen-Bornemisza — Velázquez', url: 'https://www.museothyssen.org/en/collection/artists/velazquez' },
+          { title: 'National Gallery of Art, Washington — Diego Velázquez', url: 'https://www.nga.gov/artists/1950-diego-velazquez' }
+        ]
+      }
+    },
+    {
+      id: 'oeuvres-peinture-velasquez-chapitre-4',
+      title: 'Les grandes œuvres : histoire, mythologie et portraits',
+      field: 'Peinture espagnole du Siècle d’or · Des années 1620 aux années 1650',
+      summary: 'Situer les œuvres majeures dans leur contexte et distinguer leurs sujets, leurs fonctions et leurs choix de composition.',
+      lesson: {
+        sections: [
+          'La production de Velázquez ne se limite pas aux portraits royaux. Dans Les Ivrognes ou Le Triomphe de Bacchus, peint vers 1628-1629, un sujet mythologique est traité avec une proximité presque quotidienne : le dieu et les personnages qui l’entourent appartiennent à un univers où le sacré ou le mythologique rencontre l’observation des attitudes humaines. Le tableau montre que Velázquez peut adapter les thèmes traditionnels à une représentation concrète des corps et des expressions.',
+          'Dans les années 1630, il réalise des œuvres destinées notamment au palais du Buen Retiro. La Reddition de Bréda, peinte vers 1634-1635, évoque la remise de la ville aux forces espagnoles en 1625. La composition ne se réduit pas à une glorification militaire : l’échange entre les deux chefs, les attitudes des soldats et l’organisation des lances construisent une scène complexe. La disposition des groupes donne une profondeur à l’espace et met en avant le geste de rencontre entre les protagonistes.',
+          'Les portraits de la famille royale, des courtisans et des personnes attachées à la cour constituent une part importante de son activité. Velázquez peint également des bouffons et des personnes de petite taille présentes à la cour. Ces portraits ne doivent pas être interprétés comme de simples curiosités : ils individualisent les modèles par leur regard, leur posture et leur présence physique. L’artiste varie les degrés de finition selon les œuvres et selon l’effet recherché.',
+          'La Vénus à son miroir, dite Vénus Rokeby, est généralement datée de 1647-1651. Elle représente la déesse vue de dos, tandis que Cupidon tient un miroir où le visage apparaît de manière floue. La National Gallery souligne qu’il s’agit du seul nu féminin de Velázquez qui soit conservé. Le miroir ne livre donc pas une image parfaitement nette : il participe à une réflexion sur la vision, la représentation et l’identité du modèle. Toute interprétation plus précise de l’intention de l’artiste doit rester prudente, car elle relève en partie de l’analyse.'
+        ],
+        example: {
+          statement: 'La Reddition de Bréda représente un événement de 1625 et le tableau est généralement daté de 1634-1635. Quel délai approximatif sépare l’événement de la réalisation ?',
+          calculation: '1634 - 1625 = 9 ; 1635 - 1625 = 10.',
+          answer: 'Le tableau est réalisé environ 9 à 10 ans après l’événement représenté.'
+        },
+        exercise: {
+          question: 'Pourquoi est-il réducteur de considérer La Reddition de Bréda comme une simple image de victoire ?',
+          answer: 'Parce que la composition met aussi en scène les relations entre les personnages, le geste de remise des clefs et une organisation spatiale qui donne une place importante à la rencontre humaine.'
+        },
+        exercises: [
+          {
+            question: 'Quel épisode historique est représenté dans La Reddition de Bréda ?',
+            answer: 'La capitulation de Bréda en 1625, pendant la guerre de Quatre-Vingts Ans.'
+          },
+          {
+            question: 'Quel élément rend la Vénus Rokeby particulièrement singulière dans l’œuvre conservée de Velázquez ?',
+            answer: 'C’est le seul nu féminin de l’artiste qui soit aujourd’hui conservé.'
+          },
+          {
+            question: 'Dans Les Ivrognes, quel type de sujet Velázquez traite-t-il ?',
+            answer: 'Un sujet mythologique, le triomphe de Bacchus, traité avec des personnages et des attitudes observés de manière naturaliste.'
+          }
+        ],
+        sources: [
+          { title: 'National Gallery, Londres — La Vénus à son miroir (Vénus Rokeby)', url: 'https://www.nationalgallery.org.uk/paintings/diego-velazquez-the-toilet-of-venus-the-rokeby-venus' },
+          { title: 'National Gallery of Art, Washington — Diego Velázquez', url: 'https://www.nga.gov/artists/1950-diego-velazquez' },
+          { title: 'The Metropolitan Museum of Art — Velázquez (1599–1660)', url: 'https://www.metmuseum.org/es/essays/velazquez-1599-1660' }
+        ]
+      }
+    },
+    {
+      id: 'menines-peinture-velasquez-chapitre-5',
+      title: 'Les Ménines : regard, espace et mise en abyme de la peinture',
+      field: 'Peinture de cour et réflexion sur l’image · Madrid, vers 1656',
+      summary: 'Étudier la construction complexe des Ménines, le jeu des regards, le miroir et la place du peintre dans la représentation.',
+      lesson: {
+        sections: [
+          'Les Ménines, conservées au Museo Nacional del Prado à Madrid, sont généralement datées de 1656. La scène se déroule dans une pièce de l’Alcázar de Madrid et rassemble l’infante Marguerite, des demoiselles d’honneur, des serviteurs de la cour, un chien et Velázquez lui-même devant une grande toile. Le tableau donne l’impression d’un instant observé sur le vif, mais cette spontanéité apparente repose sur une construction soigneusement organisée.',
+          'Le regard du spectateur est attiré par l’infante, éclairée au centre du groupe. Les personnages ne regardent pas tous dans la même direction : certains se tournent vers l’infante, d’autres vers l’espace situé devant la toile. Au fond, un miroir reflète les figures de Philippe IV et de la reine Mariana d’Autriche. Ce détail ouvre plusieurs questions sur la position du couple royal, sur ce que représente la grande toile peinte par Velázquez et sur la place occupée par le spectateur. Les interprétations sont nombreuses ; aucune ne doit être présentée comme une certitude définitive.',
+          'La profondeur est créée par plusieurs plans successifs : le groupe de l’infante, les personnages situés derrière elle, puis l’homme placé dans l’encadrement lumineux d’une porte au fond. Les variations d’éclairage conduisent le regard dans la pièce. Les zones sombres ne sont pas vides : elles donnent du relief aux figures et font ressortir les surfaces éclairées. Le tableau montre ainsi comment la lumière peut organiser un espace et guider l’attention sans recourir à des contours uniformément précis.',
+          'Velázquez se représente lui-même au travail, avec les attributs de son métier. Cette présence affirme la dignité intellectuelle et sociale de la peinture, qui est alors souvent considérée comme un art mécanique dans les hiérarchies traditionnelles. Le tableau associe donc portrait de cour, scène d’intérieur et réflexion sur l’acte de peindre. Sa complexité vient précisément de ce que le spectateur doit reconstruire les relations entre les regards, le miroir, la toile et l’espace extérieur au tableau.'
+        ],
+        example: {
+          statement: 'Les Ménines sont généralement datées de 1656. Combien d’années les séparent de la nomination de Velázquez comme peintre du roi en 1623 ?',
+          calculation: '1656 - 1623 = 33.',
+          answer: 'Les deux repères sont séparés de 33 années civiles.'
+        },
+        exercise: {
+          question: 'Comment le miroir des Ménines modifie-t-il la relation entre le tableau et le spectateur ?',
+          answer: 'Il introduit dans l’image le reflet du roi et de la reine, dont la position semble se situer dans l’espace devant la scène. Le spectateur est ainsi amené à s’interroger sur le point de vue depuis lequel la scène est observée.'
+        },
+        exercises: [
+          {
+            question: 'Quel personnage occupe une position centrale dans le groupe principal des Ménines ?',
+            answer: 'L’infante Marguerite.'
+          },
+          {
+            question: 'Que reflète le miroir placé au fond de la pièce ?',
+            answer: 'Les figures de Philippe IV et de la reine Mariana d’Autriche.'
+          },
+          {
+            question: 'Pourquoi l’œuvre est-elle souvent considérée comme une réflexion sur la peinture ?',
+            answer: 'Parce que Velázquez s’y représente en train de peindre et organise une scène qui interroge le regard, le point de vue et la relation entre l’image et son modèle.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Velázquez (1599–1660)', url: 'https://www.metmuseum.org/es/essays/velazquez-1599-1660' },
+          { title: 'National Gallery, Londres — Diego Velázquez : biographie', url: 'https://www.nationalgallery.org.uk/artists/diego-velazquez' },
+          { title: 'National Gallery of Art, Washington — Diego Velázquez', url: 'https://www.nga.gov/artists/1950-diego-velazquez' }
+        ]
+      }
+    },
+    {
+      id: 'heritage-peinture-velasquez-chapitre-6',
+      title: 'Les dernières années, la reconnaissance et l’héritage artistique',
+      field: 'Peinture espagnole · Madrid, 1651-1660 et postérité',
+      summary: 'Relier les dernières fonctions de Velázquez à la cour, ses ultimes œuvres et son influence durable sur l’histoire de la peinture.',
+      lesson: {
+        sections: [
+          'Après son retour d’Italie en 1651, Velázquez reprend ses fonctions à Madrid et poursuit son service auprès de Philippe IV. Il assume des fonctions de service et des responsabilités au sein de la maison royale, en plus de son activité de peintre. Son activité de peintre devient moins abondante, en partie parce que ses obligations de cour occupent une part croissante de son temps. Cette diminution du nombre d’œuvres ne signifie pas un affaiblissement de son ambition artistique.',
+          'Les Ménines, vers 1656, et Les Fileuses, généralement datées vers 1657, témoignent de la maturité de son langage. Dans ces œuvres, la touche peut paraître rapide et discontinue à courte distance, mais elle devient particulièrement efficace pour rendre les effets de lumière, les étoffes, les gestes et la profondeur. Les Fileuses associent une scène de travail dans un atelier à un récit mythologique placé à l’arrière-plan. Comme pour d’autres tableaux complexes de Velázquez, la lecture exacte des rapports entre les plans demande de distinguer ce qui est visible de ce qui relève de l’interprétation.',
+          'En 1658, Velázquez est admis dans l’ordre de Santiago. Cette distinction honorifique marque l’aboutissement de son ascension sociale, même si les conditions et les démarches liées à cette admission doivent être replacées dans les règles de l’époque. En 1660, il accompagne la cour lors de la rencontre diplomatique de l’île des Faisans, sur la Bidassoa, liée à la paix entre les monarchies française et espagnole et au mariage de l’infante Marie-Thérèse avec Louis XIV. À son retour, il tombe malade et meurt à Madrid le 6 août 1660. Sa femme Juana meurt quelques jours plus tard.',
+          'L’influence de Velázquez est considérable dans l’histoire de la peinture. Son traitement de la lumière, sa touche libre et sa capacité à suggérer une présence par quelques accents ont été admirés par des artistes de périodes ultérieures. Édouard Manet, notamment, a étudié sa peinture et l’a désigné comme un peintre des peintres. Cette postérité ne doit pas faire oublier le contexte précis de sa carrière : Velázquez travaille dans la monarchie espagnole du XVIIe siècle, au service d’une cour dont les fonctions, les cérémonies et les collections déterminent une grande partie de sa production.'
+        ],
+        example: {
+          statement: 'Velázquez meurt en 1660, après avoir été admis dans l’ordre de Santiago en 1658. Quel intervalle sépare ces deux années ?',
+          calculation: '1660 - 1658 = 2.',
+          answer: 'Deux années civiles séparent ces deux repères.'
+        },
+        exercise: {
+          question: 'Pourquoi la carrière administrative de Velázquez est-elle importante pour comprendre ses dernières œuvres ?',
+          answer: 'Ses responsabilités à la cour réduisent le temps consacré à la peinture. Elles expliquent en partie la moindre quantité d’œuvres produites à la fin de sa vie, sans diminuer leur importance artistique.'
+        },
+        exercises: [
+          {
+            question: 'En quelle année Velázquez est-il admis dans l’ordre de Santiago ?',
+            answer: 'En 1658.'
+          },
+          {
+            question: 'Où et quand meurt-il ?',
+            answer: 'À Madrid, le 6 août 1660.'
+          },
+          {
+            question: 'Quel aspect de sa peinture a particulièrement marqué les artistes postérieurs ?',
+            answer: 'Sa manière de construire les apparences par la lumière, la couleur et une touche libre qui suggère les formes et les matières.'
+          }
+        ],
+        sources: [
+          { title: 'Archivo Histórico / PARES — Velázquez, Diego (1599-1660)', url: 'https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47219' },
+          { title: 'National Gallery of Art, Washington — Diego Velázquez', url: 'https://www.nga.gov/artists/1950-diego-velazquez' },
+          { title: 'Museo Thyssen-Bornemisza — Velázquez', url: 'https://www.museothyssen.org/en/collection/artists/velazquez' },
+          { title: 'National Gallery, Londres — Diego Velázquez : biographie', url: 'https://www.nationalgallery.org.uk/artists/diego-velazquez' }
+        ]
+      }
+    }
+  ]
+},
 
 ]
