@@ -6794,6 +6794,356 @@ sortYear: 1874,
   ]
 },
 
+{
+  id: 'peinture-basquiat',
+  sortYear: 1960,
+  title: 'Jean-Michel Basquiat : la peinture contemporaine et le néo-expressionnisme',
+  note: 'Six chapitres consacrés à la vie de Jean-Michel Basquiat, à ses débuts dans la scène artistique new-yorkaise, à son langage pictural, à ses œuvres majeures, à ses collaborations et à son héritage. Basquiat est né à Brooklyn en 1960 et mort à New York en 1988. Les interprétations des motifs sont contextualisées et ne sont pas présentées comme des significations uniques.',
+  chapters: [
+    {
+      id: 'origines-familiales',
+      title: 'Les origines familiales, l’enfance et la formation artistique',
+      field: 'Biographie · Brooklyn et Porto Rico · 1960–1977',
+      summary: 'Découvrir le milieu familial haïtien et portoricain de Basquiat, son enfance à Brooklyn, ses premières expériences culturelles et son parcours scolaire.',
+      lesson: {
+        sections: [
+          'Jean-Michel Basquiat naît le 22 décembre 1960 à Brooklyn, dans la ville de New York. Son père, Gérard Basquiat, est d’origine haïtienne et sa mère, Matilde Andrades, est d’origine portoricaine. Cette double ascendance caribéenne constitue un élément important de son histoire personnelle. Elle nourrit plus tard un intérêt pour les histoires africaines et caribéennes, les cultures populaires, les langues et les rapports de pouvoir. Il faut toutefois éviter de réduire son œuvre à ses seules origines : elle se construit aussi au contact de la vie urbaine new-yorkaise, de la musique, de la littérature, du cinéma et de l’histoire de l’art.',
+          'Sa mère encourage très tôt sa curiosité artistique et l’emmène notamment dans des musées. Basquiat grandit dans un environnement où plusieurs langues sont présentes, dont l’anglais, l’espagnol et le français. Enfant, il manifeste un intérêt marqué pour le dessin. Après un accident de voiture survenu pendant son enfance, il reçoit de sa mère un exemplaire de Gray’s Anatomy, ouvrage d’anatomie médicale. Les planches anatomiques de ce livre constituent une référence visuelle souvent rapprochée de ses représentations ultérieures du squelette, des os et des organes. Cette influence est documentée, mais elle ne suffit pas à expliquer à elle seule son iconographie.',
+          'La famille séjourne à Porto Rico pendant une période de l’enfance de Basquiat, puis revient à New York. Il fréquente plusieurs établissements scolaires à Brooklyn, dont Edward R. Murrow High School, puis City-as-School, établissement alternatif fondé sur des expériences d’apprentissage variées. Son parcours scolaire est irrégulier et il quitte finalement l’école sans obtenir de diplôme. Cela ne signifie pas qu’il soit dépourvu de formation : il développe une culture visuelle personnelle par l’observation, la lecture, les échanges et la fréquentation des milieux artistiques et musicaux de New York.',
+          'Cette jeunesse permet de comprendre plusieurs dimensions de son travail futur : le mélange des références culturelles, l’attention portée au corps humain, la présence de mots et de signes, ainsi que l’intérêt pour les figures historiques et les identités marginalisées. Il ne faut cependant pas interpréter chaque motif comme une autobiographie directe. Basquiat utilise des images issues de sources diverses et les transforme dans des compositions où mémoire personnelle, histoire collective et invention plastique se rencontrent.'
+        ],
+        example: {
+          statement: 'Basquiat naît en 1960 et meurt en 1988. Quelle durée sépare ces deux années ?',
+          calculation: '1988 - 1960 = 28 années civiles. Comme son décès intervient avant son anniversaire du 22 décembre, il a 27 ans au moment de sa mort.',
+          answer: 'Il a vécu 27 ans révolus. La différence entre les années civiles est de 28, mais son anniversaire de 1988 n’avait pas encore eu lieu.'
+        },
+        exercise: {
+          question: 'Pourquoi l’enfance et l’environnement familial de Basquiat sont-ils utiles pour comprendre son œuvre sans en faire une explication unique ?',
+          answer: 'Ils éclairent certaines références culturelles, linguistiques et visuelles de l’artiste, mais son œuvre dépend aussi de la scène new-yorkaise, de ses lectures, de la musique et de ses recherches plastiques.'
+        },
+        exercises: [
+          {
+            question: 'Dans quel quartier de New York Basquiat est-il né ?',
+            answer: 'À Brooklyn, dans la ville de New York.'
+          },
+          {
+            question: 'Quelles sont les origines de ses parents ?',
+            answer: 'Son père est d’origine haïtienne et sa mère d’origine portoricaine.'
+          },
+          {
+            question: 'Quel ouvrage médical reçu pendant son enfance est souvent rapproché de ses motifs anatomiques ?',
+            answer: 'Gray’s Anatomy, un ouvrage de référence consacré à l’anatomie humaine.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Guggenheim Museum Bilbao — Jean-Michel Basquiat : biographie et chronologie',
+            url: 'https://www.guggenheim-bilbao.eus/en/the-collection/artists/jean-michel-basquiat'
+          },
+          {
+            title: 'National Museum of African American History and Culture — Jean-Michel Basquiat',
+            url: 'https://nmaahc.si.edu/latinx/jean-michel-basquiat'
+          },
+          {
+            title: 'Jean-Michel Basquiat — Life & Legacy',
+            url: 'https://www.basquiat.com/about/'
+          },
+          {
+            title: 'Musée d’Art moderne de Paris — Dossier pédagogique Basquiat',
+            url: 'https://www.mam.paris.fr/sites/default/files/documents/dossier-pedagogique_basquiat.pdf'
+          }
+        ]
+      }
+    },
+    {
+      id: 'premiers-graffitis',
+      title: 'SAMO, les graffitis et l’émergence dans le New York artistique',
+      field: 'Débuts artistiques · Lower Manhattan · 1977–1980',
+      summary: 'Étudier la collaboration avec Al Díaz, la signature SAMO, les inscriptions urbaines et le passage progressif de la rue aux espaces d’exposition.',
+      lesson: {
+        sections: [
+          'À la fin des années 1970, Basquiat se fait connaître avec Al Díaz grâce à des inscriptions réalisées dans l’espace public new-yorkais sous le nom de SAMO, abréviation de « Same Old Shit ». Ces phrases courtes, souvent énigmatiques, ironiques ou critiques, apparaissent notamment dans le Lower Manhattan. Elles ne fonctionnent pas comme de simples signatures décoratives : elles jouent avec le langage, la publicité, la religion, la philosophie et les conventions sociales. La brièveté des messages leur donne la force d’aphorismes, tout en laissant au passant la responsabilité de les interpréter.',
+          'Le contexte est celui d’un New York traversé par des scènes artistiques indépendantes, le punk, le hip-hop naissant, la musique expérimentale, les clubs et les pratiques de rue. Les artistes travaillent parfois en dehors des institutions traditionnelles, dans des lieux alternatifs ou sur des supports non conventionnels. Basquiat participe à cette effervescence. Il ne faut pourtant pas confondre toutes ces scènes : le graffiti, le hip-hop, le punk et l’art conceptuel entretiennent des liens, mais possèdent des histoires et des pratiques distinctes.',
+          'La signature SAMO devient progressivement reconnaissable. La collaboration entre Basquiat et Díaz prend fin autour de 1980, et les inscriptions associées à SAMO cessent. Basquiat développe alors plus directement son activité de dessinateur et de peintre. Il réalise des œuvres sur papier, des cartes et des supports variés, avant de se consacrer de plus en plus à la toile et à des matériaux picturaux. Le passage de la rue à la galerie ne constitue pas un abandon complet de ses débuts : l’énergie du signe, la formule verbale et le rapport direct au spectateur demeurent présents.',
+          'En 1980, son travail est présenté dans une exposition collective organisée dans un bâtiment désaffecté de Times Square, avec la participation de plusieurs artistes de la scène alternative. En 1981, l’exposition New York/New Wave au P.S.1 contribue à élargir sa visibilité. Le critique René Ricard publie la même année l’article « The Radiant Child » dans Artforum. Ces événements marquent une étape importante dans sa reconnaissance, mais son ascension ne se résume pas à une découverte soudaine : elle résulte de réseaux artistiques, d’expositions, de rencontres et d’un travail déjà engagé.'
+        ],
+        example: {
+          statement: 'La collaboration SAMO avec Al Díaz est documentée à partir de la fin des années 1970. Quel changement intervient lorsque Basquiat développe ensuite son travail de peintre ?',
+          calculation: 'On peut comparer les supports et les contextes : inscriptions dans l’espace public, puis dessins et peintures présentés dans des expositions et des galeries.',
+          answer: 'Le lieu et les supports de présentation évoluent, mais l’usage du texte, des signes et des formules visuelles reste une composante majeure de son langage artistique.'
+        },
+        exercise: {
+          question: 'En quoi les inscriptions SAMO dépassent-elles la simple signature de graffiti ?',
+          answer: 'Elles proposent des phrases brèves et ambiguës qui interrogent la société, les croyances, la culture et le langage. Elles invitent le passant à interpréter le message.'
+        },
+        exercises: [
+          {
+            question: 'Avec quel artiste Basquiat développe-t-il SAMO ?',
+            answer: 'Avec Al Díaz.'
+          },
+          {
+            question: 'Que signifie l’abréviation SAMO ?',
+            answer: '« Same Old Shit ».'
+          },
+          {
+            question: 'Quel article de René Ricard contribue à faire connaître Basquiat en 1981 ?',
+            answer: '« The Radiant Child », publié dans Artforum.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Guggenheim Museum Bilbao — Jean-Michel Basquiat : chronologie',
+            url: 'https://www.guggenheim-bilbao.eus/en/the-collection/artists/jean-michel-basquiat'
+          },
+          {
+            title: 'Whitney Museum of American Art — Jean-Michel Basquiat',
+            url: 'https://whitney.org/artists/69'
+          },
+          {
+            title: 'MACBA — Jean-Michel Basquiat',
+            url: 'https://www.macba.cat/en/actor/jean-michel-basquiat/'
+          },
+          {
+            title: 'Jean-Michel Basquiat — Chronology Footnotes',
+            url: 'https://www.basquiat.com/chronology'
+          }
+        ]
+      }
+    },
+    {
+      id: 'langage-pictural',
+      title: 'Le langage pictural : néo-expressionnisme, signes et mémoire',
+      field: 'Analyse artistique · Peinture contemporaine · Années 1980',
+      summary: 'Comprendre les procédés plastiques de Basquiat : figures, couronnes, mots barrés, anatomie, couleurs, composition et références historiques.',
+      lesson: {
+        sections: [
+          'Basquiat est fréquemment associé au néo-expressionnisme, courant qui se développe notamment au début des années 1980 et qui réaffirme la force de la peinture, de la figure et du geste. Cette catégorie est utile pour situer une partie de sa pratique, mais elle ne résume pas toute son œuvre. Son travail combine figuration et abstraction, dessin et peinture, écriture et image. Il utilise souvent des contours rapides, des aplats de couleur, des superpositions, des reprises et des zones volontairement laissées visibles. La surface paraît parfois spontanée, mais elle peut résulter de nombreuses décisions, de corrections et de couches successives.',
+          'Les figures humaines occupent une place essentielle. Elles peuvent prendre la forme de têtes, de squelettes, de portraits, de corps schématiques ou de personnages évoquant des héros, des musiciens et des figures historiques. Les références à l’anatomie rappellent notamment son intérêt ancien pour Gray’s Anatomy, mais les corps représentés ne sont pas de simples illustrations médicales. Ils deviennent des espaces où se rencontrent la vie, la mort, la mémoire, la vulnérabilité et la puissance. Les déformations et les disproportions renforcent parfois l’intensité expressive plutôt que la recherche d’une représentation réaliste.',
+          'La couronne à trois pointes est l’un de ses motifs les plus connus. Elle peut être rapprochée de la royauté, de la reconnaissance, de la dignité ou de l’héroïsation de personnes noires et de figures souvent absentes des récits dominants. Le MoMA souligne que Basquiat associe cette imagerie à une forme de supériorité spirituelle des hommes afro-américains dans la société moderne. Il serait toutefois réducteur d’attribuer une signification fixe à chaque couronne : son sens dépend de l’œuvre, de son contexte et des autres signes qui l’entourent.',
+          'Les mots sont aussi des éléments visuels. Basquiat écrit des noms, des fragments de phrases, des chiffres et des listes. Il lui arrive de barrer certains mots : le geste ne les efface pas nécessairement, mais attire au contraire l’attention sur eux et sur leur présence dans l’image. Les références peuvent provenir de l’histoire, du sport, de la musique, de la médecine, de la littérature, de la religion ou de la culture populaire. Leur accumulation crée un réseau d’associations plutôt qu’un récit linéaire. Le spectateur doit observer les relations entre les éléments sans supposer que chaque composition possède une traduction unique.',
+          'La matière participe pleinement au sens. Basquiat travaille notamment avec l’acrylique, le bâton à huile, le crayon, le papier collé et d’autres matériaux selon les œuvres. Il peut peindre sur toile, sur bois ou sur papier. Les différences de texture, les traits visibles et les reprises empêchent souvent l’image de paraître lisse ou définitivement achevée. Cette manière de faire rapproche l’œuvre d’un espace de pensée en mouvement : des idées et des références s’y ajoutent, se confrontent et parfois se contredisent.'
+        ],
+        example: {
+          statement: 'Dans une œuvre de Basquiat, un mot est écrit puis barré. Faut-il conclure que l’artiste souhaite simplement le supprimer ?',
+          calculation: 'L’observation doit distinguer le contenu verbal du geste graphique : le mot reste souvent lisible ou perceptible, tandis que le trait qui le traverse devient lui-même un élément de composition.',
+          answer: 'Non. Le mot barré peut être rendu plus visible et plus important par le geste même qui le recouvre. Son interprétation dépend du contexte de l’œuvre.'
+        },
+        exercise: {
+          question: 'Pourquoi est-il préférable de parler d’un langage visuel complexe plutôt que d’un dictionnaire de symboles à sens fixe ?',
+          answer: 'Parce que les motifs changent de sens selon leur association avec les mots, les figures, les couleurs et le contexte historique de chaque œuvre.'
+        },
+        exercises: [
+          {
+            question: 'À quel courant Basquiat est-il souvent associé ?',
+            answer: 'Au néo-expressionnisme, sans que cette étiquette résume toute sa pratique.'
+          },
+          {
+            question: 'Quel motif récurrent comporte souvent trois pointes ?',
+            answer: 'La couronne.'
+          },
+          {
+            question: 'Pourquoi les mots barrés sont-ils importants dans ses tableaux ?',
+            answer: 'Le barrage peut attirer l’attention sur le mot au lieu de le faire disparaître.'
+          }
+        ],
+        sources: [
+          {
+            title: 'The Metropolitan Museum of Art — Untitled, 1981',
+            url: 'https://www.metmuseum.org/art/collection/search/761218'
+          },
+          {
+            title: 'MoMA — Jean-Michel Basquiat, Untitled, 1981',
+            url: 'https://www.moma.org/collection/works/34633'
+          },
+          {
+            title: 'MoMA — Jean-Michel Basquiat, notice artiste',
+            url: 'https://www.moma.org/artists/370-jean-michel-basquiat'
+          },
+          {
+            title: 'Whitney Museum of American Art — Jean-Michel Basquiat',
+            url: 'https://whitney.org/artists/69'
+          }
+        ]
+      }
+    },
+    {
+      id: 'oeuvres-majeures',
+      title: 'Les œuvres majeures et les thèmes historiques et sociaux',
+      field: 'Étude des œuvres · 1981–1985',
+      summary: 'Analyser plusieurs œuvres documentées et les thèmes récurrents : identité, racisme, histoire, célébrité, pouvoir et représentation des personnes noires.',
+      lesson: {
+        sections: [
+          'Untitled, 1981, conservée au Metropolitan Museum of Art, montre comment Basquiat associe abstraction, figuration et expressionnisme. Le musée décrit une composition dense en signes, avec une tête à l’aspect de masque, des flèches et des formes ambiguës. L’œuvre date d’une année décisive, marquée par les premières expositions en galerie et la présentation de son travail dans New York/New Wave au P.S.1. Elle illustre la transition entre la reconnaissance de SAMO et la carrière de peintre, sans que cette transition efface les expériences précédentes.',
+          'Une autre œuvre intitulée Untitled, datée de 1981 et conservée au MoMA, est réalisée au bâton à huile sur papier. Le musée décrit des figures schématiques, des signes, des couleurs vives et des motifs de couronnes et de halos. Sa notice propose une lecture liée à la spiritualité, à la mortalité et à la place des hommes afro-américains dans la société moderne. Il est important de distinguer les données matérielles vérifiables — date, support et dimensions — des interprétations curatoriales, qui éclairent l’œuvre sans constituer une explication définitive.',
+          'Hollywood Africans, 1983, est une œuvre importante pour étudier la critique des représentations raciales dans le cinéma et la culture populaire. Le Whitney explique que Basquiat y apparaît avec ses amis Toxic et Rammellzee, et que des inscriptions font référence aux représentations stéréotypées des Africains et des Afro-Américains dans les films hollywoodiens. L’artiste ne se contente pas de dénoncer ces images : il interroge aussi sa propre position et celle de ses compagnons dans une industrie culturelle qui a longtemps distribué les rôles selon des catégories raciales.',
+          'Les œuvres de Basquiat abordent régulièrement les hiérarchies sociales, le racisme, la richesse et la pauvreté, la domination et la mémoire historique. Il réintroduit dans l’espace de la peinture des figures noires, des musiciens, des sportifs, des personnages historiques et des références à des cultures souvent minorées. Son intérêt pour des figures comme les boxeurs ou les musiciens peut être compris comme une manière de construire des héros et des modèles de puissance. Ces thèmes ne doivent pas être isolés de la forme : les mots, les couleurs, les signes et les corps constituent ensemble l’argument visuel.',
+          'Les titres Untitled sont fréquents dans son œuvre. Ils ne signifient pas que les tableaux seraient dépourvus de sujet. Ils laissent parfois l’interprétation ouverte et invitent à examiner les inscriptions présentes sur la surface. Pour étudier rigoureusement une œuvre, il faut d’abord identifier sa date, son support et sa provenance à partir d’une notice de collection, puis décrire ce qui est effectivement visible, et enfin comparer les interprétations proposées par les musées et les chercheurs.'
+        ],
+        example: {
+          statement: 'Pour étudier Untitled, 1981 au Metropolitan Museum of Art, quelles informations faut-il séparer ?',
+          calculation: 'On distingue les données de catalogue (artiste, date, matériaux, dimensions et provenance) de l’analyse formelle (formes, couleurs, inscriptions) et de l’interprétation historique.',
+          answer: 'Il faut séparer les faits matériels vérifiables de l’analyse visuelle et des interprétations. Cette méthode évite de présenter une hypothèse symbolique comme un fait certain.'
+        },
+        exercise: {
+          question: 'Comment Hollywood Africans permet-elle d’étudier la critique des stéréotypes raciaux dans la culture populaire ?',
+          answer: 'L’œuvre associe les portraits de Basquiat et de ses compagnons à des inscriptions qui renvoient aux représentations stéréotypées des personnes africaines et afro-américaines dans le cinéma hollywoodien.'
+        },
+        exercises: [
+          {
+            question: 'Quelle institution conserve l’Untitled de 1981 décrit dans le premier paragraphe ?',
+            answer: 'Le Metropolitan Museum of Art, à New York.'
+          },
+          {
+            question: 'Quel sujet est au centre de Hollywood Africans ?',
+            answer: 'La représentation des Africains et des Afro-Américains dans le cinéma et la culture populaire, notamment les stéréotypes raciaux.'
+          },
+          {
+            question: 'Pourquoi faut-il distinguer notice de collection et interprétation ?',
+            answer: 'La notice établit les données documentaires de l’œuvre, tandis que l’interprétation propose une lecture qui doit être argumentée et contextualisée.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Whitney Museum of American Art — Jean-Michel Basquiat et Hollywood Africans',
+            url: 'https://whitney.org/artists/69'
+          },
+          {
+            title: 'The Metropolitan Museum of Art — Untitled, 1981',
+            url: 'https://www.metmuseum.org/art/collection/search/761218'
+          },
+          {
+            title: 'MoMA — Untitled, 1981',
+            url: 'https://www.moma.org/collection/works/34633'
+          },
+          {
+            title: 'The Broad — Untitled, 1981',
+            url: 'https://www.thebroad.org/art/jean-michel-basquiat/untitled'
+          },
+          {
+            title: 'National Museum of African American History and Culture — Jean-Michel Basquiat',
+            url: 'https://nmaahc.si.edu/latinx/jean-michel-basquiat'
+          }
+        ]
+      }
+    },
+    {
+      id: 'collaborations-reconnaissance',
+      title: 'Les collaborations, les voyages et la reconnaissance internationale',
+      field: 'Carrière artistique · Expositions et collaborations · 1982–1986',
+      summary: 'Retracer l’essor international de Basquiat, sa rencontre avec Andy Warhol, ses collaborations et les tensions liées au marché de l’art.',
+      lesson: {
+        sections: [
+          'À partir de 1982, Basquiat connaît une progression rapide de sa carrière. Il présente des expositions personnelles, notamment à la galerie Annina Nosei à New York, et participe à Documenta 7 à Kassel, en Allemagne. Le Guggenheim Bilbao situe cette participation en 1982 et souligne qu’il est alors l’un des plus jeunes artistes de cette manifestation. Sa présence dans des galeries et des expositions internationales confirme que son travail est désormais intégré aux débats de l’art contemporain, tout en conservant des liens avec les scènes alternatives dont il est issu.',
+          'Basquiat rencontre Andy Warhol en 1982. Leur relation devient à la fois amicale et artistique. Ils réalisent ensemble des œuvres où leurs langages visuels se confrontent : inscriptions, motifs graphiques, images populaires et gestes picturaux. En 1984, Basquiat travaille également dans un ensemble de collaborations avec Warhol et Francesco Clemente. Ces échanges ne doivent pas conduire à considérer Basquiat comme un simple protégé de Warhol. Il possède déjà une pratique singulière et une reconnaissance propre lorsque leur relation se développe.',
+          'Les collaborations font apparaître les différences entre les artistes autant que leurs points communs. Warhol est associé à l’usage de l’image médiatique, de la répétition et de la culture de consommation, tandis que Basquiat travaille souvent par accumulation de signes, de mots et de références historiques. Cette opposition est schématique si elle devient absolue : les pratiques de chacun sont plus complexes. Les œuvres communes constituent plutôt des espaces de négociation entre plusieurs méthodes de production et plusieurs générations de l’art new-yorkais.',
+          'La célébrité de Basquiat augmente fortement au milieu des années 1980. En 1985, il apparaît en couverture du New York Times Magazine dans un article consacré à la commercialisation d’un nouvel art américain. Cette visibilité témoigne de son succès, mais aussi de la transformation de l’art contemporain en marché international. Les œuvres circulent dans les galeries, les collections et les médias. La reconnaissance apporte des possibilités professionnelles, mais expose aussi l’artiste à des attentes commerciales, à des jugements sur son identité et à une forte pression médiatique.',
+          'La question de la marchandisation est centrale pour comprendre cette période. Basquiat devient une figure très visible alors que son travail continue de traiter des rapports de domination, des exclusions et de la valeur accordée aux personnes et aux objets. Il serait imprudent de déduire directement le sens de chaque œuvre de sa relation au marché. Il est plus rigoureux d’étudier simultanément les tableaux, les expositions, les collaborations et les discours médiatiques qui construisent sa célébrité.'
+        ],
+        example: {
+          statement: 'Basquiat participe à Documenta 7 en 1982 et rencontre Andy Warhol la même année. Que montre la comparaison de ces deux événements ?',
+          calculation: 'Documenta relève de la reconnaissance institutionnelle internationale, tandis que la rencontre avec Warhol ouvre une relation personnelle et artistique.',
+          answer: 'Sa carrière se développe sur plusieurs plans simultanés : expositions institutionnelles, relations entre artistes et visibilité médiatique.'
+        },
+        exercise: {
+          question: 'Pourquoi les collaborations avec Andy Warhol ne doivent-elles pas être interprétées comme une relation à sens unique ?',
+          answer: 'Parce que Basquiat avait déjà développé un langage personnel et obtenu une reconnaissance artistique. Les œuvres communes résultent de la rencontre de pratiques distinctes.'
+        },
+        exercises: [
+          {
+            question: 'Dans quelle manifestation internationale Basquiat participe-t-il en 1982 ?',
+            answer: 'Documenta 7, à Kassel, en Allemagne.'
+          },
+          {
+            question: 'En quelle année rencontre-t-il Andy Warhol ?',
+            answer: 'En 1982.'
+          },
+          {
+            question: 'Quel enjeu accompagne sa célébrité au milieu des années 1980 ?',
+            answer: 'La commercialisation de son travail et la pression du marché et des médias, en plus de sa reconnaissance artistique.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Guggenheim Museum Bilbao — Jean-Michel Basquiat : chronologie',
+            url: 'https://www.guggenheim-bilbao.eus/en/the-collection/artists/jean-michel-basquiat'
+          },
+          {
+            title: 'Whitney Museum of American Art — Jean-Michel Basquiat',
+            url: 'https://whitney.org/artists/69'
+          },
+          {
+            title: 'The Brant Foundation — Jean-Michel Basquiat : biographie et expositions',
+            url: 'https://www.brantfoundation.org/exhibitions/jean-michel-basquiat-exhibition/'
+          },
+          {
+            title: 'Fondation Louis Vuitton — Jean-Michel Basquiat, collection',
+            url: 'https://www.fondationlouisvuitton.fr/en/collection/artists/jean-michel-basquiat'
+          }
+        ]
+      }
+    },
+    {
+      id: 'derniere-periode-heritage',
+      title: 'Les dernières années, la mort et l’héritage artistique',
+      field: 'Fin de vie et postérité · 1987–aujourd’hui',
+      summary: 'Étudier les dernières années de Basquiat, sa mort en 1988, les rétrospectives et la place durable de son œuvre dans l’histoire de l’art contemporain.',
+      lesson: {
+        sections: [
+          'En 1987, la mort d’Andy Warhol affecte profondément Basquiat. Le Guggenheim Bilbao indique qu’il réalise l’œuvre Gravestone en mémoire de Warhol. Cette disparition intervient dans une période où Basquiat poursuit son activité artistique et expose dans plusieurs pays. Les dernières années ne doivent pas être réduites à un récit de déclin : elles comprennent des œuvres, des expositions et des recherches qui prolongent et transforment son vocabulaire plastique.',
+          'Jean-Michel Basquiat meurt à New York le 12 août 1988, à l’âge de 27 ans. Les institutions biographiques indiquent que son décès est dû à une overdose accidentelle. Il convient d’aborder ce fait avec sobriété et de ne pas transformer sa mort en explication romantique de son talent. Son œuvre doit être étudiée pour ses qualités artistiques, ses références historiques et ses prises de position, indépendamment de la fascination médiatique qui a parfois entouré sa vie privée.',
+          'Après sa mort, les expositions rétrospectives contribuent à établir sa place dans l’histoire de l’art. Le Whitney Museum organise une importante rétrospective présentée du 25 octobre 1992 au 9 janvier 1994. D’autres institutions, dont le Brooklyn Museum, le Museum of Contemporary Art de Los Angeles et la Fondation Beyeler, consacrent ensuite des expositions à son travail. Ces présentations permettent de réexaminer l’étendue de sa production : peintures, dessins, carnets, collaborations et œuvres sur différents supports.',
+          'L’héritage de Basquiat se mesure à plusieurs niveaux. Son œuvre a contribué à rendre plus visibles les expériences et les représentations noires dans les grandes institutions de l’art contemporain. Elle a également montré qu’une peinture pouvait associer langage écrit, culture populaire, histoire, critique sociale et expérimentation formelle. Son parcours a nourri des débats sur l’accès des artistes aux institutions, sur les mécanismes de consécration et sur la manière dont le marché transforme la valeur d’une œuvre.',
+          'La forte valeur marchande de certaines œuvres est un élément de leur histoire récente, mais elle ne constitue pas une mesure suffisante de leur importance. Pour comprendre Basquiat, il faut revenir aux œuvres elles-mêmes, aux matériaux, aux compositions et aux sources culturelles qu’elles mobilisent. Il faut aussi tenir compte des recherches des musées et des historiens de l’art, en distinguant les faits documentés des interprétations. Cette méthode permet de reconnaître l’importance de Basquiat sans réduire son parcours à sa célébrité ou à sa disparition précoce.'
+        ],
+        example: {
+          statement: 'Basquiat meurt en 1988 et le Whitney organise une rétrospective à partir de 1992. Combien d’années séparent ces deux repères calendaires ?',
+          calculation: '1992 - 1988 = 4 années civiles.',
+          answer: 'Quatre années civiles séparent les deux dates. La rétrospective du Whitney s’est tenue du 25 octobre 1992 au 9 janvier 1994.'
+        },
+        exercise: {
+          question: 'Pourquoi l’importance historique de Basquiat ne peut-elle pas être évaluée uniquement à partir des prix atteints par ses tableaux ?',
+          answer: 'Parce que sa portée artistique dépend aussi de ses innovations plastiques, de ses références culturelles, de ses critiques sociales et de son influence sur l’histoire de l’art contemporain.'
+        },
+        exercises: [
+          {
+            question: 'À quelle date Basquiat meurt-il ?',
+            answer: 'Le 12 août 1988, à New York.'
+          },
+          {
+            question: 'Quelle institution organise une rétrospective de Basquiat à partir d’octobre 1992 ?',
+            answer: 'Le Whitney Museum of American Art, à New York.'
+          },
+          {
+            question: 'Quels éléments faut-il étudier pour comprendre son héritage au-delà de sa valeur marchande ?',
+            answer: 'Ses œuvres, ses matériaux, ses procédés plastiques, ses références culturelles, ses prises de position et leur réception institutionnelle.'
+          }
+        ],
+        sources: [
+          {
+            title: 'Whitney Museum of American Art — Exposition Jean-Michel Basquiat, 1992–1994',
+            url: 'https://whitney.org/exhibitions/jean-michel-basquiat'
+          },
+          {
+            title: 'Guggenheim Museum Bilbao — Jean-Michel Basquiat : biographie et chronologie',
+            url: 'https://www.guggenheim-bilbao.eus/en/the-collection/artists/jean-michel-basquiat'
+          },
+          {
+            title: 'MoMA — Jean-Michel Basquiat',
+            url: 'https://www.moma.org/artists/370-jean-michel-basquiat'
+          },
+          {
+            title: 'The Brant Foundation — Jean-Michel Basquiat : expositions rétrospectives',
+            url: 'https://www.brantfoundation.org/exhibitions/jean-michel-basquiat-exhibition/'
+          },
+          {
+            title: 'MACBA — Jean-Michel Basquiat',
+            url: 'https://www.macba.cat/en/actor/jean-michel-basquiat/'
+          }
+        ]
+      }
+    }
+  ]
+},
 
 ]
 
