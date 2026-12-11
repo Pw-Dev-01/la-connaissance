@@ -1,12 +1,8 @@
 window.courseCatalog = [
 
-  // =====================================================
-  // BRANCHE 1 : LES STYLES ET MOUVEMENTS DE LA PEINTURE
-  // =====================================================
-
   {
     id: 'differents-styles',
-    sortYear: true,
+    sortYear: 0,
     title: 'Les différents styles et mouvements de la peinture',
     note: 'Parcours chronologique des grands styles et mouvements picturaux, de l’art préhistorique à la peinture contemporaine. Les dates sont indicatives : les mouvements apparaissent et disparaissent progressivement, avec des différences selon les régions.',
     chapters: [
@@ -1147,13 +1143,9 @@ window.courseCatalog = [
     ]
   },
 
-
-  // =====================================================
-  // BRANCHE 2 : LES PEINTRES
-  // =====================================================
-
   {
     id: 'grands-peintres',
+    sortYear: 0,
     title: 'Les peintres, classés par styles',
     note: 'Présentation chronologique des grands peintres, classés selon leur date de naissance. Les dates précédées de « vers » sont approximatives. Les rattachements stylistiques constituent des repères historiques et ne résument pas nécessairement toute la carrière de chaque artiste.',
     chapters: [
@@ -2461,7 +2453,7 @@ window.courseCatalog = [
 
 {
   id: 'grands-musees',
-  sortYear: 1683,
+  sortYear: 0,
   title: 'Les musées à travers le monde',
   note: 'Douze chapitres consacrés à de grandes institutions muséales de différents pays, classées selon leur première origine institutionnelle documentée. Les dates d’ouverture au public et d’inauguration des bâtiments actuels sont précisées séparément lorsqu’elles diffèrent. Les collections peuvent être plus anciennes que les institutions qui les conservent. Les histoires de constitution des collections, les transferts, les acquisitions coloniales, les restitutions et les transformations des missions muséales sont abordés avec prudence.',
   chapters: [
@@ -3214,7 +3206,7 @@ window.courseCatalog = [
 
 {
   id: 'peinture-Monet',
-sortYear: '1874',
+sortYear: 1874,
   title: 'Claude Monet : La beauté impressionniste',
   note: 'Six chapitres consacrés à la vie de Claude Monet, à sa formation, à la naissance de l’impressionnisme, à ses grandes séries, à Giverny et à son héritage. Son prénom d’état civil est Oscar-Claude Monet. Les dates des œuvres peuvent varier légèrement selon les catalogues ; les repères retenus ici sont ceux des institutions citées.',
   chapters: [
@@ -6804,3 +6796,4 @@ sortYear: '1874',
 
 
 ]
+
