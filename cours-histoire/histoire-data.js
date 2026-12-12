@@ -15162,4 +15162,254 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-age-cuivre',
+  sortYear: -5000,
+  title: 'Âge du cuivre : La fabrication d’objets en cuivre',
+  note: 'La date de classement, vers 5000 av. J.-C., correspond aux traces de production de cuivre à partir de minerai étudiées à Belovode, en Serbie. Elle ne marque pas un début universel de l’âge du cuivre. Le premier chapitre présente un antécédent néolithique : on savait déjà façonner du cuivre trouvé à l’état métallique. Les six chapitres suivent des découvertes datées, sans supposer que les techniques se sont transmises d’un site au suivant.',
+  chapters: [
+    {
+      id: 'histoire-perles-de-catalhoyuk',
+      title: 'À Çatalhöyük, façonner une perle sans produire le métal',
+      field: 'Néolithique · Anatolie centrale · Vers 6500 av. J.-C.',
+      summary: 'Une perle faite d’une feuille de cuivre repliée et un pigment transformé par un incendie permettent de distinguer trois gestes : travailler un métal, employer un minéral coloré et extraire du métal de ce minéral.',
+      lesson: {
+        sections: [
+          'À Çatalhöyük, dans l’actuelle Turquie, une petite perle conserve un détail de fabrication : elle est faite d’une mince feuille de cuivre repliée sur elle-même. La forme de la perle ne vient donc pas d’un moule. Les analyses attribuent la matière à du cuivre natif, c’est-à-dire à du cuivre qui existe déjà sous forme métallique dans la nature. L’artisan a changé la forme de la matière ; il n’avait pas à transformer un minerai en métal pour disposer de ce cuivre.',
+          'Une autre découverte du site a longtemps semblé raconter une histoire différente. Dans une sépulture, les fouilleurs avaient recueilli une matière contenant du cuivre et portant les traces d’une forte chauffe. Elle avait été interprétée comme une scorie de métallurgie. En reprenant les analyses et la documentation de fouille, les chercheurs ont relié cette matière à un pigment vert déposé dans la tombe. Un incendie a ensuite chauffé le pigment et carbonisé les ossements du défunt.',
+          'La différence tient à l’ordre des événements. Dans un atelier, la matière chauffée peut être le résidu d’une opération destinée à obtenir du métal. Dans cette sépulture, le pigment était déjà en place quand le feu l’a transformé. La perle reste une preuve du travail du cuivre ; le pigment chauffé, lui, ne démontre pas une production volontaire de cuivre à partir de minerai.'
+        ],
+        example: {
+          statement: 'Une étiquette de musée indique : « Cette perle prouve que les habitants de Çatalhöyük savaient extraire le cuivre du minerai. » Comment la corriger sans perdre ce que l’objet nous apprend ?',
+          calculation: 'Le repli de la feuille renseigne sur la mise en forme. L’analyse de la matière identifie du cuivre natif. Aucune de ces deux observations ne nécessite une opération d’extraction métallurgique.',
+          answer: '« Cette perle montre que les habitants savaient façonner une feuille de cuivre natif et la replier pour en faire une parure. »'
+        },
+        exercise: {
+          question: 'Pourquoi les ossements carbonisés sont-ils importants pour interpréter le pigment de la sépulture ?',
+          answer: 'Ils montrent que le feu a aussi atteint le contenu de la tombe. Avec la position du pigment, ils étayent l’explication d’une chauffe accidentelle après le dépôt.'
+        },
+        exercises: [
+          {
+            question: 'Que signifie « natif » dans l’expression « cuivre natif » ?',
+            answer: 'Le cuivre se trouve naturellement à l’état métallique. Le mot ne signifie pas que son gisement se situait nécessairement à côté du village.'
+          },
+          {
+            question: 'Quel détail de la perle renseigne directement sur le geste de l’artisan ?',
+            answer: 'Le repli de la feuille métallique montre comment elle a pris la forme d’une perle.'
+          },
+          {
+            question: 'Pourquoi ne suffit-il pas de découvrir du cuivre et des traces de feu au même endroit pour identifier un atelier ?',
+            answer: 'Il faut encore établir que le feu a servi à produire ou à travailler le métal. À Çatalhöyük, un incendie explique les traces de chauffe dans la sépulture.'
+          }
+        ],
+        sources: [
+          { title: 'Radivojević et al. — Repealing the Çatalhöyük extractive metallurgy: The green, the fire and the « slag »', url: 'https://discovery.ucl.ac.uk/id/eprint/1571679/' },
+          { title: 'Université de Heidelberg — Réexamen du pigment chauffé et de la perle en feuille de cuivre', url: 'https://www.uni-heidelberg.de/presse/news2017/pm20170901_metallurgy-likely-has-more-than-one-birthplace.html' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-minerai-de-belovode',
+      title: 'À Belovode, obtenir du cuivre à partir d’un minerai',
+      field: 'Culture de Vinča · Serbie orientale · Vers 5000 av. J.-C.',
+      summary: 'À Belovode, ce sont des déchets de fabrication, et non un objet précieux, qui renseignent sur la production du métal. Leur étude permet de distinguer la réduction d’un minerai de la simple fusion du cuivre.',
+      lesson: {
+        sections: [
+          'Un artisan qui possède déjà du cuivre peut le faire fondre : le métal passe de l’état solide à l’état liquide. Partir d’un minerai pose un autre problème. Le cuivre y est engagé dans des composés chimiques ; il faut le faire passer à l’état métallique. Cette transformation, appelée réduction, est distincte de la fusion. Une perle ou un outil terminés ne permettent pas, par leur seule forme, de savoir comment leur fabricant s’est procuré le métal.',
+          'À Belovode, des fragments de scories datés d’environ 5000 av. J.-C. documentent cette étape en amont de l’objet. Une scorie est ici un résidu formé au cours du traitement du minerai. Les chercheurs ont étudié à la fois la composition des fragments et leur structure au microscope. Ces observations permettent de reconnaître des produits de la réaction et du cuivre resté piégé dans le résidu : des indices bien plus précis que la seule couleur d’une pierre passée au feu.',
+          'Les habitants de la région ne réservaient pas tous les minéraux de cuivre à la même activité. Les travaux sur Belovode et Pločnik distinguent notamment la malachite verte utilisée pour des perles et des minerais contenant du manganèse associés à la production du métal. Une perle de malachite et une perle de cuivre peuvent ainsi toutes deux contenir l’élément cuivre, tout en résultant de travaux différents : dans un cas, l’artisan donne une forme à un minéral ; dans l’autre, il travaille du métal.'
+        ],
+        example: {
+          statement: 'Une vitrine réunit une perle de malachite, un objet en cuivre et une scorie identifiée en laboratoire comme un résidu de réduction. Quelle pièce choisir pour expliquer la production locale du métal ?',
+          calculation: 'La perle atteste le travail d’un minéral et l’objet atteste la présence de métal. La scorie, si son contexte de découverte est bien établi, témoigne de l’opération qui a produit le métal.',
+          answer: 'La scorie est la pièce la plus probante. Un objet fini peut avoir été apporté sur le site ; un résidu de réduction documente le procédé recherché.'
+        },
+        exercise: {
+          question: 'Un artisan refond un morceau de cuivre pour lui donner une nouvelle forme. A-t-il nécessairement réduit un minerai ?',
+          answer: 'Non. Il a fait fondre un métal déjà disponible. La réduction est l’opération qui permet d’obtenir du métal à partir des composés du minerai.'
+        },
+        exercises: [
+          {
+            question: 'Quel vestige situe une production de cuivre à Belovode vers 5000 av. J.-C. ?',
+            answer: 'Des fragments de scories dont la composition et la structure témoignent du traitement de minerais de cuivre.'
+          },
+          {
+            question: 'Une perle en malachite est-elle une perle en métal ?',
+            answer: 'Non. La malachite est un minéral contenant du cuivre ; elle peut être façonnée sans que ce cuivre soit extrait sous forme métallique.'
+          },
+          {
+            question: 'Pourquoi comparer un résidu archéologique aux minerais étudiés plutôt que de se fier à son aspect ?',
+            answer: 'La comparaison permet de relier sa composition et sa structure à la transformation d’une matière première. Son aspect seul ne suffit pas à identifier cette transformation.'
+          }
+        ],
+        sources: [
+          { title: 'Miljana Radivojević — Archaeometallurgy of the Vinča culture: a case study of the site of Belovode in eastern Serbia', url: 'https://hmsjournal.org/index.php/home/article/view/108' },
+          { title: 'Radivojević et al. — Copper minerals and archaeometallurgical materials from the Vinča culture sites of Belovode and Pločnik', url: 'https://www.academia.edu/9823680/Copper_minerals_and_archaeometallurgical_materials_from_the_Vin%C4%8Da_culture_sites_of_Belovode_and_Plo%C4%8Dnik_overview_of_the_evidence_and_new_data' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-objets-de-varna',
+      title: 'À Varna, suivre les objets en cuivre jusque dans les tombes',
+      field: 'Chalcolithique récent de Bulgarie · Littoral de la mer Noire · Milieu du Ve millénaire av. J.-C.',
+      summary: 'Les objets de Varna éclairent une étape différente de celle observée à Belovode : le métal a quitté le lieu de production et se retrouve dans un dépôt funéraire. Comment dater cette étape sans la confondre avec la fabrication ?',
+      lesson: {
+        sections: [
+          'La nécropole de Varna I est célèbre pour son or, mais les tombes ont également livré des objets en cuivre. Comparer ces pièces à des scories serait comparer deux moments de leur histoire : la scorie reste après le traitement du minerai, tandis que l’objet déposé a déjà été façonné et choisi pour accompagner les morts. La tombe conserve donc un choix effectué lors des funérailles, et non un inventaire de tout ce que les artisans de la région savaient fabriquer.',
+          'Pour situer les dépôts dans le temps, une équipe a étudié 71 datations radiocarbone provenant de 53 tombes. Dans le modèle chronologique privilégié par les chercheurs, l’utilisation du cimetière commence entre 4596 et 4516 av. J.-C. et s’achève entre 4427 et 4341 av. J.-C. Chacune de ces fourchettes est donnée avec une probabilité de 95,4 %. Elles concernent le début et la fin de l’utilisation du cimetière : aucune ne livre l’année de fabrication d’un objet particulier.',
+          'Pour un objet trouvé dans une tombe dont le dépôt n’a pas été perturbé, on peut néanmoins établir un ordre : l’artisan l’a fabriqué avant qu’il soit enseveli, ou au plus tard au moment des funérailles. L’intervalle entre les deux événements reste à déterminer. C’est une différence essentielle pour écrire l’histoire des techniques : une tombe datée montre qu’un type d’objet existait déjà à cette époque, mais elle ne fixe ni la date de son invention ni l’emplacement de son atelier.'
+        ],
+        example: {
+          statement: 'Dans un exemple fictif, une tombe fermée vers 4500 av. J.-C. contient un objet en cuivre. Deux dates de fabrication sont proposées : vers 4550 ou vers 4400 av. J.-C. Laquelle est compatible avec le dépôt ?',
+          calculation: 'Avant notre ère, 4550 précède 4500, tandis que 4400 lui est postérieur. Si la tombe est restée fermée, l’objet devait déjà exister lors de son dépôt.',
+          answer: 'Une fabrication vers 4550 av. J.-C. est compatible avec l’exemple. Elle n’est pas prouvée pour autant : la tombe ne donne pas l’âge exact de l’objet.'
+        },
+        exercise: {
+          question: 'Comment présenter un objet en cuivre découvert à Varna sans lui attribuer un atelier imaginaire ?',
+          answer: 'Indiquer qu’il a été déposé dans la nécropole de Varna et préciser la chronologie de son contexte. Réserver l’attribution à un atelier aux cas où des indices de fabrication ou de provenance la soutiennent.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi le terme « âge du cuivre » n’exclut-il pas la présence d’or à Varna ?',
+            answer: 'C’est une appellation de période, non la désignation d’un matériau exclusif. Les dépôts de Varna contiennent notamment de l’or et du cuivre.'
+          },
+          {
+            question: 'Les 71 datations de l’étude correspondent-elles à 71 tombes différentes ?',
+            answer: 'Non. Les chercheurs ont réuni 71 datations provenant de 53 tombes.'
+          },
+          {
+            question: 'Que faudrait-il trouver pour documenter un lieu de production plutôt qu’un lieu de dépôt ?',
+            answer: 'Par exemple, des résidus de fabrication identifiés et associés, dans leur contexte de fouille, à des installations de travail.'
+          }
+        ],
+        sources: [
+          { title: 'Higham, Slavchev, Gaydarska et Chapman — AMS Dating of the Late Copper Age Varna Cemetery, Bulgaria', url: 'https://www.cambridge.org/core/journals/radiocarbon/article/abs/ams-dating-of-the-late-copper-age-varna-cemetery-bulgaria/706A7F638D010BB6C943FBDFC1062749' },
+          { title: 'Early Metallurgy in Bulgaria — Étude des objets en cuivre de Varna et des minerais bulgares', url: 'https://www.researchgate.net/profile/Zofia-Stos-Gale/publication/285885203_Early_metallurgy_in_Bulgaria/links/582585d408ae61258e45ca3d/Early-metallurgy-in-Bulgaria.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-amulette-de-mehrgarh',
+      title: 'À Mehrgarh, donner au cuivre la forme d’un modèle en cire',
+      field: 'Chalcolithique · Baloutchistan, actuel Pakistan · Vers 4000 av. J.-C.',
+      summary: 'Une petite amulette ajourée permet de comprendre le moulage à la cire perdue et de résoudre une énigme : comment reconnaître un cuivre autrefois liquide dans un objet aujourd’hui presque entièrement corrodé ?',
+      lesson: {
+        sections: [
+          'L’objet de Mehrgarh, généralement appelé amulette, a la forme d’un anneau traversé de rayons. Dans le procédé à la cire perdue, l’artisan donne d’abord la forme voulue à un modèle en cire, puis l’enveloppe d’argile. Quand la cire est évacuée, le moule garde son empreinte en creux. Le cuivre liquide occupe cet espace ; après solidification, le moule est brisé pour dégager la pièce. Le cercle et ses rayons peuvent ainsi être obtenus ensemble, sans assembler après coup plusieurs éléments métalliques.',
+          'Restait à retrouver la trace de cette coulée. L’amulette est aujourd’hui constituée principalement de cuprite, un oxyde de cuivre. Ce constat ne signifie pas que l’artisan ait moulé une poudre rouge : la matière observée après des millénaires d’enfouissement n’est plus celle qu’il avait entre les mains. Pour distinguer différentes générations d’oxyde à l’intérieur de l’objet, les chercheurs ont cartographié la lumière que la matière réémet lorsqu’elle est éclairée.',
+          'L’image a révélé de minuscules bâtonnets de cuprite dont la disposition remonte à la solidification du métal. Ils se sont formés dans une masse de cuivre qui, elle, s’est ensuite corrodée pour devenir à son tour de la cuprite. Deux événements ont donc laissé des produits chimiquement proches : une première formation d’oxyde liée à la fabrication, puis une seconde liée au vieillissement. C’est leur disposition, et pas seulement leur composition, qui a permis de les distinguer.'
+        ],
+        example: {
+          statement: 'La plupart des zones de l’amulette contiennent aujourd’hui de la cuprite. Faut-il en conclure qu’elles se sont toutes formées en même temps ?',
+          calculation: 'On compare leur organisation microscopique. Les bâtonnets suivent une disposition héritée de la solidification ; la cuprite qui les entoure a remplacé le cuivre métallique par corrosion.',
+          answer: 'Non. Un même oxyde conserve ici la trace de deux moments distincts : la fabrication de l’amulette et sa transformation après fabrication.'
+        },
+        exercise: {
+          question: 'Pourquoi la cire est-elle dite « perdue » si sa forme reste visible dans l’amulette ?',
+          answer: 'La matière du modèle disparaît du moule avant la coulée. C’est son empreinte qui subsiste et donne sa forme au cuivre.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence de fabrication sépare la perle de Çatalhöyük de l’amulette de Mehrgarh ?',
+            answer: 'La perle conserve le repli d’une feuille de cuivre. L’amulette reproduit dans du métal coulé la forme d’un modèle.'
+          },
+          {
+            question: 'Qu’est-ce qui remplit l’espace libéré par la cire ?',
+            answer: 'Le métal liquide. C’est en se solidifiant dans cet espace qu’il acquiert la forme du modèle.'
+          },
+          {
+            question: 'Pourquoi la cartographie de la lumière réémise apporte-t-elle plus qu’une simple identification de la cuprite ?',
+            answer: 'Elle fait apparaître des différences à l’intérieur de l’oxyde et révèle une organisation microscopique héritée de la fabrication.'
+          }
+        ],
+        sources: [
+          { title: 'Thoury et al. — High spatial dynamics-photoluminescence imaging reveals the metallurgy of the earliest lost-wax cast object', url: 'https://www.nature.com/articles/ncomms13356' },
+          { title: 'CNRS — Étude de la fabrication et de la corrosion de l’amulette de Mehrgarh', url: 'https://www.cnrs.fr/en/press/novel-imaging-approach-reveals-how-ancient-amulet-was-made' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-hache-otzi',
+      title: 'Dans les Alpes, retrouver l’outil entier : la hache d’Ötzi',
+      field: 'Âge du cuivre alpin · Vers 3300 av. J.-C.',
+      summary: 'La hache d’Ötzi conserve à la fois sa lame en cuivre et son manche en bois. Chacun répond à une question différente : de quoi l’outil était-il fait, à quelle époque appartenait-il et d’où pouvait venir son métal ?',
+      lesson: {
+        sections: [
+          'Une lame isolée ne représente qu’une partie du travail nécessaire pour fabriquer un outil. La hache retrouvée avec Ötzi conserve aussi son manche en if, du brai de bouleau et des liens en cuir. La lame trapézoïdale, obtenue par moulage, contient environ 99,7 % de cuivre. Grâce à la conservation des matières organiques, on ne doit pas imaginer l’emmanchement à partir de la seule forme du métal : on peut observer comment bois, adhésif et cuir participaient au même objet.',
+          'Le manche apporte également un repère chronologique. Son bois a pu être daté par le radiocarbone, contrairement au cuivre de la lame, auquel cette méthode ne s’applique pas directement. L’association conservée permet donc de situer la hache emmanchée à la fin du IVe millénaire av. J.-C. Elle ne donne pas pour autant le jour de la coulée : la croissance du bois, la fabrication de la lame et l’assemblage sont des événements distincts.',
+          'Pour étudier la provenance de la matière première, les chercheurs ont mesuré les proportions de différents isotopes du plomb présent à l’état de traces dans la lame. En comparant ces mesures à celles de minerais, l’équipe a attribué le cuivre au sud de la Toscane, et non aux environs immédiats du lieu de découverte. Ce résultat révèle un déplacement du métal. Il ne permet pas à lui seul de décider si le cuivre a circulé sous forme de matière première ou de lame déjà façonnée, ni si Ötzi a personnellement parcouru la distance.'
+        ],
+        example: {
+          statement: 'Un cartel annonce : « Ötzi est allé en Toscane fabriquer sa hache. » Quelle partie de cette phrase les analyses soutiennent-elles ?',
+          calculation: 'Les mesures portent sur la lame et établissent un rapprochement avec une région minière. Elles ne portent ni sur les déplacements de la personne ni sur les vestiges d’un atelier.',
+          answer: 'On peut écrire : « Le cuivre de cette lame retrouvée dans les Alpes a été attribué à des minerais du sud de la Toscane. » Le lieu de fabrication de la hache et l’itinéraire d’Ötzi ne se déduisent pas de cette seule analyse.'
+        },
+        exercise: {
+          question: 'Que perdrait-on si seule la lame avait été conservée ?',
+          answer: 'On pourrait toujours analyser le métal, mais on perdrait la preuve directe des matériaux de l’emmanchement et la possibilité de dater le bois de ce manche.'
+        },
+        exercises: [
+          {
+            question: 'Quelle matière a fourni le repère radiocarbone propre à la hache ?',
+            answer: 'Le bois du manche, et non le cuivre de la lame.'
+          },
+          {
+            question: 'Pourquoi mesurer du plomb dans un objet décrit comme étant en cuivre ?',
+            answer: 'Le plomb y existe à l’état de traces. Les proportions de ses isotopes peuvent être comparées à celles mesurées dans des gisements.'
+          },
+          {
+            question: 'Une origine toscane du cuivre implique-t-elle une origine toscane du manche ?',
+            answer: 'Non. La provenance attribuée au métal ne s’étend pas automatiquement au bois ni aux autres composants.'
+          }
+        ],
+        sources: [
+          { title: 'Musée archéologique du Haut-Adige — Équipement d’Ötzi : description de la hache conservée', url: 'https://www.iceman.it/en/oetzi/equipment' },
+          { title: 'Artioli et al. — Long-distance connections in the Copper Age: New evidence from the Alpine Iceman’s copper axe', url: 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179263' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-atelier-capitelle-du-broum',
+      title: 'À la Capitelle du Broum, lire le travail des métallurgistes sur le sol de l’atelier',
+      field: 'Néolithique final et Chalcolithique · Péret, Hérault · Vers 3100–2880 av. J.-C. pour les premières datations publiées',
+      summary: 'Près des mines de Cabrières-Péret, des foyers en cuvette, des fragments de minerai, des scories et des gouttes de cuivre documentent plusieurs étapes du travail dans un même établissement.',
+      lesson: {
+        sections: [
+          'À la Capitelle du Broum, certaines mines se trouvent à moins d’un kilomètre du site métallurgique. Les fouilleurs y ont dégagé des foyers peu profonds, approximativement circulaires, ainsi que du minerai, des scories et de petites gouttes de métal. L’intérêt de la découverte tient à leur association : la matière première, l’endroit où elle a été chauffée et des produits de sa transformation peuvent être étudiés ensemble. La proximité d’une mine, à elle seule, n’aurait pas suffi à identifier l’activité du site.',
+          'Les analyses des résidus montrent que les métallurgistes traitaient des minerais locaux complexes. Le cuivre obtenu contient notamment de l’antimoine et de l’argent, également caractéristiques des ressources de ce district. Une partie du cuivre est restée dans les scories au lieu d’être récupérée sous forme de métal. Les déchets renseignent ainsi sur deux aspects que masquerait un objet fini : la composition de la matière première et la part de métal qui a échappé à la récupération.',
+          'Les fouilleurs signalent aussi une pièce de céramique interprétée comme un creuset-lingotière, un récipient lié au travail du métal liquide et à sa mise en forme. Elle complète le témoignage des foyers sans démontrer que chaque objet découvert a suivi exactement le même parcours. La comparaison avec Varna et avec la hache d’Ötzi permet de préciser ce qui fait la valeur du site : une tombe conserve un dépôt, la glace a conservé un outil assemblé, tandis que le sol de la Capitelle du Broum conserve les restes du travail lui-même.'
+        ],
+        example: {
+          statement: 'De l’argent est détecté dans le cuivre de l’atelier. Peut-on présenter cette découverte comme la preuve que les artisans ajoutaient volontairement de l’argent ?',
+          calculation: 'Il faut d’abord comparer le métal aux minerais disponibles et aux résidus du traitement. Si le minerai contient déjà de l’argent, une partie peut se retrouver dans le produit sans ajout séparé.',
+          answer: 'Non. À la Capitelle du Broum, la composition des minerais locaux fournit une explication. Un ajout volontaire demanderait des indices supplémentaires.'
+        },
+        exercise: {
+          question: 'Pourquoi conserver pour analyse une scorie qui contient encore du cuivre, alors qu’elle était un déchet pour les artisans ?',
+          answer: 'Le cuivre retenu dans la scorie montre qu’une partie du métal n’a pas été récupérée. Sa répartition aide à comprendre ce qui s’est passé dans le foyer.'
+        },
+        exercises: [
+          {
+            question: 'Quels vestiges permettent de relier la mine au travail réalisé à la Capitelle du Broum ?',
+            answer: 'Les minerais recueillis sur le site, les foyers de traitement, les scories et les gouttes métalliques, étudiés ensemble et comparés aux ressources locales.'
+          },
+          {
+            question: 'Que désigne la fourchette de 3100 à 2880 av. J.-C. citée pour le site ?',
+            answer: 'Les premières datations radiocarbone calibrées publiées pour l’établissement. Elle ne fixe pas la date de chaque opération métallurgique.'
+          },
+          {
+            question: 'Pour expliquer la fabrication d’un objet en cuivre, pourquoi associer une perle, une scorie et un outil emmanché plutôt que trois objets finis ?',
+            answer: 'La perle peut garder la trace d’un geste de mise en forme, la scorie celle de la production du métal et l’outil celle de l’assemblage. Ces vestiges répondent à des questions différentes sans devoir provenir du même atelier.'
+          }
+        ],
+        sources: [
+          { title: 'Ambert et al. — Le plus vieil établissement de métallurgistes de France : Péret (Hérault), Comptes Rendus Palevol', url: 'https://sciencepress.mnhn.fr/fr/periodiques/comptes-rendus-palevol/1/10' },
+          { title: 'Ambert et al. — Technological aspects of the earliest metallurgy in France: furnaces and slags from La Capitelle du Broum', url: 'https://hmsjournal.org/index.php/home/article/view/111' },
+          { title: 'Laboratoire TRACES — Mines et métallurgie préhistoriques du Midi de la France', url: 'https://traces.univ-tlse2.fr/accueil/equipes-et-ateliers/prbm-prehistoire-recente-du-bassin-mediterraneen/mines-et-metallurgie-prehistoriques-du-midi-de-la-france' }
+        ]
+      }
+    }
+  ]
+},
 ]
