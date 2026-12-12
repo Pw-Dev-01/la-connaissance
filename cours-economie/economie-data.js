@@ -5297,4 +5297,264 @@
     }
   ]
 },
+
+{
+  id: 'economie-pensees',
+  sortYear: -350,
+  title: 'Les grandes pensées économiques',
+  note: 'Six chapitres suivent une sélection de textes de la tradition économique européenne, d’Aristote à Keynes. Le repère de tri correspond approximativement à la Politique d’Aristote, et non à la naissance universelle de la réflexion économique. Les dates des ouvrages modernes sont celles de leur première publication, même lorsque la source consultable reproduit une édition ultérieure. Les exemples chiffrés sont pédagogiques, sauf mention contraire.',
+  chapters: [
+    {
+      id: 'economie-justice-echange',
+      title: 'Aristote et Thomas d’Aquin : à quoi reconnaît-on un échange juste ?',
+      field: 'Philosophie économique · Grèce du IVe siècle av. J.-C. et Europe du XIIIe siècle',
+      summary: 'Distinguer trois questions à partir d’une transaction ordinaire : à quoi sert le bien, dans quel but l’échange-t-on et que doit-on à son partenaire ?',
+      lesson: {
+        sections: [
+          'Au livre I de la Politique, Aristote part d’un objet familier : une chaussure. Son propriétaire peut la porter ou l’échanger contre de la nourriture. Dans les deux cas, il en fait usage, mais seule la première action correspond à la fonction pour laquelle elle a été fabriquée. La seconde peut néanmoins être légitime : un ménage qui possède un excédent de chaussures peut manquer de vivres. Il faut donc distinguer la fonction de l’objet et la fin que poursuit celui qui l’échange.',
+          'La monnaie ne suffit pas, chez Aristote, à départager les échanges qu’il approuve de ceux qu’il critique. Elle facilite l’acquisition de biens difficiles à obtenir par troc. Mais si le but d’une série d’achats et de ventes est seulement de finir avec plus d’argent, aucun besoin satisfait ne fixe de terme à l’opération. Le contraste porte sur le critère de réussite : disposer de quoi vivre ou augmenter indéfiniment une somme.',
+          'Au XIIIe siècle, Thomas d’Aquin examine la vente dans la Somme théologique, notamment à la question 77 de la deuxième partie de la deuxième partie. Le juste prix relève selon lui d’une estimation qui admet une certaine latitude. Cela ne donne pas au vendeur le droit de tromper : une légère divergence dans l’estimation de la valeur et l’emploi délibéré d’une fausse mesure sont deux problèmes différents. Dans le second cas, même un prix unitaire raisonnable ne rend pas la transaction juste.',
+          'Thomas d’Aquin distingue aussi le gain de la finalité qu’on lui assigne. Revendre plus cher qu’on n’a acheté ne suffit pas à établir une faute : le transport du bien, le risque assumé ou la rémunération raisonnable d’un travail peuvent expliquer l’écart. Aristote demande principalement à quelle fin on accumule ; Thomas d’Aquin donne aussi des critères pour examiner ce qu’un vendeur précis doit à un acheteur précis.'
+        ],
+        example: {
+          statement: 'Un marchand annonce dix mesures de blé pour dix pièces. Il utilise sciemment un récipient trop petit et ne livre que neuf mesures normales. Le prix habituel est pourtant d’une pièce par mesure. Où est la tromperie ?',
+          calculation: 'Le prix annoncé est de 10 ÷ 10 = 1 pièce par mesure. Le prix effectivement payé est de 10 ÷ 9, soit environ 1,11 pièce par mesure. Surtout, la quantité livrée n’est pas celle que le marchand a promise.',
+          answer: 'Dans les termes de Thomas d’Aquin, la faute tient à la fausse mesure employée en connaissance de cause. Une discussion sur la marge acceptable du juste prix ne résout pas une tromperie sur la quantité.'
+        },
+        exercise: {
+          question: 'Un cordonnier vend des chaussures contre de la monnaie pour acheter du grain. Pourquoi le seul passage par l’argent ne suffit-il pas, chez Aristote, à condamner sa conduite ?',
+          answer: 'La monnaie sert ici d’intermédiaire entre un excédent de chaussures et un besoin de nourriture. Le but de l’opération est atteint lorsque le ménage dispose du grain nécessaire.'
+        },
+        exercises: [
+          {
+            question: 'Dans l’exemple de la chaussure, quelle différence y a-t-il entre porter l’objet et le troquer ?',
+            answer: 'Le porter réalise sa fonction propre ; le troquer permet d’obtenir un autre bien. Aristote reconnaît les deux usages sans les confondre.'
+          },
+          {
+            question: 'Le juste prix de Thomas d’Aquin doit-il toujours correspondre à un nombre unique que chacun pourrait calculer exactement ?',
+            answer: 'Non. Une estimation raisonnable peut varier quelque peu. Cette latitude n’autorise ni la fraude ni un écart qui rompe l’équité de l’échange.'
+          },
+          {
+            question: 'Un marchand transporte du grain jusqu’à une région qui en manque et le revend plus cher. Quelle information manque pour juger son gain ?',
+            answer: 'Il faut notamment savoir ce que rémunère l’écart : un service de transport, du travail ou un risque ne s’analysent pas comme une tromperie sur la marchandise.'
+          }
+        ],
+        sources: [
+          { title: 'Aristote — Politique, livre I, notamment les parties VIII à X, Internet Classics Archive, MIT', url: 'https://classics.mit.edu/Aristotle/politics.1.one.html' },
+          { title: 'Thomas d’Aquin — Somme théologique, IIa-IIae, question 77, articles 1 à 4, New Advent', url: 'https://www.newadvent.org/summa/3077.htm' },
+          { title: 'Thomas d’Aquin — Somme théologique, question 77, article 2 : défaut de quantité ou de qualité, Christian Classics Ethereal Library', url: 'https://ccel.org/ccel/aquinas/summa.SS_Q77_A2.html' }
+        ]
+      }
+    },
+    {
+      id: 'economie-mercantilisme-physiocratie',
+      title: 'Mercantilisme et physiocratie : où se forme la richesse du royaume ?',
+      field: 'Commerce extérieur et reproduction agricole · Thomas Mun, 1664 ; François Quesnay, 1758 et 1766',
+      summary: 'Comparer deux manières de tenir les comptes d’un royaume : Mun examine ce que le commerce extérieur ajoute au trésor ; Quesnay cherche ce que la production annuelle permet de distribuer sans compromettre la récolte suivante.',
+      lesson: {
+        sections: [
+          'Dans son traité publié à titre posthume en 1664, le marchand anglais Thomas Mun demande comment le commerce extérieur peut accroître le trésor du royaume. Sa règle porte sur l’ensemble des échanges : vendre chaque année aux étrangers davantage en valeur que ce que le pays consomme de leurs marchandises. Une sortie d’argent observée dans un port n’est donc pas, à elle seule, la preuve d’un appauvrissement. Il faut aussi savoir ce que l’achat permettra de revendre et examiner le résultat d’ensemble.',
+          'François Quesnay déplace la question. Son Tableau économique, imprimé une première fois en 1758, puis expliqué notamment dans son Analyse de 1766, suit la circulation annuelle des dépenses entre cultivateurs, propriétaires et classe dite « stérile ». Les cultivateurs doivent engager des ressources avant de vendre la récolte. Tout ce qu’ils obtiennent ne peut donc pas être distribué : une partie doit reconstituer leurs avances et entretenir les moyens de production.',
+          'Le produit net désigne, dans cette construction physiocratique, ce qui reste disponible après ces prélèvements nécessaires et constitue le revenu des propriétaires. Le terme « stérile » prête à contresens : Quesnay ne prétend pas que le tisserand ne fabrique rien ni que sa toile est inutile. Il suppose que la transformation artisanale ne dégage pas un produit net comparable à celui de l’agriculture. C’est une thèse particulière sur l’origine du surplus, et non une définition générale de l’activité productive.',
+          'Pour lire les deux auteurs sans les confondre, on peut poser deux questions à propos d’une cargaison de blé. Sa vente à l’étranger améliore-t-elle le solde commercial ? C’est une question à la manière de Mun. Une fois la vente faite et le revenu des propriétaires versé, reste-t-il aux cultivateurs de quoi produire l’année suivante ? C’est la question du Tableau. Une même recette de vente ne suffit à répondre ni à l’une ni à l’autre.'
+        ],
+        example: {
+          statement: 'Dans un exemple simplifié inspiré de Quesnay, une récolte vaut 120 unités. Il faut en réserver 70 pour reconstituer les avances et 20 pour entretenir les moyens d’exploitation. Les deux postes ne se recouvrent pas. Quel revenu peut être distribué sans entamer ces ressources ?',
+          calculation: 'Sur les 120 unités produites, 70 + 20 = 90 ont déjà un emploi nécessaire. Le reliquat est de 120 − 90 = 30 unités.',
+          answer: 'Le revenu distribuable est de 30 unités. En distribuer 40 laisserait seulement 80 unités à l’exploitation, soit 10 de moins que le montant nécessaire à sa reconduction dans les conditions supposées.'
+        },
+        exercise: {
+          question: 'Un royaume exporte pour 150 unités et importe pour 120. Un conseiller affirme que son agriculture a donc dégagé 30 unités de produit net. Quelle confusion commet-il ?',
+          answer: 'Il a calculé un excédent commercial de 30, non un produit net agricole. Pour obtenir ce dernier au sens de Quesnay, il faudrait connaître la production agricole et les ressources nécessaires à son renouvellement.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi, dans le raisonnement de Mun, l’achat d’une cargaison étrangère ne doit-il pas être jugé isolément ?',
+            answer: 'Elle peut être réexportée avec un gain. Le résultat dépend de l’ensemble des opérations, non du seul paiement initial.'
+          },
+          {
+            question: 'Qu’est-ce qu’une avance dans le modèle de Quesnay ?',
+            answer: 'Une ressource qu’il faut engager pour produire avant de disposer du produit de la vente. Les semences nécessaires à une récolte en donnent un exemple.'
+          },
+          {
+            question: 'Pourquoi remplacer « classe stérile » par « classe inutile » fausserait-il le Tableau ?',
+            answer: 'Les artisans fournissent des biens dont les autres classes ont besoin. Quesnay leur dénie un produit net propre dans son modèle, pas une utilité.'
+          }
+        ],
+        sources: [
+          { title: 'Thomas Mun — England’s Treasure by Forraign Trade, réimpression de l’édition de 1664, collection de l’Université de Toronto', url: 'https://archive.org/details/englandstre00muntuoft' },
+          { title: 'François Quesnay — Tableau œconomique, fac-similé et introduction historique', url: 'https://archive.org/download/tableauoeconomiq00quesuoft/tableauoeconomiq00quesuoft.pdf' },
+          { title: 'François Quesnay — Analyse de la formule arithmétique du Tableau économique, juin 1766, texte français', url: 'https://www.taieb.net/auteurs/Quesnay/t1766t.html' }
+        ]
+      }
+    },
+    {
+      id: 'economie-classiques',
+      title: 'Smith et Ricardo : pourquoi se spécialiser et à qui revient le produit ?',
+      field: 'Économie politique classique · Adam Smith, 1776 ; David Ricardo, 1817',
+      summary: 'Distinguer le gain de productivité à l’intérieur d’un atelier, le gain possible à l’échange entre deux pays et la question de la répartition des revenus.',
+      lesson: {
+        sections: [
+          'Dans La Richesse des nations, Adam Smith invite le lecteur à entrer dans une manufacture d’épingles. Étirer le fil, le couper et former la pointe sont des opérations distinctes. Leur répartition peut accroître la quantité produite à travail donné : les ouvriers gagnent en dextérité, perdent moins de temps à changer de tâche et peuvent utiliser des machines adaptées à une opération précise. Le gain s’apprécie en épingles produites par journée de travail, pas simplement en nombre de postes créés.',
+          'Smith précise toutefois que la division du travail dépend de l’étendue du marché. Une spécialisation très fine a peu d’intérêt si personne ne peut absorber la production qui en résulte. Le lien va donc au-delà de l’organisation de l’atelier : pouvoir échanger son surplus permet à chacun de se consacrer à une tâche plus étroite sans devoir produire lui-même tous ses moyens de subsistance.',
+          'Dans ses Principes de 1817, David Ricardo prend le drap et le vin pour montrer une autre raison de se spécialiser. Même si le Portugal emploie moins de travail que l’Angleterre pour produire chacun des deux biens, il peut lui être avantageux d’importer du drap. Le bon point de comparaison n’est pas seulement le travail que coûte le drap dans chaque pays : c’est aussi le vin auquel chaque pays devrait renoncer pour fabriquer ce drap chez lui. On appelle aujourd’hui ce sacrifice le coût d’opportunité.',
+          'Ricardo place également la répartition au centre de l’économie politique : comment le produit se partage-t-il entre salaires, profits et rentes foncières ? Cette question est distincte du gain global à l’échange. Montrer que deux pays peuvent obtenir davantage de biens avec le même travail ne démontre pas que chaque salarié, propriétaire ou entrepreneur recevra une part du gain.'
+        ],
+        example: {
+          statement: 'Reprenons les nombres de Ricardo. Pour les lots considérés, le drap exige 100 années de travail en Angleterre et 90 au Portugal ; le vin en exige respectivement 120 et 80. Chaque pays désire un lot du bien de l’autre. Que gagne-t-il si un lot de drap s’échange contre un lot de vin, sans frais de transport ?',
+          calculation: 'L’Angleterre livre du drap qui lui coûte 100 années de travail au lieu d’en consacrer 120 au vin : elle en économise 20. Le Portugal livre du vin qui lui coûte 80 années de travail au lieu d’en consacrer 90 au drap : il en économise 10.',
+          answer: 'À ce rapport d’échange, chacun obtient le bien importé avec moins de travail national. Le Portugal a l’avantage absolu pour les deux biens, mais l’Angleterre a l’avantage comparatif pour le drap.'
+        },
+        exercise: {
+          question: 'Dans le même exemple, combien de lots de vin chaque pays sacrifie-t-il pour produire un lot de drap, si les besoins en travail par lot restent constants ?',
+          answer: 'L’Angleterre sacrifie 100 ÷ 120 = 5/6 de lot de vin ; le Portugal, 90 ÷ 80 = 9/8 de lot. Le coût d’opportunité du drap est donc plus faible en Angleterre, même si sa fabrication y demande davantage de travail.'
+        },
+        exercises: [
+          {
+            question: 'Dans un atelier dont l’effectif et les horaires ne changent pas, la production passe de 1 000 à 1 300 épingles par jour. Qu’a-t-on établi ?',
+            answer: 'La productivité moyenne du travail a augmenté de 30 %. Le calcul seul n’établit pas quelle part de la hausse provient de la spécialisation, des outils ou d’un autre changement.'
+          },
+          {
+            question: 'Pourquoi l’ouverture d’un débouché supplémentaire peut-elle modifier l’organisation d’un atelier chez Smith ?',
+            answer: 'Une production plus abondante peut désormais trouver preneur. Il peut alors devenir intéressant de spécialiser un poste qui serait resté partiellement inoccupé sur un marché plus étroit.'
+          },
+          {
+            question: 'Un gain global de dix unités permet-il d’affirmer que chaque groupe social est gagnant ?',
+            answer: 'Non. Un groupe peut gagner quinze unités et un autre en perdre cinq. Il faut étudier la répartition, pas seulement la variation du total.'
+          }
+        ],
+        sources: [
+          { title: 'Adam Smith — An Inquiry into the Nature and Causes of the Wealth of Nations, livre I, chapitres I à III, Library of Economics and Liberty', url: 'https://www.econlib.org/library/Smith/smWN.html' },
+          { title: 'David Ricardo — On the Principles of Political Economy and Taxation, préface et texte de la troisième édition, Library of Economics and Liberty', url: 'https://www.econlib.org/library/Ricardo/ricP.html' },
+          { title: 'David Ricardo — Chapitre VII, On Foreign Trade : exemple du drap et du vin', url: 'https://www.econlib.org/book-chapters/chapter-ch-7-on-foreign-trade/' }
+        ]
+      }
+    },
+    {
+      id: 'economie-critique-marx',
+      title: 'Marx : comment un surplus peut-il naître si le salaire convenu est payé ?',
+      field: 'Critique de l’économie politique · Karl Marx, livre I du Capital, 1867',
+      summary: 'Reconstruire l’explication marxienne de la plus-value en distinguant la force de travail, la valeur nouvelle créée pendant la journée et la valeur des moyens de production consommés.',
+      lesson: {
+        sections: [
+          'Marx pose un problème précis : si les marchandises sont échangées à leur valeur, d’où vient l’accroissement de valeur recherché par le capitaliste ? Acheter bon marché et revendre cher peut enrichir un commerçant aux dépens d’un autre, mais un tel transfert ne suffit pas à expliquer un surplus à l’échelle de l’ensemble. Dans le livre I du Capital, Marx déplace donc l’enquête du contrat de vente vers ce qui se passe dans la production.',
+          'La distinction décisive est celle du travail et de la force de travail. Le salarié vend pour un temps l’usage de sa capacité de travailler. Dans la théorie de Marx, la valeur de cette capacité dépend des moyens de subsistance socialement nécessaires à sa reproduction ; elle ne se confond pas avec toute la valeur nouvelle que son exercice peut créer. Le paiement intégral de la force de travail à sa valeur est ainsi compatible, dans le modèle, avec la formation d’une plus-value.',
+          'Marx nomme travail nécessaire la partie de la journée pendant laquelle se forme l’équivalent de la valeur de la force de travail. Il appelle surtravail la partie qui crée la plus-value. Cette division est analytique : un ouvrier peut accomplir exactement la même opération du matin au soir. Il ne faut pas chercher sur la fiche de paie une heure précise à laquelle la tâche ou le tarif changeraient.',
+          'Le choix du dénominateur change le sens du résultat. Le taux de plus-value rapporte la plus-value au capital variable, c’est-à-dire à la valeur avancée pour la force de travail. Le taux de profit la rapporte à l’ensemble du capital avancé. Une machine compte dans le second dénominateur ; dans l’analyse de Marx, elle transmet progressivement sa valeur au produit par son usure, au lieu de créer de la valeur nouvelle de la même manière que le travail vivant.'
+        ],
+        example: {
+          statement: 'Dans un exemple simplifié, la journée dure huit heures. Quatre heures de travail créent l’équivalent de la valeur journalière de la force de travail. Quelle part de la journée représente le surtravail et quel est le taux de plus-value ?',
+          calculation: 'Le surtravail dure 8 − 4 = 4 heures. Sa part dans la journée est de 4 ÷ 8 = 50 %. Le taux de plus-value, exprimé en temps de travail, vaut 4 ÷ 4 = 100 %.',
+          answer: 'Les résultats de 50 % et de 100 % sont tous deux corrects : le premier compare le surtravail à la journée entière ; le second le compare au seul travail nécessaire.'
+        },
+        exercise: {
+          question: 'Une entreprise avance 80 unités de capital constant et 20 de capital variable. La plus-value est de 20. En supposant une seule rotation du capital sur la période et aucun autre poste, calculez les deux taux.',
+          answer: 'Le taux de plus-value est de 20 ÷ 20 = 100 %. Le taux de profit est de 20 ÷ (80 + 20) = 20 %. Le même surplus est rapporté à deux avances différentes.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi un échange inégal entre deux commerçants ne résout-il pas le problème initial de Marx ?',
+            answer: 'Le gain de l’un peut être la perte de l’autre. Le transfert change la répartition de la valeur sans expliquer comment une valeur supplémentaire s’est formée dans l’ensemble.'
+          },
+          {
+            question: 'Si la journée passe de huit à neuf heures et que le travail nécessaire demeure de quatre heures, que devient le surtravail ?',
+            answer: 'Il passe de quatre à cinq heures. Le taux de plus-value passe de 100 % à 5 ÷ 4 = 125 %, sous les hypothèses de l’exemple.'
+          },
+          {
+            question: 'Dans ce cadre, un employeur doit-il nécessairement violer le contrat salarial pour obtenir une plus-value ?',
+            answer: 'Non. L’explication de Marx repose précisément sur l’écart entre la valeur de la force de travail achetée et la valeur que son usage produit, même si le contrat est respecté.'
+          }
+        ],
+        sources: [
+          { title: 'Karl Marx — Le Capital, livre I, édition anglaise : publication originale et chapitres IV à IX, Marxists Internet Archive', url: 'https://www.marxists.org/archive/marx/works/1867-c1/' },
+          { title: 'Karl Marx — Le Capital, livre I, chapitre IX de l’édition anglaise : taux de plus-value, travail nécessaire et surtravail', url: 'https://www.marxists.org/archive/marx/works/1867-c1/ch09.htm' }
+        ]
+      }
+    },
+    {
+      id: 'economie-marginalisme',
+      title: 'Jevons et Marshall : que vaut une unité de plus ?',
+      field: 'Marginalisme et analyse des marchés · William Stanley Jevons, 1871 ; Alfred Marshall, 1890',
+      summary: 'Passer de l’utilité d’un bien dans son ensemble à celle d’une unité supplémentaire, puis examiner comment la demande, l’offre et le temps disponible pour produire interviennent dans la formation du prix.',
+      lesson: {
+        sections: [
+          'Dans sa Théorie de l’économie politique, Jevons distingue l’utilité totale d’une quantité de bien et ce qu’il appelle son degré final d’utilité. Imaginons une réserve d’eau : les premières quantités permettent de boire, les suivantes de laver le linge, puis d’arroser un jardin. Perdre toute la réserve et perdre le dernier seau n’ont pas les mêmes conséquences. Pour décider s’il vaut la peine d’acquérir un seau de plus, c’est l’usage supplémentaire rendu possible qui importe.',
+          'L’utilité marginale ne désigne donc pas une propriété fixe de l’objet. Un seau identique peut avoir une importance différente pour la même personne avant et après le remplissage de sa citerne. Si les usages les plus pressants sont satisfaits en premier, l’utilité supplémentaire peut diminuer tandis que l’utilité totale continue d’augmenter. Il n’y a pas contradiction : un supplément positif, même décroissant, s’ajoute toujours au total.',
+          'Dans ses Principes d’économie, Marshall ne réduit pas le prix à l’utilité. Pour un marché donné, il confronte les quantités que les acheteurs souhaitent acquérir et celles que les producteurs souhaitent offrir aux différents prix, en maintenant provisoirement les autres conditions constantes. Un prix d’équilibre rend ces deux quantités compatibles. Cela ne signifie ni que tous les besoins sont satisfaits ni que le prix est juste au sens moral étudié au premier chapitre.',
+          'Pour Marshall, il faut aussi préciser le temps laissé aux vendeurs pour réagir. Le jour du marché, la quantité de poisson frais déjà débarquée ne peut guère augmenter avant la vente. Sur un horizon plus long, les pêcheurs peuvent modifier leur effort et leur équipement. Une même hausse de la demande ne se traduit donc pas nécessairement par la même variation de prix selon que l’on observe les ventes du jour ou une production qui a eu le temps de s’adapter.'
+        ],
+        example: {
+          statement: 'À un prix de 4 pièces, les acheteurs demandent 90 paniers et les vendeurs en offrent 50. À 5 pièces, les quantités sont de 70 et 70. À 6 pièces, elles sont de 50 et 90. Quel prix équilibre ce marché fictif ?',
+          calculation: 'À 4 pièces, il manque 90 − 50 = 40 paniers pour satisfaire la demande à ce prix. À 6 pièces, l’offre excède la demande de 90 − 50 = 40 paniers. À 5 pièces, la différence est nulle.',
+          answer: 'Parmi les prix proposés, l’équilibre est de 5 pièces pour 70 paniers. Le tableau permet de repérer cet état, mais il ne dit pas à quelle vitesse un marché réel l’atteindrait.'
+        },
+        exercise: {
+          question: 'Une personne attribue, dans un exemple numérique, une utilité totale de 12 à deux unités d’un bien, de 16 à trois unités et de 18 à quatre unités. L’utilité diminue-t-elle ?',
+          answer: 'L’utilité totale augmente : 12, puis 16, puis 18. C’est le supplément qui diminue : la troisième unité apporte 4 unités d’utilité, la quatrième seulement 2. Ces nombres illustrent un raisonnement ; ils ne sont pas une mesure observée du plaisir.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi le caractère indispensable de l’eau ne suffit-il pas à prédire le prix d’un seau supplémentaire ?',
+            answer: 'Le besoin vital concerne l’accès à une quantité suffisante d’eau. L’importance du prochain seau dépend de la quantité déjà disponible ; le prix de marché dépend aussi des conditions d’offre.'
+          },
+          {
+            question: 'Une demande de 90 paniers à un prix donné signifie-t-elle que 90 paniers ont été vendus ?',
+            answer: 'Non. Il s’agit de la quantité que les acheteurs souhaitent acquérir à ce prix. Si seuls 50 paniers sont disponibles, 90 ventes ne peuvent pas se réaliser.'
+          },
+          {
+            question: 'Pourquoi préciser « aujourd’hui » ou « sur plusieurs saisons » lorsqu’on étudie l’effet d’une hausse de la demande de poisson ?',
+            answer: 'La prise du jour est déjà disponible en quantité limitée. Sur plusieurs saisons, les producteurs peuvent adapter leurs capacités ; l’offre ne répond donc pas sous les mêmes contraintes.'
+          }
+        ],
+        sources: [
+          { title: 'William Stanley Jevons — The Theory of Political Economy, notamment chapitre III, Theory of Utility, Library of Economics and Liberty', url: 'https://www.econlib.org/library/YPDBooks/Jevons/jvnPE.html' },
+          { title: 'Alfred Marshall — Principles of Economics, notamment livres III et V, Library of Economics and Liberty', url: 'https://www.econlib.org/library/Marshall/marP.html' },
+          { title: 'Alfred Marshall — Principles of Economics, première édition de 1890, exemplaire numérisé', url: 'https://archive.org/details/principlesecono00marsgoog' }
+        ]
+      }
+    },
+    {
+      id: 'economie-keynes-demande-effective',
+      title: 'Keynes : pourquoi une économie peut-elle rester en sous-emploi ?',
+      field: 'Macroéconomie keynésienne · Théorie générale de l’emploi, de l’intérêt et de la monnaie, 1936',
+      summary: 'Relier les décisions d’embauche aux ventes anticipées, comprendre pourquoi l’investissement compte pour l’emploi et calculer un multiplicateur en précisant les hypothèses qui le rendent valable.',
+      lesson: {
+        sections: [
+          'Keynes part d’une décision prise avant que les ventes soient connues : combien de personnes l’entrepreneur va-t-il employer ? À chaque niveau d’emploi correspondent, d’une part, les recettes que les entrepreneurs anticipent et, d’autre part, celles qu’il leur faudrait escompter pour que ce volume d’emploi vaille la peine d’être offert. Au chapitre III de la Théorie générale, la demande effective désigne la valeur de la demande globale au point de rencontre de ces deux relations. Ce n’est donc pas un simple synonyme des achats constatés après coup.',
+          'Ce point de rencontre ne correspond pas nécessairement au plein emploi. Une entreprise n’ouvre pas une seconde ligne de production pour la seule raison que des personnes seraient disponibles pour y travailler : il faut aussi qu’elle pense pouvoir vendre la production supplémentaire. À l’échelle de l’économie, si la consommation attendue et les dépenses d’investissement ne justifient pas davantage de production, du chômage peut persister sans que les entreprises aient intérêt, au vu des recettes qu’elles anticipent, à embaucher davantage.',
+          'Le multiplicateur décrit une conséquence du fait que la dépense de l’un devient le revenu d’un autre. Une commande supplémentaire de machines donne lieu à des revenus ; si leurs bénéficiaires en dépensent une partie, cette consommation suscite à son tour de la production et des revenus. La propension marginale à consommer est la part d’un supplément de revenu consacrée à la consommation. Elle ne se calcule pas en divisant toute la consommation d’un ménage par tout son revenu.',
+          'Dans le modèle simplifié ci-dessous, les prix sont fixes, des capacités restent disponibles, l’économie est fermée, il n’y a ni prélèvement fiscal ni autre réaction de l’investissement, et la propension marginale à consommer est constante. Sous ces hypothèses, le revenu peut augmenter davantage que la commande initiale. Le calcul ne prédit pas un effet identique pour toute économie : si les biens supplémentaires sont importés, ou si des capacités saturées empêchent de les produire, la même chaîne de production intérieure ne peut pas être supposée.'
+        ],
+        example: {
+          statement: 'Dans le modèle simplifié du chapitre, l’investissement autonome augmente de 100 unités et les ménages consomment 75 % de chaque supplément de revenu. De combien le revenu d’équilibre augmente-t-il ?',
+          calculation: 'Si ΔY désigne le revenu supplémentaire, alors ΔY = 100 + 0,75 × ΔY. On obtient 0,25 × ΔY = 100, donc ΔY = 400. Le même résultat correspond à la somme 100 + 75 + 56,25 + …',
+          answer: 'Le multiplicateur vaut 1 ÷ (1 − 0,75) = 4. Les 400 unités de revenu supplémentaire correspondent à 100 unités d’investissement initial et à 300 unités de consommation induite ; il ne s’agit pas de 400 unités d’investissement.'
+        },
+        exercise: {
+          question: 'Toujours dans ce modèle, quelle est la hausse du revenu si l’investissement augmente de 100 unités, mais que les ménages ne consomment que la moitié de chaque supplément de revenu ?',
+          answer: 'Le multiplicateur tombe à 1 ÷ (1 − 0,5) = 2 ; le revenu augmente donc de 200 unités. La commande initiale est inchangée, mais elle engendre moins de consommation supplémentaire.'
+        },
+        exercises: [
+          {
+            question: 'Un ménage dispose de 2 000 unités de revenu et en consomme 1 600. Son revenu augmente de 100 et sa consommation de 60. Quelles sont ses propensions moyenne initiale et marginale à consommer ?',
+            answer: 'La propension moyenne initiale vaut 1 600 ÷ 2 000 = 0,8. La propension marginale observée sur la variation vaut 60 ÷ 100 = 0,6. C’est la seconde qui intervient dans le multiplicateur simple.'
+          },
+          {
+            question: 'Pourquoi la présence de travailleurs disponibles ne garantit-elle pas leur embauche dans le raisonnement de Keynes ?',
+            answer: 'La disponibilité du travail rend la production supplémentaire possible, mais les entreprises décident de l’emploi en fonction des recettes qu’elles en attendent. Possibilité de produire et perspective de vendre sont deux conditions distinctes.'
+          },
+          {
+            question: 'Quelle différence y a-t-il entre l’équilibre du marché des paniers au chapitre précédent et l’équilibre de sous-emploi chez Keynes ?',
+            answer: 'Le premier rend compatibles des quantités offertes et demandées sur un marché particulier. Le second concerne le volume global d’emploi que justifient les recettes anticipées. Dans aucun des deux cas, le mot « équilibre » ne signifie que tous les besoins sont satisfaits.'
+          }
+        ],
+        sources: [
+          { title: 'John Maynard Keynes — The General Theory of Employment, Interest and Money, texte intégral, bibliothèque numérique de l’ETH Zurich', url: 'https://www.files.ethz.ch/isn/125515/1366_KeynesTheoryofEmployment.pdf' },
+          { title: 'John Maynard Keynes — Chapitre III, The Principle of Effective Demand', url: 'https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch03.htm' },
+          { title: 'John Maynard Keynes — Chapitre X, The Marginal Propensity to Consume and the Multiplier', url: 'https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch10.htm' }
+        ]
+      }
+    }
+  ]
+},
 ]
