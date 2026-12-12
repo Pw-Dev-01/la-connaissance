@@ -14909,4 +14909,257 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-age-bronze',
+  sortYear: -3500,
+  title: 'Âge du bronze: Alliage fondamental de l’histoire humaine',
+  note: 'Six chapitres suivent les objets, les artisans et les échanges du Levant à la Chine, puis à l’Europe occidentale. Le repère de tri −3500 correspond au début de la fourchette de datation du premier objet étudié, un bol du Bronze ancien levantin. Ce n’est pas la date d’invention du bronze. Les chapitres sont classés par leur premier repère chronologique ; les périodes régionales peuvent se chevaucher. Toutes les dates anciennes sont exprimées avant notre ère.',
+  chapters: [
+    {
+      id: 'histoire-cuivre-et-bronze',
+      title: 'Du cuivre au bronze : ce que date vraiment un objet',
+      field: 'Levant et plateau iranien · Vers 3500–2800 av. J.-C.',
+      summary: 'Un bol en terre cuite et un bracelet métallique permettent de distinguer trois questions : de quand date un objet, de quoi est-il fait et que sait-on de son usage ?',
+      lesson: {
+        sections: [
+          'À Bab edh-Dhra, dans l’actuelle Jordanie, les fouilles ont livré un petit bol en céramique que le Metropolitan Museum of Art date d’environ 3500 à 3300 av. J.-C. Sa notice le classe au Bronze ancien IA. Il n’y a aucune contradiction : « céramique » nomme la matière du récipient ; « Bronze ancien IA » situe celui-ci dans une phase de la chronologie locale. Le bol fournit donc un repère pour l’histoire d’une communauté du Levant, mais il ne constitue pas une preuve de production de bronze sur le site.',
+          'Le cuivre est un élément métallique ; le bronze à l’étain est un alliage dans lequel le cuivre est associé à l’étain. Cette distinction change la question que l’on pose à un vestige. Reconnaître un objet à base de cuivre ne suffit pas à établir que son fabricant disposait d’étain. Inversement, lorsqu’un bronze à l’étain est identifié, il devient pertinent de chercher comment les deux matières ont pu être réunies. L’Inrap souligne l’importance de cette question pour l’Europe, où les ressources nécessaires ne sont pas réparties partout de la même manière.',
+          'À Yarim Tepe, dans le nord-est de l’Iran, un bracelet daté vers 2800 av. J.-C. a été découvert dans une tombe d’enfant. Sa notice illustre une difficulté documentaire : le texte descriptif parle de bronze, tandis que la rubrique consacrée au matériau indique « cuivre ». La découverte funéraire et la datation peuvent être rapportées sans trancher ce désaccord. En revanche, faute de résultat d’analyse chimique dans la notice, il serait injustifié d’attribuer au bracelet une teneur précise en étain ou d’en déduire l’origine de cet étain.'
+        ],
+        example: {
+          statement: 'Une fiche de fouille porte les mentions « matériau : céramique » et « période : Bronze ancien IA ». Faut-il corriger l’une des deux ?',
+          calculation: 'On vérifie ce que décrit chaque rubrique : la première identifie la matière de l’objet ; la seconde lui attribue une place dans une chronologie régionale.',
+          answer: 'Non. Les deux mentions sont compatibles, comme le montre le bol de Bab edh-Dhra. Aucune des deux ne permet d’affirmer que le récipient contenait du bronze.'
+        },
+        exercise: {
+          question: 'Comment présenter le bracelet de Yarim Tepe sans dissimuler le désaccord de la notice ni inventer sa composition ?',
+          answer: 'On peut le décrire comme un bracelet à base de cuivre, découvert dans une tombe d’enfant et daté vers 2800 av. J.-C., en précisant que la notice ne permet pas de confirmer sa teneur en étain.'
+        },
+        exercises: [
+          {
+            question: 'Quels éléments métalliques caractérisent le bronze à l’étain ?',
+            answer: 'Le cuivre, qui en est la base, et l’étain.'
+          },
+          {
+            question: 'Le bol de Bab edh-Dhra ou le bracelet de Yarim Tepe est-il le plus ancien ?',
+            answer: 'Le bol : même la borne la plus récente de sa fourchette, vers 3300 av. J.-C., précède la datation du bracelet, vers 2800 av. J.-C.'
+          },
+          {
+            question: 'Pourquoi le repère de 3500 av. J.-C. ne date-t-il pas l’invention du bronze ?',
+            answer: 'C’est la borne ancienne de la datation d’un objet en céramique, non le résultat d’une recherche sur les premiers alliages métalliques.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Bowl, Bab edh-Dhra, Bronze ancien IA', url: 'https://www.metmuseum.org/art/collection/search/326496' },
+          { title: 'The Metropolitan Museum of Art — Bracelet de Yarim Tepe, notice et rubrique du matériau', url: 'https://www.metmuseum.org/art/collection/search/325600' },
+          { title: 'Inrap — C’est quoi l’âge du Bronze ?', url: 'https://www.inrap.fr/magazine/age-du-bronze-qui-es-tu/contexte-historique-et-environnemental/cest-quoi-lage-du-bronze' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-tombes-et-artisans',
+      title: 'D’Ur à l’Anatolie : retrouver les artisans derrière les objets de prestige',
+      field: 'Mésopotamie méridionale et Anatolie centrale · Vers 2600–2000 av. J.-C.',
+      summary: 'Les tombes d’Ur documentent le choix des biens déposés auprès des morts. Deux taureaux en alliage de cuivre révèlent, à une autre échelle, les gestes nécessaires à la fabrication d’un objet.',
+      lesson: {
+        sections: [
+          'À Ur, dans l’actuel Irak, les archéologues ont trouvé dans le cimetière des récipients de terre cuite et de pierre, des outils métalliques et des parures associant notamment or, cornaline et lapis-lazuli. Les célèbres tombes dites royales se situent autour de 2500 av. J.-C. Leur mobilier montre ce que certaines familles ou institutions pouvaient réunir pour des funérailles. Il ne donne pas l’inventaire d’une maison ordinaire : les objets ont été sélectionnés pour accompagner les morts, et non pour représenter tous les usages de la ville.',
+          'La richesse du mobilier ne suffit pas non plus à dater les tombes. À Ur, les fouilleurs ont pu situer les sépultures royales entre deux ensembles de dépôts contenant des empreintes de sceaux et des tablettes. Le contenu de ces couches offrait des points de comparaison indépendants des bijoux. C’est le principe de la chronologie relative : établir qu’un ensemble est antérieur ou postérieur à un autre, même lorsque l’année exacte de l’inhumation demeure inconnue.',
+          'En Anatolie centrale, un objet hattien daté vers 2300–2000 av. J.-C. représente deux taureaux aux longues cornes. Chaque animal a été coulé séparément ; les prolongements de ses pattes ont ensuite été repliés autour du socle. Une fixation percée sous la base indique que l’ensemble pouvait être attaché à un support. Ces détails permettent de restituer l’assemblage avec plus d’assurance que l’usage : l’interprétation comme sommet d’une enseigne cérémonielle est plausible, mais le support complet et la cérémonie ne sont pas conservés.'
+        ],
+        example: {
+          statement: 'Une légende affirme : « Les deux taureaux ont été coulés séparément pour une cérémonie dont le déroulement est connu. » Quelles parties peut-on conserver ?',
+          calculation: 'On distingue les indices visibles sur l’objet de ce qui nécessiterait un témoignage indépendant. Les attaches éclairent le montage ; elles ne racontent pas une cérémonie.',
+          answer: 'On peut conserver la fonte séparée des taureaux et décrire leur fixation au socle. La fonction cérémonielle doit être présentée comme probable, sans prétendre connaître le déroulement du rite.'
+        },
+        exercise: {
+          question: 'Pourquoi les empreintes de sceaux trouvées dans les couches voisines des tombes sont-elles utiles, même si elles ne donnent pas le nom des défunts ?',
+          answer: 'Elles aident à situer les couches les unes par rapport aux autres et à encadrer la date des sépultures. Dater un dépôt et identifier une personne sont deux problèmes distincts.'
+        },
+        exercises: [
+          {
+            question: 'Une concentration de parures dans une tombe prouve-t-elle que tous les habitants d’Ur en possédaient autant ?',
+            answer: 'Non. Elle renseigne sur un dépôt funéraire particulier. Pour évaluer la répartition des biens, il faudrait notamment comparer plusieurs tombes et des contextes d’habitat.'
+          },
+          {
+            question: 'Quel détail des taureaux documente directement le travail d’assemblage ?',
+            answer: 'Les prolongements des pattes sont repliés autour du socle et maintiennent les figures en place.'
+          },
+          {
+            question: 'La désignation « alliage de cuivre » donne-t-elle la proportion d’étain des taureaux ?',
+            answer: 'Non. Elle identifie le métal de base sans fournir la composition quantitative de l’alliage.'
+          }
+        ],
+        sources: [
+          { title: 'Penn Museum — P. R. S. Moorey, What Do We Know About the People Buried in the Royal Cemetery?', url: 'https://www.penn.museum/sites/expedition/what-do-we-know-about-the-people-buried-in-the-royal-cemetery/' },
+          { title: 'The Metropolitan Museum of Art — Art of the First Cities in the Third Millennium B.C.', url: 'https://www.metmuseum.org/essays/art-of-the-first-cities-in-the-third-millennium-b-c' },
+          { title: 'The Metropolitan Museum of Art — Standard with two long-horned bulls', url: 'https://www.metmuseum.org/art/collection/search/324444' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-caravanes-de-kanesh',
+      title: 'De la mine au marché : ce que les comptes de Kanesh disent de l’étain',
+      field: 'Assur et Anatolie centrale · XXe–XIXe siècles av. J.-C.',
+      summary: 'Des tablettes de marchands permettent de suivre l’investissement dans l’étain, le coût d’un transport par caravane et les moyens de conserver la preuve d’un accord.',
+      lesson: {
+        sections: [
+          'Au début du IIe millénaire av. J.-C., des marchands originaires d’Assur, en Mésopotamie du Nord, sont établis à Kanesh, l’actuel site de Kültepe en Turquie. Des caravanes d’ânes relient les deux villes. Les marchands négocient notamment de l’étain et des textiles contre de l’or et de l’argent ; ils participent aussi au commerce du cuivre en Anatolie. Les archives éclairent ainsi une étape précise de l’histoire du bronze : la circulation d’un de ses constituants avant son éventuelle transformation en alliage. Une ville d’expédition n’est pas pour autant une mine.',
+          'Un compte de caravane conservé au Metropolitan Museum of Art enregistre de l’argent investi dans l’étain, les textiles et le lapis-lazuli. Mais acheter la marchandise ne suffit pas à l’acheminer. Il faut aussi prendre en compte les animaux, leur équipement, leur fourrage et la rémunération des guides. La tablette permet de distinguer deux coûts que le poids d’un lingot ne révèle pas : ce que le marchand a payé pour l’acquérir et ce qu’il a fallu dépenser pour le transporter.',
+          'D’autres tablettes montrent comment ces négociants faisaient valoir leurs droits. Une déclaration devant témoins concerne la part d’un investissement qu’une femme souhaitait acquérir. Deux témoins ont apposé leurs sceaux ; le document a été conservé dans une enveloppe d’argile. À la différence d’un compte de transport, cette pièce ne sert pas à totaliser des dépenses : elle garde une trace des positions exprimées en cas de contestation. Ensemble, les deux documents montrent que faire circuler du métal exigeait aussi de savoir à qui appartenaient les fonds engagés.'
+        ],
+        example: {
+          statement: 'Le compte lié au marchand Imdi-ilum annonce un solde de 1 mine et 50 sicles d’argent. D’après la notice du musée, les postes conservés totalisent 1 mine et 48⅚ sicles. Quel écart faut-il signaler ?',
+          calculation: 'La mine figure des deux côtés et s’annule dans la soustraction. Il reste 50 − 48⅚ = 1⅙ sicle.',
+          answer: 'Le solde inscrit dépasse de 1⅙ sicle la somme recalculée. L’écart est vérifiable ; sa seule présence ne permet pas de conclure à une fraude.'
+        },
+        exercise: {
+          question: 'Une tablette atteste qu’une cargaison d’étain est partie d’Assur. Quelle information manquerait-il pour identifier le lieu d’extraction ?',
+          answer: 'Il faudrait une preuve reliant l’étain à un gisement ou à une exploitation en amont. Le trajet commercial documenté peut ne commencer qu’après plusieurs échanges.'
+        },
+        exercises: [
+          {
+            question: 'Quel autre produit occupe, avec l’étain, une place importante dans ce commerce ?',
+            answer: 'Les textiles.'
+          },
+          {
+            question: 'Pourquoi une dépense de fourrage apparaît-elle dans l’histoire économique des métaux ?',
+            answer: 'Les ânes assuraient le transport. Les nourrir faisait donc partie du coût d’acheminement de la cargaison.'
+          },
+          {
+            question: 'Quel document choisir pour étudier un désaccord entre investisseurs : le compte de caravane ou la déclaration devant témoins ?',
+            answer: 'La déclaration devant témoins, car elle porte sur les droits contestés. Le compte répond plutôt à des questions de dépenses et de solde.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Cuneiform tablet: caravan account', url: 'https://www.metmuseum.org/art/collection/search/325851' },
+          { title: 'The Metropolitan Museum of Art — Cuneiform tablet: statement before witnesses', url: 'https://www.metmuseum.org/art/collection/search/325861' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-bronzes-des-shang',
+      title: 'En Chine, les bronzes des Shang : fondre un vase pour accomplir un rite',
+      field: 'Chine · À partir du XVIe siècle av. J.-C., sous les Shang',
+      summary: 'La forme d’un vase, les traces de sa fabrication et sa fonction rituelle livrent trois lectures complémentaires du travail des fondeurs.',
+      lesson: {
+        sections: [
+          'Sous les Shang, dynastie que le Metropolitan Museum of Art situe vers 1600–1046 av. J.-C., la région du fleuve Jaune, notamment dans l’actuel Henan, est un centre de pouvoir majeur. Le bronze y tient une place que sa seule utilité comme matériau d’outillage n’explique pas. Des récipients spécialisés servent à présenter de la nourriture ou des boissons lors de rites. Pour comprendre le choix de l’alliage, il faut donc examiner à la fois le travail demandé au fondeur et la place du vase parmi les objets de cérémonie.',
+          'Un récipient à boisson de type jue, daté approximativement du XVIe siècle av. J.-C., offre un cas instructif. Sa paroi mince, son anse en bande et son bord d’apparence repliée évoquent une feuille de métal mise en forme. Pourtant, la notice l’attribue à la fonte dans un moule d’argile constitué de plusieurs pièces. Le modèle donne la forme souhaitée ; les sections du moule en prennent l’empreinte avant d’être réassemblées pour la coulée. L’aspect du bord renseigne donc sur la forme recherchée, mais ne prouve pas qu’une tôle ait été pliée pour fabriquer cet exemplaire.',
+          'La céramique intervient aussi comme modèle de forme. Les chaudrons tripodes de type ding avaient des antécédents en terre cuite avant leur réalisation en bronze. Ils servaient notamment à cuire et à présenter des offrandes alimentaires. Le passage d’une matière à l’autre n’efface donc ni la connaissance des potiers ni la fonction du récipient : le fondeur peut reprendre une forme familière, tandis que le moule en terre reste indispensable à la fabrication de sa version métallique.'
+        ],
+        example: {
+          statement: 'Devant le jue, un élève observe un bord qui paraît replié et conclut : « Ce vase a été découpé dans une feuille de métal. » Comment tester sa proposition ?',
+          calculation: 'On sépare la description visuelle du procédé supposé, puis on confronte celui-ci aux données techniques de la notice.',
+          answer: 'Le bord évoque bien une feuille repliée, mais le vase est décrit comme coulé dans un moule en plusieurs pièces. Une ressemblance de forme n’est pas une preuve de fabrication par pliage.'
+        },
+        exercise: {
+          question: 'Quels sont les deux rôles distincts de la terre cuite dans cette histoire des bronzes chinois ?',
+          answer: 'Des récipients en céramique ont fourni des précédents pour certaines formes ; des moules en terre ont servi d’outils pour produire les récipients en métal.'
+        },
+        exercises: [
+          {
+            question: 'Que signifie « tripode » dans la description d’un chaudron ?',
+            answer: 'Le récipient repose sur trois pieds.'
+          },
+          {
+            question: 'Quel usage du ding explique pourquoi il est insuffisant de le présenter comme une simple marmite ?',
+            answer: 'Il pouvait servir à cuire et à présenter des offrandes alimentaires dans un cadre rituel.'
+          },
+          {
+            question: 'Le repère de 1600 av. J.-C. date-t-il ici les premiers bronzes de toute la Chine ?',
+            answer: 'Non. Il situe approximativement le début de la dynastie Shang dans la chronologie retenue, et non l’apparition de toute métallurgie du bronze en Chine.'
+          }
+        ],
+        sources: [
+          { title: 'The Metropolitan Museum of Art — Shang and Zhou Dynasties: The Bronze Age of China', url: 'https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china' },
+          { title: 'The Metropolitan Museum of Art — Wine warmer (Jue), vers le XVIe siècle av. J.-C.', url: 'https://www.metmuseum.org/art/collection/search/72272' },
+          { title: 'The Metropolitan Museum of Art — Ritual tripod cauldron (Ding)', url: 'https://www.metmuseum.org/art/collection/search/61239' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-cargaison-uluburun',
+      title: 'Uluburun : du cuivre et de l’étain dans la cale d’un même navire',
+      field: 'Méditerranée orientale · XIVe siècle av. J.-C.',
+      summary: 'L’épave d’Uluburun permet de mesurer les proportions d’une cargaison de métaux et de distinguer ce que le navire transportait de ce que l’on suppose sur sa destination.',
+      lesson: {
+        sections: [
+          'Au large de Kaş, sur la côte méditerranéenne de l’actuelle Turquie, l’épave d’Uluburun a conservé des lingots de cuivre et d’étain. L’Institute of Nautical Archaeology situe le naufrage vers 1320 av. J.-C., avec une marge d’environ quinze ans dans sa notice de fouille. L’intérêt de l’épave tient à l’association des découvertes : au lieu de rapprocher deux métaux trouvés sur des sites éloignés, les archéologues peuvent établir qu’ils voyageaient ensemble au moment du naufrage.',
+          'Les quantités embarquées correspondent approximativement à dix parts de cuivre pour une part d’étain. Ce rapport est compatible avec la production de bronze à l’étain, mais il décrit un chargement de matières séparées, non un alliage déjà fabriqué. Il ne dit pas si tous les lingots devaient être livrés au même atelier, ni si les fondeurs auraient utilisé toute la cargaison dans ces proportions. L’épave documente directement le transport ; elle éclaire une transformation qui, pour ces lingots, n’avait pas encore eu lieu.',
+          'Le navire transportait aussi des lingots de verre, de l’ivoire non travaillé, des récipients sculptés et des bijoux. Cette diversité distingue les matières destinées à un travail ultérieur des objets déjà façonnés. Elle explique pourquoi l’épave intéresse autant l’histoire de l’artisanat que celle des échanges de biens précieux. Elle n’autorise cependant pas à attribuer chaque pièce à un acheteur précis : un inventaire archéologique n’est pas un bordereau de livraison.'
+        ],
+        example: {
+          statement: 'Pour représenter le rapport de masse approximatif de la cargaison, une maquette utilise dix unités de cuivre pour une unité d’étain. L’étain représente-t-il 10 % de la masse totale ?',
+          calculation: 'La masse totale vaut 10 + 1 = 11 unités. La fraction d’étain dans le total est 1 ÷ 11, soit environ 9,1 %. Le rapport de l’étain au cuivre seul est, lui, de 1 ÷ 10.',
+          answer: 'Non. L’étain représente environ 9,1 % du total modélisé. Ce calcul décrit les proportions de la maquette ; il ne mesure pas la composition d’un objet antique.'
+        },
+        exercise: {
+          question: 'Que prouve la découverte du cuivre et de l’étain dans la même épave que leur découverte sur deux sites différents ne prouverait pas ?',
+          answer: 'Elle atteste leur transport conjoint sur ce navire. Deux découvertes séparées ne suffiraient pas à établir qu’elles appartenaient au même voyage.'
+        },
+        exercises: [
+          {
+            question: 'Citez une matière transportée sous forme de lingots qui n’était ni le cuivre ni l’étain.',
+            answer: 'Le verre.'
+          },
+          {
+            question: 'Quelle différence de stade de fabrication existe entre une défense d’éléphant non travaillée et un récipient en ivoire sculpté ?',
+            answer: 'La défense fournit une matière première ; le récipient a déjà été façonné. Tous deux peuvent circuler, mais ils ne représentent pas la même étape du travail.'
+          },
+          {
+            question: 'Pourquoi faut-il écrire « vers 1320 av. J.-C. » plutôt que d’attribuer au naufrage une année certaine ?',
+            answer: 'La date publiée par l’équipe est une estimation assortie d’une marge, et non l’année consignée dans un témoignage daté du naufrage.'
+          }
+        ],
+        sources: [
+          { title: 'Institute of Nautical Archaeology — Uluburun Late Bronze Age Shipwreck Excavation, résultats et bibliographie de fouille', url: 'https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-recyclage-et-transitions',
+      title: 'Du cap Gelidonya à l’âge du Fer : la seconde vie du bronze',
+      field: 'Méditerranée orientale et Europe occidentale · Vers 1200–800 av. J.-C.',
+      summary: 'Une cargaison d’outils usagés révèle la valeur du métal récupérable. Sa comparaison avec les chronologies chinoise et européenne explique pourquoi la fin de l’âge du Bronze n’a pas de date mondiale.',
+      lesson: {
+        sections: [
+          'Vers 1200 av. J.-C., un navire fait naufrage près du cap Gelidonya, sur la côte sud-ouest de l’actuelle Turquie. À côté de lingots, sa cargaison contient de vieux outils en bronze que les fouilleurs interprètent comme du métal destiné au recyclage. La différence avec Uluburun est éclairante : pour approvisionner un artisan, on pouvait transporter non seulement des métaux à combiner, mais aussi un alliage déjà employé. Un outil devenu inutilisable pouvait perdre sa fonction première sans perdre la valeur de sa matière.',
+          'Des têtes de marteau en pierre, des polissoirs et une pierre à aiguiser figurent également parmi les découvertes du cap Gelidonya. Les fouilleurs ont envisagé la présence d’un artisan du métal à bord, notamment parce qu’une grande pierre plate aurait pu servir d’enclume. Il faut maintenir la distinction entre les deux conclusions : le transport d’outils et de métal récupérable est documenté ; le métier d’une personne embarquée est une interprétation de cet ensemble, et non une identité établie.',
+          'Que signifie alors la « fin » de l’âge du Bronze ? Vers 1200 av. J.-C., le navire de Gelidonya transporte encore du bronze ; en Chine, les bronzes rituels restent importants après le passage des Shang aux Zhou, situé vers 1046 av. J.-C. Pour le territoire de la France actuelle, l’Inrap place le début de l’âge du Fer vers 800 av. J.-C. Ces dates jalonnent respectivement un naufrage, une succession dynastique et une limite de période archéologique. Aucune ne correspond à un dernier jour d’utilisation du bronze.'
+        ],
+        example: {
+          statement: 'Un cartel propose : « Vers 1200 av. J.-C., le navire de Gelidonya sombre ; le monde entier entre alors dans l’âge du Fer. » Comment le corriger ?',
+          calculation: 'On conserve l’événement local que la fouille permet de dater. On retire la généralisation et on compare avec une chronologie explicitement régionale, celle de l’Inrap pour la France actuelle.',
+          answer: '« Vers 1200 av. J.-C., un navire transportant notamment du bronze à recycler sombre près du cap Gelidonya. En France actuelle, le début de l’âge du Fer est situé bien plus tard, vers 800 av. J.-C. »'
+        },
+        exercise: {
+          question: 'Pourquoi un outil de bronze cassé peut-il être une marchandise plutôt qu’un simple déchet ?',
+          answer: 'Sa forme ne permet peut-être plus de l’utiliser, mais son alliage peut être récupéré et refondu. La cargaison du cap Gelidonya illustre cette distinction entre valeur d’usage et valeur de la matière.'
+        },
+        exercises: [
+          {
+            question: 'Quelle hypothèse les outils de travail découverts à bord rendent-ils plausible sans la prouver ?',
+            answer: 'La présence d’un artisan du métal parmi les personnes embarquées.'
+          },
+          {
+            question: 'Combien de temps sépare approximativement le naufrage de Gelidonya du début de l’âge du Fer dans la chronologie française retenue ?',
+            answer: 'Environ quatre siècles : 1200 − 800 = 400 ans. Ce calcul compare deux repères de nature différente et ne mesure pas la durée d’une transition locale.'
+          },
+          {
+            question: 'Quel exemple montre qu’un changement de dynastie ne met pas nécessairement fin à une tradition métallurgique ?',
+            answer: 'En Chine, les Zhou continuent à produire des bronzes rituels après la fin de la dynastie Shang.'
+          }
+        ],
+        sources: [
+          { title: 'Institute of Nautical Archaeology — Cape Gelidonya Late Bronze Age Shipwreck Excavation', url: 'https://nauticalarch.org/projects/cape-gelidonya-late-bronze-age-shipwreck-excavation/' },
+          { title: 'Near Eastern Archaeology Foundation, University of Sydney — The Cape Gelidonya Shipwreck Project', url: 'https://neaf.sydney.edu.au/our-projects/the-cape-gelidonya-shipwreck-project/' },
+          { title: 'The Metropolitan Museum of Art — Shang and Zhou Dynasties: The Bronze Age of China', url: 'https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china' },
+          { title: 'Inrap — Période archéologique : âge du Fer', url: 'https://www.inrap.fr/periodes/age-du-fer' }
+        ]
+      }
+    }
+  ]
+},
 ]
