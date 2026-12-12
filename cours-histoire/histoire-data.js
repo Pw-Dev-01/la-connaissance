@@ -15412,4 +15412,329 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-empire-medievaux',
+  sortYear: 527,
+  title: 'Royaumes et Empires Médiévaux',
+  note: 'Dix études de cas, classées selon le début de la période étudiée dans chaque chapitre. L’année 527 correspond à l’avènement de Justinien, premier repère du parcours, et non à la fondation de l’Empire romain d’Orient. Plusieurs sociétés étudiées sont contemporaines : leur ordre de présentation ne signifie pas que l’une succède à l’autre. Le parcours compare leurs façons de gouverner à partir de traces précises : monnaies, monuments, manuscrits, enquêtes foncières et cartes.',
+  chapters: [
+    {
+      id: 'histoire-byzance-justinien',
+      title: 'L’Empire romain d’Orient : gouverner Constantinople sous Justinien',
+      field: 'Méditerranée orientale · Règne de Justinien Ier, 527–565',
+      summary: 'Étudier deux lieux où les habitants rencontraient le pouvoir impérial : la cathédrale reconstruite après une révolte et la monnaie d’or utilisée pour payer et prélever.',
+      lesson: {
+        sections: [
+          'En 527, Justinien est associé au trône par son oncle Justin Ier, puis règne seul à la mort de celui-ci. Depuis Constantinople, il entend restaurer la puissance de l’État romain. La capitale n’est pourtant pas un lieu d’obéissance acquise : en janvier 532, la révolte dite de Nika éclate à l’hippodrome. Les incendies atteignent aussi bien des bâtiments du palais que des églises, dont la cathédrale Sainte-Sophie. La proximité des lieux de spectacle, de culte et de gouvernement donne à la crise une portée qui dépasse l’hippodrome.',
+          'Justinien commande la reconstruction de Sainte-Sophie. Anthémios de Tralles et Isidore de Milet conçoivent un vaste espace intérieur dominé par une coupole ; la nouvelle cathédrale est inaugurée le 27 décembre 537. Le choix du site compte autant que la prouesse architecturale : au lieu de déplacer la cathédrale après l’incendie, le souverain rétablit le culte au même endroit. Le bâtiment rend ainsi visible sa capacité à répondre à la destruction, sans pour autant prouver que les tensions politiques ont disparu.',
+          'Un solidus, monnaie d’or frappée à Constantinople sous Justinien, donne accès à une autre dimension du gouvernement. L’empereur verse des soldes en monnaie, reçoit des impôts en monnaie et garantit le poids et la qualité des espèces. Sur l’exemplaire conservé au Metropolitan Museum of Art, le portrait impérial fait face au spectateur. À la différence de la cathédrale, qui suppose de se rendre dans la capitale, cette image peut passer de main en main avec la pièce.'
+        ],
+        example: {
+          statement: 'Une légende de photographie indique : « Sainte-Sophie est fondée par Justinien en 537. » Quel mot faut-il corriger ?',
+          calculation: 'Une cathédrale portant déjà ce nom a brûlé en 532. L’année 537 date l’inauguration de l’édifice qui la remplace, et non la première fondation du sanctuaire.',
+          answer: 'Écrire : « La nouvelle Sainte-Sophie, reconstruite sur ordre de Justinien, est inaugurée en 537. »'
+        },
+        exercise: {
+          question: 'Que permet d’étudier le solidus de Justinien que ne permet pas d’étudier la seule architecture de Sainte-Sophie ?',
+          answer: 'Il relie le portrait du souverain à un instrument de paiement. Son poids, son métal et son usage éclairent le rôle impérial dans la monnaie, la solde et l’impôt.'
+        },
+        exercises: [
+          { question: 'Justinien fonde-t-il un nouvel empire en 527 ?', answer: 'Non. Il accède au trône d’un Empire romain d’Orient qui existe déjà.' },
+          { question: 'Quel événement explique le lancement du chantier de Sainte-Sophie en 532 ?', answer: 'L’incendie de la cathédrale précédente pendant la révolte de Nika.' },
+          { question: 'La reconstruction suffit-elle à démontrer que les habitants approuvaient Justinien ?', answer: 'Non. Elle atteste une commande impériale et sa réalisation, pas l’opinion de tous les habitants.' }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — The Byzantine State under Justinian I', url: 'https://www.metmuseum.org/essays/the-byzantine-state-under-justinian-i-justinian-the-great' },
+          { title: 'Metropolitan Museum of Art — Hagia Sophia, 532–37', url: 'https://www.metmuseum.org/essays/hagia-sophia-532-37' },
+          { title: 'Metropolitan Museum of Art — Gold Solidus of Justinian I, notice de collection', url: 'https://www.metmuseum.org/art/collection/search/469160' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-chine-tang',
+      title: 'La Chine des Tang : recruter des administrateurs et recevoir le monde à Chang’an',
+      field: 'Asie orientale · Dynastie Tang, 618–907',
+      summary: 'Distinguer trois relations souvent confondues sur une carte : administrer un territoire, commercer avec ses habitants et recevoir les envoyés de son souverain.',
+      lesson: {
+        sections: [
+          'Lorsque les Tang prennent le pouvoir en 618, ils héritent d’une Chine réunifiée par les Sui et d’institutions déjà en place. L’un des enjeux du gouvernement est le choix des administrateurs. Les examens offrent à des hommes instruits une voie d’accès aux charges qui ne repose pas exclusivement sur les relations familiales. Cela élargit le recrutement sans signifier que toute la population a un accès égal à l’éducation ou aux fonctions publiques.',
+          'À Chang’an, la capitale, se rencontrent des marchands, des religieux et des envoyés venus notamment de Perse, d’Inde, de Corée et du Japon. Ils n’y viennent pas tous au même titre. Un ambassadeur qui remet un présent participe à une relation entre cours ; un marchand qui vend une étoffe intervient dans un échange commercial. Les peintures de cour représentant des ambassadeurs chargés de présents mettent en scène le rang de l’empereur. Elles ne sont pas des cartes des provinces qu’il administre.',
+          'Les échanges suivent plusieurs itinéraires. Des routes terrestres relient la Chine aux oasis d’Asie centrale ; par mer, le port méridional de Guangzhou communique avec l’océan Indien. Les objets transportés ne sont pas seulement consommés : des artisans établis en Chine adaptent les formes et les décors d’objets venus d’ailleurs. Une ressemblance entre deux vases peut donc témoigner du voyage d’un modèle plutôt que de celui du vase lui-même.'
+        ],
+        example: {
+          statement: 'Une source mentionne des présents envoyés de Perse à la cour des Tang. Peut-on colorier la Perse comme province chinoise sur une carte ?',
+          calculation: 'La remise d’un présent atteste un contact diplomatique. Pour établir une administration provinciale, il faudrait d’autres indices, par exemple des agents nommés sur place par les Tang.',
+          answer: 'Non. La carte peut représenter une relation diplomatique par une flèche, mais pas une souveraineté territoriale par un aplat de couleur.'
+        },
+        exercise: {
+          question: 'Pourquoi une histoire des échanges sous les Tang qui ne suivrait que les routes terrestres serait-elle incomplète ?',
+          answer: 'Elle laisserait de côté les liaisons maritimes entre les ports chinois et l’océan Indien, notamment celles qui partent de Guangzhou.'
+        },
+        exercises: [
+          { question: 'Quelle dynastie a réunifié la Chine avant les Tang ?', answer: 'La dynastie Sui.' },
+          { question: 'En quoi les examens modifient-ils le recrutement des administrateurs ?', answer: 'Ils ouvrent aux hommes instruits une voie de recrutement distincte de la seule recommandation familiale.' },
+          { question: 'Un vase fabriqué en Chine peut-il témoigner de relations avec des régions lointaines ?', answer: 'Oui. Sa forme ou son décor peuvent reprendre un modèle étranger, même si le vase a été fabriqué localement.' }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — Tang Dynasty (618–907)', url: 'https://www.metmuseum.org/essays/tang-dynasty-618-906' },
+          { title: 'Metropolitan Museum of Art — Internationalism in the Tang Dynasty (618–907)', url: 'https://www.metmuseum.org/essays/internationalism-in-the-tang-dynasty-618-906' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-califat-omeyyade',
+      title: 'Le califat omeyyade de Damas : affirmer une souveraineté par la monnaie',
+      field: 'Syrie et territoires du califat · Califat omeyyade de Damas, 661–750',
+      summary: 'Suivre la formation du pouvoir omeyyade à travers une capitale, une réforme monétaire et un dinar dont la date est connue.',
+      lesson: {
+        sections: [
+          'En 661, Muʿawiya, jusque-là gouverneur de Syrie, établit le pouvoir de la dynastie omeyyade. Damas devient le centre d’un califat dont l’expansion atteint, sous ses successeurs, l’Atlantique à l’ouest et l’Indus à l’est. Cette étendue pose un problème pratique : les populations nouvellement réunies n’utilisent pas partout les mêmes monnaies. À l’ouest, les ateliers connaissent les modèles byzantins ; à l’est, ils travaillent dans une tradition sassanide, héritée de l’empire perse.',
+          'Les premiers gouvernants musulmans ne remplacent pas toutes les pièces à la fois. Ils utilisent des ateliers antérieurs et modifient progressivement certains signes. Une rupture plus nette intervient sous Abd al-Malik : la réforme de la monnaie d’or de 696–697 substitue des inscriptions aux représentations figurées. Un dinar syrien daté de l’an 79 de l’hégire, soit 698–699 de l’ère commune, en fournit un exemple matériel. Son inscription religieuse permet d’identifier le nouveau type sans avoir à reconnaître le portrait d’un souverain.',
+          'À Damas, la grande mosquée offre un parallèle architectural. Elle occupe un emplacement auparavant associé à un temple romain, puis à une église chrétienne. La permanence du lieu ne signifie pas la permanence de son usage : l’aménagement répond désormais aux besoins de la prière collective musulmane. La monnaie et la mosquée invitent ainsi à distinguer ce que le nouveau pouvoir reprend — des ateliers ou un emplacement — et ce qu’il transforme — un message public ou une pratique du lieu.'
+        ],
+        example: {
+          statement: 'Un catalogue date la réforme monétaire de 696–697 et un dinar réformé de 698–699. Ces datations se contredisent-elles ?',
+          calculation: 'La première date concerne l’introduction d’un type monétaire. La seconde concerne la frappe de l’exemplaire conservé.',
+          answer: 'Non. Le dinar a été frappé après la réforme et témoigne de son application.'
+        },
+        exercise: {
+          question: 'Pourquoi ne peut-on pas étendre à tous les arts omeyyades une observation faite sur les dinars réformés ?',
+          answer: 'L’absence de figures caractérise ici un type précis de monnaie d’or. Pour conclure sur un palais, une peinture ou un autre support, il faut examiner des œuvres de cette catégorie.'
+        },
+        exercises: [
+          { question: 'Quelle ville donne son nom à la phase du califat étudiée ici ?', answer: 'Damas, en Syrie.' },
+          { question: 'Quels modèles monétaires dominaient dans les régions occidentales et orientales conquises ?', answer: 'Les modèles byzantins à l’ouest et les modèles sassanides à l’est.' },
+          { question: 'Quel changement permet de reconnaître le dinar d’or réformé ?', answer: 'Des inscriptions remplacent les représentations figurées.' }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — The Art of the Umayyad Period (661–750)', url: 'https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750' },
+          { title: 'Metropolitan Museum of Art — Dinar daté de 79 de l’hégire, objet 99.35.2386', url: 'https://www.metmuseum.org/art/collection/search/453447' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-charlemagne-carolingiens',
+      title: 'Du royaume franc à l’empire de Charlemagne : Rome, Aix et les livres',
+      field: 'Europe occidentale · De l’avènement de Charlemagne en 768 au début du IXe siècle',
+      summary: 'Comprendre pourquoi le couronnement de 800, la chapelle d’Aix et la copie des manuscrits éclairent trois aspects différents du projet carolingien.',
+      lesson: {
+        sections: [
+          'Charlemagne devient roi des Francs en 768. Lorsqu’à Noël 800 le pape Léon III le couronne empereur à Rome, Charles gouverne donc déjà un vaste ensemble territorial. Le couronnement ne lui donne pas soudainement tous ses domaines : il confère un rang impérial à un roi dont la puissance est établie. Pour le pape, l’appui du souverain franc représente une protection ; pour Charles, Rome permet d’inscrire son autorité dans une histoire à la fois impériale et chrétienne.',
+          'Aix-la-Chapelle remplit une autre fonction que Rome. Charlemagne y privilégie une résidence palatiale dont la chapelle, commencée vers 790–800, possède un espace central octogonal couvert d’une coupole. Le mot « palatiale » est important : il s’agit d’un lieu de culte intégré à la résidence du souverain. L’édifice visible aujourd’hui comporte aussi des agrandissements postérieurs. Dater son noyau carolingien ne revient donc pas à dater chaque partie de la cathédrale actuelle.',
+          'Le projet de Charlemagne touche aussi les textes. Sa cour encourage l’étude du latin, la réforme de la liturgie et la production de manuscrits. Copier un livre religieux demande de choisir un texte de référence, de le transcrire et parfois de l’illustrer. Ce travail permet à des lecteurs éloignés de consulter des versions apparentées d’une même œuvre. La « renaissance carolingienne » désigne notamment cet effort savant ; elle ne suppose pas que la culture écrite ait disparu avant Charlemagne.'
+        ],
+        example: {
+          statement: 'Un musée dispose de deux étiquettes : « Rome, Noël 800 » et « Aix, vers 790–800 ». Laquelle convient à une maquette de la chapelle palatiale ?',
+          calculation: 'Rome désigne le lieu du couronnement impérial. Aix désigne la résidence où commence, vers 790–800, le chantier de la chapelle.',
+          answer: 'L’étiquette « Aix, vers 790–800 » convient à la maquette, à condition de préciser que la date concerne le début de la construction.'
+        },
+        exercise: {
+          question: 'Pourquoi serait-il inexact d’écrire que Charlemagne commence à gouverner en 800 ?',
+          answer: 'Il est roi des Francs depuis 768. L’année 800 marque son couronnement impérial, non son premier accès au pouvoir.'
+        },
+        exercises: [
+          { question: 'Qui couronne Charlemagne empereur ?', answer: 'Le pape Léon III.' },
+          { question: 'Quelle forme caractérise le noyau central de la chapelle d’Aix ?', answer: 'Un octogone couvert d’une coupole.' },
+          { question: 'Comment un manuscrit et une chapelle peuvent-ils servir le même projet sans avoir le même usage ?', answer: 'La chapelle organise le culte dans la résidence du souverain ; le manuscrit permet de transmettre un texte et des pratiques de lecture au-delà de cette résidence.' }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — Carolingian Art', url: 'https://www.metmuseum.org/en/essays/carolingian-art' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Aachen Cathedral', url: 'https://whc.unesco.org/en/list/3' },
+          { title: 'Metropolitan Museum of Art — Central Europe (including Germany), 500–1000 A.D.', url: 'https://82nd-and-fifth.metmuseum.org/toah/ht/06/euwc.html' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-angkor-khmer',
+      title: 'L’Empire khmer : retrouver les villes derrière les temples d’Angkor',
+      field: 'Asie du Sud-Est · Région des capitales khmères, IXe–XVe siècle',
+      summary: 'Lire une capitale à deux échelles : celle du sanctuaire monumental et celle des quartiers, des voies et des ouvrages hydrauliques qui l’entourent.',
+      lesson: {
+        sections: [
+          'Angkor, au Cambodge, désigne une région où se sont succédé plusieurs capitales de l’Empire khmer entre le IXe et le XVe siècle. Il faut distinguer Angkor Vat, qui est un temple, d’Angkor Thom, qui est un ensemble urbain comprenant notamment le temple du Bayon. Cette distinction change la question historique : étudier un temple renseigne sur un lieu de culte ; étudier une capitale exige aussi de retrouver les espaces habités et les aménagements qui les desservent.',
+          'Autour des temples, les chercheurs identifient des chaussées, des canaux, des bassins et des levées de terre. Ces ouvrages n’ont pas tous été conçus ensemble. À mesure que les capitales se développent, leurs bâtisseurs héritent d’aménagements antérieurs qui orientent ou contraignent les nouveaux travaux. Un canal déjà creusé peut être réutilisé, modifié ou devenir un obstacle. La carte finale du réseau conserve donc plusieurs périodes de décision, et non le plan exécuté par un souverain unique.',
+          'Pour repérer des reliefs discrets sous la végétation, des archéologues ont utilisé un relevé laser aéroporté, le lidar. Le modèle du sol ainsi obtenu a révélé des trames urbaines organisées aux abords de grands temples. La méthode corrige un biais de conservation : la pierre attire le regard, tandis qu’un ancien talus est difficile à suivre à pied sous les arbres. En revanche, la forme d’un talus ne donne pas à elle seule son âge ni la fonction précise des constructions qu’il bordait.'
+        ],
+        example: {
+          statement: 'Sur un relevé lidar, des lignes régulières apparaissent autour d’Angkor Vat. Peut-on en déduire que chaque rectangle correspond à une maison construite la même année que le temple ?',
+          calculation: 'Le relevé mesure la forme du terrain. Identifier un bâtiment et le dater demande d’autres indices, notamment des observations de terrain et du matériel archéologique datable.',
+          answer: 'Non. Le relevé permet de reconnaître une organisation de l’espace ; il ne fournit pas directement la fonction et la date de chaque parcelle.'
+        },
+        exercise: {
+          question: 'Pourquoi une carte montrant seulement les temples donne-t-elle une vision incomplète du pouvoir khmer ?',
+          answer: 'Elle montre les sanctuaires, mais laisse de côté les espaces habités, les circulations et les ouvrages hydrauliques que les capitales successives ont aménagés ou transformés.'
+        },
+        exercises: [
+          { question: 'Dans quel ensemble urbain se trouve le Bayon ?', answer: 'À Angkor Thom.' },
+          { question: 'Quel avantage présente le lidar dans un paysage boisé ?', answer: 'Il permet de modéliser le relief du sol sous le couvert végétal et de repérer des formes difficiles à suivre à vue.' },
+          { question: 'Pourquoi deux canaux voisins ne sont-ils pas nécessairement contemporains ?', answer: 'Un aménagement plus récent peut reprendre, croiser ou modifier un réseau déjà en place.' }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — Angkor', url: 'https://whc.unesco.org/en/list/668/' },
+          { title: 'Damian H. Evans et al., PNAS — Uncovering archaeological landscapes at Angkor using lidar', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3732978/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-inde-chola',
+      title: 'Les souverains chola : inscrire une dynastie dans les temples du pays tamoul',
+      field: 'Inde méridionale · De Thanjavur au début du XIe siècle à Darasuram au XIIe siècle',
+      summary: 'Comparer trois fondations royales et apprendre à distinguer la date d’un chantier, celle d’une consécration et la durée d’usage d’un sanctuaire.',
+      lesson: {
+        sections: [
+          'Au début du XIe siècle, le souverain chola Rajaraja Ier fait élever à Thanjavur, dans le sud de l’Inde, le grand temple de Brihadisvara, consacré à Shiva. La tour qui domine le sanctuaire et les enceintes qui en organisent l’accès permettent de lire le monument en plan comme en hauteur. Pour l’histoire politique, l’indice décisif n’est pas sa taille prise isolément : c’est le rapprochement entre l’édifice, les inscriptions et le souverain qui en a commandé la construction.',
+          'Le dossier patrimonial situe le début des travaux vers la dix-neuvième année du règne de Rajaraja et la consécration dans sa vingt-cinquième année, soit vers 1009–1010 pour cette dernière. Une année de règne n’est pas un âge : elle se compte à partir de l’accession du souverain. La consécration est elle aussi un événement précis, distinct du premier jour du chantier. Cette façon de dater associe un acte religieux au temps politique du règne.',
+          'Les successeurs de Rajaraja ne se contentent pas d’entretenir Thanjavur. D’autres commandes royales donnent naissance au temple de Brihadisvara à Gangaikondacholapuram et à celui d’Airavatesvara à Darasuram. Les trois sanctuaires, répartis entre les XIe et XIIe siècles, témoignent ainsi d’un patronage poursuivi en plusieurs lieux. Les regrouper éclaire une tradition dynastique ; les distinguer par leur ville et leur nom évite d’attribuer tous les édifices au même roi.'
+        ],
+        example: {
+          statement: 'Deux fiches de catalogue portent le nom « Brihadisvara ». L’une indique Thanjavur, l’autre Gangaikondacholapuram. S’agit-il forcément d’un doublon ?',
+          calculation: 'Le nom du temple ne suffit pas comme identifiant. Les dossiers patrimoniaux distinguent deux sanctuaires de ce nom, implantés dans des villes différentes.',
+          answer: 'Non. Il faut conserver les deux fiches et associer systématiquement le nom du sanctuaire à sa localité.'
+        },
+        exercise: {
+          question: 'Que signifie « consacré dans la vingt-cinquième année de Rajaraja » et qu’est-ce que cette formule ne signifie pas ?',
+          answer: 'Elle situe la cérémonie dans la vingt-cinquième année du règne. Elle ne dit ni que le roi avait vingt-cinq ans ni que le chantier avait duré vingt-cinq ans.'
+        },
+        exercises: [
+          { question: 'Qui commande le grand temple de Brihadisvara à Thanjavur ?', answer: 'Rajaraja Ier.' },
+          { question: 'Quel temple de l’ensemble se trouve à Darasuram ?', answer: 'Le temple d’Airavatesvara.' },
+          { question: 'Que montrent les trois sites qu’un seul sanctuaire montrerait moins bien ?', answer: 'La répétition des commandes monumentales sous plusieurs souverains et dans plusieurs villes du pays tamoul.' }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — Great Living Chola Temples, documentation et plans', url: 'https://whc.unesco.org/en/list/250/documents/' },
+          { title: 'UNESCO, rapport périodique — Great Living Chola Temples, datation du chantier et de la consécration', url: 'https://whc.unesco.org/document/216408' },
+          { title: 'UNESCO et NHK — Great Living Chola Temples, présentation de Thanjavur', url: 'https://whc.unesco.org/en/documents/122141' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-angleterre-normande',
+      title: 'Le royaume d’Angleterre après 1066 : qui tient la terre et que vaut-elle ?',
+      field: 'Îles Britanniques · De la victoire normande de 1066 à l’enquête de 1086',
+      summary: 'Lire le Domesday Book comme une enquête sur les terres et leurs détenteurs, et comprendre pourquoi sa précision n’en fait pas un recensement de toute la population.',
+      lesson: {
+        sections: [
+          'La victoire de Guillaume à Hastings en 1066 est un point de départ pour étudier la conquête normande de l’Angleterre, mais elle ne dit pas qui tient ensuite chaque domaine. Pour mesurer les effets de la conquête, les historiens disposent d’une enquête ordonnée par Guillaume à Noël 1085 et menée en 1086. Les enquêteurs demandent notamment qui détenait les terres avant la conquête, qui les détient désormais et quelle valeur leur est attribuée. Le document permet donc de suivre des changements que le récit de la bataille ne montre pas.',
+          'Les commissaires royaux recueillent les réponses de jurés locaux. Ces informations sont mises en ordre par écrit ; les volumes appelés Great Domesday et Little Domesday ne sont pas deux exemplaires identiques. Le second conserve notamment les résultats concernant une partie de l’est de l’Angleterre. Entre la terre observée et la page conservée interviennent donc plusieurs opérations : répondre à une question, retenir les informations demandées, les classer, puis les consigner en latin sur parchemin.',
+          'Le roi cherche à connaître les ressources foncières du royaume, notamment pour résoudre des problèmes de fiscalité. Un domaine, sa valeur ou ses détenteurs sont donc mieux documentés que les biographies de ceux qui y travaillent. Certaines personnes apparaissent par leur nom, d’autres sont dénombrées par catégorie, et tous les habitants ne sont pas recensés. Pour utiliser cette enquête, il faut poser une question à laquelle ses rédacteurs ont effectivement cherché à répondre.'
+        ],
+        example: {
+          statement: 'Une notice indique qui tenait un domaine avant 1066 et qui le tient en 1086, sans donner le nom des enfants vivant sur place. Quelle enquête peut-on mener ?',
+          calculation: 'Les deux mentions de détenteurs sont comparables. En revanche, l’absence d’une liste nominative des enfants empêche de reconstituer toutes les familles du domaine.',
+          answer: 'On peut rechercher une continuité ou un transfert de la détention foncière. On ne peut pas dresser un état complet des familles à partir de cette seule notice.'
+        },
+        exercise: {
+          question: 'Pourquoi faut-il distinguer 1085 et 1086 lorsqu’on date le Domesday Book ?',
+          answer: 'La première date correspond à la commande royale, à Noël ; la seconde à la conduite de l’enquête. La mise en forme des volumes est encore une opération distincte.'
+        },
+        exercises: [
+          { question: 'Quel événement sert de point de comparaison pour les changements fonciers ?', answer: 'La conquête normande de 1066.' },
+          { question: 'D’où viennent les renseignements recueillis par les commissaires ?', answer: 'Notamment des réponses données par des jurés locaux aux questions de l’enquête royale.' },
+          { question: 'Peut-on compter les noms d’une notice pour obtenir le nombre total d’habitants ?', answer: 'Non. Les personnes nommées sont surtout des détenteurs de terres ; la notice n’énumère pas tous les habitants.' }
+        ],
+        sources: [
+          { title: 'The National Archives — Domesday Book, guide de recherche', url: 'https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/domesday-book/' },
+          { title: 'The National Archives — Domesday, présentation des volumes et des documents conservés', url: 'https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/domesday/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mongols-yuan',
+      title: 'De Gengis Khan aux Yuan : comment faire reconnaître un ordre à distance ?',
+      field: 'Steppes eurasiatiques et Chine · De 1206 à la fin du XIIIe siècle',
+      summary: 'Distinguer l’unification mongole de la fondation des Yuan, puis étudier un laissez-passer qui matérialise l’autorité du khan.',
+      lesson: {
+        sections: [
+          'En 1206, Temüjin est proclamé Gengis Khan après avoir rassemblé sous son autorité des groupes des steppes mongoles. Cette date marque une unification politique, non l’achèvement des conquêtes. Ses successeurs étendent leur domination bien au-delà des steppes. Avec le temps, plusieurs pouvoirs issus de la même famille gouvernent des régions différentes, notamment la Horde d’Or, le khanat de Djaghataï et les Ilkhans d’Iran. Une parenté dynastique n’équivaut donc pas à une administration unique de toute l’Eurasie.',
+          'En Chine, Kubilaï, petit-fils de Gengis Khan, adopte en 1271 le nom dynastique de Yuan. La défaite finale des Song du Sud intervient en 1279. Les deux dates répondent à des questions différentes : quand le souverain proclame-t-il le nom de sa dynastie, et quand ses armées achèvent-elles la conquête du territoire encore gouverné par les Song ? Un titre politique peut annoncer une ambition avant que celle-ci soit réalisée sur le terrain.',
+          'Une paiza, ou tablette de laissez-passer, conservée au Metropolitan Museum of Art montre comment une autorité lointaine pouvait être invoquée en voyage. Fabriquée en Chine à la fin du XIIIe siècle, cette plaque de fer comporte une inscription incrustée d’argent en écriture phagpa, du nom d’un lettré et religieux tibétain lié à la cour de Kubilaï. L’inscription invoque le Ciel éternel et l’ordre du khan : le porteur présente ainsi non une simple parure, mais le signe d’une autorité qu’il demande à autrui de reconnaître.'
+        ],
+        example: {
+          statement: 'Une frise propose : « 1206 : fondation des Yuan par Gengis Khan. » Comment démêler les deux événements réunis à tort ?',
+          calculation: 'Il faut séparer les souverains, leurs actions et leurs dates : Gengis Khan unifie les groupes mongols en 1206 ; son petit-fils Kubilaï proclame le nom dynastique Yuan en 1271.',
+          answer: 'Créer deux repères distincts, puis ajouter 1279 si la frise doit aussi dater la défaite finale des Song du Sud.'
+        },
+        exercise: {
+          question: 'Pourquoi la paiza est-elle une source sur le gouvernement et pas seulement sur le travail du métal ?',
+          answer: 'Son inscription fait référence à l’ordre du khan. La tablette permet d’étudier la manière dont un porteur pouvait invoquer cet ordre loin de la cour.'
+        },
+        exercises: [
+          { question: 'Quel lien familial unit Gengis Khan et Kubilaï ?', answer: 'Kubilaï est le petit-fils de Gengis Khan.' },
+          { question: 'Combien d’années séparent la proclamation des Yuan de la défaite finale des Song du Sud ?', answer: 'Huit ans : 1279 − 1271 = 8.' },
+          { question: 'La paiza prouve-t-elle que chaque personne rencontrée obéissait à son porteur ?', answer: 'Non. Elle atteste une autorité revendiquée et un moyen de la signaler, non le résultat de chaque rencontre.' }
+        ],
+        sources: [
+          { title: 'Columbia University, Asia for Educators — The Mongols in World History', url: 'https://afe.easia.columbia.edu/mongols/main/transcript.pdf' },
+          { title: 'Metropolitan Museum of Art — The Legacy of Genghis Khan', url: 'https://www.metmuseum.org/essays/the-legacy-of-genghis-khan' },
+          { title: 'Metropolitan Museum of Art — Safe Conduct Pass (Paiza) with Inscription in Phakpa Script', url: 'https://www.metmuseum.org/art/collection/search/39624' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mali-mansa-musa',
+      title: 'L’Empire du Mali : l’or, le pèlerinage de Mansa Musa et la mémoire des cartes',
+      field: 'Afrique de l’Ouest, Égypte et Méditerranée · Du pèlerinage de 1324 à l’Atlas catalan de 1375',
+      summary: 'Suivre un souverain du Mali jusqu’au Caire, puis comparer la circulation de l’or à celle de sa réputation dans le monde méditerranéen.',
+      lesson: {
+        sections: [
+          'Lorsque Mansa Musa entreprend son pèlerinage en 1324, il règne sur un empire ouest-africain déjà constitué. Les échanges transsahariens sont eux aussi plus anciens que son voyage. Des caravanes relient des marchés situés de part et d’autre du désert ; l’or ouest-africain répond notamment à une demande des ateliers monétaires du nord, tandis que le sel circule vers les marchés du sud. Le pèlerinage rend visible une puissance insérée dans ces échanges : il ne crée pas la route de l’or.',
+          'En route pour La Mecque, Mansa Musa passe par Le Caire. Les distributions et les dépenses d’or associées à son passage frappent les observateurs et contribuent à sa renommée. S’en tenir au métal ferait cependant perdre le sens premier du déplacement : le souverain accomplit un pèlerinage musulman. Le voyage noue aussi des relations, et son règne est associé au développement de Tombouctou comme centre d’étude islamique. L’histoire de l’empire se lit ainsi dans la mobilité des personnes et des savoirs autant que dans celle des richesses.',
+          'En 1375, environ un demi-siècle après le passage au Caire, l’Atlas catalan réalisé à Majorque représente le souverain du Mali tenant de l’or. L’image constitue une source sur ce qu’un atelier méditerranéen choisit de montrer de la royauté ouest-africaine. La provenance et la date du document empêchent en revanche de le traiter comme un portrait dessiné sur le vif pendant le pèlerinage. L’objet d’or renseigne sur une réputation ; il ne mesure pas le trésor du souverain.'
+        ],
+        example: {
+          statement: 'Une exposition veut légender l’image de l’Atlas catalan : « Mansa Musa observé au Caire en 1324 ». Pourquoi la légende est-elle trompeuse ?',
+          calculation: 'La scène cartographique est réalisée à Majorque en 1375, soit 51 ans après 1324. La date et le lieu de fabrication ne sont pas ceux du passage du souverain au Caire.',
+          answer: 'Préférer : « Représentation du souverain du Mali dans l’Atlas catalan, Majorque, 1375 ; l’or évoque la richesse associée à son royaume. »'
+        },
+        exercise: {
+          question: 'Comment expliquer l’intérêt des marchés méditerranéens pour l’or ouest-africain sans réduire le pèlerinage à une opération commerciale ?',
+          answer: 'Il faut distinguer la demande d’or, notamment pour la frappe monétaire, de la finalité religieuse du voyage à La Mecque. Le passage du souverain fait se rencontrer ces deux histoires.'
+        },
+        exercises: [
+          { question: 'Quelle ville égyptienne est une étape du pèlerinage de Mansa Musa ?', answer: 'Le Caire.' },
+          { question: 'Pourquoi 1324 ne convient-il pas comme date de fondation de l’Empire du Mali ?', answer: 'Cette année date le pèlerinage de Mansa Musa, qui règne sur un empire déjà constitué.' },
+          { question: 'Quelle question l’Atlas catalan permet-il de poser avec plus de rigueur que celle du poids du trésor royal ?', answer: 'Comment un atelier cartographique de Majorque représentait-il la puissance et la richesse du Mali en 1375 ?' }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — The Trans-Saharan Gold Trade (7th–14th Century)', url: 'https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century' },
+          { title: 'Metropolitan Museum of Art — Sahel: Art and Empires on the Shores of the Sahara', url: 'https://www.metmuseum.org/exhibitions/sahel-art-empire-sahara/inside-the-exhibition' },
+          { title: 'Bibliothèque nationale de France — Atlas nautique, dit Atlas catalan, notice du manuscrit', url: 'https://catalogue.bnf.fr/ark:/12148/cb40670221g' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-ottomans-constantinople',
+      title: 'Constantinople en 1453 : une capitale byzantine devient ottomane',
+      field: 'Méditerranée orientale · Prise de Constantinople en 1453 et règne de Mehmed II',
+      summary: 'Distinguer ce que la conquête interrompt de ce qu’elle transforme, en retrouvant Sainte-Sophie et en étudiant une médaille italienne à l’effigie du sultan.',
+      lesson: {
+        sections: [
+          'En 1453, les Ottomans conduits par Mehmed II prennent Constantinople. Pour l’Empire byzantin, la perte de sa capitale marque la fin du pouvoir impérial qui y siégeait. Pour les Ottomans, elle ne marque pas la fondation de leur État : celui-ci s’était déjà étendu en Anatolie et dans les Balkans. Le même événement appelle donc deux formulations distinctes suivant le point de vue : fin de la capitale impériale byzantine, établissement d’une capitale ottomane dans la ville conquise.',
+          'Sainte-Sophie permet de mesurer concrètement ce changement. La cathédrale reconstruite au VIe siècle sous Justinien est convertie en mosquée impériale après la conquête. Le bâtiment demeure, mais sa fonction cultuelle et son rapport au souverain changent. Il devient aussi une référence pour des architectes ottomans. Comparer 537 et 1453 ne revient donc ni à raconter la disparition d’un édifice ni à prétendre que rien ne change parce que sa coupole reste visible.',
+          'Une médaille réalisée par l’artiste italien Bertoldo di Giovanni présente un autre aspect du règne. Son portrait de Mehmed dérive d’une médaille du Vénitien Gentile Bellini ; au revers, un char triomphal et la figure de Mars empruntent au répertoire de l’Antiquité. L’œuvre est un présent de Laurent de Médicis. Pour l’interpréter, il faut tenir compte du destinataire mais aussi du donateur : les références romaines composent un hommage diplomatique, et non un compte rendu des convictions de tous les sujets du sultan.'
+        ],
+        example: {
+          statement: 'Deux cartels décrivent Sainte-Sophie : « cathédrale inaugurée en 537 » et « mosquée impériale après 1453 ». Faut-il choisir entre les deux ?',
+          calculation: 'Les cartels décrivent le même édifice à deux dates différentes. Le premier date une inauguration ; le second identifie un changement d’usage consécutif à une conquête.',
+          answer: 'Les deux sont compatibles. Les présenter ensemble permet de distinguer l’histoire matérielle du bâtiment de l’histoire de ses usages.'
+        },
+        exercise: {
+          question: 'Pourquoi l’identité du donateur importe-t-elle pour interpréter la médaille de Bertoldo ?', 
+          answer: 'Parce que Laurent de Médicis fait offrir au sultan un objet conçu comme un hommage. Les symboles du triomphe renseignent aussi sur la relation que le donateur souhaite entretenir avec Mehmed II.'
+        },
+        exercises: [
+          { question: 'Quel souverain ottoman prend Constantinople en 1453 ?', answer: 'Mehmed II.' },
+          { question: 'Pourquoi serait-il trompeur d’écrire « naissance de l’État ottoman en 1453 » ?', answer: 'L’État ottoman existe et s’est déjà étendu avant cette date. En 1453, il conquiert Constantinople et en fait sa capitale.' },
+          { question: 'Quel rapprochement peut-on faire entre le solidus de Justinien et la médaille de Mehmed II sans confondre les deux objets ?', answer: 'Tous deux diffusent un portrait souverain. Mais le solidus est une monnaie destinée au paiement, tandis que la médaille de Bertoldo est un présent diplomatique ; leurs publics et leurs usages diffèrent.' }
+        ],
+        sources: [
+          { title: 'Metropolitan Museum of Art — Balkan Peninsula, 1400–1600 A.D.', url: 'https://www.metmuseum.org/toah/ht/08/eusb.html' },
+          { title: 'Metropolitan Museum of Art — The Art of the Ottomans before 1600', url: 'https://www.metmuseum.org/essays/the-art-of-the-ottomans-before-1600' },
+          { title: 'Metropolitan Museum of Art — Bertoldo di Giovanni, médaille au portrait de Mehmed II', url: 'https://www.metmuseum.org/art/collection/search/461519' }
+        ]
+      }
+    }
+  ]
+},
 ]
