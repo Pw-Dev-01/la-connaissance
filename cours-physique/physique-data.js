@@ -14323,320 +14323,208 @@
   ]
 },
 
+
 {
-  id: 'physique-decouvertes-quantique',
-  title: 'Les dernières grandes innovations en physique quantique',
-  note: 'Dix expériences publiées de 2015 à décembre 2026, classées par date de publication en revue, en retenant la première publication en ligne lorsqu’elle précède le numéro imprimé. Cette sélection, arrêtée au 5 décembre 2026, relie trois questions : comment mettre une prédiction quantique à l’épreuve, comment exploiter un effet quantique pour mesurer, et comment contrôler plusieurs systèmes quantiques ensemble. Chaque chapitre distingue le résultat mesuré de ce qu’il reste à démontrer.',
+  id: 'physique-fusion-nucleaire',
+  title: 'Fusion nucléaire: Les différents stades de fusion',
+  note: 'Six chapitres suivent les combustibles successifs du cœur d’une étoile massive : hydrogène, hélium, carbone, néon, oxygène et silicium. Pour comparer les stades sur une même base, les températures de référence sont celles du modèle de 20 masses solaires présenté dans le cours de nucléosynthèse de l’Université de Toledo. Ce sont des valeurs représentatives, pas des seuils universels. La température fixe une échelle d’énergie ; elle ne fixe ni l’énergie de chaque collision ni une distance unique entre noyaux.',
   chapters: [
     {
-      id: 'physique-test-de-bell',
-      title: '2015 — Tester les inégalités de Bell avec deux diamants distants',
-      field: 'Fondements de la physique quantique · Intrication · Octobre 2015',
-      summary: 'Comprendre pourquoi la distance entre deux laboratoires et la manière de sélectionner les essais comptent autant que la valeur finale des corrélations.',
+      id: 'physique-hydrogene',
+      title: '1. Hydrogène : comment deux noyaux positifs peuvent-ils fusionner ?',
+      field: 'Astrophysique stellaire · Séquence principale · Répulsion de Coulomb et effet tunnel',
+      summary: 'Relier température, énergie de collision et distance de rapprochement, puis comprendre pourquoi la fusion de l’hydrogène reste possible bien en dessous de la barrière électrique.',
       lesson: {
         sections: [
-          'Deux appareils peuvent donner des réponses corrélées sans communiquer : il suffit parfois qu’ils aient reçu les mêmes instructions au départ. Un test de Bell rend cette explication vérifiable. À chaque essai, les deux laboratoires choisissent séparément ce qu’ils mesurent. Si chaque résultat ne dépend que du réglage local et d’informations partagées auparavant, indépendantes des réglages, une combinaison de quatre corrélations, notée S, doit satisfaire |S| ≤ 2.',
-          'À Delft, l’équipe de Bas Hensen utilise des spins électroniques associés à des défauts dans deux diamants séparés de 1,3 kilomètre. Un signal optique annonce que la préparation de la paire a réussi, avant le choix des mesures. Les chercheurs peuvent donc définir un essai sans connaître ses résultats. La lecture efficace des spins limite le biais de détection ; la séparation et la rapidité des opérations empêchent un signal voyageant à la vitesse de la lumière de relier le choix effectué d’un côté au résultat enregistré de l’autre.',
-          'Sur 245 essais, l’équipe obtient S = 2,42 ± 0,20. Son analyse attribue une valeur p au plus égale à 0,039 à la violation observée. Cela signifie que, sous l’hypothèse locale testée, une violation au moins aussi grande est peu probable. Ce nombre n’est pas la probabilité que cette hypothèse soit vraie. Le résultat concerne les corrélations entre deux séries comparées après coup : aucun observateur ne choisit son résultat local pour envoyer un message.'
+          'Le premier combustible durable d’une étoile de la séquence principale est l’hydrogène. Dans le Soleil, la chaîne proton-proton domine. Sa première réaction ordinaire est p + p → ²H + e⁺ + νₑ : deux protons produisent un noyau de deutérium, un positon et un neutrino électronique. L’un des protons devient un neutron par interaction faible. Dans une étoile massive contenant du carbone, de l’azote et de l’oxygène, le cycle CNO domine généralement : ces noyaux servent de catalyseurs et le bilan reste la conversion de quatre noyaux d’hydrogène en un noyau d’hélium-4.',
+          'Température et énergie thermique : Eₜₕ = kᴮT.\nEₜₕ : échelle d’énergie thermique, exprimée ici en électronvolts ; ce n’est pas l’énergie de chaque noyau.\nkᴮ : constante de Boltzmann, environ 8,617 333 262 × 10⁻⁵ eV/K.\nT : température absolue des ions, en kelvins.\n1 keV = 10³ eV ; 1 MeV = 10⁶ eV. Dire que la température vaut « 1 keV » signifie que kᴮT vaut 1 keV, soit T ≈ 1,1605 × 10⁷ K.',
+          'Répulsion électrique : F = Z₁Z₂e²/(4πε₀r²) ; U(r) = Z₁Z₂e²/(4πε₀r).\nF : intensité de la force répulsive, en newtons si les grandeurs sont exprimées en unités SI.\nU(r) : énergie potentielle électrique, en joules en unités SI, prise nulle à séparation infinie.\nZ₁ : nombre de protons du premier noyau.\nZ₂ : nombre de protons du second noyau.\ne : charge élémentaire positive, exactement 1,602 176 634 × 10⁻¹⁹ C.\nε₀ : permittivité électrique du vide.\nr : distance entre les centres des noyaux.\nπ : constante du cercle. Attention : diviser la distance par deux multiplie la force par quatre, mais l’énergie potentielle seulement par deux.',
+          'Distance classique de rebroussement : r꜀(fm) ≈ 1 440 Z₁Z₂/E(keV).\nr꜀ : séparation minimale pour une collision frontale classique entre charges ponctuelles, sans écrantage du plasma ni force nucléaire.\nE : énergie cinétique relative initiale, dans le référentiel du centre de masse, lorsque les noyaux sont encore très éloignés.\nfm : femtomètre ; 1 fm = 10⁻¹⁵ m.\nLe coefficient 1 440 est la valeur arrondie de e²/(4πε₀) en keV·fm. Au point de rebroussement, U(r꜀) = E. En mécanique quantique, la paire a une probabilité non nulle de pénétrer au-delà de ce point par effet tunnel. Cela rend la réaction possible, pas certaine.'
         ],
         example: {
-          statement: 'Les stations sont séparées de 1,3 km. De combien de temps un signal lumineux a-t-il besoin, au minimum, pour franchir cette distance ?',
-          calculation: 'Durée = distance / vitesse. Avec 1 300 m et environ 300 000 000 m/s, on obtient 0,0000043 s.',
-          answer: 'Environ 4,3 microsecondes. Cette durée fixe l’échelle à laquelle il faut comparer les instants de choix et de lecture dans les deux laboratoires.'
+          statement: 'Dans le modèle de 20 masses solaires, le stade hydrogène est représenté par T = 3,7 × 10⁷ K. Pour illustrer la répulsion électrique, quelle serait la distance de rebroussement de deux protons dont l’énergie relative vaudrait exactement kᴮT ?',
+          calculation: 'kᴮT ≈ 3,19 keV. Pour deux protons, Z₁Z₂ = 1. On obtient r꜀ ≈ 1 440/3,19 ≈ 450 fm.',
+          answer: 'La correspondance conditionnelle est 3,7 × 10⁷ K → 3,19 keV → environ 450 fm pour cette paire et cette énergie choisie. Ce n’est ni la distance à laquelle la fusion se produit ni une affirmation que la chaîne proton-proton domine dans cette étoile.'
         },
         exercise: {
-          question: 'Pourquoi annoncer un essai valide avant de connaître les réponses des spins ?',
-          answer: 'Pour que la sélection des essais ne dépende pas de l’accord ou du désaccord entre les réponses. Garder préférentiellement certaines paires de résultats pourrait fausser la corrélation.'
+          question: 'Deux protons abordent une collision frontale avec une énergie relative de 6,0 keV. Faut-il connaître la température du plasma pour calculer leur distance classique de rebroussement ?',
+          answer: 'Non. L’énergie de cette paire est déjà donnée : r꜀ ≈ 1 440/6,0 = 240 fm. La température serait utile pour estimer la fréquence des rencontres à cette énergie.'
         },
         exercises: [
-          { question: 'Quelle est la borne locale de |S| dans ce test ?', answer: 'Elle vaut 2, sous les hypothèses du test.' },
-          { question: 'Quelle différence y a-t-il entre S = 2,42 et p = 0,039 ?', answer: 'S résume les corrélations mesurées ; la valeur p évalue à quel point un résultat au moins aussi extrême serait inhabituel sous l’hypothèse testée.' },
-          { question: 'Une station peut-elle lire le réglage choisi par l’autre dans sa seule série de résultats ?', answer: 'Non. La violation apparaît dans les statistiques conjointes, qui nécessitent de comparer les données des deux stations.' }
+          { question: 'Pourquoi l’effet tunnel ne suffit-il pas, à lui seul, à expliquer la première réaction proton-proton ?', answer: 'Il permet le rapprochement, mais la formation du deutérium exige aussi la conversion d’un proton en neutron par interaction faible.' },
+          { question: 'À même énergie relative, que devient r꜀ si le second proton est remplacé par un noyau d’hélium de charge +2e ?', answer: 'Le produit Z₁Z₂ double, donc r꜀ double.' },
+          { question: 'Le carbone du cycle CNO joue-t-il le même rôle que le carbone consommé au troisième stade ?', answer: 'Non. Le cycle CNO utilise des noyaux catalyseurs pour transformer l’hydrogène. Au stade carbone, des noyaux de carbone sont eux-mêmes consommés comme combustible.' }
         ],
         sources: [
-          { title: 'Hensen et al., Nature — Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres', url: 'https://www.nature.com/articles/nature15759' },
-          { title: 'Hensen et al., Scientific Reports — Seconde expérience avec le même dispositif et analyse des réglages', url: 'https://www.nature.com/articles/srep30289' }
+          { title: 'NIST — Constante de Boltzmann en eV/K', url: 'https://physics.nist.gov/cgi-bin/cuu/Value?kev=' },
+          { title: 'NIST — Charge élémentaire', url: 'https://physics.nist.gov/cgi-bin/cuu/Value?e=' },
+          { title: 'West Virginia University — Stellar Nuclear Fusion : calcul de la distance coulombienne', url: 'https://lorenanderson.faculty.wvu.edu/files/d/a0ef92d5-ec97-4034-8664-a0bc8235b2eb/stellar-nuclear.pdf' },
+          { title: 'Ohio University — Nucleosynthesis : chaînes de réactions stellaires', url: 'https://inpp.ohio.edu/~meisel/PHYS7501/file/Lecture21_Nucleosynthesis_PHYS7501_F2017_ZM.pdf' },
+          { title: 'Université de Toledo — Stellar Nucleosynthesis, cours 27 : tableau des stades pour une étoile de 20 masses solaires', url: 'https://astro1.physics.utoledo.edu/~megeath/ph6820/lecture27_ph6820.pdf' }
         ]
       }
     },
     {
-      id: 'physique-teleportation-satellite',
-      title: '2017 — Téléporter un état de polarisation du sol vers un satellite',
-      field: 'Communication quantique · Optique spatiale · Août 2017',
-      summary: 'Suivre ce qui traverse réellement la liaison et distinguer la fidélité d’un état reçu de la fréquence des transmissions réussies.',
+      id: 'physique-helium',
+      title: '2. Hélium : comment fabriquer du carbone malgré l’instabilité du béryllium-8 ?',
+      field: 'Astrophysique stellaire · Réaction triple alpha · Distribution de Maxwell-Boltzmann',
+      summary: 'Suivre la formation du carbone-12 puis de l’oxygène-16, et distinguer l’énergie thermique, l’énergie moyenne et l’énergie d’une paire qui réagit.',
       lesson: {
         sections: [
-          'En téléportation quantique, ce qui est transféré est un état, non la particule qui le portait. Le protocole utilise une paire intriquée. Au départ, on effectue une mesure conjointe sur le photon portant l’état d’entrée et sur un membre de la paire. Le résultat indique comment relier l’état de l’autre membre à l’état initial. Cette information classique est indispensable pour exploiter le transfert ; la mesure ne laisse pas au départ une seconde copie intacte de l’état inconnu.',
-          'En 2017, Ji-Gang Ren et ses collègues mettent ce principe à l’épreuve entre un observatoire terrestre et un satellite en orbite basse. Un photon de la paire est envoyé vers le satellite. La distance oblique de transmission atteint 1 400 km : il ne s’agit pas de l’altitude annoncée du satellite. Le pointage doit suivre une cible mobile, tandis que la divergence du faisceau et la traversée de l’atmosphère réduisent la fraction des photons recueillis.',
-          'Pour six états de polarisation préparés au sol, la fidélité moyenne publiée est de 0,80 ± 0,01. La fidélité compare l’état obtenu à l’état attendu, pour les événements retenus par le protocole. La valeur dépasse la référence classique de 2/3 applicable ici à une stratégie optimale qui mesure une seule copie et prépare un nouvel état. Elle ne signifie pas que 80 % de tous les photons émis sont arrivés au satellite.'
+          'Après l’épuisement de l’hydrogène central, le cœur peut se contracter et s’échauffer tandis que l’hydrogène continue de réagir dans une couche extérieure. Dans le cœur riche en hélium, deux particules alpha, chacune constituée de deux protons et de deux neutrons, peuvent former un état très bref de béryllium-8. La plupart de ces noyaux se séparent à nouveau. Il ne faut donc pas imaginer que l’étoile accumule une réserve stable de béryllium avant de produire du carbone.',
+          'Le processus triple alpha se lit en deux rencontres : ⁴He + ⁴He ⇌ ⁸Be, puis ⁸Be + ⁴He → ¹²C* → ¹²C + rayonnement. L’astérisque désigne un noyau excité. Une résonance du carbone-12, l’état de Hoyle, favorise la seconde rencontre ; une petite fraction des noyaux excités se stabilise par émission électromagnétique. Une fois formé, le carbone peut à son tour capter une particule alpha : ¹²C + ⁴He → ¹⁶O + γ, où γ représente un photon. Le cœur produit ainsi du carbone et de l’oxygène, et non un élément unique.',
+          'Distribution de Maxwell-Boltzmann des énergies relatives : f(E) = (2/√π) × √E/(kᴮT)³ᐟ² × exp[−E/(kᴮT)].\nf(E) : densité de probabilité par unité d’énergie ; f(E)dE donne la fraction des paires dans un petit intervalle d’énergie dE.\nE : énergie cinétique relative de la paire, positive ou nulle.\nkᴮ : constante de Boltzmann, exprimée dans des unités compatibles avec E.\nT : température commune des ions.\nexp : fonction exponentielle.\nCette loi vaut ici pour des ions classiques, non relativistes et en équilibre thermique. L’énergie relative moyenne vaut 3kᴮT/2. La distribution des paires qui fusionnent est différente : il faut aussi tenir compte de la probabilité de réaction à chaque énergie.',
+          'Le rôle de la densité apparaît dès la seconde rencontre : pour qu’un troisième noyau d’hélium soit capturé, il doit rencontrer le béryllium-8 avant sa désintégration. Augmenter le nombre de noyaux d’hélium par unité de volume favorise cette possibilité. La température seule ne détermine donc ni le rythme de production du carbone ni l’espacement des ions.'
         ],
         example: {
-          statement: 'Une expérience obtient une fidélité moyenne de 0,80. De combien dépasse-t-elle la référence de 2/3, en points de pourcentage ?',
-          calculation: '0,80 − 2/3 ≈ 0,133 ; on multiplie cette différence par 100.',
-          answer: 'D’environ 13,3 points de pourcentage. Cet écart porte sur la qualité des états, pas sur le rendement de la liaison.'
+          statement: 'Au stade hélium du modèle de référence, T = 1,9 × 10⁸ K. Comparer deux calculs de rapprochement pour une paire alpha-alpha : le premier à E = kᴮT, le second à l’énergie relative moyenne.',
+          calculation: 'kᴮT ≈ 16,4 keV et 3kᴮT/2 ≈ 24,6 keV. Comme Z₁Z₂ = 2 × 2 = 4, les distances valent respectivement 1 440 × 4/16,4 ≈ 350 fm et 1 440 × 4/24,6 ≈ 230 fm.',
+          answer: 'Une même température conduit ici à deux distances classiques différentes parce que les énergies choisies diffèrent. Aucune de ces distances ne décrit à elle seule la réaction triple alpha.'
         },
         exercise: {
-          question: 'Pourquoi un meilleur télescope de réception peut-il être utile même si la fidélité des états reçus est déjà élevée ?',
-          answer: 'Il peut recueillir davantage de photons et augmenter le nombre d’événements exploitables. Un état peut être fidèlement transmis lors des rares essais réussis.'
+          question: 'Pourquoi écrire « trois noyaux d’hélium donnent un carbone-12 » est-il un bilan exact mais une description incomplète du mécanisme ?',
+          answer: 'Le bilan conserve les douze nucléons. Le mécanisme passe surtout par un béryllium-8 très bref, puis par un état excité du carbone-12 ; il ne suppose pas une collision simultanée ordinaire de trois noyaux.'
         },
         exercises: [
-          { question: 'Le photon d’entrée doit-il parcourir les 1 400 km ?', answer: 'Non. Il participe à la mesure au sol ; le photon reçu appartient à la paire intriquée.' },
-          { question: 'Pourquoi utiliser plusieurs états de polarisation pour le test ?', answer: 'Pour vérifier que le transfert ne fonctionne pas seulement pour un état particulier, qui pourrait simplement être préparé à l’avance au récepteur.' },
-          { question: 'Quel chiffre faudrait-il ajouter à la fidélité pour juger du débit utile ?', answer: 'Le nombre d’événements de téléportation réussis par unité de temps, dans des conditions de liaison précisées.' }
+          { question: 'Quelle est la différence entre f(E) et f(E)dE ?', answer: 'La première grandeur est une densité par unité d’énergie ; la seconde est une probabilité pour un petit intervalle.' },
+          { question: 'À T = 1,0 × 10⁸ K, quelles sont l’échelle thermique et l’énergie relative moyenne ?', answer: 'kᴮT ≈ 8,62 keV et 3kᴮT/2 ≈ 12,9 keV.' },
+          { question: 'Quel processus réduit la quantité de carbone qui subsiste à la fin de ce stade ?', answer: 'La capture d’un noyau d’hélium par le carbone-12 le transforme en oxygène-16.' }
         ],
         sources: [
-          { title: 'Ren et al., Nature — Ground-to-satellite quantum teleportation', url: 'https://www.nature.com/articles/nature23675' },
-          { title: 'Ren et al., manuscrit des auteurs — Protocole, bilan des pertes et fidélités', url: 'https://arxiv.org/abs/1707.00934' }
+          { title: 'Ohio University — Nucleosynthesis : combustion de l’hélium et réaction triple alpha', url: 'https://inpp.ohio.edu/~meisel/PHYS7501/file/Lecture21_Nucleosynthesis_PHYS7501_F2017_ZM.pdf' },
+          { title: 'Zach Meisel — Astrophysical Reaction Rates, National Nuclear Physics Summer School : statistique thermique des ions', url: 'https://web.mit.edu/2022nnpss/lectures/Lecture1_AstrophysicalReactionRates_NNPSS2022_ZM.pdf' },
+          { title: 'Université de Toledo — Stellar Nucleosynthesis, cours 27 : températures et produits des stades stellaires', url: 'https://astro1.physics.utoledo.edu/~megeath/ph6820/lecture27_ph6820.pdf' }
         ]
       }
     },
     {
-      id: 'physique-graphene-angle-magique',
-      title: '2018 — Faire apparaître la supraconductivité en tournant deux feuilles de graphène',
-      field: 'Matière condensée · Matériaux bidimensionnels · Mars 2018',
-      summary: 'Voir comment deux réglages distincts, l’angle entre les couches et la densité de porteurs, transforment le comportement électrique d’un même dispositif.',
+      id: 'physique-carbone',
+      title: '3. Carbone : quelles collisions contribuent réellement à la fusion ?',
+      field: 'Astrophysique stellaire · Fusion carbone-carbone · Fenêtre de Gamow',
+      summary: 'Expliquer pourquoi les collisions les plus fréquentes ne sont pas nécessairement celles qui produisent le plus de réactions nucléaires.',
       lesson: {
         sections: [
-          'Chaque feuille de graphène est un réseau d’atomes de carbone. Lorsque deux feuilles sont superposées avec une petite rotation relative, les alignements locaux se répètent à une échelle bien plus grande que la maille atomique : c’est le motif de moiré. Près d’un angle de 1,1°, certaines bandes électroniques deviennent très peu dispersives. Autrement dit, l’énergie varie peu avec la quantité de mouvement, et les interactions entre électrons peuvent jouer un rôle important.',
-          'Yuan Cao et ses collègues fabriquent des bicouches proches de cet angle, puis modifient la densité de porteurs avec une tension de grille. Ils n’ont donc pas besoin de tourner les couches pendant la mesure. En parcourant différentes densités, ils observent un comportement isolant dans une région et un état supraconducteur dans des régions voisines. La température critique atteint environ 1,7 K dans les dispositifs étudiés.',
-          'L’intérêt de cette expérience tient à la comparaison possible sur un même échantillon. On peut changer électriquement la densité et suivre la résistance en fonction de la température, au lieu de comparer des composés de compositions différentes. La proximité entre régimes isolant et supraconducteur constitue un indice sur la physique collective des électrons ; elle ne suffit pas à déterminer quelle interaction microscopique est responsable de leur appariement.'
+          'Dans une étoile assez massive, la contraction qui suit la combustion centrale de l’hélium porte le mélange de carbone et d’oxygène à une température où deux noyaux de carbone-12 peuvent réagir à un rythme important. Deux voies possibles sont ¹²C + ¹²C → ²⁰Ne + ⁴He et ¹²C + ¹²C → ²³Na + p. Dans la seconde voie, p désigne un proton. Les particules légères libérées peuvent être capturées ailleurs : les produits finaux du cœur ne se déduisent donc pas d’une seule équation.',
+          'La charge électrique change le problème : pour deux carbones, Z₁Z₂ = 36, contre 4 pour deux héliums. À distance identique, l’énergie potentielle répulsive est neuf fois plus élevée. Mais la loi de Coulomb ne suffit pas pour prédire quelles collisions réagissent. Les paires lentes sont nombreuses mais pénètrent difficilement la barrière ; les paires très rapides la pénètrent mieux mais sont rares. La gamme d’énergies qui résulte de ce compromis est appelée fenêtre de Gamow dans l’approximation non résonante.',
+          'Forme simplifiée du poids énergétique dans le taux de réaction : W(E) ∝ S(E) × exp[−E/(kᴮT) − √(Eᴳ/E)].\nW(E) : contribution relative d’un petit intervalle d’énergie au taux thermiquement moyenné.\nE : énergie relative de collision.\nS(E) : facteur astrophysique qui regroupe la dépendance nucléaire restante après extraction du facteur coulombien usuel.\nkᴮT : échelle thermique du plasma.\nEᴳ : énergie de Gamow, constante pour une paire donnée ; elle dépend des charges et de la masse réduite.\n∝ : proportionnalité, et non égalité normalisée. Le premier terme de l’exposant pénalise les grandes énergies ; le second pénalise les petites. Si S(E) varie rapidement, notamment à cause de résonances, cette image simplifiée ne remplace pas les données nucléaires.'
         ],
         example: {
-          statement: 'La résistance de deux dispositifs distincts diffère. Une équipe préfère mesurer le même dispositif à deux tensions de grille. Quelle ambiguïté réduit-elle ?',
-          calculation: 'Dans la seconde comparaison, l’angle de torsion et la fabrication de l’échantillon restent les mêmes ; la grille sert à faire varier la densité de porteurs.',
-          answer: 'Une différence de transport est alors plus directement reliée au changement de densité, plutôt qu’à une différence inconnue entre deux échantillons.'
+          statement: 'Au stade carbone du modèle de référence, T = 8,7 × 10⁸ K. Comparer une paire de carbones choisie à l’énergie thermique et une autre choisie à 2,0 MeV, sans supposer que cette seconde valeur est le maximum exact du taux.',
+          calculation: 'kᴮT ≈ 75 keV. À cette énergie, r꜀ ≈ 1 440 × 36/75 ≈ 690 fm. À 2,0 MeV = 2 000 keV, r꜀ ≈ 1 440 × 36/2 000 ≈ 26 fm.',
+          answer: 'À température inchangée, la seconde paire se rapproche bien davantage dans le modèle classique. Pour savoir laquelle des deux plages d’énergie contribue le plus aux réactions, il faut pondérer leur population par la probabilité de réaction.'
         },
         exercise: {
-          question: 'Pourquoi l’expression « angle magique » ne signifie-t-elle pas que toute bicouche tournée de 1,1° est toujours supraconductrice ?',
-          answer: 'L’angle favorise une structure de bandes particulière. L’état observé dépend aussi de la densité de porteurs, de la température et du dispositif.'
+          question: 'Pourquoi serait-il incorrect de calculer le taux de fusion en attribuant à toutes les collisions l’énergie E = kᴮT ?',
+          answer: 'Cela supprimerait la distribution des énergies. Une petite fraction des rencontres peut contribuer fortement au taux si leur probabilité de réaction est beaucoup plus élevée.'
         },
         exercises: [
-          { question: 'Que désigne le moiré dans cette expérience ?', answer: 'La répétition, à grande échelle, des configurations d’empilement entre les deux réseaux légèrement tournés.' },
-          { question: 'Quel réglage change pendant un balayage de densité ?', answer: 'La tension de grille, et non l’angle fixé lors de la fabrication.' },
-          { question: 'Une chute de résistance suffit-elle à identifier le mécanisme d’appariement ?', answer: 'Non. La mesure de transport renseigne sur l’état électrique, mais ne désigne pas à elle seule l’interaction qui forme les paires.' }
+          { question: 'À distance égale, quel est le rapport des énergies coulombiennes pour carbone-carbone et proton-proton ?', answer: 'Le rapport vaut 36, car les produits de charge sont respectivement 6 × 6 et 1 × 1.' },
+          { question: 'Dans la voie qui produit du sodium-23, comment vérifier la conservation du nombre de nucléons ?', answer: 'Avant la réaction : 12 + 12 = 24. Après la réaction : 23 + 1 = 24.' },
+          { question: 'Une distance de rebroussement de 26 fm est-elle une mesure expérimentale du rayon du carbone ?', answer: 'Non. Elle résulte d’un calcul de trajectoire pour une énergie donnée ; ce n’est pas une propriété géométrique intrinsèque du noyau.' }
         ],
         sources: [
-          { title: 'Cao et al., Nature — Unconventional superconductivity in magic-angle graphene superlattices', url: 'https://www.nature.com/articles/nature26160' },
-          { title: 'Lu et al., Nature — Superconductors, orbital magnets and correlated states in magic-angle bilayer graphene', url: 'https://www.nature.com/articles/s41586-019-1695-0' }
+          { title: 'Ohio University — Quick Notes on Supernova Nucleosynthesis : combustion du carbone et captures secondaires', url: 'https://inpp.ohio.edu/~meisel/ASTR4201/file/QuickNotes_23_SupernovaNucleosynthesis.pdf' },
+          { title: 'Caltech — Nuclear Reactions : pénétration coulombienne et pic de Gamow', url: 'https://www.tapir.caltech.edu/~fuller/Ay101/pages/Lecture_IX.pdf' },
+          { title: 'Université de Toledo — Stellar Nucleosynthesis, cours 26 : moyenne thermique des taux de réaction', url: 'https://astro1.physics.utoledo.edu/~megeath/ph6820/lecture26_ph6820.pdf' },
+          { title: 'Université de Toledo — Stellar Nucleosynthesis, cours 27 : stade carbone du modèle de référence', url: 'https://astro1.physics.utoledo.edu/~megeath/ph6820/lecture27_ph6820.pdf' }
         ]
       }
     },
     {
-      id: 'physique-simulateur-atomes-rydberg',
-      title: '2021 — Observer des phases quantiques dans un réseau programmable de 256 atomes',
-      field: 'Simulation quantique · Atomes neutres et états de Rydberg · Juillet 2021',
-      summary: 'Comprendre comment un réseau d’atomes dont on choisit la géométrie peut servir à étudier l’apparition d’un ordre collectif.',
+      id: 'physique-neon',
+      title: '4. Néon : pourquoi une phase productrice d’énergie commence-t-elle par casser un noyau ?',
+      field: 'Astrophysique stellaire · Photodésintégration · Bilan énergétique nucléaire',
+      summary: 'Distinguer l’énergie d’un photon, le coût de séparation d’une particule alpha et l’énergie nette libérée par une succession de réactions.',
       lesson: {
         sections: [
-          'L’équipe de Sepehr Ebadi dispose jusqu’à 256 atomes neutres dans des réseaux bidimensionnels au moyen de pinces optiques, des pièges formés par de la lumière focalisée. Pour chaque atome, les chercheurs sélectionnent deux états : un état fondamental et un état électronique très excité, dit de Rydberg. Les positions des pièges définissent la géométrie du problème ; le laser commande les transitions entre les deux états.',
-          'Le mécanisme essentiel est le blocage de Rydberg. Si un atome est excité, son interaction avec un voisin décale l’énergie nécessaire pour exciter aussi ce voisin. Lorsque ce décalage est suffisamment grand par rapport au couplage laser, deux excitations proches deviennent peu probables. Sur un réseau carré, cette contrainte peut favoriser une alternance semblable aux cases noires et blanches d’un damier. Ce ne sont pas les atomes qui se déplacent pour former ce motif : ce sont leurs états d’excitation qui s’ordonnent.',
-          'La lecture site par site permet de distinguer des organisations qui auraient pourtant la même proportion globale d’atomes excités. En répétant la préparation, les chercheurs mesurent comment les excitations sont corrélées à différentes distances et étudient le passage entre phases. Le qualificatif « programmable » désigne ici le contrôle de la géométrie et des paramètres du modèle ; le nombre de sites ne démontre pas à lui seul un avantage de calcul général.'
+          'Le stade néon marque une rupture : le mécanisme principal n’est pas la fusion frontale de deux noyaux de néon. Un photon suffisamment énergétique peut dissocier un néon-20 : ²⁰Ne + γ → ¹⁶O + ⁴He. Cette étape absorbe de l’énergie. La particule alpha ainsi libérée peut être capturée par un autre néon-20 : ²⁰Ne + ⁴He → ²⁴Mg + γ. La seconde étape libère davantage d’énergie que la première n’en absorbe.',
+          'Bilan de masse : Q = (Mᵢ − M𝒻)c².\nQ : énergie de réaction ; Q > 0 signifie que la transformation libère de l’énergie, Q < 0 qu’elle en exige.\nMᵢ : somme des masses au repos des particules matérielles initiales.\nM𝒻 : somme des masses au repos des particules matérielles finales, avec la même convention de masse.\nc : vitesse de la lumière dans le vide.\nPour séparer ²⁰Ne en ¹⁶O et ⁴He, Q ≈ −4,73 MeV. Pour l’enchaînement complet, le bilan matériel est 2 × ²⁰Ne → ¹⁶O + ²⁴Mg, avec Q ≈ +4,58 MeV. Cette dernière écriture est un bilan, pas la description d’une collision néon-néon.',
+          'Dans le modèle de référence, T = 1,6 × 10⁹ K donne kᴮT ≈ 0,138 MeV, nettement moins que l’énergie de séparation de 4,73 MeV. Il n’y a pas contradiction : kᴮT n’est pas la plus grande énergie possible pour un photon du rayonnement thermique. Ce sont les photons de la partie haute du spectre qui peuvent provoquer la dissociation. Comme l’un des partenaires est un photon sans charge électrique, une distance de rebroussement entre deux noyaux n’a pas de sens pour cette première étape.'
         ],
         example: {
-          statement: 'Sur un carré de 4 × 4 sites, un damier parfait comporte huit excitations. Une autre image montre deux rangées voisines entièrement excitées et deux rangées vides. La densité permet-elle de distinguer les images ?',
-          calculation: 'Les deux images ont 8 sites excités sur 16. Mais le damier ne contient aucune paire de voisins horizontaux ou verticaux tous deux excités, contrairement aux rangées pleines.',
-          answer: 'Non pour la densité, oui pour les corrélations entre voisins. C’est l’intérêt physique de la lecture site par site.'
+          statement: 'Pour quelle étape du stade néon peut-on calculer une distance coulombienne et que vaut-elle si l’énergie relative choisie est de 1,00 MeV ?',
+          calculation: 'Pour la capture ⁴He + ²⁰Ne, Z₁Z₂ = 2 × 10 = 20. À E = 1 000 keV, r꜀ ≈ 1 440 × 20/1 000 = 28,8 fm.',
+          answer: 'La distance de 28,8 fm concerne uniquement la rencontre alpha-néon choisie. Elle ne décrit ni l’absorption du photon par le néon ni l’espacement moyen des ions.'
         },
         exercise: {
-          question: 'Pourquoi l’excitation d’un atome peut-elle empêcher celle de son voisin sans qu’aucun des deux ne change de piège ?',
-          answer: 'L’interaction décale l’énergie de la double excitation. Le laser qui excitait efficacement un atome isolé n’est alors plus accordé sur cette transition.'
+          question: 'Une réaction initiale de Q négatif interdit-elle à tout le stade néon de fournir de l’énergie à l’étoile ?',
+          answer: 'Non. Il faut additionner les bilans des étapes effectivement enchaînées. Pour la séquence décrite, la capture sur le second néon compense le coût de la dissociation et laisse un bilan positif.'
         },
         exercises: [
-          { question: 'Qu’est-ce qui joue le rôle des deux états locaux du modèle ?', answer: 'Un état fondamental de l’atome et un état de Rydberg sélectionné.' },
-          { question: 'Que signifie « jusqu’à 256 atomes » ?', answer: 'C’est la taille maximale du réseau annoncée ; cela ne veut pas dire que chaque mesure publiée utilise exactement 256 sites.' },
-          { question: 'Pourquoi répéter la préparation avant de conclure à un ordre collectif ?', answer: 'Une seule image est une réalisation possible. Les répétitions permettent d’estimer les corrélations caractéristiques de l’état préparé.' }
+          { question: 'Environ combien de fois l’énergie de séparation de 4,73 MeV représente-t-elle kᴮT à 1,6 × 10⁹ K ?', answer: 'Environ 34 fois, car 4,73/0,138 ≈ 34. Ce rapport ne signifie pas que la photodésintégration est impossible.' },
+          { question: 'D’où vient la particule alpha capturée dans la séquence étudiée ?', answer: 'Elle a été libérée par la photodésintégration d’un premier noyau de néon-20.' },
+          { question: 'Pourquoi les deux photons écrits dans la séquence ne doivent-ils pas être supposés de même énergie ?', answer: 'L’un est absorbé lors d’une séparation et l’autre émis lors d’une capture différente. Les écarts de masse des deux transformations ne sont pas égaux.' }
         ],
         sources: [
-          { title: 'Ebadi et al., Nature — Quantum phases of matter on a 256-atom programmable quantum simulator', url: 'https://www.nature.com/articles/s41586-021-03582-4' },
-          { title: 'Scholl et al., Nature — Quantum simulation of 2D antiferromagnets with hundreds of Rydberg atoms', url: 'https://www.nature.com/articles/s41586-021-03585-1' }
+          { title: 'Alex Heger — Stars and Stellar Evolution, cours 19 : réactions du néon et bilans Q', url: 'https://2sn.erc.monash.edu/Class/AST-4001-2008-S2/notes/Lecture_19.pdf' },
+          { title: 'The Astrophysical Journal — Calcul stellaire des phases centrales de combustion du néon et de l’oxygène', url: 'https://adsabs.harvard.edu/pdf/1985ApJ...295..604T' },
+          { title: 'Université de Toledo — Stellar Nucleosynthesis, cours 27 : température du stade néon', url: 'https://astro1.physics.utoledo.edu/~megeath/ph6820/lecture27_ph6820.pdf' }
         ]
       }
     },
     {
-      id: 'physique-ligo-lumiere-comprimee',
-      title: '2023 — Réduire le bruit quantique de LIGO sur une large bande de fréquences',
-      field: 'Métrologie quantique · Détection des ondes gravitationnelles · Octobre 2023',
-      summary: 'Comprendre pourquoi la meilleure façon de préparer la lumière dépend de la fréquence du signal gravitationnel recherché.',
+      id: 'physique-oxygene',
+      title: '5. Oxygène : de la rencontre de deux noyaux au nombre de réactions dans le cœur',
+      field: 'Astrophysique stellaire · Fusion oxygène-oxygène · Densité et taux de réaction',
+      summary: 'Passer d’une paire isolée à un volume de plasma et distinguer trois longueurs : l’espacement des ions, la distance de rebroussement et la portée de l’interaction nucléaire.',
       lesson: {
         sections: [
-          'LIGO recherche une infime variation de la différence de longueur entre les bras d’un interféromètre. À haute fréquence, les fluctuations quantiques de la lumière limitent la précision avec laquelle on lit le déphasage optique : c’est le bruit de grenaille. À basse fréquence, les fluctuations de la force exercée par la lumière sur les miroirs deviennent importantes. Dans le premier cas, la lumière limite la lecture ; dans le second, elle perturbe aussi l’objet mesuré.',
-          'Un état comprimé du champ lumineux réduit les fluctuations d’une grandeur optique, appelée quadrature, au prix de fluctuations accrues dans la grandeur conjuguée. Une orientation de compression fixe peut donc améliorer la lecture à certaines fréquences tout en aggravant le bruit à d’autres. Les détecteurs de LIGO utilisent chacun une cavité filtrante de 300 m pour faire varier cette orientation selon la fréquence, avant que le champ comprimé n’entre dans l’interféromètre.',
-          'La collaboration mesure une réduction à la fois du bruit de grenaille et du bruit quantique de pression de radiation, avec un gain de sensibilité allant de quelques dizaines de hertz à plusieurs kilohertz. Cette innovation ne supprime pas toutes les fluctuations et ne modifie pas les ondes gravitationnelles. Elle permet de mieux les distinguer dans les données en réduisant la composante de bruit qui gêne la mesure à chaque fréquence.'
+          'Au stade oxygène, des noyaux d’oxygène-16 fusionnent directement. Une voie possible est ¹⁶O + ¹⁶O → ²⁸Si + ⁴He ; une autre est ¹⁶O + ¹⁶O → ³¹P + p. Les protons et les particules alpha produits participent ensuite à d’autres réactions. Le silicium et le soufre comptent parmi les principaux produits du réseau : il ne faut pas confondre le résultat immédiat d’une voie et la composition atteinte après les captures secondaires.',
+          'Taux pour des noyaux identiques : R = ½ nᴏ² ⟨σv⟩.\nR : nombre de réactions oxygène-oxygène par unité de volume et de temps, en m⁻³·s⁻¹.\nnᴏ : nombre de noyaux d’oxygène-16 par mètre cube.\nσ : section efficace de la réaction considérée, en m² ; elle dépend de l’énergie relative.\nv : vitesse relative des deux noyaux, en m/s.\n⟨σv⟩ : moyenne du produit sur les vitesses relatives, en m³/s.\n½ : facteur qui empêche de compter deux fois la même paire. Chaque réaction consomme deux noyaux d’oxygène : si l’on ne considère que cette voie, leur taux de disparition vaut donc 2R.',
+          'Échelle d’espacement : ℓ = nᵢ⁻¹ᐟ³.\nℓ : côté du volume cubique disponible par ion ; c’est une échelle de séparation, pas la distance exacte au plus proche voisin.\nnᵢ : nombre total d’ions par unité de volume, en m⁻³ si ℓ est exprimée en mètres.\nCette longueur dépend de la densité numérique. La distance de rebroussement r꜀ dépend, elle, des charges et de l’énergie d’une paire. Enfin, l’interaction nucléaire agit à courte portée, à l’échelle du femtomètre entre nucléons. Ces trois longueurs répondent à trois questions différentes.'
         ],
         example: {
-          statement: 'Un réglage rend plus visible un signal à haute fréquence, mais moins visible un signal à basse fréquence. Est-il nécessaire de chercher un compromis fixe entre ces gains et pertes ?',
-          calculation: 'On identifie d’abord la source de bruit dominante dans chaque bande, puis on choisit une orientation de compression qui varie avec la fréquence.',
-          answer: 'Non. La cavité filtrante permet de préparer différemment les composantes fréquentielles du champ, au lieu de leur imposer le même compromis.'
+          statement: 'Au stade oxygène du modèle, T = 2,0 × 10⁹ K. Pour illustrer séparément l’effet de la densité, supposons nᵢ = 10³⁴ m⁻³. Quelles longueurs obtient-on ?',
+          calculation: 'kᴮT ≈ 172 keV. Pour une paire oxygène-oxygène choisie à E = kᴮT, Z₁Z₂ = 64 et r꜀ ≈ 1 440 × 64/172 ≈ 535 fm. Pour la densité posée dans l’exercice, ℓ = (10³⁴)⁻¹ᐟ³ m ≈ 4,64 × 10⁻¹² m ≈ 4 640 fm.',
+          answer: 'Les 535 fm décrivent un rapprochement classique particulier ; les 4 640 fm décrivent un volume disponible par ion. La seconde valeur n’a pu être calculée qu’en ajoutant une hypothèse de densité, indépendante de la température donnée.'
         },
         exercise: {
-          question: 'En quoi le bruit de pression de radiation diffère-t-il d’une simple imprécision de lecture ?',
-          answer: 'Les fluctuations de pression exercent une force fluctuante sur les miroirs. Elles peuvent donc modifier leur mouvement, et pas seulement brouiller la lecture de leur position.'
+          question: 'Dans le modèle de taux binaire, on double nᴏ sans changer ⟨σv⟩. Que deviennent le nombre de réactions par seconde et par mètre cube, puis le taux de réaction subi par un noyau donné ?',
+          answer: 'Le taux par volume est multiplié par quatre, puisqu’il dépend de nᴏ². Le taux de disparition par noyau, 2R/nᴏ = nᴏ⟨σv⟩, est seulement multiplié par deux.'
         },
         exercises: [
-          { question: 'Que comprime-t-on dans cette expérience ?', answer: 'Les fluctuations d’une quadrature du champ lumineux, et non la longueur des bras ou celle de l’onde gravitationnelle.' },
-          { question: 'À quoi correspondent les 300 m ?', answer: 'À la longueur de la cavité filtrante utilisée pour adapter la compression, pas à celle des bras principaux de LIGO.' },
-          { question: 'Une baisse du bruit quantique élimine-t-elle le bruit thermique des miroirs ?', answer: 'Non. Les fluctuations thermiques ont une origine distincte et nécessitent d’autres moyens de réduction.' }
+          { question: 'Si le nombre total d’ions par mètre cube est multiplié par huit, que devient ℓ ?', answer: 'ℓ est divisée par deux, car la racine cubique de huit vaut deux.' },
+          { question: 'Pour la voie donnant du phosphore-31 et un proton, la charge est-elle conservée ?', answer: 'Oui. La charge initiale vaut 8 + 8 = 16 unités élémentaires ; la charge finale vaut 15 + 1 = 16.' },
+          { question: 'Pourquoi ne peut-on pas remplacer ⟨σv⟩ par la section efficace à l’énergie moyenne multipliée par la vitesse moyenne ?', answer: 'La section efficace varie avec la vitesse. Il faut moyenner le produit sur la distribution des collisions, surtout lorsque la probabilité de réaction augmente rapidement avec l’énergie.' }
         ],
         sources: [
-          { title: 'Ganapathy et al., Physical Review X — Broadband Quantum Enhancement of the LIGO Detectors with Frequency-Dependent Squeezing', url: 'https://link.aps.org/doi/10.1103/PhysRevX.13.041021' },
-          { title: 'LIGO Laboratory, Caltech — Explication du dispositif par la collaboration', url: 'https://www.ligo.caltech.edu/news/ligo20231023' },
-          { title: 'MIT LIGO Lab — Precision Measurements', url: 'https://ligolab.mit.edu/research/precision-measurements' }
+          { title: 'Ohio University — Quick Notes on Supernova Nucleosynthesis : produits de la combustion de l’oxygène', url: 'https://inpp.ohio.edu/~meisel/ASTR4201/file/QuickNotes_23_SupernovaNucleosynthesis.pdf' },
+          { title: 'Université de Toledo — Stellar Nucleosynthesis, cours 26 : taux binaires et correction pour particules identiques', url: 'https://astro1.physics.utoledo.edu/~megeath/ph6820/lecture26_ph6820.pdf' },
+          { title: 'Université de Toledo — Stellar Nucleosynthesis, cours 27 : stade oxygène du modèle de référence', url: 'https://astro1.physics.utoledo.edu/~megeath/ph6820/lecture27_ph6820.pdf' }
         ]
       }
     },
     {
-      id: 'physique-horloge-nucleaire-thorium',
-      title: '2024 — Comparer une transition du noyau de thorium à une horloge optique',
-      field: 'Métrologie du temps · Spectroscopie nucléaire · Septembre 2024',
-      summary: 'Identifier l’étape franchie vers une horloge nucléaire : relier une transition du thorium-229 à une référence de fréquence déjà maîtrisée.',
+      id: 'physique-silicium',
+      title: '6. Silicium : pourquoi la succession des combustions s’arrête-t-elle près du fer ?',
+      field: 'Astrophysique stellaire · Réseaux de réactions · Noyaux du groupe du fer',
+      summary: 'Comprendre le dernier grand stade de combustion centrale d’une étoile massive et réunir les repères de température, d’énergie et de distance des six chapitres.',
       lesson: {
         sections: [
-          'Dans une horloge optique au strontium, la référence est la fréquence de la lumière correspondant à une transition entre deux états électroniques de l’atome. Une horloge nucléaire utiliserait deux états du noyau. Le thorium-229 présente une particularité décisive : son noyau possède un état excité de très basse énergie à l’échelle nucléaire. La transition est accessible dans l’ultraviolet du vide, ce qui permet de l’étudier avec une source laser adaptée.',
-          'En septembre 2024, Chuankun Zhang et ses collègues mesurent le rapport entre la fréquence de cette transition nucléaire, dans un cristal contenant du thorium-229, et celle d’une horloge optique au strontium-87. Leur outil de comparaison est un peigne de fréquences : un spectre composé de raies régulièrement espacées dont les fréquences sont reliées entre elles. Il fournit des repères pour comparer deux oscillations trop rapides pour être directement comptées par une électronique ordinaire.',
-          'Repérer précisément une résonance est nécessaire pour construire une horloge, mais ne prouve pas encore que celle-ci garde mieux le temps. Pour juger une horloge complète, il faut distinguer sa stabilité, c’est-à-dire la reproductibilité de ses indications au cours du temps, de son exactitude, qui exige de caractériser les décalages systématiques. Dans un dispositif solide, on doit notamment étudier comment l’environnement cristallin et la température déplacent la fréquence observée.'
+          'La combustion du silicium ne consiste pas principalement à souder deux siliciums-28. À plusieurs milliards de kelvins, des photons peuvent arracher des particules légères à certains noyaux. Des noyaux voisins capturent ensuite des protons, des neutrons ou des particules alpha. Les noyaux se redistribuent ainsi dans un réseau de réactions. Lorsqu’une capture et la réaction inverse sont toutes deux rapides, une partie du réseau peut approcher un équilibre local sans que la composition du cœur cesse d’évoluer.',
+          'L’évolution favorise des noyaux fortement liés du groupe du fer, qui comprend notamment des isotopes du fer, du cobalt et du nickel. Un « cœur de fer » n’est donc pas un cœur de fer-56 pur. Dans cette région, fusionner des noyaux de plus en plus lourds ne fournit plus une succession durable de combustibles exothermiques comparable aux stades précédents. Cela ne signifie pas que les noyaux plus lourds ne peuvent pas exister : leur production peut emprunter d’autres voies, notamment des captures de neutrons.',
+          'Repères du même modèle de 20 masses solaires, avec conversion par kᴮT. Chaque ligne donne le combustible central, la température représentative et l’échelle thermique arrondie :\nHydrogène : 3,7 × 10⁷ K → 3,19 keV.\nHélium : 1,9 × 10⁸ K → 16,4 keV.\nCarbone : 8,7 × 10⁸ K → 75,0 keV.\nNéon : 1,6 × 10⁹ K → 138 keV.\nOxygène : 2,0 × 10⁹ K → 172 keV.\nSilicium : 3,3 × 10⁹ K → 284 keV.\nCes nombres comparent les conditions thermiques. Aucun n’est l’énergie libérée par une réaction, ni l’énergie imposée à chaque collision.',
+          'Comment compléter ces repères par une distance ? Pour l’espacement des ions, il faut leur densité numérique. Pour le rapprochement classique d’une paire chargée, il faut préciser ses deux charges et son énergie relative. Pour une photodésintégration, il faut examiner l’énergie du photon et le coût de séparation, non une distance entre deux noyaux incidents. Une colonne unique intitulée « distance de fusion » donnerait donc une interprétation fausse des six stades.'
         ],
         example: {
-          statement: 'Dans un exemple fictif, une transition nucléaire a une fréquence de 2 unités et la référence électronique une fréquence de 0,5 unité. Que mesure leur rapport ?',
-          calculation: 'Rapport = fréquence nucléaire / fréquence électronique = 2 / 0,5 = 4. Les unités identiques se simplifient.',
-          answer: 'La transition nucléaire effectue quatre oscillations pendant une période de la référence. Le rapport est sans dimension ; 4 n’est pas la valeur expérimentale du thorium et du strontium.'
+          statement: 'Au stade silicium, comparer deux rencontres hypothétiques à la même énergie relative E = 1,00 MeV : une particule alpha avec un silicium-28, puis deux siliciums-28.',
+          calculation: 'Pour alpha-silicium, Z₁Z₂ = 2 × 14 = 28, donc r꜀ ≈ 1 440 × 28/1 000 ≈ 40,3 fm. Pour silicium-silicium, Z₁Z₂ = 14 × 14 = 196, donc r꜀ ≈ 282 fm.',
+          answer: 'À énergie égale, le point de rebroussement classique est sept fois plus éloigné pour deux siliciums. Cela illustre le coût coulombien d’une rencontre entre deux noyaux lourds. Pour établir quelles réactions dominent réellement, il faut aussi connaître leurs taux et les abondances des partenaires.'
         },
         exercise: {
-          question: 'Une résonance se mesure de façon très reproductible, mais sa fréquence change légèrement quand le cristal chauffe. Quel problème cela pose-t-il ?',
-          answer: 'Une température constante peut donner des résultats répétables tout en maintenant un décalage systématique. Il faut mesurer ou borner ce décalage pour établir l’exactitude.'
+          question: 'On affirme : « À 3,3 milliards de kelvins, les noyaux ont tous 284 keV et fusionnent à 40 fm. » Quelles sont les deux erreurs ?',
+          answer: '284 keV est l’échelle kᴮT d’une distribution, pas l’énergie de tous les noyaux. Les 40 fm de l’exemple ont été calculés pour une paire alpha-silicium à 1,00 MeV ; il s’agit d’une distance classique de rebroussement, pas d’une distance universelle de fusion.'
         },
         exercises: [
-          { question: 'Quelle partie de l’atome fournit la transition de référence envisagée pour le thorium ?', answer: 'Le noyau du thorium-229, et non son cortège électronique.' },
-          { question: 'Pourquoi utiliser une horloge au strontium dans cette expérience ?', answer: 'Elle fournit une fréquence optique de référence à laquelle on compare la transition nucléaire.' },
-          { question: 'Quel résultat ne faut-il pas attribuer à cette publication ?', answer: 'La démonstration d’une horloge nucléaire complète déjà plus exacte que les meilleures horloges optiques.' }
+          { question: 'Pourquoi « combustion du silicium » peut-il désigner un stade qui ne repose pas sur des collisions directes silicium-silicium ?', answer: 'Le nom désigne le combustible consommé par le réseau, non une réaction élémentaire unique.' },
+          { question: 'L’équilibre entre une capture et sa réaction inverse signifie-t-il que les deux réactions ont cessé ?', answer: 'Non. Elles peuvent rester rapides tout en ayant des flux presque égaux ; leur effet net sur les abondances est alors faible.' },
+          { question: 'Quelles informations minimales demander avant de répondre à « quelle température correspond à quelle distance entre noyaux » ?', answer: 'Il faut préciser le sens de la distance. Pour un espacement, demander la densité ; pour un point de rebroussement, demander les charges, l’énergie relative et la géométrie de la rencontre. La température seule donne l’échelle kᴮT.' }
         ],
         sources: [
-          { title: 'Zhang et al., Nature — Frequency ratio of the 229mTh nuclear isomeric transition and the 87Sr atomic clock', url: 'https://doi.org/10.1038/s41586-024-07839-6' },
-          { title: 'NIST — Major Leap for Nuclear Clock Paves Way for Ultraprecise Timekeeping', url: 'https://www.nist.gov/news-events/news/2024/09/major-leap-nuclear-clock-paves-way-ultraprecise-timekeeping' },
-          { title: 'NIST — Temperature Sensitivity of a Thorium-229 Solid-State Nuclear Clock', url: 'https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958621' }
-        ]
-      }
-    },
-    {
-      id: 'physique-memoire-code-surface',
-      title: '2024 — Protéger mieux un qubit en augmentant la taille de son code',
-      field: 'Information quantique · Correction d’erreurs · Décembre 2024',
-      summary: 'Comprendre le critère expérimental déterminant : ajouter des composants imparfaits doit finalement diminuer, et non augmenter, le risque de perdre l’information.',
-      lesson: {
-        sections: [
-          'Un qubit logique est une information quantique encodée collectivement dans plusieurs qubits physiques. Il ne s’agit pas de conserver plusieurs copies d’un état inconnu. Dans un code de surface, des mesures répétées vérifient des relations entre qubits sans lire directement la valeur logique. Les changements observés au fil des cycles constituent des indices, appelés syndromes, à partir desquels un décodeur estime les erreurs probables.',
-          'Agrandir le code produit deux effets opposés. Davantage d’erreurs physiques peuvent être tolérées avant qu’une erreur logique survienne, mais il faut aussi effectuer davantage d’opérations imparfaites. Le « seuil » sépare les régimes où l’un ou l’autre effet l’emporte. Il ne suffit donc pas de montrer qu’un grand code fonctionne : il faut comparer des codes de distances différentes et mesurer comment évolue leur taux d’erreur logique par cycle.',
-          'Dans un article mis en ligne en décembre 2024 puis paru en volume en 2025, Google Quantum AI et ses collaborateurs comparent de telles mémoires sur le processeur supraconducteur Willow. Sur les distances étudiées, augmenter la distance du code de deux unités réduit l’erreur logique par cycle d’un facteur voisin de 2,14. La mémoire de distance 7 conserve aussi l’information plus longtemps que son meilleur qubit physique constitutif. L’expérience établit un gain pour le stockage ; elle ne mesure pas la réussite d’un long algorithme composé de portes logiques protégées.'
-        ],
-        example: {
-          statement: 'Pour illustrer un facteur de réduction de 2,14, supposons un taux initial fictif de 1 % par cycle. Quel serait le taux après réduction ?',
-          calculation: '1 % / 2,14 ≈ 0,47 %. Il faut diviser par le facteur, et non soustraire 2,14 points.',
-          answer: 'Environ 0,47 % par cycle. Il s’agit d’un exemple de calcul, pas du taux mesuré pour le code de distance 7.'
-        },
-        exercise: {
-          question: 'Pourquoi mesurer les syndromes plutôt que tous les qubits de données dans la base de calcul ?',
-          answer: 'Les syndromes renseignent sur les erreurs sans révéler la valeur logique encodée. Une lecture directe des données risquerait de détruire la superposition que la mémoire doit préserver.'
-        },
-        exercises: [
-          { question: 'La distance 7 signifie-t-elle que la mémoire contient sept qubits physiques ?', answer: 'Non. La distance caractérise le poids minimal d’une opération logique non détectée par le code, pas le nombre total de composants.' },
-          { question: 'Quel résultat indiquerait que l’agrandissement du code est contre-productif ?', answer: 'À conditions comparables, une augmentation du taux d’erreur logique par cycle lorsque la distance augmente.' },
-          { question: 'Pourquoi ne pas extrapoler indéfiniment le facteur 2,14 ?', answer: 'Il est mesuré sur des tailles et un dispositif précis. Des erreurs corrélées ou de nouvelles contraintes matérielles peuvent modifier la tendance.' }
-        ],
-        sources: [
-          { title: 'Google Quantum AI and Collaborators, Nature — Quantum error correction below the surface code threshold', url: 'https://doi.org/10.1038/s41586-024-08449-y' },
-          { title: 'Nature — Correction des auteurs relative à cette publication', url: 'https://doi.org/10.1038/s41586-026-10559-8' }
-        ]
-      }
-    },
-    {
-      id: 'physique-calcul-quantique-distribue',
-      title: '2025 — Exécuter un calcul quantique sur deux modules reliés par la lumière',
-      field: 'Calcul quantique distribué · Ions piégés et liaison optique · Février 2025',
-      summary: 'Passer de la distribution d’une paire intriquée à une opération de calcul entre deux qubits qui restent dans des modules distincts.',
-      lesson: {
-        sections: [
-          'Comment effectuer une opération entre deux qubits qui ne partagent ni piège ni interaction directe ? Dans l’expérience publiée par Dougal Main et ses collègues, deux modules à ions piégés sont séparés d’environ deux mètres. Chaque module distingue le qubit qui établit la liaison de celui qui porte les données du circuit. Une liaison optique permet de préparer de l’intrication entre les qubits de réseau ; un signal annonce quand cette préparation a réussi.',
-          'Une fois la paire disponible, les opérations locales, les mesures et l’échange d’informations classiques permettent d’appliquer une porte contrôlée-Z aux qubits de données distants. Cette porte change le signe de la composante où les deux qubits valent 1, sans déplacer les ions d’un module à l’autre. C’est l’action de la porte qui est téléportée. Le caractère déterministe de cette étape, une fois la ressource disponible, ne signifie pas que chaque tentative de préparation optique a réussi.',
-          'Les auteurs obtiennent une fidélité de 86 % pour la porte distante. Ils enchaînent ensuite plusieurs portes non locales dans une petite recherche de Grover distribuée et mesurent un taux de succès de 71 %. Les chiffres répondent à deux questions différentes : le premier caractérise une opération ; le second compte les réponses correctes du circuit complet. La démonstration valide l’enchaînement des opérations entre modules, pas une accélération pratique de la recherche sur deux mètres.'
-        ],
-        example: {
-          statement: 'La porte contrôlée-Z idéale agit sur la superposition (|00⟩ + |11⟩)/√2. Quel état obtient-on ?',
-          calculation: 'La composante |00⟩ garde son signe ; la composante |11⟩ est multipliée par −1.',
-          answer: 'On obtient (|00⟩ − |11⟩)/√2. Les probabilités de lire 00 ou 11 restent égales, mais la phase relative a changé et peut être révélée dans une autre base.'
-        },
-        exercise: {
-          question: 'Pourquoi ne suffit-il pas de tester la porte contrôlée-Z en préparant puis en relisant uniquement des chaînes de 0 et de 1 ?',
-          answer: 'La porte idéale ne modifie pas ces chaînes lorsqu’on les relit dans la même base. Il faut des tests sensibles aux phases pour distinguer son action de l’absence de porte.'
-        },
-        exercises: [
-          { question: 'Quel est le rôle du qubit de réseau ?', answer: 'Établir la ressource intriquée entre modules afin de réaliser ensuite une opération sur les qubits du circuit.' },
-          { question: 'Que mesure le taux de 71 % ?', answer: 'La fréquence des résultats corrects de la recherche de Grover distribuée dans cette expérience.' },
-          { question: 'Quel autre indicateur importe si l’on veut relier davantage de modules ?', answer: 'Le rythme de production des paires intriquées utilisables, notamment par rapport au temps pendant lequel les qubits de données conservent leur état.' }
-        ],
-        sources: [
-          { title: 'Main et al., Nature — Distributed quantum computing across an optical network link', url: 'https://www.nature.com/articles/s41586-024-08404-x' }
-        ]
-      }
-    },
-    {
-      id: 'physique-qubits-electrons-neon',
-      title: '2026 — Commander ensemble deux qubits électroniques sur du néon solide',
-      field: 'Matériel quantique · Qubits de charge · 25 novembre 2026',
-      summary: 'Distinguer la maîtrise d’un électron isolé de l’étape nécessaire au calcul : exploiter une interaction contrôlée entre deux électrons.',
-      lesson: {
-        sections: [
-          'Un électron peut porter un qubit de plusieurs façons. Ici, les valeurs 0 et 1 ne désignent pas les deux orientations de son spin : elles correspondent à deux états quantifiés de son mouvement dans un potentiel de confinement, à la surface de néon solide. Le contrôle électrique agit sur ce mouvement. Les premiers travaux sur cette plateforme avaient déjà montré comment piéger et manipuler un électron isolé ; ils laissaient ouverte la question du contrôle conjoint de plusieurs électrons.',
-          'Dans l’article publié en novembre 2026, Xinhao Li et ses collègues exploitent l’interaction de charge entre électrons proches. Ils étudient le couplage en fonction de la fréquence de commande et suivent aussi l’évolution dans le temps sous excitation contrôlée. Ces observations permettent de distinguer une interaction utilisable d’une simple juxtaposition de deux qubits indépendants. L’équipe met en œuvre des opérations à deux qubits sur cette plateforme.',
-          'La différence est concrète : deux commandes indépendantes peuvent faire tourner chaque qubit séparément, mais ne peuvent pas, à partir d’un état séparable, créer de l’intrication. Une opération conjointe adaptée le peut. Ce nouveau degré de contrôle ne répond pas encore à la question de l’intégration à grande échelle : dans un réseau plus vaste, il faudrait reproduire les couplages voulus et éviter qu’une commande destinée à une paire ne perturbe les autres.'
-        ],
-        example: {
-          statement: 'Deux qubits initialement dans l’état |00⟩ reçoivent chacun une impulsion locale, sans aucune interaction entre eux. Peuvent-ils devenir intriqués de cette seule façon ?',
-          calculation: 'Si les impulsions transforment séparément |0⟩ en |a⟩ et en |b⟩, l’état final est |a⟩ ⊗ |b⟩. Il reste factorisable.',
-          answer: 'Non. C’est précisément ce qui rend importante l’exploitation d’un couplage entre les électrons, au-delà du contrôle individuel.'
-        },
-        exercise: {
-          question: 'Observer deux fréquences de résonance suffit-il à prouver qu’une porte à deux qubits a été commandée ?',
-          answer: 'Non. Deux qubits indépendants peuvent avoir des fréquences différentes. Il faut montrer que la commande produit l’évolution conjointe recherchée.'
-        },
-        exercises: [
-          { question: 'Quel est le support du qubit : un noyau de néon, le spin de l’électron ou son mouvement confiné ?', answer: 'Son mouvement confiné. Le néon solide fournit la surface qui accueille les électrons.' },
-          { question: 'Pourquoi observer l’évolution temporelle en plus des résonances ?', answer: 'Les résonances renseignent sur les énergies ; l’évolution temporelle montre comment une commande transfère effectivement des amplitudes entre états.' },
-          { question: 'La réalisation d’une opération à deux qubits certifie-t-elle une architecture tolérante aux fautes ?', answer: 'Non. Il faudrait notamment caractériser la fidélité, les erreurs corrélées et le comportement de circuits comportant de nombreuses opérations.' }
-        ],
-        sources: [
-          { title: 'Li et al., Nature Physics — Coherent manipulation of interacting electron qubits on solid neon', url: 'https://www.nature.com/articles/s41567-026-03529-4' },
-          { title: 'Nature — Single electrons on solid neon as a solid-state qubit platform, expérience à un électron publiée en 2022', url: 'https://www.nature.com/articles/s41586-022-04539-x' }
-        ]
-      }
-    },
-    {
-      id: 'physique-modele-dicke-cristal-ions',
-      title: '2026 — Simuler l’interaction lumière-matière avec un cristal d’environ cent ions',
-      field: 'Dynamique quantique hors équilibre · Modèle de Dicke · 2 décembre 2026',
-      summary: 'Comprendre comment le mouvement collectif d’ions peut jouer le rôle d’un mode lumineux et rendre observable une dynamique quantique à plusieurs corps.',
-      lesson: {
-        sections: [
-          'Le modèle de Dicke décrit un ensemble de systèmes à deux niveaux couplés collectivement à un même mode quantifié. Dans son interprétation optique, on peut penser à de nombreux atomes qui échangent de l’énergie avec un mode lumineux commun. Le mot « commun » est essentiel : le modèle ne décrit pas cent atomes disposant chacun de leur propre champ indépendant. Une modification du mode peut influencer l’évolution de l’ensemble.',
-          'Bryce Bullock et ses collègues réalisent ce modèle avec un cristal bidimensionnel d’environ cent ions de béryllium piégés. Deux états internes de chaque ion représentent un spin. Le mouvement du centre de masse du cristal représente le mode qui, dans le problème optique, serait porté par la lumière. La correspondance repose sur les équations du mouvement quantique : les quanta de vibration, ou phonons, jouent le rôle mathématique des photons sans devenir physiquement des photons.',
-          'Les chercheurs préparent le système hors équilibre et suivent notamment la dynamique collective des spins. Selon le régime de couplage, ils étudient la relaxation de certaines observables et des reprises de leur évolution, appelées récurrences. Une observable collective qui semble se stabiliser ne prouve pas que l’état quantique entier s’est figé ou que le cristal a simplement chauffé au contact de son environnement. C’est précisément l’intérêt du simulateur : comparer ces interprétations dans un système où l’on contrôle le couplage entre spins et mouvement.'
-        ],
-        example: {
-          statement: 'Dans un modèle simplifié, chaque ion d’un cristal se déplace simultanément de la même petite distance vers le haut. Les distances entre ions changent-elles, et quelle coordonnée se déplace ?',
-          calculation: 'Ajouter le même déplacement à toutes les positions laisse leurs différences inchangées. Leur moyenne pondérée par les masses augmente, elle, de ce déplacement.',
-          answer: 'Les distances relatives restent identiques ; le centre de masse se déplace. Ce mouvement d’ensemble illustre comment de nombreux ions peuvent partager un seul mode de vibration.'
-        },
-        exercise: {
-          question: 'Pourquoi cette expérience peut-elle renseigner sur un modèle lumière-matière alors que le mode simulé est mécanique ?',
-          answer: 'Un mode vibratoire quantifié et un mode lumineux quantifié peuvent être décrits par la même structure d’oscillateur. En reproduisant aussi le couplage aux systèmes à deux niveaux, le dispositif réalise la dynamique pertinente du modèle.'
-        },
-        exercises: [
-          { question: 'À quoi correspondent les systèmes à deux niveaux dans le simulateur ?', answer: 'À deux états internes sélectionnés de chacun des ions piégés.' },
-          { question: 'Cent ions signifient-ils que le modèle utilise cent modes bosoniques indépendants ?', answer: 'Non. Les nombreux spins sont couplés à un mode collectif choisi : le mouvement du centre de masse.' },
-          { question: 'La réapparition d’un signal de spin implique-t-elle que tout le cristal soit revenu exactement à son état initial ?', answer: 'Non. Une récurrence d’une observable est un résultat plus limité que la reconstruction complète de l’état de tous les spins et du mouvement.' }
-        ],
-        sources: [
-          { title: 'Bullock et al., Nature — Quantum simulation of the Dicke model in a two-dimensional ion crystal', url: 'https://www.nature.com/articles/s41586-026-11346-1' },
-          { title: 'Bullock et al., manuscrit des auteurs — Dispositif, couplage spin-phonon et dynamique hors équilibre', url: 'https://arxiv.org/abs/2602.06114' },
-          { title: 'Institute for Robust Quantum Simulation, University of Maryland — Présentation de la publication', url: 'https://rqs.umd.edu/publications/quantum-simulation-dicke-model-two-dimensional-ion-crystal-chaos-quantum' }
+          { title: 'Université de Toledo — Stellar Nucleosynthesis, cours 27 : tableau comparatif, photodésintégrations et équilibre nucléaire', url: 'https://astro1.physics.utoledo.edu/~megeath/ph6820/lecture27_ph6820.pdf' },
+          { title: 'Alex Heger — Stars and Stellar Evolution, cours 19 : mécanisme de la combustion du silicium', url: 'https://2sn.erc.monash.edu/Class/AST-4001-2008-S2/notes/Lecture_19.pdf' },
+          { title: 'Ohio State University — Richard Pogge, Supernovae : fin des combustions centrales des étoiles massives', url: 'https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit3/supernova.html' },
+          { title: 'NIST — Valeur de la constante utilisée pour toutes les conversions température-énergie', url: 'https://physics.nist.gov/cgi-bin/cuu/Value?kev=' }
         ]
       }
     }
