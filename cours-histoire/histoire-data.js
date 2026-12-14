@@ -15737,4 +15737,325 @@ sortYear: -3200,
     }
   ]
 },
+
+{
+  id: 'histoire-sites-archeologiques',
+  title: 'Les grands sites archéologiques: Enquête sur les vestiges du passé',
+  note: 'Dix enquêtes classées selon la date du vestige ou de la phase étudiée, et non selon la découverte moderne du site. À Pompéi, le repère est ainsi l’éruption de 79, pas la fondation de la ville. Les périodes peuvent se chevaucher. Chaque chapitre part d’un indice matériel et distingue ce qu’il permet d’établir de ce qui reste à interpréter.',
+  chapters: [
+    {
+      id: 'histoire-grotte-chauvet',
+      title: 'Grotte Chauvet : dater un dessin sans dater toute la paroi',
+      field: 'Paléolithique supérieur · Ardèche, France · Environ 37 000 à 28 000 ans avant le présent, en deux phases de fréquentation humaine',
+      summary: 'Comparer le charbon d’un dessin, une marque sur la paroi et un charbon au sol pour déterminer quel événement chaque prélèvement peut dater.',
+      lesson: {
+        sections: [
+          'À Chauvet, certains animaux ont été dessinés au charbon de bois. Cette matière fait partie du trait lui-même : en prélever une quantité infime permet de soumettre le charbon à une datation au carbone 14. Un fragment trouvé au pied du panneau n’a pas le même statut. Même si son âge est bien mesuré, sa proximité ne suffit pas à montrer qu’il a servi à dessiner l’animal.',
+          'Les premières mesures sur certains dessins noirs ont donné des âges d’environ 37 000 à 35 000 ans en années calendaires. Des marques noires laissées sur les parois se sont révélées plus récentes. La couleur n’est donc pas un critère de contemporanéité : deux traces noires dans une même salle peuvent garder la mémoire de visites séparées par plusieurs millénaires.',
+          'En 2016, Anita Quiles et ses collègues ont confronté les datations disponibles aux observations archéologiques. Leur modèle distingue deux phases d’activité humaine, il y a environ 37 000 à 33 500 ans, puis 31 000 à 28 000 ans. Ces intervalles situent des passages attestés. Ils ne signifient ni que la grotte a été habitée sans interruption, ni que chaque figure peut être attribuée à une visite précise.'
+        ],
+        example: {
+          statement: 'On dispose du charbon prélevé dans le contour noir d’un animal et d’un charbon isolé sur le sol voisin. Lequel choisir pour estimer l’âge du dessin ?',
+          calculation: 'Le premier prélèvement appartient au matériau du dessin. Pour utiliser le second, il faudrait d’abord démontrer un lien entre le charbon au sol et le geste du dessinateur.',
+          answer: 'Le charbon du contour fournit l’indice le plus direct. La mesure date la matière carbonée employée, pas l’instant exact où la main a tracé le contour.'
+        },
+        exercise: {
+          question: 'Un guide affirme que toutes les figures de Chauvet ont 36 000 ans. Comment corriger sa phrase sans perdre l’information essentielle ?',
+          answer: 'Certains dessins noirs ont livré des âges proches de 36 000 ans. Cette mesure ne se généralise pas à toutes les figures, et la grotte a connu au moins deux phases distinctes de fréquentation humaine.'
+        },
+        exercises: [
+          { question: 'Que signifie « art pariétal » dans cette enquête ?', answer: 'Il s’agit des figures ou des signes réalisés sur les parois de la grotte, par opposition à un décor porté par un objet mobile.' },
+          { question: 'De 35 000 ou de 30 000 ans avant le présent, quel âge est le plus ancien ?', answer: '35 000 ans avant le présent : les deux âges sont comptés à rebours depuis le même repère.' },
+          { question: 'Que permettrait de conclure un trait qui en recouvre nettement un autre ?', answer: 'Le trait qui recouvre est postérieur au trait recouvert. Cette superposition donne un ordre, mais pas la durée séparant les deux gestes.' }
+        ],
+        sources: [
+          { title: 'Ministère français de la Culture — La grotte Chauvet-Pont d’Arc : les datations', url: 'https://archeologie.culture.gouv.fr/chauvet/fr/les-datations' },
+          { title: 'Anita Quiles et al. — Modèle chronologique de la grotte Chauvet-Pont d’Arc, PNAS, 2016', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4855545/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-gobekli-tepe',
+      title: 'Göbekli Tepe : que racontent les piliers en T ?',
+      field: 'Néolithique précéramique · Anatolie du Sud-Est, Turquie · Vers 9600 à 8200 av. J.-C. pour les constructions monumentales étudiées',
+      summary: 'Replacer les piliers sculptés dans le plan des bâtiments pour examiner deux questions distinctes : comment les construire et à quoi servaient-ils ?',
+      lesson: {
+        sections: [
+          'À Göbekli Tepe, les fouilles ont dégagé des bâtiments de plan arrondi ou ovale, mais aussi rectangulaire. Leurs piliers en T, dont certains atteignent environ 5,5 mètres, portent parfois des animaux sculptés en relief. Un relevé qui conserve la position des piliers renseigne mieux qu’un catalogue de sculptures : il montre quelles figures appartiennent à un même espace et comment les supports sont disposés les uns par rapport aux autres.',
+          'La taille des pierres pose une question concrète de travail collectif. Il a fallu extraire les blocs, les façonner, puis les mettre en place. Les vestiges permettent donc d’étudier une coordination des tâches au Néolithique précéramique, bien avant les pyramides de Gizeh. En revanche, la hauteur d’un pilier ne livre ni l’effectif du chantier ni la manière dont les décisions étaient prises.',
+          'L’architecture et le décor ont conduit les chercheurs à envisager des usages rituels pour certains bâtiments. Dire « usage rituel probable » n’équivaut pas à identifier une divinité, à restituer une cérémonie ou à qualifier tout le site de temple. Pour évaluer une fonction, il faut examiner un bâtiment avec ses aménagements et les objets qui lui sont associés, pas seulement le relief le plus spectaculaire.'
+        ],
+        example: {
+          statement: 'Une photographie montre un animal sculpté sur un pilier. Une légende annonce : « Voici le dieu que vénéraient les bâtisseurs. » Quelle partie de la légende est vérifiable ?',
+          calculation: 'La photographie documente un motif animal et sa technique de réalisation. Identifier une divinité demanderait un indice supplémentaire reliant ce motif à un être nommé ou à un culte précis.',
+          answer: 'On peut décrire un animal sculpté en relief. Son identité religieuse ne découle pas de son apparence seule.'
+        },
+        exercise: {
+          question: 'Pourquoi relever la position de chaque pilier avant de comparer les animaux représentés ?',
+          answer: 'Pour conserver le lien entre motif et bâtiment. Un regroupement de figures dans un même espace et leur dispersion entre plusieurs édifices ne conduisent pas aux mêmes questions.'
+        },
+        exercises: [
+          { question: 'Que décrit l’expression « pilier en T » ?', answer: 'La silhouette du support de pierre, avec une partie supérieure transversale ; elle ne désigne pas à elle seule sa fonction.' },
+          { question: 'Tous les bâtiments monumentaux documentés ont-ils un plan circulaire ?', answer: 'Non. Les plans documentés comprennent notamment des formes ovales et rectangulaires.' },
+          { question: 'La monumentalité suffit-elle à démontrer l’existence d’un roi ?', answer: 'Non. Elle atteste un travail d’une certaine ampleur, mais plusieurs formes d’organisation peuvent permettre de le réaliser.' }
+        ],
+        sources: [
+          { title: 'Institut archéologique allemand — Projet de recherche de Göbekli Tepe', url: 'https://www.dainst.org/en/research/projects/noslug/5746' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Göbekli Tepe', url: 'https://whc.unesco.org/en/list/1572' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-catalhoyuk',
+      title: 'Çatalhöyük : entrer par le toit et lire sous le sol',
+      field: 'Néolithique · Anatolie centrale, Turquie · Vers 7400 à 6200 av. J.-C. pour les niveaux néolithiques du tertre oriental décrits par l’UNESCO',
+      summary: 'Restituer le parcours d’un habitant entre les toits, les pièces et les plateformes, puis comprendre comment une succession de maisons a formé un tertre.',
+      lesson: {
+        sections: [
+          'Sur le tertre oriental de Çatalhöyük, les habitants ont bâti et rebâti des maisons au même emplacement. Les murs, les sols et les remblais de constructions successives ont ainsi contribué à surélever le terrain. Les dix-huit niveaux d’occupation distingués par l’UNESCO ne représentent pas dix-huit quartiers voisins : ils décrivent une succession dans le temps. Un plan du village doit donc préciser la phase qu’il représente.',
+          'Les maisons rectangulaires étaient souvent si rapprochées qu’aucune rue ne séparait leurs murs. Pour comprendre les déplacements, il faut quitter le plan au sol : on circulait sur les toits et on descendait dans les logements par une ouverture, à l’aide d’une échelle. Des murs presque jointifs, qui semblent bloquer tout passage sur un dessin en deux dimensions, sont ainsi compatibles avec un habitat accessible.',
+          'Des défunts ont été inhumés sous des sols et des plateformes intérieures, souvent alors que la maison était encore utilisée. Le sol visible au dernier état masque donc une partie de l’histoire domestique. Une sépulture sous une plateforme témoigne d’un geste funéraire dans la maison ; elle ne permet pas, à elle seule, de donner un nom au défunt ni de déterminer sa parenté avec tous les occupants.'
+        ],
+        example: {
+          statement: 'Dans une coupe de fouille, une fosse traverse un ancien sol. Elle contient une sépulture et son remplissage est recouvert par un nouveau sol intact. Dans quel ordre les événements se sont-ils produits ?',
+          calculation: 'La fosse n’a pu être creusée qu’après la mise en place du sol qu’elle coupe. Le nouveau sol, qui passe au-dessus du remplissage sans être coupé, est postérieur à la fermeture de la fosse.',
+          answer: 'Ancien sol, creusement de la fosse, dépôt du défunt, comblement, puis nouveau sol. Cet ordre peut être établi sans connaître l’année de chaque geste.'
+        },
+        exercise: {
+          question: 'Pour expliquer l’accès à une maison de Çatalhöyük, que faudrait-il ajouter à un plan qui ne montre que les murs au niveau du sol ?',
+          answer: 'Une coupe ou une restitution en hauteur montrant la toiture, son ouverture et l’échelle. C’est le passage entre deux niveaux qui manque au plan.'
+        },
+        exercises: [
+          { question: 'À quelle partie du site se rapporte ici le nombre de dix-huit niveaux néolithiques ?', answer: 'Au tertre oriental ; le site comprend également un tertre occidental.' },
+          { question: 'Deux maisons superposées sont-elles nécessairement contemporaines ?', answer: 'Non. Si la maison supérieure est bâtie sur les restes de l’autre, elle lui succède à cet emplacement.' },
+          { question: 'Une sépulture intérieure implique-t-elle que la maison était déjà abandonnée ?', answer: 'Non. À Çatalhöyük, de nombreuses inhumations ont eu lieu pendant la période d’utilisation de la maison.' }
+        ],
+        sources: [
+          { title: 'Çatalhöyük Research Project — Architecture des maisons', url: 'https://www.catalhoyuk.com/site/architecture' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Site néolithique de Çatalhöyük', url: 'https://whc.unesco.org/en/list/1405/' },
+          { title: 'Étude archéologique — Bodies in buildings: Human remains and the life histories of houses at Çatalhöyük', url: 'https://www.sciencedirect.com/science/article/pii/S235222672500008X' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-newgrange',
+      title: 'Newgrange : suivre un rayon de soleil dans une tombe à couloir',
+      field: 'Néolithique · Vallée de la Boyne, Irlande · Vers 3200 av. J.-C.',
+      summary: 'Expliquer comment une ouverture située au-dessus de l’entrée éclaire la chambre autour du solstice d’hiver, sans transformer un alignement mesurable en croyance certaine.',
+      lesson: {
+        sections: [
+          'Dans une boucle de la Boyne, Newgrange appartient au paysage funéraire de Brú na Bóinne, avec Knowth et Dowth. C’est une tombe à couloir : sous le grand tertre, un passage conduit de l’entrée à une chambre intérieure. Pour comprendre le monument, il faut donc en examiner la coupe autant que la silhouette extérieure. Une particularité décisive se trouve au-dessus de l’entrée du passage.',
+          'Autour du solstice d’hiver, lorsque le ciel le permet, la lumière du soleil levant pénètre par cette ouverture haute, appelée roof-box. Le faisceau parcourt le couloir sur environ 19 mètres et atteint la chambre. Le phénomène est observable plusieurs matins autour du solstice : il ne dépend pas d’un instant unique du calendrier civil. L’orientation, la hauteur de l’ouverture et la trajectoire du rayon comptent toutes dans l’explication.',
+          'Le retour saisonnier de la lumière peut être documenté par des observations répétées. La signification que lui donnaient les bâtisseurs pose une autre question. Le contexte funéraire rend pertinent le rapprochement entre morts et cycle solaire, mais il ne livre pas les paroles prononcées, le nom d’une divinité ou le sens exact d’une cérémonie. La mesure de l’alignement est plus précise que notre connaissance du rite.'
+        ],
+        example: {
+          statement: 'Deux schémas représentent Newgrange. Dans le premier, le rayon entre par la porte au niveau du sol ; dans le second, il entre par une ouverture au-dessus de la porte. Lequel correspond aux observations ?',
+          calculation: 'Il faut suivre le trajet depuis le point d’entrée de la lumière jusqu’à la chambre, sans confondre le passage emprunté par une personne avec l’ouverture qui admet le faisceau.',
+          answer: 'Le second schéma : la lumière pénètre par la roof-box, puis progresse le long du couloir.'
+        },
+        exercise: {
+          question: 'Un matin couvert, la chambre reste sombre. Cette observation suffit-elle à réfuter l’alignement solaire ?',
+          answer: 'Non. Les nuages peuvent masquer le soleil levant. Il faut distinguer la géométrie du monument des conditions nécessaires pour voir le faisceau.'
+        },
+        exercises: [
+          { question: 'À quelle saison et à quel moment de la journée observe-t-on le phénomène ?', answer: 'Au lever du soleil, autour du solstice d’hiver dans l’hémisphère Nord.' },
+          { question: 'Que mesure la valeur d’environ 19 mètres ?', answer: 'La distance parcourue par la lumière le long du passage, et non la hauteur du tertre.' },
+          { question: 'Pourquoi comparer Newgrange à Knowth et à Dowth ?', answer: 'Ce sont d’autres grandes tombes à couloir du même paysage archéologique. La comparaison permet de distinguer les traits communs des aménagements propres à chaque monument.' }
+        ],
+        sources: [
+          { title: 'Heritage Ireland — Brú na Bóinne : Newgrange, Knowth et Dowth', url: 'https://heritageireland.ie/places-to-visit/bru-na-boinne-visitor-centre-newgrange-knowth-and-dowth/' },
+          { title: 'Heritage Ireland — Observation du solstice d’hiver à Newgrange', url: 'https://heritageireland.ie/visit/newgrange-winter-solstice/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-dholavira',
+      title: 'Dholavira : retrouver le chemin de l’eau dans une ville harappéenne',
+      field: 'Civilisation de l’Indus · Gujarat, Inde · Occupation du site vers 3000 à 1500 av. J.-C.',
+      summary: 'Lire ensemble les cours d’eau saisonniers, les réservoirs et les quartiers fortifiés pour comprendre comment une ville a été aménagée sur l’île aride de Khadir.',
+      lesson: {
+        sections: [
+          'Dholavira s’est développée sur l’île de Khadir, dans un milieu aride où deux cours d’eau saisonniers apportaient une ressource irrégulière. La question n’était donc pas seulement de trouver de l’eau, mais de pouvoir en disposer après son passage. Les barrages, les conduits, les puits et les réservoirs documentés sur le site n’avaient pas tous le même rôle : capter, acheminer, puiser et stocker sont des opérations distinctes.',
+          'Le plan dressé par l’Archaeological Survey of India permet de replacer les réservoirs par rapport aux fortifications et aux espaces bâtis. Plusieurs se trouvent à l’est et au sud de la citadelle. Cette disposition fait apparaître la place réservée à l’eau dans l’aménagement urbain. Elle ne suffit toutefois pas à prouver que tous les bassins communiquaient ou fonctionnaient simultanément : il faut aussi étudier les raccords et les phases de construction.',
+          'La ville ne se réduit pas à ses ouvrages hydrauliques. Les fouilles ont documenté des ateliers de fabrication de perles ainsi que des objets en pierre, en coquillage et en métal. Pour reconnaître un lieu de production, les traces de travail comptent davantage qu’un bel objet isolé : une perle achevée peut avoir circulé, alors qu’un ensemble de pièces inachevées et de déchets permet de chercher quelles opérations ont été réalisées sur place.'
+        ],
+        example: {
+          statement: 'Sur le plan officiel à l’échelle de 1 centimètre pour 200 mètres, deux points sont séparés de 2,5 centimètres. Quelle est leur distance approximative à vol d’oiseau ?',
+          calculation: 'Sur une reproduction qui conserve l’échelle indiquée, 2,5 × 200 = 500. Si l’image a été agrandie ou réduite, il faut d’abord retrouver l’échelle à l’aide de la barre graphique.',
+          answer: 'Environ 500 mètres en ligne droite. Ce n’est pas nécessairement la longueur d’un trajet par les rues ou les conduits.'
+        },
+        exercise: {
+          question: 'Pourquoi serait-il trompeur de dater chaque réservoir de 3000 av. J.-C. ?',
+          answer: 'Cette date approche le début de l’occupation du site. Un ouvrage particulier peut appartenir à une phase plus récente ; il faut le dater à partir de son propre contexte.'
+        },
+        exercises: [
+          { question: 'Quel problème le stockage résout-il si un cours d’eau ne coule qu’une partie de l’année ?', answer: 'Il permet de conserver une partie de l’apport saisonnier pour l’utiliser plus tard.' },
+          { question: 'Un conduit et un réservoir donnent-ils le même renseignement ?', answer: 'Non. Le conduit renseigne sur un trajet possible de l’eau ; le réservoir documente un volume aménagé pour la retenir.' },
+          { question: 'Une perle terminée trouvée dans une maison prouve-t-elle que ses occupants la fabriquaient ?', answer: 'Non. Elle a pu être acquise ailleurs. Des outils, des ébauches et des déchets de fabrication renforceraient l’hypothèse d’une production locale.' }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — Dholavira : une cité harappéenne', url: 'https://whc.unesco.org/en/list/1645' },
+          { title: 'Archaeological Survey of India — Plan de Dholavira, dossier de proposition d’inscription', url: 'https://whc.unesco.org/document/189006' },
+          { title: 'ICOMOS — Évaluation archéologique de Dholavira', url: 'https://whc.unesco.org/document/189324' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-gizeh',
+      title: 'Gizeh : pourquoi la pyramide qui paraît la plus haute ne l’était-elle pas ?',
+      field: 'Ancien Empire égyptien · Plateau de Gizeh, Égypte · IVe dynastie, vers 2613 à 2494 av. J.-C. selon la chronologie du ministère égyptien',
+      summary: 'Comparer les pyramides de Khéops et de Khéphren en distinguant hauteur de construction, altitude de la base et état de conservation.',
+      lesson: {
+        sections: [
+          'Les trois grandes pyramides de Gizeh appartiennent aux complexes funéraires de Khéops, de Khéphren et de Mykérinos. Celle de Khéops est la plus ancienne et la plus grande des trois. Le plateau comporte également des temples et d’autres tombes : réduire le site à ses trois silhouettes efface les espaces qui reliaient les monuments et les activités funéraires qui se déroulaient autour des pyramides.',
+          'Khéphren fit construire sa pyramide sur un terrain un peu plus élevé que celui de Khéops. Sa position peut donc lui donner, selon le point de vue, une hauteur apparente comparable à celle de sa voisine. Pour comparer les constructions, il faut prendre la base de chacune comme origine de la mesure. Pour comparer l’altitude de leurs sommets, il faut au contraire choisir une référence commune aux deux monuments.',
+          'Près du sommet de la pyramide de Khéphren subsiste une partie du parement en calcaire fin qui recouvrait autrefois une grande partie de l’édifice. Le contraste avec les blocs aujourd’hui exposés aide à distinguer le noyau de maçonnerie de sa finition extérieure. Cette plage de parement n’était donc pas, à l’origine, une coiffe isolée : c’est le vestige d’une surface autrefois bien plus étendue.'
+        ],
+        example: {
+          statement: 'Le ministère égyptien donne des hauteurs initiales d’environ 146,5 mètres pour la pyramide de Khéops et 143,5 mètres pour celle de Khéphren. Quel écart compare-t-on ?',
+          calculation: '146,5 − 143,5 = 3 mètres. On soustrait deux hauteurs initiales mesurées chacune depuis la base de l’édifice, et non deux altitudes de sommet.',
+          answer: 'La pyramide de Khéops était initialement plus haute d’environ 3 mètres. Cette différence ne prédit pas à elle seule l’impression produite depuis le plateau.'
+        },
+        exercise: {
+          question: 'Pour tester si la base surélevée explique une photographie de Gizeh, quelles informations faudrait-il ajouter à l’image ?',
+          answer: 'L’identification des pyramides, l’altitude de leurs bases, leur hauteur à la date de la photographie et la position de l’appareil. Une silhouette seule mêle géométrie des monuments et perspective.'
+        },
+        exercises: [
+          { question: 'À quel souverain est attribuée la Grande Pyramide ?', answer: 'À Khéops, également appelé Khufu.' },
+          { question: 'Que désigne le parement d’une pyramide ?', answer: 'La couche extérieure de finition, à distinguer de la maçonnerie qui forme le noyau de la construction.' },
+          { question: 'Pourquoi ne faut-il pas soustraire une hauteur actuelle d’une hauteur initiale pour comparer la taille originelle des deux pyramides ?', answer: 'On comparerait deux états de conservation différents. Il faut employer deux hauteurs initiales pour répondre à cette question.' }
+        ],
+        sources: [
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Plateau de Gizeh', url: 'https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Grande Pyramide de Khéops', url: 'https://egymonuments.gov.eg/monuments/the-great-pyramid/' },
+          { title: 'Ministère égyptien du Tourisme et des Antiquités — Complexe pyramidal de Khéphren', url: 'https://egymonuments.gov.eg/en/monuments/pyramid-complex-of-khafre-khefren' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-mausolee-qin',
+      title: 'Mausolée du premier empereur Qin : replacer l’armée de terre cuite sur la carte',
+      field: 'Chine ancienne · Shaanxi, Chine · IIIe siècle av. J.-C. ; mort de Qin Shi Huang en 210 av. J.-C.',
+      summary: 'Distinguer le tertre impérial des fosses de statues et comprendre ce que la disposition des figures révèle de la représentation du pouvoir.',
+      lesson: {
+        sections: [
+          'Une photographie de soldats alignés peut faire croire que les statues se trouvent dans la chambre funéraire de Qin Shi Huang. Le plan du site montre autre chose : les fosses de l’armée de terre cuite sont distinctes du tertre impérial et se situent à l’est de celui-ci. Le mot « mausolée » désigne ici un vaste ensemble funéraire, pas seulement le lieu où repose le souverain.',
+          'Dans les fosses, les personnages se comprennent par leurs relations avec les autres figures, les chevaux et les chars. Isoler un soldat permet d’examiner son visage, sa coiffure ou son équipement ; relever son emplacement restitue sa place dans une formation. Ces deux échelles répondent à des questions différentes : comment a-t-on représenté un personnage et comment a-t-on composé une armée ?',
+          'L’ensemble donne accès à l’image du pouvoir que le chantier impérial a matérialisée pour la sépulture. Ce n’est pas un recensement de soldats historiques. Les différences visibles entre les visages attestent une variété dans la production des figures, mais elles ne démontrent pas que chaque statue est le portrait identifiable d’une personne ayant servi l’empereur.'
+        ],
+        example: {
+          statement: 'Un cartel indique : « Soldat trouvé dans la tombe de l’empereur. » Comment le rendre plus précis pour une statue provenant des fosses de l’armée ?',
+          calculation: 'Il faut distinguer l’appartenance au complexe funéraire de la provenance exacte. Le plan officiel distingue le tertre impérial et les fosses de l’armée.',
+          answer: '« Figure de soldat provenant d’une fosse de l’armée de terre cuite, à l’est du tertre du premier empereur Qin. » Cette formulation ne place pas la statue dans la chambre impériale.'
+        },
+        exercise: {
+          question: 'Si l’on conservait chaque statue mais que l’on perdait le plan de fouille, quelle connaissance deviendrait difficile à rétablir ?',
+          answer: 'L’organisation des formations : les positions relatives des soldats, des chevaux et des chars. Les objets resteraient visibles, mais une partie de la composition collective serait perdue.'
+        },
+        exercises: [
+          { question: 'Quel événement date le repère de 210 av. J.-C. ?', answer: 'La mort de Qin Shi Huang. Ce n’est pas une date de fabrication établie pour chaque statue.' },
+          { question: 'Quel matériau donne son nom à l’armée ?', answer: 'La terre cuite, c’est-à-dire une argile façonnée puis cuite.' },
+          { question: 'Qu’établit la différence entre deux visages sculptés ?', answer: 'Que leurs traits ont été différenciés. Elle n’établit pas à elle seule l’identité de deux modèles historiques.' }
+        ],
+        sources: [
+          { title: 'UNESCO, Centre du patrimoine mondial — Mausolée du premier empereur Qin', url: 'https://whc.unesco.org/en/list/441' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Cartes du mausolée et des fosses de l’armée de terre cuite', url: 'https://whc.unesco.org/en/list/441/maps/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-pompei',
+      title: 'Pompéi : comment un vide dans la cendre devient-il un moulage ?',
+      field: 'Monde romain · Campanie, Italie · Éruption du Vésuve en 79 apr. J.-C.',
+      summary: 'Reconstituer la succession des dépôts volcaniques et distinguer le corps d’une victime, son empreinte et le plâtre introduit lors des fouilles.',
+      lesson: {
+        sections: [
+          'En 79, Pompéi n’a pas été ensevelie d’un seul coup sous une couche uniforme. Des pierres ponces et des lapilli, petits fragments volcaniques projetés par l’éruption, se sont d’abord accumulés. Leur poids a provoqué des effondrements de toits et de murs. Des courants pyroclastiques, mélanges brûlants de gaz et de particules, ont ensuite atteint la ville. La position d’un vestige dans ces dépôts aide à situer l’événement qui l’a enfoui.',
+          'Dans certains dépôts de cendre consolidée, la décomposition des tissus mous a laissé une cavité autour des os. En 1863, Giuseppe Fiorelli a appliqué à Pompéi une méthode consistant à remplir de plâtre ces vides avant de dégager le matériau environnant. Le moulage fait ainsi apparaître en relief une forme que la cendre avait d’abord conservée en creux.',
+          'Un moulage comporte donc plusieurs temps : la position du corps lors de son enfouissement, les transformations qui ont créé la cavité, puis l’intervention moderne qui l’a remplie. Ce que l’on voit n’est pas une personne changée en pierre. Une posture ou une empreinte de vêtement peut être documentée ; une profession, un lien familial ou une intention ne se déduisent pas d’une pose émouvante.'
+        ],
+        example: {
+          statement: 'Un visiteur observe un pli de vêtement sur un moulage et pense que les archéologues ont sculpté ce détail dans le plâtre. Quelle autre explication fournit la méthode ?',
+          calculation: 'La cendre a pu épouser la surface du vêtement. Si cette empreinte est restée dans la cavité, le plâtre liquide en a pris la forme avant de durcir.',
+          answer: 'Le pli peut être la reproduction d’une empreinte ancienne. Il faut distinguer le matériau moderne du moulage et l’information de surface héritée du dépôt antique.'
+        },
+        exercise: {
+          question: 'Pourquoi la formule « corps pétrifiés par la lave » est-elle trompeuse à propos des moulages de Pompéi ?',
+          answer: 'Elle confond le dépôt de cendre avec une coulée de lave et le plâtre moderne avec le corps ancien. Le procédé consiste à remplir une cavité laissée dans le dépôt, où des os peuvent subsister.'
+        },
+        exercises: [
+          { question: 'Quel dommage pouvait survenir avant même l’arrivée des courants pyroclastiques ?', answer: 'Les toits et les murs pouvaient s’effondrer sous le poids des matériaux volcaniques accumulés.' },
+          { question: 'Qu’est-ce qui constitue le moule naturel dans cette méthode ?', answer: 'La paroi de la cavité conservée dans le dépôt de cendre consolidée.' },
+          { question: 'Deux victimes trouvées côte à côte étaient-elles nécessairement parentes ?', answer: 'Non. Leur proximité établit un contexte spatial commun, pas une relation familiale.' }
+        ],
+        sources: [
+          { title: 'Parc archéologique de Pompéi — The Casts : victimes, dépôts et technique du moulage', url: 'https://pompeiisites.org/en/pompeii-map/analysis/the-casts/' },
+          { title: 'Parc archéologique de Pompéi — L’éruption et les sites de Pompéi et d’Herculanum', url: 'https://pompeiisites.org/en/pompeii-and-beyond-en/bound-for-disaster-pompeii-and-herculaneum-2/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-copan',
+      title: 'Copán : lire quatre siècles d’histoire sur un escalier maya',
+      field: 'Période classique maya · Honduras · VIIIe siècle apr. J.-C. pour les deux étapes de construction de l’Escalier hiéroglyphique',
+      summary: 'Étudier un escalier comme édifice, comme texte dynastique et comme surface sculptée dont la conservation conditionne la lecture.',
+      lesson: {
+        sections: [
+          'À Copán, le texte de l’Escalier hiéroglyphique se trouve sur les contremarches, les faces verticales entre les surfaces où se pose le pied. Le monument a été édifié en deux étapes au VIIIe siècle. L’emplacement des signes fait du texte une partie de l’architecture : leur ordre dépend de leur position sur les blocs et de la place des blocs dans l’escalier.',
+          'Selon le Getty Conservation Institute, l’inscription retrace environ quatre siècles d’histoire dynastique. Cette durée n’est pas celle du chantier. Un texte gravé au VIIIe siècle peut raconter des événements bien antérieurs : il renseigne alors sur le passé qu’il évoque, mais aussi sur ce que les commanditaires du monument ont choisi d’en retenir. Une histoire de souverains n’est pas un récit exhaustif de la vie des habitants.',
+          'La conservation de la pierre fait partie de l’enquête historique. Quand la surface sculptée s’altère, les différences entre deux signes deviennent plus difficiles à reconnaître. Le programme mené par les spécialistes honduriens et le Getty a donc étudié l’état des blocs et les causes de leur détérioration. Documenter un signe avant qu’il ne perde du relief préserve une possibilité de lecture, sans autoriser à compléter librement les parties manquantes.'
+        ],
+        example: {
+          statement: 'Une notice affirme : « Comme le texte raconte quatre siècles de règnes, il a fallu quatre siècles pour graver l’escalier. » Où se trouve l’erreur ?',
+          calculation: 'La durée du récit se mesure entre les événements racontés. La durée du chantier dépend de la construction du monument, dont les deux étapes sont situées au VIIIe siècle.',
+          answer: 'La notice confond le temps raconté et le temps de fabrication. Un monument du VIIIe siècle peut rassembler un récit dynastique portant sur plusieurs siècles.'
+        },
+        exercise: {
+          question: 'Que faudrait-il conserver avec une photographie rapprochée d’un glyphe pour qu’elle reste utile à la lecture de l’escalier ?',
+          answer: 'L’identification du bloc, sa position et son orientation, ainsi que la date de la photographie. On peut alors replacer le signe dans le texte et comparer son état à différentes dates.'
+        },
+        exercises: [
+          { question: 'Sur quelle partie des marches les signes sont-ils gravés ?', answer: 'Sur les contremarches, et non sur les surfaces horizontales où l’on pose le pied.' },
+          { question: 'Qu’étudie l’épigraphie dans ce cas ?', answer: 'L’inscription gravée : ses signes, leur ordre, leur lecture et leur contexte matériel et historique.' },
+          { question: 'L’absence d’un métier dans le récit dynastique prouve-t-elle qu’il n’existait pas à Copán ?', answer: 'Non. Un texte consacré aux souverains sélectionne ses sujets. Étudier les métiers demande notamment de rechercher des outils, des lieux de travail et des déchets de production.' }
+        ],
+        sources: [
+          { title: 'Getty Conservation Institute — Hieroglyphic Stairway at Copán', url: 'https://www.getty.edu/projects/maya-initiative/hieroglyphic-stairway-at-copan/' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Site maya de Copán', url: 'https://whc.unesco.org/en/list/129' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-machu-picchu',
+      title: 'Machu Picchu : dater une occupation humaine plutôt qu’un mur',
+      field: 'Monde inca · Andes péruviennes · XVe et début du XVIe siècle ; occupation estimée vers 1420 à 1532 apr. J.-C. par une étude publiée en 2021',
+      summary: 'Relier l’aménagement d’un versant andin à une enquête de datation qui confronte les chronologies tirées des textes aux restes humains issus de quatre cimetières.',
+      lesson: {
+        sections: [
+          'À environ 2430 mètres d’altitude, Machu Picchu occupe un relief abrupt du versant oriental des Andes. Les terrasses agricoles ménagent des surfaces sur la pente ; rampes et escaliers relient des espaces de hauteurs différentes. Une vue de face met en valeur les murs, mais une coupe du versant explique mieux le travail des bâtisseurs : ils n’ont pas effacé la pente, ils l’ont aménagée par paliers.',
+          'Comment dater cette occupation si le carbone 14 ne date pas directement la taille des pierres ? En 2021, Richard Burger et ses collègues ont publié des mesures réalisées sur des os et des dents provenant de sépultures de quatre cimetières autour du site. Cette série fournit un repère indépendant des chroniques historiques : elle porte sur des personnes enterrées à Machu Picchu, et non sur une date de règne appliquée par déduction à l’ensemble des bâtiments.',
+          'Les auteurs estiment que le site a été occupé approximativement de 1420 à 1532. Le début proposé est antérieur d’environ deux décennies à ce que suggérait la chronologie traditionnelle associant le site à l’accession au pouvoir de Pachacuti en 1438. L’intérêt du résultat tient à ce décalage : il invite à réexaminer la chronologie historique, sans faire de 1420 la date certaine de pose de la première pierre.'
+        ],
+        example: {
+          statement: 'Deux cartels sont proposés : « Cette terrasse a été bâtie en 1420 » et « Les datations funéraires suggèrent une occupation du site dès les environs de 1420 ». Lequel correspond à l’étude ?',
+          calculation: 'Les échantillons proviennent de personnes inhumées, non d’un dépôt de construction propre à la terrasse. Le résultat concerne donc la période d’occupation estimée pour le site.',
+          answer: 'Le second cartel. Pour dater la terrasse elle-même, il faudrait des indices liés à sa construction et non seulement à la présence humaine dans les environs.'
+        },
+        exercise: {
+          question: 'Pourquoi une divergence entre les datations archéologiques et une chronologie tirée des textes est-elle instructive plutôt qu’embarrassante ?',
+          answer: 'Elle oblige à vérifier le lien supposé entre deux événements différents : le début d’un règne et le début de l’occupation d’un lieu. Les sépultures permettent de tester ce lien au lieu de le présumer.'
+        },
+        exercises: [
+          { question: 'Quels matériaux l’équipe a-t-elle datés ?', answer: 'Des échantillons d’os et de dents humains provenant de contextes funéraires.' },
+          { question: 'Quel écart sépare les repères de 1420 et 1438 ?', answer: '18 ans, soit environ deux décennies. Le calcul est exact pour ces deux nombres, mais 1420 reste un repère archéologique approximatif.' },
+          { question: 'Quel principe commun relie cette enquête à celle de la grotte Chauvet ?', answer: 'Il faut nommer ce qui a été daté avant d’étendre la conclusion : du charbon associé à un trait à Chauvet, des restes humains associés à des sépultures à Machu Picchu.' }
+        ],
+        sources: [
+          { title: 'Richard L. Burger et al. — New AMS dates for Machu Picchu: results and implications, Antiquity, 2021', url: 'https://www.cambridge.org/core/journals/antiquity/article/abs/new-ams-dates-for-machu-picchu-results-and-implications/323804857B6EE4DD85B5B337F9E3C933' },
+          { title: 'UNESCO, Centre du patrimoine mondial — Sanctuaire historique de Machu Picchu', url: 'https://whc.unesco.org/en/list/274' }
+        ]
+      }
+    }
+  ]
+},
 ]
