@@ -1,0 +1,59 @@
+{
+  "updatedAt": "2026-12-18",
+  "rates": [
+    {
+      "code": "FED",
+      "bankName": "Réserve fédérale",
+      "zone": "États-Unis",
+      "rateLabel": "4.25%",
+      "lastChangePctPoints": 0.25,
+      "lastDecisionDate": "09/12/2026",
+      "source": "FOMC"
+    },
+    {
+      "code": "BCE",
+      "bankName": "Banque centrale européenne",
+      "zone": "Zone euro",
+      "rateLabel": "2.75%",
+      "lastChangePctPoints": 0.25,
+      "lastDecisionDate": "17/12/2026",
+      "source": "BCE (dépôt)"
+    },
+    {
+      "code": "BOE",
+      "bankName": "Banque d'Angleterre",
+      "zone": "Royaume-Uni",
+      "rateLabel": "4.00%",
+      "lastChangePctPoints": 0.0,
+      "lastDecisionDate": "17/12/2026",
+      "source": "BoE"
+    },
+    {
+      "code": "BOJ",
+      "bankName": "Banque du Japon",
+      "zone": "Japon",
+      "rateLabel": "1.50%",
+      "lastChangePctPoints": 0.25,
+      "lastDecisionDate": "18/12/2026",
+      "source": "BoJ"
+    },
+    {
+      "code": "BOC",
+      "bankName": "Banque du Canada",
+      "zone": "Canada",
+      "rateLabel": "2.75%",
+      "lastChangePctPoints": 0.25,
+      "lastDecisionDate": "09/12/2026",
+      "source": "BoC"
+    },
+    {
+      "code": "BNS",
+      "bankName": "Banque nationale suisse",
+      "zone": "Suisse",
+      "rateLabel": "0.00%",
+      "lastChangePctPoints": 0.0,
+      "lastDecisionDate": "10/12/2026",
+      "source": "BNS"
+    }
+  ]
+}
