@@ -1,4 +1,4 @@
-bname: Update central bank rates
+name: Update central bank rates
 
 on:
   schedule:
