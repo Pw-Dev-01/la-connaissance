@@ -21,6 +21,7 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
       - name: Generate course list
         run: node scan-courses.mjs
 
@@ -42,6 +43,9 @@ jobs:
           mkdir -p dist
           cp index.html styles.css portal.css portal.js catalogue.js cours.js navigation.js README.md courses.js courses-render.js dist/
           cp -R cours-*/ dist/
+          if [ -d api ]; then
+            cp -R api dist/
+          fi
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
