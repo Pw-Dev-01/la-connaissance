@@ -446,63 +446,132 @@ def extract_pdf_text(pdf_content: bytes) -> str:
     )
 
 
-def fetch_boj() -> RateHistory:
+BOJ_STATEMENT_RE = re.compile(
+    r"""href=["']([^"']*?k(\d{6})a\.(?:pdf|html?))["']""",
+    re.IGNORECASE,
+)
 
-    html = get_text(BOJ_INDEX_URL)
-    soup = BeautifulSoup(html, "html.parser")
+BOJ_SUBPAGE_RE = re.compile(
+    r"""href=["']([^"']*?(?:state|mpr|mpmdeci)[^"']*?(20\d{2})[^"']*?\.html?)["']""",
+    re.IGNORECASE,
+)
 
-    pdf_urls = set()
 
-    for link in soup.find_all("a", href=True):
-        href = link["href"]
+def boj_statements_from_html(html: str, base_url: str) -> dict[date, str]:
+    """Trouve les communiqués (PDF ou HTML) dans une page."""
 
-        if not href.lower().endswith(".pdf"):
-            continue
+    found: dict[date, str] = {}
 
-        absolute_url = urljoin(BOJ_INDEX_URL, href)
-
-        if not re.search(r"k\d{6}a\.pdf$", absolute_url):
-            continue
-
-        pdf_urls.add(absolute_url)
-
-    if not pdf_urls:
-        raise RateUpdateError(
-            "BoJ : aucun communiqué PDF reconnu sur la page officielle."
-        )
-
-    dated_urls = []
-
-    for pdf_url in pdf_urls:
-        match = re.search(r"k(\d{6})a\.pdf$", pdf_url)
-
-        if not match:
-            continue
+    for match in BOJ_STATEMENT_RE.finditer(html):
+        href, raw_date = match.groups()
 
         try:
-            pdf_date = datetime.strptime(
-                match.group(1),
-                "%y%m%d",
-            ).date()
+            day = datetime.strptime(raw_date, "%y%m%d").date()
         except ValueError:
             continue
 
-        dated_urls.append((pdf_date, pdf_url))
+        url = urljoin(base_url, href)
 
-    dated_urls.sort(reverse=True)
+        # On préfère la version HTML : texte plus fiable que le PDF.
+        if day not in found or not url.lower().endswith(".pdf"):
+            found[day] = url
+
+    return found
+
+
+def boj_subpages(html: str, base_url: str) -> list[str]:
+    """Pages annuelles possibles (state_2026, mpr_2025...)."""
+
+    pages: dict[str, int] = {}
+
+    for match in BOJ_SUBPAGE_RE.finditer(html):
+        href, year = match.groups()
+
+        if re.search(r"k\d{6}a\.", href, re.IGNORECASE):
+            continue
+
+        url = urljoin(base_url, href)
+
+        if url != base_url:
+            pages[url] = int(year)
+
+    ordered = sorted(pages, key=lambda item: pages[item], reverse=True)
+
+    return ordered[:6]
+
+
+def boj_statement_text(url: str) -> str:
+
+    if url.lower().endswith(".pdf"):
+        return extract_pdf_text(get_bytes(url))
+
+    soup = BeautifulSoup(get_text(url), "html.parser")
+
+    return soup.get_text(" ")
+
+
+def describe_boj_page(html: str) -> str:
+    """Message de diagnostic : ce que la page contient réellement."""
+
+    soup = BeautifulSoup(html, "html.parser")
+
+    title = soup.title.get_text(strip=True) if soup.title else "(sans titre)"
+
+    hrefs = [link["href"] for link in soup.find_all("a", href=True)]
+
+    sample = [
+        href
+        for href in hrefs
+        if "mpmdeci" in href.lower() or href.lower().endswith(".pdf")
+    ][:8]
+
+    return (
+        "BoJ : aucun communiqué reconnu. "
+        f"Titre de la page : {title!r} ; {len(html)} caractères ; "
+        f"{len(hrefs)} liens ; exemples : {sample}"
+    )
+
+
+def fetch_boj() -> RateHistory:
+
+    html = get_text(BOJ_INDEX_URL)
+
+    statements = boj_statements_from_html(html, BOJ_INDEX_URL)
+
+    # Peu de communiqués sur la page principale : on explore
+    # les pages annuelles.
+    if len(statements) < 6:
+        for page_url in boj_subpages(html, BOJ_INDEX_URL):
+            try:
+                page_html = get_text(page_url)
+            except Exception as exc:
+                print(
+                    f"BoJ : page ignorée ({page_url}) : {exc}",
+                    file=sys.stderr,
+                )
+                continue
+
+            for day, url in boj_statements_from_html(
+                page_html, page_url
+            ).items():
+                statements.setdefault(day, url)
+
+    if not statements:
+        raise RateUpdateError(describe_boj_page(html))
 
     observations = []
 
     # On lit les communiqués les plus récents.
-    for decision_date, pdf_url in dated_urls[:24]:
+    for decision_date in sorted(statements, reverse=True)[:24]:
+
+        url = statements[decision_date]
 
         try:
-            pdf_content = get_bytes(pdf_url)
-            text = extract_pdf_text(pdf_content)
+            text = boj_statement_text(url)
 
         except Exception as exc:
             print(
-                f"BoJ : PDF ignoré ({pdf_url}) : {exc}",
+                f"BoJ : communiqué ignoré ({url}) : {exc}",
                 file=sys.stderr,
             )
             continue
@@ -731,11 +800,20 @@ def selected_codes() -> tuple[str, ...]:
     return tuple(code for code in REQUIRED_CODES if code in codes)
 
 
+STRICT = os.environ.get("STRICT", "").strip() == "1"
+
+
 def fetch_all_rates(
     codes: tuple[str, ...] = REQUIRED_CODES,
-) -> dict[str, RateHistory]:
+) -> tuple[dict[str, RateHistory], dict[str, str]]:
+    """Retourne (taux récupérés, erreurs par banque).
+
+    Par défaut, une banque en échec garde sa valeur précédente dans
+    le JSON. Avec STRICT=1, la moindre erreur annule tout.
+    """
 
     histories = {}
+    failures = {}
 
     for code in codes:
 
@@ -749,6 +827,9 @@ def fetch_all_rates(
                     f"Code incorrect pour {code}."
                 )
 
+            # Vérifie qu'une variation historique existe.
+            last_change(history.observations)
+
             histories[code] = history
 
             latest = history.observations[-1]
@@ -760,29 +841,36 @@ def fetch_all_rates(
             )
 
         except Exception as exc:
-            raise RateUpdateError(
-                f"Échec de récupération pour {code} : {exc}"
-            ) from exc
+            message = f"Échec de récupération pour {code} : {exc}"
 
-    if set(histories) != set(codes):
+            if STRICT:
+                raise RateUpdateError(message) from exc
+
+            failures[code] = message
+            print(message, file=sys.stderr, flush=True)
+
+    if not histories:
         raise RateUpdateError(
-            "Toutes les banques centrales n'ont pas été récupérées."
+            "Aucune banque centrale n'a pu être récupérée."
         )
 
-    return histories
+    return histories, failures
 
 
 # ============================================================
 # CONSTRUCTION DU JSON
 # ============================================================
 
-def merge_with_existing(new_rates: list[dict]) -> list[dict]:
-    """Mode test : remplace seulement les banques demandées."""
+def merge_with_existing(
+    new_rates: list[dict],
+    required_existing: tuple[str, ...] = (),
+) -> list[dict]:
+    """Garde les valeurs existantes des banques non mises à jour."""
 
     if not OUTPUT_PATH.exists():
         raise RateUpdateError(
-            "Mode test : JSON existant introuvable, "
-            "lance d'abord une mise à jour complète."
+            "JSON existant introuvable : impossible de conserver "
+            "les anciennes valeurs. Lance une mise à jour complète."
         )
 
     existing = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
@@ -791,6 +879,14 @@ def merge_with_existing(new_rates: list[dict]) -> list[dict]:
         item.get("code"): item
         for item in existing.get("rates", [])
     }
+
+    missing = [code for code in required_existing if code not in by_code]
+
+    if missing:
+        raise RateUpdateError(
+            "Aucune ancienne valeur disponible pour : "
+            + ", ".join(missing)
+        )
 
     for item in new_rates:
         by_code[item["code"]] = item
@@ -801,11 +897,15 @@ def merge_with_existing(new_rates: list[dict]) -> list[dict]:
 def build_json(
     histories: dict[str, RateHistory],
     codes: tuple[str, ...] = REQUIRED_CODES,
+    failures: dict[str, str] | None = None,
 ) -> dict:
 
     rates = []
 
     for code in codes:
+
+        if code not in histories:
+            continue
 
         history = histories[code]
         observations = history.observations
@@ -824,8 +924,8 @@ def build_json(
             "source": history.source,
         })
 
-    if set(codes) != set(REQUIRED_CODES):
-        rates = merge_with_existing(rates)
+    if {item["code"] for item in rates} != set(REQUIRED_CODES):
+        rates = merge_with_existing(rates, tuple(failures or ()))
 
     return {
         "updatedAt": datetime.now(timezone.utc).date().isoformat(),
@@ -876,15 +976,25 @@ def main() -> int:
         if codes != REQUIRED_CODES:
             print(f"MODE TEST : mise à jour de {', '.join(codes)} uniquement.")
 
-        histories = fetch_all_rates(codes)
+        histories, failures = fetch_all_rates(codes)
 
-        payload = build_json(histories, codes)
+        payload = build_json(histories, codes, failures)
 
         write_json(payload)
 
         print()
         print("Mise à jour terminée.")
         print(f"Fichier : {OUTPUT_PATH}")
+
+        if failures:
+            print()
+            print(
+                "ATTENTION : anciennes valeurs conservées pour : "
+                + ", ".join(failures)
+            )
+
+            for message in failures.values():
+                print(f"::warning::{message}")
 
         return 0
 
