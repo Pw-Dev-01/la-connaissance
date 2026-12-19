@@ -5,19 +5,19 @@
       "code": "OAT10Y",
       "name": "OAT 10 ans",
       "zone": "France",
-      "rateLabel": "3.15%",
-      "lastChangePctPoints": 0.0,
-      "lastObservationDate": "19/12/2026",
-      "source": "https://www.aft.gouv.fr/"
+      "rateLabel": "4.52%",
+      "lastChangePctPoints": -0.0065,
+      "lastObservationDate": "18/12/2026",
+      "source": "https://www.cnbc.com/quotes/FR10Y-FR"
     },
     {
       "code": "BUND10Y",
       "name": "Bund 10 ans",
       "zone": "Allemagne",
-      "rateLabel": "2.35%",
-      "lastChangePctPoints": 0.0,
-      "lastObservationDate": "19/12/2026",
-      "source": "https://www.bundesbank.de/"
+      "rateLabel": "3.23%",
+      "lastChangePctPoints": 0.04,
+      "lastObservationDate": "18/12/2026",
+      "source": "https://www.bundesbank.de/en/statistics/time-series-databases"
     },
     {
       "code": "UST10Y",
@@ -50,10 +50,10 @@
       "code": "CNGB10Y",
       "name": "Obligation d'État 10 ans",
       "zone": "Chine",
-      "rateLabel": "1.75%",
-      "lastChangePctPoints": 0.0,
-      "lastObservationDate": "19/12/2026",
-      "source": "https://www.chinabond.com.cn/"
+      "rateLabel": "1.49%",
+      "lastChangePctPoints": -0.061,
+      "lastObservationDate": "18/12/2026",
+      "source": "https://www.cnbc.com/quotes/CN10Y-CN"
     }
   ]
 }
