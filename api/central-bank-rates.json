@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "rates": [
     {
       "code": "FED",
       "bankName": "Réserve fédérale",
       "zone": "États-Unis",
-      "rateLabel": "2.25%",
+      "rateLabel": "4.00-4.25%",
       "lastChangePctPoints": 0.25,
-      "lastDecisionDate": "09/12/2026",
-      "source": "FOMC"
+      "lastDecisionDate": "10/12/2026",
+      "source": "https://fred.stlouisfed.org/series/DFEDTARL"
     },
     {
       "code": "BCE",
@@ -16,17 +16,17 @@
       "zone": "Zone euro",
       "rateLabel": "2.75%",
       "lastChangePctPoints": 0.25,
-      "lastDecisionDate": "17/12/2026",
-      "source": "BCE (dépôt)"
+      "lastDecisionDate": "23/12/2026",
+      "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
     },
     {
       "code": "BOE",
       "bankName": "Banque d'Angleterre",
       "zone": "Royaume-Uni",
       "rateLabel": "4.00%",
-      "lastChangePctPoints": 0.0,
-      "lastDecisionDate": "17/12/2026",
-      "source": "BoE"
+      "lastChangePctPoints": 0.25,
+      "lastDecisionDate": "05/11/2026",
+      "source": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDBEDR"
     },
     {
       "code": "BOJ",
@@ -35,7 +35,7 @@
       "rateLabel": "1.50%",
       "lastChangePctPoints": 0.25,
       "lastDecisionDate": "18/12/2026",
-      "source": "BoJ"
+      "source": "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm"
     },
     {
       "code": "BOC",
@@ -43,8 +43,8 @@
       "zone": "Canada",
       "rateLabel": "2.75%",
       "lastChangePctPoints": 0.25,
-      "lastDecisionDate": "09/12/2026",
-      "source": "BoC"
+      "lastDecisionDate": "10/12/2026",
+      "source": "https://www.bankofcanada.ca/valet/observations/V39079/json"
     },
     {
       "code": "BNS",
