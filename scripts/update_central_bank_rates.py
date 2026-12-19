@@ -72,8 +72,8 @@ DEFAULTS = {
 }
 
 SOURCE_URLS = {
-    "FED": (
-        "https://fred.stlouisfed.org/series/DFEDTARL"
+        "FED": (
+        "https://www.newyorkfed.org/markets/reference-rates/effr"
     ),
     "BCE": (
         "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/"
