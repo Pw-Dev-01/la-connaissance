@@ -4,6 +4,7 @@ import csv
 import io
 import json
 import math
+import os
 import re
 import sys
 from dataclasses import dataclass
@@ -31,6 +32,10 @@ OUTPUT_PATH = (
 )
 
 TIMEOUT = (10, 45)
+
+# Un taux déjà décidé compte même si son entrée en vigueur est proche :
+# on accepte des observations datées jusqu'à N jours dans le futur.
+MAX_FUTURE_DAYS = 14
 
 HEADERS = {
     "User-Agent": (
@@ -72,8 +77,8 @@ DEFAULTS = {
 }
 
 SOURCE_URLS = {
-        "FED": (
-        "https://www.newyorkfed.org/markets/reference-rates/effr"
+    "FED": (
+        "https://fred.stlouisfed.org/series/DFEDTARL"
     ),
     "BCE": (
         "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/"
@@ -172,8 +177,12 @@ def parse_date(value: str, formats: tuple[str, ...]) -> date:
 def validate_observations(
     code: str,
     observations: list[Observation],
-    max_age_days: int = 60,
+    max_age_days: int = 400,
+    max_future_days: int = MAX_FUTURE_DAYS,
 ) -> list[Observation]:
+    # Plusieurs séries (BCE, BoE, BoC...) n'ont qu'une ligne par
+    # changement de taux : la dernière observation peut dater de
+    # plusieurs mois sans que les données soient périmées.
 
     if not observations:
         raise RateUpdateError(
@@ -185,7 +194,9 @@ def validate_observations(
     unique = {}
 
     for item in observations:
-        if item.observation_date > date.today():
+        if item.observation_date > date.today() + timedelta(
+            days=max_future_days
+        ):
             print(
                 f"{code} : date future ignorée "
                 f"({item.observation_date}, {item.label}).",
@@ -696,11 +707,37 @@ FETCHERS = {
 }
 
 
-def fetch_all_rates() -> dict[str, RateHistory]:
+def selected_codes() -> tuple[str, ...]:
+    """Mode test : ONLY_CODES=FED (ou FED,BCE) limite la mise à jour."""
+
+    raw = os.environ.get("ONLY_CODES", "").strip()
+
+    if not raw:
+        return REQUIRED_CODES
+
+    codes = tuple(
+        item.strip().upper()
+        for item in raw.replace(";", ",").split(",")
+        if item.strip()
+    )
+
+    unknown = [code for code in codes if code not in REQUIRED_CODES]
+
+    if unknown:
+        raise RateUpdateError(
+            f"ONLY_CODES contient des codes inconnus : {unknown}"
+        )
+
+    return tuple(code for code in REQUIRED_CODES if code in codes)
+
+
+def fetch_all_rates(
+    codes: tuple[str, ...] = REQUIRED_CODES,
+) -> dict[str, RateHistory]:
 
     histories = {}
 
-    for code in REQUIRED_CODES:
+    for code in codes:
 
         print(f"Récupération du taux {code}...", flush=True)
 
@@ -727,7 +764,7 @@ def fetch_all_rates() -> dict[str, RateHistory]:
                 f"Échec de récupération pour {code} : {exc}"
             ) from exc
 
-    if set(histories) != set(REQUIRED_CODES):
+    if set(histories) != set(codes):
         raise RateUpdateError(
             "Toutes les banques centrales n'ont pas été récupérées."
         )
@@ -739,11 +776,36 @@ def fetch_all_rates() -> dict[str, RateHistory]:
 # CONSTRUCTION DU JSON
 # ============================================================
 
-def build_json(histories: dict[str, RateHistory]) -> dict:
+def merge_with_existing(new_rates: list[dict]) -> list[dict]:
+    """Mode test : remplace seulement les banques demandées."""
+
+    if not OUTPUT_PATH.exists():
+        raise RateUpdateError(
+            "Mode test : JSON existant introuvable, "
+            "lance d'abord une mise à jour complète."
+        )
+
+    existing = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
+
+    by_code = {
+        item.get("code"): item
+        for item in existing.get("rates", [])
+    }
+
+    for item in new_rates:
+        by_code[item["code"]] = item
+
+    return [by_code[code] for code in REQUIRED_CODES if code in by_code]
+
+
+def build_json(
+    histories: dict[str, RateHistory],
+    codes: tuple[str, ...] = REQUIRED_CODES,
+) -> dict:
 
     rates = []
 
-    for code in REQUIRED_CODES:
+    for code in codes:
 
         history = histories[code]
         observations = history.observations
@@ -761,6 +823,9 @@ def build_json(histories: dict[str, RateHistory]) -> dict:
             "lastDecisionDate": format_date_fr(change_date),
             "source": history.source,
         })
+
+    if set(codes) != set(REQUIRED_CODES):
+        rates = merge_with_existing(rates)
 
     return {
         "updatedAt": datetime.now(timezone.utc).date().isoformat(),
@@ -806,9 +871,14 @@ def write_json(payload: dict) -> None:
 def main() -> int:
 
     try:
-        histories = fetch_all_rates()
+        codes = selected_codes()
 
-        payload = build_json(histories)
+        if codes != REQUIRED_CODES:
+            print(f"MODE TEST : mise à jour de {', '.join(codes)} uniquement.")
+
+        histories = fetch_all_rates(codes)
+
+        payload = build_json(histories, codes)
 
         write_json(payload)
 
