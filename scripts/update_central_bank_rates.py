@@ -7,7 +7,7 @@ import math
 import re
 import sys
 from dataclasses import dataclass
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin
 
@@ -30,7 +30,7 @@ OUTPUT_PATH = (
     / "central-bank-rates.json"
 )
 
-TIMEOUT = 60
+TIMEOUT = (10, 45)
 
 HEADERS = {
     "User-Agent": "CentralBankRatesUpdater/1.0",
@@ -113,9 +113,9 @@ SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 
 RETRY = Retry(
-    total=4,
-    connect=4,
-    read=4,
+    total=2,
+    connect=2,
+    read=2,
     backoff_factor=3,
     status_forcelist=(429, 500, 502, 503, 504),
     allowed_methods=("GET",),
@@ -245,36 +245,31 @@ def format_date_fr(value: date) -> str:
 
 # ============================================================
 # FEDERAL RESERVE
-# Sources : FRED, séries DFEDTARL et DFEDTARU
+# Source : API de la NY Fed (fourchette cible des Fed Funds)
 # ============================================================
 
 def fetch_fed() -> RateHistory:
 
-    # cosd = date de début : réduit la taille du fichier téléchargé
+    today = date.today()
+    start = today - timedelta(days=3 * 365)
+
     url = (
-        "https://fred.stlouisfed.org/graph/fredgraph.csv"
-        "?id=DFEDTARL,DFEDTARU&cosd=2015-01-01"
+        "https://markets.newyorkfed.org/api/rates/unsecured/effr/"
+        f"search.json?startDate={start.isoformat()}"
+        f"&endDate={today.isoformat()}"
     )
 
-    content = get_text(url)
-
-    reader = csv.DictReader(io.StringIO(content))
+    payload = json.loads(get_text(url))
 
     observations = []
 
-    for row in reader:
-        raw_date = row.get("observation_date") or row.get("DATE")
+    for item in payload.get("refRates", []):
 
-        if not raw_date:
-            continue
+        raw_date = item.get("effectiveDate")
+        lower = item.get("targetRateFrom")
+        upper = item.get("targetRateTo")
 
-        lower = row.get("DFEDTARL")
-        upper = row.get("DFEDTARU")
-
-        if not lower or not upper:
-            continue
-
-        if lower == "." or upper == ".":
+        if raw_date is None or lower is None or upper is None:
             continue
 
         day = parse_date(raw_date, ("%Y-%m-%d",))
@@ -289,12 +284,12 @@ def fetch_fed() -> RateHistory:
 
         midpoint = (lower_value + upper_value) / 2
 
-        label = (
-            f"{lower_value:.2f}-{upper_value:.2f}%"
-        )
-
         observations.append(
-            Observation(day, midpoint, label)
+            Observation(
+                day,
+                midpoint,
+                f"{lower_value:.2f}-{upper_value:.2f}%",
+            )
         )
 
     return RateHistory(
