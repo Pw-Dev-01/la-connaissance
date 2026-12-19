@@ -8,7 +8,7 @@
       "rateLabel": "4.25%",
       "lastChangePctPoints": 0.25,
       "lastDecisionDate": "10/12/2026",
-      "source": "https://fred.stlouisfed.org/series/DFEDTARL"
+      "source": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
     {
       "code": "BCE",
@@ -44,7 +44,7 @@
       "rateLabel": "2.75%",
       "lastChangePctPoints": 0.25,
       "lastDecisionDate": "10/12/2026",
-      "source": "https://www.bankofcanada.ca/valet/observations/V39079/json"
+      "source": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
     },
     {
       "code": "BNS",
