@@ -8,7 +8,8 @@
       "rateLabel": "4.52%",
       "lastChangePctPoints": -0.0065,
       "lastObservationDate": "18/12/2026",
-      "source": "https://www.cnbc.com/quotes/FR10Y-FR"
+      "source": "https://www.cnbc.com/quotes/FR10Y-FR",
+      "historyUrl": "https://www.cnbc.com/quotes/FR10Y-FR"
     },
     {
       "code": "BUND10Y",
@@ -17,7 +18,8 @@
       "rateLabel": "3.23%",
       "lastChangePctPoints": 0.04,
       "lastObservationDate": "18/12/2026",
-      "source": "https://www.bundesbank.de/en/statistics/time-series-databases"
+      "source": "https://www.bundesbank.de/en/statistics/time-series-databases",
+      "historyUrl": "https://www.bundesbank.de/en/statistics/time-series-databases"
     },
     {
       "code": "UST10Y",
@@ -26,7 +28,8 @@
       "rateLabel": "4.98%",
       "lastChangePctPoints": -0.01,
       "lastObservationDate": "18/12/2026",
-      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "historyUrl": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
       "code": "GILT10Y",
@@ -35,7 +38,8 @@
       "rateLabel": "4.93%",
       "lastChangePctPoints": -0.0087,
       "lastObservationDate": "16/12/2026",
-      "source": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDMNPY"
+      "source": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDMNPY",
+      "historyUrl": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDMNPY"
     },
     {
       "code": "JGB10Y",
@@ -44,7 +48,8 @@
       "rateLabel": "2.70%",
       "lastChangePctPoints": 0.087,
       "lastObservationDate": "17/12/2026",
-      "source": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/"
+      "source": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
+      "historyUrl": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/"
     },
     {
       "code": "CNGB10Y",
@@ -53,7 +58,8 @@
       "rateLabel": "1.49%",
       "lastChangePctPoints": -0.061,
       "lastObservationDate": "18/12/2026",
-      "source": "https://www.cnbc.com/quotes/CN10Y-CN"
+      "source": "https://www.cnbc.com/quotes/CN10Y-CN",
+      "historyUrl": "https://www.cnbc.com/quotes/CN10Y-CN"
     }
   ]
 }

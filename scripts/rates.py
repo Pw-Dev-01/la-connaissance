@@ -1,8 +1,8 @@
 """Mise à jour des taux : banques centrales et rendements obligataires 10 ans.
 
 Écrit deux fichiers JSON dans api/ :
-  - central-bank-rates.json  (taux directeurs)
-  - bond-rates.json          (rendements 10 ans, dernière valeur disponible)
+  - central-bank-rates.json  (taux directeurs + historique 20 ans)
+  - bond-rates.json          (rendements 10 ans + historique 20 ans)
 
 Variables d'environnement facultatives :
   ONLY_CODES=FED,UST10Y  limite la mise à jour à ces codes (mode test)
@@ -47,9 +47,10 @@ TIMEOUT = (10, 45)
 # on accepte des observations datées jusqu'à N jours dans le futur.
 MAX_FUTURE_DAYS = 14
 
-# Obligations : historique récent demandé, et ancienneté maximale
-# de la dernière valeur (week-ends et jours fériés compris).
-BOND_LOOKBACK_DAYS = 60
+# Obligations : historique demandé pour le calcul courant et la courbe 20 ans,
+# et ancienneté maximale de la dernière valeur (week-ends et jours fériés compris).
+HISTORY_YEARS = 20
+BOND_LOOKBACK_DAYS = HISTORY_YEARS * 365 + 30
 BOND_MAX_AGE_DAYS = 10
 
 HEADERS = {
@@ -103,6 +104,23 @@ SOURCE_URLS = {
         "https://www.bankofcanada.ca/core-functions/"
         "monetary-policy/key-interest-rate/"
     ),
+}
+
+HISTORY_URLS = {
+    "FED": "https://fred.stlouisfed.org/series/DFEDTARU",
+    "BCE": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV",
+    "BOE": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp",
+    "BOJ": "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm",
+    "BOC": "https://www.bankofcanada.ca/rates/interest-rates/canadian-interest-rates/",
+}
+
+BOND_HISTORY_URLS = {
+    "OAT10Y": "https://www.cnbc.com/quotes/FR10Y-FR",
+    "BUND10Y": "https://www.bundesbank.de/en/statistics/time-series-databases",
+    "UST10Y": "https://fred.stlouisfed.org/series/DGS10",
+    "GILT10Y": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDMNPY",
+    "JGB10Y": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
+    "CNGB10Y": "https://www.cnbc.com/quotes/CN10Y-CN",
 }
 
 
@@ -238,13 +256,24 @@ def format_date_fr(value: date) -> str:
     return value.strftime("%d/%m/%Y")
 
 
+def build_history_20y(observations: list[Observation], years: int = HISTORY_YEARS) -> list[dict]:
+    """Sous-échantillonne les observations en 1 point par mois sur N ans."""
+    cutoff = date.today() - timedelta(days=years * 365)
+    by_month: dict[str, float] = {}
+    for item in sorted(observations, key=lambda x: x.observation_date):
+        if item.observation_date >= cutoff:
+            key = item.observation_date.strftime("%Y-%m")
+            by_month[key] = round(item.value, 4)
+    return [{"date": k, "value": v} for k, v in sorted(by_month.items())]
+
+
 # ============================================================
 # BANQUES CENTRALES
 # ============================================================
 
 def fetch_fed() -> RateHistory:
     today = date.today()
-    start = today - timedelta(days=3 * 365)
+    start = today - timedelta(days=HISTORY_YEARS * 365 + 30)
     url = (
         "https://markets.newyorkfed.org/api/rates/unsecured/effr/"
         f"search.json?startDate={start.isoformat()}&endDate={today.isoformat()}"
@@ -262,7 +291,6 @@ def fetch_fed() -> RateHistory:
         upper_value = parse_number(upper)
         if lower_value > upper_value:
             raise RateUpdateError("FED : limites de fourchette incohérentes.")
-        # Une seule valeur : borne haute de la fourchette cible.
         observations.append(Observation(day, upper_value, format_rate(upper_value)))
     return RateHistory(
         "FED", validate_observations("FED", observations), SOURCE_URLS["FED"]
@@ -270,9 +298,10 @@ def fetch_fed() -> RateHistory:
 
 
 def fetch_ecb() -> RateHistory:
+    start_year = date.today().year - HISTORY_YEARS - 1
     url = (
         "https://data-api.ecb.europa.eu/service/data/"
-        "FM/B.U2.EUR.4F.KR.DFR.LEV?format=csvdata&startPeriod=2022-01-01"
+        f"FM/B.U2.EUR.4F.KR.DFR.LEV?format=csvdata&startPeriod={start_year}-01-01"
     )
     reader = csv.DictReader(io.StringIO(get_text(url)))
     observations = []
@@ -293,9 +322,10 @@ def fetch_ecb() -> RateHistory:
 
 
 def fetch_boe() -> RateHistory:
+    start_year = date.today().year - HISTORY_YEARS - 1
     url = (
         "https://www.bankofengland.co.uk/boeapps/database/"
-        "_iadb-fromshowcolumns.asp?csv.x=1&Datefrom=01/Jan/1975&Dateto=now"
+        f"_iadb-fromshowcolumns.asp?csv.x=1&Datefrom=01/Jan/{start_year}&Dateto=now"
         "&SeriesCodes=IUDBEDR&UsingCodes=Y&CSVF=TN"
     )
     reader = csv.reader(io.StringIO(get_text(url)))
@@ -403,9 +433,10 @@ def fetch_boj() -> RateHistory:
 
 
 def fetch_boc() -> RateHistory:
+    start_year = date.today().year - HISTORY_YEARS - 1
     url = (
         "https://www.bankofcanada.ca/valet/observations/"
-        "V39079/json?start_date=2000-01-01"
+        f"V39079/json?start_date={start_year}-01-01"
     )
     response = SESSION.get(url, timeout=TIMEOUT)
     response.raise_for_status()
@@ -434,11 +465,7 @@ FETCHERS: dict[str, Callable[[], RateHistory]] = {
 
 
 # ============================================================
-# OBLIGATIONS 10 ANS : RENDEMENT ACTUEL (série quotidienne)
-#
-# Chaque obligation a une liste de sources essayées dans l'ordre :
-# la première qui répond avec des données valides est retenue, et
-# son lien devient le champ "source" du JSON.
+# OBLIGATIONS 10 ANS : RENDEMENT ACTUEL + HISTORIQUE 20 ANS
 # ============================================================
 
 MONTHS_EN = (
@@ -450,7 +477,7 @@ MONTHS_EN = (
 @dataclass
 class BondSource:
     name: str
-    url: str  # lien lisible affiché dans l'appli
+    url: str
     fetch: Callable[[], list[Observation]]
 
 
@@ -462,7 +489,8 @@ def treasury_observations() -> list[Observation]:
     """US Treasury : courbe des taux quotidienne officielle, colonne 10 Yr."""
     observations: list[Observation] = []
     last_error: Exception | None = None
-    for year in (date.today().year - 1, date.today().year):
+    start = recent_start()
+    for year in range(start.year, date.today().year + 1):
         url = (
             "https://home.treasury.gov/resource-center/data-chart-center/"
             f"interest-rates/daily-treasury-rates.csv/{year}/all"
@@ -487,7 +515,6 @@ def treasury_observations() -> list[Observation]:
             observations.append(Observation(day, value, format_rate(value)))
     if not observations and last_error is not None:
         raise last_error
-    start = recent_start()
     return [item for item in observations if item.observation_date >= start]
 
 
@@ -574,6 +601,7 @@ MOF_SOURCE = BondSource(
     fetch=mof_observations,
 )
 
+
 def existing_bond_item(code: str) -> dict | None:
     """Entrée actuelle du JSON des obligations (valeur précédente)."""
     if not BONDS_OUTPUT_PATH.exists():
@@ -594,11 +622,7 @@ def snapshot_observations(
     obs_date: date,
     change: float | None = None,
 ) -> list[Observation]:
-    """Source qui ne donne qu'une valeur du jour (sans historique).
-
-    La variation vient de la source si elle la fournit, sinon on la
-    calcule par rapport à la valeur précédente du JSON.
-    """
+    """Source qui ne donne qu'une valeur du jour (sans historique)."""
     if change is None:
         change = 0.0
         item = existing_bond_item(code)
@@ -615,8 +639,6 @@ def snapshot_observations(
                 elif prior_date == obs_date:
                     change = prior_change
 
-    # Un écart d'un point en un jour est invraisemblable : valeur de
-    # départ saisie à la main ou série différente. On ne l'affiche pas.
     if abs(change) > 1.0:
         change = 0.0
 
@@ -908,6 +930,10 @@ def merge_items(
                 ("https://", "http://")
             ):
                 cleaned["source"] = fallback
+        if not cleaned.get("history20y") and previous.get("history20y"):
+            cleaned["history20y"] = previous["history20y"]
+        if not cleaned.get("historyUrl") and previous.get("historyUrl"):
+            cleaned["historyUrl"] = previous["historyUrl"]
         existing_by_code[code] = cleaned
 
     merged = [existing_by_code[code] for code in required_codes if code in existing_by_code]
@@ -929,6 +955,8 @@ def build_central_bank_json(histories: dict[str, RateHistory]) -> dict:
             "lastChangePctPoints": change,
             "lastDecisionDate": format_date_fr(change_date),
             "source": history.source,
+            "historyUrl": HISTORY_URLS.get(code, history.source),
+            "history20y": build_history_20y(history.observations, HISTORY_YEARS),
         })
     merged = merge_items(OUTPUT_PATH, "rates", REQUIRED_CODES, rates)
     return {
@@ -950,6 +978,8 @@ def build_bonds_json(histories: dict[str, RateHistory]) -> dict:
             "lastChangePctPoints": change,
             "lastObservationDate": format_date_fr(latest.observation_date),
             "source": history.source,
+            "historyUrl": BOND_HISTORY_URLS.get(code, history.source),
+            "history20y": build_history_20y(history.observations, HISTORY_YEARS),
         })
     merged = merge_items(BONDS_OUTPUT_PATH, "bonds", REQUIRED_BOND_CODES, bonds)
     return {
