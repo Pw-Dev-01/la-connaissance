@@ -36,7 +36,7 @@ from urllib3.util.retry import Retry
 # ============================================================
 
 # Chemin indépendant du dossier d'où le script est lancé :
-# scripts/update_rates.py -> racine du repo -> api/
+# scripts/rates.py -> racine du repo -> api/
 API_DIR = Path(__file__).resolve().parent.parent / "api"
 OUTPUT_PATH = API_DIR / "central-bank-rates.json"
 BONDS_OUTPUT_PATH = API_DIR / "bond-rates.json"
@@ -458,28 +458,6 @@ def recent_start() -> date:
     return date.today() - timedelta(days=BOND_LOOKBACK_DAYS)
 
 
-def ecb_fm_observations(key: str) -> list[Observation]:
-    """Rendement 10 ans quotidien, dataset FM de l'ECB Data Portal."""
-    url = (
-        "https://data-api.ecb.europa.eu/service/data/FM/"
-        f"{key}?format=csvdata&startPeriod={recent_start().isoformat()}"
-    )
-    reader = csv.DictReader(io.StringIO(get_text(url)))
-    observations = []
-    for row in reader:
-        raw_date = row.get("TIME_PERIOD")
-        raw_value = row.get("OBS_VALUE")
-        if not raw_date or not raw_value:
-            continue
-        try:
-            day = parse_date(raw_date, ("%Y-%m-%d",))
-            value = parse_number(raw_value)
-        except (ValueError, RateUpdateError):
-            continue
-        observations.append(Observation(day, value, format_rate(value)))
-    return observations
-
-
 def treasury_observations() -> list[Observation]:
     """US Treasury : courbe des taux quotidienne officielle, colonne 10 Yr."""
     observations: list[Observation] = []
@@ -572,45 +550,6 @@ def mof_observations() -> list[Observation]:
     return observations
 
 
-def stooq_observations(symbol: str) -> list[Observation]:
-    """Rendement 10 ans quotidien (colonne Close) du site Stooq."""
-    text = get_text(f"https://stooq.com/q/d/l/?s={symbol}&i=d").lstrip("\ufeff")
-    reader = csv.DictReader(io.StringIO(text))
-    if not reader.fieldnames or "Date" not in reader.fieldnames:
-        raise RateUpdateError(f"Stooq : réponse inattendue : {text[:80]!r}")
-    start = recent_start()
-    observations = []
-    for row in reader:
-        raw_date = row.get("Date")
-        raw_value = row.get("Close")
-        if not raw_date or not raw_value:
-            continue
-        try:
-            day = parse_date(raw_date, ("%Y-%m-%d",))
-            value = parse_number(raw_value)
-        except (ValueError, RateUpdateError):
-            continue
-        if day >= start:
-            observations.append(Observation(day, value, format_rate(value)))
-    return observations
-
-
-def ecb_fm_source(key: str) -> BondSource:
-    return BondSource(
-        name=f"ECB FM {key}",
-        url=f"https://data.ecb.europa.eu/data/datasets/FM/FM.{key}",
-        fetch=lambda: ecb_fm_observations(key),
-    )
-
-
-def stooq_source(symbol: str) -> BondSource:
-    return BondSource(
-        name=f"Stooq {symbol}",
-        url=f"https://stooq.com/q/?s={symbol}",
-        fetch=lambda: stooq_observations(symbol),
-    )
-
-
 TREASURY_SOURCE = BondSource(
     name="US Treasury",
     url=(
@@ -635,29 +574,216 @@ MOF_SOURCE = BondSource(
     fetch=mof_observations,
 )
 
+def existing_bond_item(code: str) -> dict | None:
+    """Entrée actuelle du JSON des obligations (valeur précédente)."""
+    if not BONDS_OUTPUT_PATH.exists():
+        return None
+    try:
+        data = json.loads(BONDS_OUTPUT_PATH.read_text(encoding="utf-8"))
+    except ValueError:
+        return None
+    for item in data.get("bonds", []):
+        if item.get("code") == code:
+            return item
+    return None
+
+
+def snapshot_observations(
+    code: str,
+    value: float,
+    obs_date: date,
+    change: float | None = None,
+) -> list[Observation]:
+    """Source qui ne donne qu'une valeur du jour (sans historique).
+
+    La variation vient de la source si elle la fournit, sinon on la
+    calcule par rapport à la valeur précédente du JSON.
+    """
+    if change is None:
+        change = 0.0
+        item = existing_bond_item(code)
+        if item:
+            try:
+                prior_value = parse_number(item["rateLabel"])
+                prior_date = parse_date(item["lastObservationDate"], ("%d/%m/%Y",))
+                prior_change = float(item.get("lastChangePctPoints", 0.0))
+            except (KeyError, ValueError, TypeError, RateUpdateError):
+                pass
+            else:
+                if prior_date < obs_date:
+                    change = round(value - prior_value, 4)
+                elif prior_date == obs_date:
+                    change = prior_change
+
+    # Un écart d'un point en un jour est invraisemblable : valeur de
+    # départ saisie à la main ou série différente. On ne l'affiche pas.
+    if abs(change) > 1.0:
+        change = 0.0
+
+    previous = round(value - change, 4)
+    return [
+        Observation(obs_date - timedelta(days=1), previous, format_rate(previous)),
+        Observation(obs_date, value, format_rate(value)),
+    ]
+
+
+FRENCH_MONTHS = {
+    "janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4,
+    "mai": 5, "juin": 6, "juillet": 7, "août": 8, "aout": 8,
+    "septembre": 9, "octobre": 10, "novembre": 11,
+    "décembre": 12, "decembre": 12,
+}
+
+
+def aft_tec10_observations(code: str) -> list[Observation]:
+    """Agence France Trésor : TEC 10 du jour (chiffres clés)."""
+    html = get_text("https://www.aft.gouv.fr/fr")
+    text = re.sub(r"\s+", " ", BeautifulSoup(html, "html.parser").get_text(" "))
+
+    match = re.search(
+        r"(\d{1,2}[.,]\d{1,3})\s*%\s*TEC\s*10\s*"
+        r"(\d{1,2})(?:er)?\s+([A-Za-zÀ-ÿ]+)\s+(\d{4})",
+        text,
+        re.I,
+    )
+    if not match:
+        position = text.upper().find("TEC 10")
+        excerpt = (
+            text[max(0, position - 60): position + 80]
+            if position >= 0
+            else text[:120]
+        )
+        raise RateUpdateError(f"AFT : TEC 10 introuvable ({excerpt!r})")
+
+    raw_value, raw_day, raw_month, raw_year = match.groups()
+    month = FRENCH_MONTHS.get(raw_month.lower())
+    if month is None:
+        raise RateUpdateError(f"AFT : mois non reconnu ({raw_month!r})")
+
+    return snapshot_observations(
+        code,
+        parse_number(raw_value),
+        date(int(raw_year), month, int(raw_day)),
+    )
+
+
+def bundesbank_observations(path: str) -> list[Observation]:
+    """Bundesbank : rendement quotidien des Bunds à 10 ans (API CSV)."""
+    start = recent_start()
+    url = (
+        f"https://api.statistiken.bundesbank.de/rest/data/{path}"
+        f"?format=csv&lang=en&startPeriod={start.isoformat()}"
+    )
+    text = get_text(url).lstrip("\ufeff")
+    delimiter = ";" if text.count(";") > text.count(",") else ","
+
+    observations = []
+    for row in csv.reader(io.StringIO(text), delimiter=delimiter):
+        day = None
+        value = None
+        for cell in row:
+            cell = cell.strip().strip('"')
+            if day is None:
+                try:
+                    day = parse_date(cell, ("%Y-%m-%d",))
+                    continue
+                except RateUpdateError:
+                    continue
+            if value is None and cell and not re.search(r"[A-Za-z]", cell):
+                try:
+                    value = parse_number(cell)
+                except (ValueError, RateUpdateError):
+                    pass
+        if day is not None and value is not None and day >= start:
+            observations.append(Observation(day, value, format_rate(value)))
+
+    if not observations:
+        raise RateUpdateError(f"Bundesbank : aucune donnée reconnue ({text[:120]!r})")
+    return observations
+
+
+def cnbc_observations(code: str, symbol: str) -> list[Observation]:
+    """CNBC : rendement 10 ans du jour et variation (service non officiel)."""
+    url = (
+        "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
+        f"?symbols={symbol}&requestMethod=itv&noform=1&partnerId=2"
+        "&fund=1&exthrs=1&output=json&events=1"
+    )
+    payload = json.loads(get_text(url))
+    quotes = payload.get("FormattedQuoteResult", {}).get("FormattedQuote", [])
+    if isinstance(quotes, dict):
+        quotes = [quotes]
+    item = next(
+        (q for q in quotes if str(q.get("symbol", "")).upper() == symbol.upper()),
+        None,
+    )
+    if item is None:
+        raise RateUpdateError(f"CNBC : symbole {symbol} absent de la réponse")
+
+    value = parse_number(item.get("last"))
+
+    raw_time = str(item.get("last_time") or item.get("last_time_msec") or "")
+    try:
+        day = parse_date(raw_time[:10], ("%Y-%m-%d",))
+    except RateUpdateError:
+        raise RateUpdateError(f"CNBC : date introuvable (last_time={raw_time!r})")
+
+    try:
+        change = parse_number(item.get("change"))
+    except (ValueError, RateUpdateError, TypeError):
+        change = None
+
+    return snapshot_observations(code, value, day, change)
+
+
+def aft_source(code: str) -> BondSource:
+    return BondSource(
+        name="AFT TEC 10",
+        url="https://www.aft.gouv.fr/fr",
+        fetch=lambda: aft_tec10_observations(code),
+    )
+
+
+def bundesbank_source(path: str) -> BondSource:
+    return BondSource(
+        name=f"Bundesbank {path}",
+        url="https://www.bundesbank.de/en/statistics/time-series-databases",
+        fetch=lambda: bundesbank_observations(path),
+    )
+
+
+def cnbc_source(code: str, symbol: str) -> BondSource:
+    return BondSource(
+        name=f"CNBC {symbol}",
+        url=f"https://www.cnbc.com/quotes/{symbol}",
+        fetch=lambda: cnbc_observations(code, symbol),
+    )
+
+
 BOND_SOURCES: dict[str, list[BondSource]] = {
     "OAT10Y": [
-        ecb_fm_source("D.FR.EUR.FR2.BB.FR10YT_RR.YLD"),
-        stooq_source("10fry.b"),
+        aft_source("OAT10Y"),
+        cnbc_source("OAT10Y", "FR10Y-FR"),
     ],
     "BUND10Y": [
-        ecb_fm_source("D.DE.EUR.FR2.BB.DE10YT_RR.YLD"),
-        stooq_source("10dey.b"),
+        bundesbank_source("BBK01/WT1010"),
+        bundesbank_source("BBSIS/D.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A"),
+        cnbc_source("BUND10Y", "DE10Y-DE"),
     ],
     "UST10Y": [
         TREASURY_SOURCE,
-        stooq_source("10usy.b"),
+        cnbc_source("UST10Y", "US10Y"),
     ],
     "GILT10Y": [
         BOE_GILT_SOURCE,
-        stooq_source("10uky.b"),
+        cnbc_source("GILT10Y", "GB10Y-GB"),
     ],
     "JGB10Y": [
         MOF_SOURCE,
-        stooq_source("10jpy.b"),
+        cnbc_source("JGB10Y", "JP10Y-JP"),
     ],
     "CNGB10Y": [
-        stooq_source("10cny.b"),
+        cnbc_source("CNGB10Y", "CN10Y-CN"),
     ],
 }
 
