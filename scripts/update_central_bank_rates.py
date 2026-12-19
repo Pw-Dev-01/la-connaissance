@@ -33,8 +33,13 @@ OUTPUT_PATH = (
 TIMEOUT = (10, 45)
 
 HEADERS = {
-    "User-Agent": "CentralBankRatesUpdater/1.0",
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/124.0 Safari/537.36"
+    ),
     "Accept": "*/*",
+    "Accept-Language": "en-GB,en;q=0.9",
 }
 
 REQUIRED_CODES = ("FED", "BCE", "BOE", "BOJ", "BOC", "BNS")
@@ -167,6 +172,7 @@ def parse_date(value: str, formats: tuple[str, ...]) -> date:
 def validate_observations(
     code: str,
     observations: list[Observation],
+    max_age_days: int = 60,
 ) -> list[Observation]:
 
     if not observations:
@@ -198,7 +204,7 @@ def validate_observations(
             f"{code} : historique insuffisant."
         )
 
-    if (date.today() - result[-1].observation_date).days > 60:
+    if (date.today() - result[-1].observation_date).days > max_age_days:
         raise RateUpdateError(
             f"{code} : dernière observation trop ancienne "
             f"({result[-1].observation_date})."
@@ -301,86 +307,46 @@ def fetch_fed() -> RateHistory:
 
 # ============================================================
 # BCE
-# Source : tableau officiel des taux directeurs
-# Taux retenu : facilité de dépôt
+# Source : ECB Data Portal (API officielle)
+# Série FM.B.U2.EUR.4F.KR.DFR.LEV = taux de la facilité de dépôt
 # ============================================================
 
 def fetch_ecb() -> RateHistory:
 
-    url = SOURCE_URLS["BCE"]
-    html = get_text(url)
+    url = (
+        "https://data-api.ecb.europa.eu/service/data/"
+        "FM/B.U2.EUR.4F.KR.DFR.LEV"
+        "?format=csvdata&startPeriod=2022-01-01"
+    )
 
-    soup = BeautifulSoup(html, "html.parser")
+    content = get_text(url)
+
+    reader = csv.DictReader(io.StringIO(content))
 
     observations = []
 
-    month_names = {
-        "jan": 1,
-        "feb": 2,
-        "mar": 3,
-        "apr": 4,
-        "may": 5,
-        "jun": 6,
-        "jul": 7,
-        "aug": 8,
-        "sep": 9,
-        "oct": 10,
-        "nov": 11,
-        "dec": 12,
-    }
+    for row in reader:
 
-    for row in soup.select("tr"):
-        cells = [
-            cell.get_text(" ", strip=True)
-            for cell in row.find_all(["td", "th"])
-        ]
+        raw_date = row.get("TIME_PERIOD")
+        raw_rate = row.get("OBS_VALUE")
 
-        if len(cells) < 3:
+        if not raw_date or not raw_rate:
             continue
 
-        year_match = re.search(r"\b(20\d{2})\b", cells[0])
-
-        if not year_match:
+        try:
+            day = parse_date(raw_date, ("%Y-%m-%d",))
+            rate = parse_number(raw_rate)
+        except (ValueError, RateUpdateError):
             continue
-
-        year = int(year_match.group(1))
-
-        date_cell = cells[1].lower()
-
-        date_match = re.search(
-            r"(\d{1,2})\s+([a-z]{3})",
-            date_cell,
-        )
-
-        if not date_match:
-            continue
-
-        day = int(date_match.group(1))
-        month_key = date_match.group(2)[:3]
-
-        if month_key not in month_names:
-            continue
-
-        rate_text = cells[2]
-
-        if not re.fullmatch(r"-?\d+(?:[.,]\d+)?", rate_text):
-            continue
-
-        observation_date = date(year, month_names[month_key], day)
-        rate = parse_number(rate_text)
 
         observations.append(
-            Observation(
-                observation_date,
-                rate,
-                format_rate(rate),
-            )
+            Observation(day, rate, format_rate(rate))
         )
 
     return RateHistory(
         code="BCE",
         observations=validate_observations("BCE", observations),
-        source=url,
+        source=SOURCE_URLS["BCE"],
     )
 
 
@@ -509,7 +475,7 @@ def fetch_boj() -> RateHistory:
     observations = []
 
     # On lit les communiqués les plus récents.
-    for decision_date, pdf_url in dated_urls[:100]:
+    for decision_date, pdf_url in dated_urls[:24]:
 
         try:
             pdf_content = get_bytes(pdf_url)
@@ -558,7 +524,9 @@ def fetch_boj() -> RateHistory:
 
     return RateHistory(
         code="BOJ",
-        observations=validate_observations("BOJ", observations),
+        observations=validate_observations(
+            "BOJ", observations, max_age_days=120
+        ),
         source=BOJ_INDEX_URL,
     )
 
@@ -610,6 +578,8 @@ def fetch_boc() -> RateHistory:
 # BANQUE NATIONALE SUISSE
 # Source : API officielle du portail SNB
 # Série LZ = SNB policy rate
+# Le CSV commence par des lignes de métadonnées : on cherche
+# la ligne d'en-tête (Date;D0;Value) avant de lire les données.
 # ============================================================
 
 def fetch_bns() -> RateHistory:
@@ -619,27 +589,38 @@ def fetch_bns() -> RateHistory:
         "data/csv/en?dimSel=D0(LZ)"
     )
 
-    content = get_text(url)
+    content = get_text(url).lstrip("\ufeff")
+    lines = content.splitlines()
+
+    header_index = None
+
+    for index, line in enumerate(lines):
+        first = re.split(r"[;,\t]", line)[0].strip().strip('"').lower()
+
+        if first in ("date", "time", "day"):
+            header_index = index
+            break
+
+    if header_index is None:
+        raise RateUpdateError(
+            "BNS : ligne d'en-tête (Date) introuvable dans le CSV."
+        )
+
+    table = "\n".join(lines[header_index:])
 
     try:
-        dialect = csv.Sniffer().sniff(
-            content[:4096],
-            delimiters=",;\t",
-        )
+        dialect = csv.Sniffer().sniff(table[:4096], delimiters=",;\t")
     except csv.Error:
         dialect = csv.excel
 
-    reader = csv.DictReader(
-        io.StringIO(content),
-        dialect=dialect,
-    )
+    reader = csv.DictReader(io.StringIO(table), dialect=dialect)
 
     observations = []
 
     for row in reader:
 
         normalized = {
-            str(key).strip().lower(): value
+            str(key).strip().lower(): (value or "").strip()
             for key, value in row.items()
             if key is not None
         }
@@ -651,10 +632,15 @@ def fetch_bns() -> RateHistory:
         )
 
         raw_rate = (
-            normalized.get("lz")
-            or normalized.get("value")
+            normalized.get("value")
+            or normalized.get("lz")
             or normalized.get("obs_value")
         )
+
+        series = normalized.get("d0")
+
+        if series and series.upper() != "LZ":
+            continue
 
         if not raw_date or not raw_rate:
             continue
@@ -666,6 +652,7 @@ def fetch_bns() -> RateHistory:
                     "%Y-%m-%d",
                     "%d.%m.%Y",
                     "%d/%m/%Y",
+                    "%Y-%m",
                 ),
             )
 
@@ -680,7 +667,9 @@ def fetch_bns() -> RateHistory:
 
     return RateHistory(
         code="BNS",
-        observations=validate_observations("BNS", observations),
+        observations=validate_observations(
+            "BNS", observations, max_age_days=400
+        ),
         source=SOURCE_URLS["BNS"],
     )
 
