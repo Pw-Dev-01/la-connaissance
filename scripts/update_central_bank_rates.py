@@ -47,7 +47,7 @@ HEADERS = {
     "Accept-Language": "en-GB,en;q=0.9",
 }
 
-REQUIRED_CODES = ("FED", "BCE", "BOE", "BOJ", "BOC", "BNS")
+REQUIRED_CODES = ("FED", "BCE", "BOE", "BOJ", "BOC")
 
 DEFAULTS = {
     "FED": {
@@ -70,10 +70,6 @@ DEFAULTS = {
         "bankName": "Banque du Canada",
         "zone": "Canada",
     },
-    "BNS": {
-        "bankName": "Banque nationale suisse",
-        "zone": "Suisse",
-    },
 }
 
 SOURCE_URLS = {
@@ -91,9 +87,6 @@ SOURCE_URLS = {
     "BOC": (
         "https://www.bankofcanada.ca/core-functions/"
         "monetary-policy/key-interest-rate/"
-    ),
-    "BNS": (
-        "https://data.snb.ch/en/topics/snb/cube/snbgwdzid"
     ),
 }
 
@@ -181,10 +174,6 @@ def validate_observations(
     max_age_days: int = 400,
     max_future_days: int = MAX_FUTURE_DAYS,
 ) -> list[Observation]:
-    # Plusieurs séries (BCE, BoE, BoC...) n'ont qu'une ligne par
-    # changement de taux : la dernière observation peut dater de
-    # plusieurs mois sans que les données soient périmées.
-
     if not observations:
         raise RateUpdateError(
             f"{code} : aucune observation récupérée."
@@ -271,7 +260,6 @@ def format_date_fr(value: date) -> str:
 
 # ============================================================
 # FEDERAL RESERVE
-# Source : API de la NY Fed (fourchette cible des Fed Funds)
 # ============================================================
 
 def fetch_fed() -> RateHistory:
@@ -308,8 +296,6 @@ def fetch_fed() -> RateHistory:
                 "FED : limites de fourchette incohérentes."
             )
 
-        # L'appli n'accepte qu'une seule valeur : on retient la borne
-        # haute de la fourchette cible (chiffre le plus souvent cité).
         observations.append(
             Observation(
                 day,
@@ -327,8 +313,6 @@ def fetch_fed() -> RateHistory:
 
 # ============================================================
 # BCE
-# Source : ECB Data Portal (API officielle)
-# Série FM.B.U2.EUR.4F.KR.DFR.LEV = taux de la facilité de dépôt
 # ============================================================
 
 def fetch_ecb() -> RateHistory:
@@ -372,7 +356,6 @@ def fetch_ecb() -> RateHistory:
 
 # ============================================================
 # BANK OF ENGLAND
-# Source : série IUDBEDR
 # ============================================================
 
 def fetch_boe() -> RateHistory:
@@ -429,7 +412,6 @@ def fetch_boe() -> RateHistory:
 
 # ============================================================
 # BANK OF JAPAN
-# Source : communiqués officiels PDF
 # ============================================================
 
 BOJ_INDEX_URL = (
@@ -459,8 +441,6 @@ BOJ_SUBPAGE_RE = re.compile(
 
 
 def boj_statements_from_html(html: str, base_url: str) -> dict[date, str]:
-    """Trouve les communiqués (PDF ou HTML) dans une page."""
-
     found: dict[date, str] = {}
 
     for match in BOJ_STATEMENT_RE.finditer(html):
@@ -473,7 +453,6 @@ def boj_statements_from_html(html: str, base_url: str) -> dict[date, str]:
 
         url = urljoin(base_url, href)
 
-        # On préfère la version HTML : texte plus fiable que le PDF.
         if day not in found or not url.lower().endswith(".pdf"):
             found[day] = url
 
@@ -481,8 +460,6 @@ def boj_statements_from_html(html: str, base_url: str) -> dict[date, str]:
 
 
 def boj_subpages(html: str, base_url: str) -> list[str]:
-    """Pages annuelles possibles (state_2026, mpr_2025...)."""
-
     pages: dict[str, int] = {}
 
     for match in BOJ_SUBPAGE_RE.finditer(html):
@@ -512,8 +489,6 @@ def boj_statement_text(url: str) -> str:
 
 
 def describe_boj_page(html: str) -> str:
-    """Message de diagnostic : ce que la page contient réellement."""
-
     soup = BeautifulSoup(html, "html.parser")
 
     title = soup.title.get_text(strip=True) if soup.title else "(sans titre)"
@@ -539,8 +514,6 @@ def fetch_boj() -> RateHistory:
 
     statements = boj_statements_from_html(html, BOJ_INDEX_URL)
 
-    # Peu de communiqués sur la page principale : on explore
-    # les pages annuelles.
     if len(statements) < 6:
         for page_url in boj_subpages(html, BOJ_INDEX_URL):
             try:
@@ -562,7 +535,6 @@ def fetch_boj() -> RateHistory:
 
     observations = []
 
-    # On lit les communiqués les plus récents.
     for decision_date in sorted(statements, reverse=True)[:24]:
 
         url = statements[decision_date]
@@ -622,7 +594,6 @@ def fetch_boj() -> RateHistory:
 
 # ============================================================
 # BANK OF CANADA
-# Source : API Valet, série V39079
 # ============================================================
 
 def fetch_boc() -> RateHistory:
@@ -664,106 +635,6 @@ def fetch_boc() -> RateHistory:
 
 
 # ============================================================
-# BANQUE NATIONALE SUISSE
-# Source : API officielle du portail SNB
-# Série LZ = SNB policy rate
-# Le CSV commence par des lignes de métadonnées : on cherche
-# la ligne d'en-tête (Date;D0;Value) avant de lire les données.
-# ============================================================
-
-def fetch_bns() -> RateHistory:
-
-    url = (
-        "https://data.snb.ch/api/cube/snbgwdzid/"
-        "data/csv/en?dimSel=D0(LZ)"
-    )
-
-    content = get_text(url).lstrip("\ufeff")
-    lines = content.splitlines()
-
-    header_index = None
-
-    for index, line in enumerate(lines):
-        first = re.split(r"[;,\t]", line)[0].strip().strip('"').lower()
-
-        if first in ("date", "time", "day"):
-            header_index = index
-            break
-
-    if header_index is None:
-        raise RateUpdateError(
-            "BNS : ligne d'en-tête (Date) introuvable dans le CSV."
-        )
-
-    table = "\n".join(lines[header_index:])
-
-    try:
-        dialect = csv.Sniffer().sniff(table[:4096], delimiters=",;\t")
-    except csv.Error:
-        dialect = csv.excel
-
-    reader = csv.DictReader(io.StringIO(table), dialect=dialect)
-
-    observations = []
-
-    for row in reader:
-
-        normalized = {
-            str(key).strip().lower(): (value or "").strip()
-            for key, value in row.items()
-            if key is not None
-        }
-
-        raw_date = (
-            normalized.get("date")
-            or normalized.get("time")
-            or normalized.get("day")
-        )
-
-        raw_rate = (
-            normalized.get("value")
-            or normalized.get("lz")
-            or normalized.get("obs_value")
-        )
-
-        series = normalized.get("d0")
-
-        if series and series.upper() != "LZ":
-            continue
-
-        if not raw_date or not raw_rate:
-            continue
-
-        try:
-            day = parse_date(
-                raw_date,
-                (
-                    "%Y-%m-%d",
-                    "%d.%m.%Y",
-                    "%d/%m/%Y",
-                    "%Y-%m",
-                ),
-            )
-
-            rate = parse_number(raw_rate)
-
-        except (ValueError, RateUpdateError):
-            continue
-
-        observations.append(
-            Observation(day, rate, format_rate(rate))
-        )
-
-    return RateHistory(
-        code="BNS",
-        observations=validate_observations(
-            "BNS", observations, max_age_days=400
-        ),
-        source=SOURCE_URLS["BNS"],
-    )
-
-
-# ============================================================
 # RÉCUPÉRATION GLOBALE
 # ============================================================
 
@@ -773,13 +644,10 @@ FETCHERS = {
     "BOE": fetch_boe,
     "BOJ": fetch_boj,
     "BOC": fetch_boc,
-    "BNS": fetch_bns,
 }
 
 
 def selected_codes() -> tuple[str, ...]:
-    """Mode test : ONLY_CODES=FED (ou FED,BCE) limite la mise à jour."""
-
     raw = os.environ.get("ONLY_CODES", "").strip()
 
     if not raw:
@@ -807,12 +675,6 @@ STRICT = os.environ.get("STRICT", "").strip() == "1"
 def fetch_all_rates(
     codes: tuple[str, ...] = REQUIRED_CODES,
 ) -> tuple[dict[str, RateHistory], dict[str, str]]:
-    """Retourne (taux récupérés, erreurs par banque).
-
-    Par défaut, une banque en échec garde sa valeur précédente dans
-    le JSON. Avec STRICT=1, la moindre erreur annule tout.
-    """
-
     histories = {}
     failures = {}
 
@@ -828,7 +690,6 @@ def fetch_all_rates(
                     f"Code incorrect pour {code}."
                 )
 
-            # Vérifie qu'une variation historique existe.
             last_change(history.observations)
 
             histories[code] = history
@@ -866,8 +727,6 @@ def merge_with_existing(
     new_rates: list[dict],
     required_existing: tuple[str, ...] = (),
 ) -> list[dict]:
-    """Garde les valeurs existantes des banques non mises à jour."""
-
     if not OUTPUT_PATH.exists():
         raise RateUpdateError(
             "JSON existant introuvable : impossible de conserver "
@@ -890,6 +749,18 @@ def merge_with_existing(
         )
 
     for item in new_rates:
+        existing_item = by_code.get(item["code"], {})
+        if not item.get("decisionUrl"):
+            fallback_url = (
+                existing_item.get("decisionUrl")
+                or existing_item.get("url")
+                or existing_item.get("source")
+                or ""
+            )
+            if isinstance(fallback_url, str) and fallback_url.startswith(
+                ("https://", "http://")
+            ):
+                item["decisionUrl"] = fallback_url
         by_code[item["code"]] = item
 
     return [by_code[code] for code in REQUIRED_CODES if code in by_code]
@@ -923,6 +794,7 @@ def build_json(
             "lastChangePctPoints": change,
             "lastDecisionDate": format_date_fr(change_date),
             "source": history.source,
+            "decisionUrl": history.source,
         })
 
     if {item["code"] for item in rates} != set(REQUIRED_CODES):
@@ -954,7 +826,6 @@ def write_json(payload: dict) -> None:
         allow_nan=False,
     )
 
-    # Vérification du JSON avant remplacement.
     json.loads(serialized)
 
     temporary_path.write_text(

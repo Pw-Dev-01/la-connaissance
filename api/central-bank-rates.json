@@ -45,15 +45,7 @@
       "lastChangePctPoints": 0.25,
       "lastDecisionDate": "10/12/2026",
       "source": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
-    },
-    {
-      "code": "BNS",
-      "bankName": "Banque nationale suisse",
-      "zone": "Suisse",
-      "rateLabel": "0.00%",
-      "lastChangePctPoints": 0.0,
-      "lastDecisionDate": "10/12/2026",
-      "source": "BNS"
     }
+
   ]
 }
