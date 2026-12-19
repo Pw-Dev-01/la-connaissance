@@ -78,7 +78,7 @@ DEFAULTS = {
 
 SOURCE_URLS = {
     "FED": (
-        "https://fred.stlouisfed.org/series/DFEDTARL"
+        "https://www.newyorkfed.org/markets/reference-rates/effr"
     ),
     "BCE": (
         "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/"
@@ -89,7 +89,8 @@ SOURCE_URLS = {
         "fromshowcolumns.asp?SeriesCodes=IUDBEDR"
     ),
     "BOC": (
-        "https://www.bankofcanada.ca/valet/observations/V39079/json"
+        "https://www.bankofcanada.ca/core-functions/"
+        "monetary-policy/key-interest-rate/"
     ),
     "BNS": (
         "https://data.snb.ch/en/topics/snb/cube/snbgwdzid"
