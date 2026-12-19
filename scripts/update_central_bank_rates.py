@@ -9,21 +9,28 @@ import sys
 from dataclasses import dataclass
 from datetime import date, datetime, timezone
 from pathlib import Path
-from typing import Optional
 from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 
 # ============================================================
 # CONFIGURATION
 # ============================================================
 
-OUTPUT_PATH = Path("api/central-bank-rates.json")
+# Chemin indépendant du dossier d'où le script est lancé :
+# scripts/update_central_bank_rates.py -> racine du repo -> api/
+OUTPUT_PATH = (
+    Path(__file__).resolve().parent.parent
+    / "api"
+    / "central-bank-rates.json"
+)
 
-TIMEOUT = 30
+TIMEOUT = 60
 
 HEADERS = {
     "User-Agent": "CentralBankRatesUpdater/1.0",
@@ -104,6 +111,18 @@ class RateUpdateError(Exception):
 
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
+
+RETRY = Retry(
+    total=4,
+    connect=4,
+    read=4,
+    backoff_factor=3,
+    status_forcelist=(429, 500, 502, 503, 504),
+    allowed_methods=("GET",),
+)
+
+SESSION.mount("https://", HTTPAdapter(max_retries=RETRY))
+SESSION.mount("http://", HTTPAdapter(max_retries=RETRY))
 
 
 def get_text(url: str) -> str:
@@ -195,8 +214,6 @@ def last_change(
     if len(observations) < 2:
         raise RateUpdateError("Historique insuffisant.")
 
-    current = observations[-1]
-
     for index in range(len(observations) - 1, 0, -1):
         previous = observations[index - 1]
         current_item = observations[index]
@@ -233,9 +250,10 @@ def format_date_fr(value: date) -> str:
 
 def fetch_fed() -> RateHistory:
 
+    # cosd = date de début : réduit la taille du fichier téléchargé
     url = (
         "https://fred.stlouisfed.org/graph/fredgraph.csv"
-        "?id=DFEDTARL,DFEDTARU"
+        "?id=DFEDTARL,DFEDTARU&cosd=2015-01-01"
     )
 
     content = get_text(url)
@@ -692,7 +710,7 @@ def fetch_all_rates() -> dict[str, RateHistory]:
 
     for code in REQUIRED_CODES:
 
-        print(f"Récupération du taux {code}...")
+        print(f"Récupération du taux {code}...", flush=True)
 
         try:
             history = FETCHERS[code]()
@@ -708,7 +726,8 @@ def fetch_all_rates() -> dict[str, RateHistory]:
 
             print(
                 f"  {code} : {latest.label} "
-                f"(date source : {latest.observation_date})"
+                f"(date source : {latest.observation_date})",
+                flush=True,
             )
 
         except Exception as exc:
