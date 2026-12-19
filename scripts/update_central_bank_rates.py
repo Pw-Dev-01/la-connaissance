@@ -307,13 +307,13 @@ def fetch_fed() -> RateHistory:
                 "FED : limites de fourchette incohérentes."
             )
 
-        midpoint = (lower_value + upper_value) / 2
-
+        # L'appli n'accepte qu'une seule valeur : on retient la borne
+        # haute de la fourchette cible (chiffre le plus souvent cité).
         observations.append(
             Observation(
                 day,
-                midpoint,
-                f"{lower_value:.2f}-{upper_value:.2f}%",
+                upper_value,
+                format_rate(upper_value),
             )
         )
 
