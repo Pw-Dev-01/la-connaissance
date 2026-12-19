@@ -186,9 +186,12 @@ def validate_observations(
 
     for item in observations:
         if item.observation_date > date.today():
-            raise RateUpdateError(
-                f"{code} : date future détectée."
+            print(
+                f"{code} : date future ignorée "
+                f"({item.observation_date}, {item.label}).",
+                file=sys.stderr,
             )
+            continue
 
         if not math.isfinite(item.value):
             raise RateUpdateError(
@@ -198,6 +201,11 @@ def validate_observations(
         unique[item.observation_date] = item
 
     result = list(unique.values())
+
+    if not result:
+        raise RateUpdateError(
+            f"{code} : aucune observation valide (toutes dans le futur ?)."
+        )
 
     if len(result) < 2:
         raise RateUpdateError(
