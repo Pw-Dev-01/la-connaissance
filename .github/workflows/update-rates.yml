@@ -4,9 +4,15 @@ on:
   schedule:
     - cron: "0 9 * * *"
   workflow_dispatch:
+    inputs:
+      only_codes:
+        description: "Test : banques à mettre à jour (ex. FED). Vide = toutes."
+        required: false
+        default: ""
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: update-central-bank-rates
@@ -15,7 +21,7 @@ concurrency:
 jobs:
   update-json:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -29,13 +35,17 @@ jobs:
         run: pip install requests beautifulsoup4 pypdf
 
       - name: Refresh rates JSON
+        env:
+          ONLY_CODES: ${{ github.event.inputs.only_codes }}
         run: python scripts/update_central_bank_rates.py
 
       - name: Commit if changed
+        id: commit
         run: |
           git add api/central-bank-rates.json
           if git diff --cached --quiet; then
             echo "Aucun changement de taux."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -43,3 +53,10 @@ jobs:
           git commit -m "chore(api): update central bank rates"
           git pull --rebase origin main
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger site deployment
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run "Deploy La connaissance to GitHub Pages" --ref main
