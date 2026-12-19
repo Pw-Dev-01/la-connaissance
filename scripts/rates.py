@@ -114,13 +114,16 @@ HISTORY_URLS = {
     "BOC": "https://www.bankofcanada.ca/rates/interest-rates/canadian-interest-rates/",
 }
 
+# Liens des séries réellement utilisées pour history20y (distinctes des sources
+# du taux courant). Les séries FRED ci-dessous reprennent les données mensuelles
+# de l'OCDE pour FR/DE/GB/JP et la série quotidienne DGS10 pour les États-Unis.
 BOND_HISTORY_URLS = {
-    "OAT10Y": "https://www.cnbc.com/quotes/FR10Y-FR",
-    "BUND10Y": "https://www.bundesbank.de/en/statistics/time-series-databases",
+    "OAT10Y": "https://fred.stlouisfed.org/series/IRLTLT01FRM156N",
+    "BUND10Y": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
     "UST10Y": "https://fred.stlouisfed.org/series/DGS10",
-    "GILT10Y": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDMNPY",
-    "JGB10Y": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
-    "CNGB10Y": "https://www.cnbc.com/quotes/CN10Y-CN",
+    "GILT10Y": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
+    "JGB10Y": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N",
+    "CNGB10Y": "https://www.macrosights.com/data/china-10-year-bond-yield",
 }
 
 
@@ -140,6 +143,9 @@ class RateHistory:
     code: str
     observations: list[Observation]
     source: str
+    # Série historique indépendante du flux utilisé pour le taux le plus récent.
+    # Les banques centrales continuent d'utiliser observations directement.
+    history_observations: list[Observation] | None = None
 
 
 class RateUpdateError(Exception):
@@ -782,6 +788,112 @@ def cnbc_source(code: str, symbol: str) -> BondSource:
     )
 
 
+def fred_bond_history(code: str, series_id: str) -> list[Observation]:
+    """Télécharge une véritable série historique FRED en CSV, sans clé API."""
+    start = recent_start()
+    end = date.today()
+    url = (
+        "https://fred.stlouisfed.org/graph/fredgraph.csv"
+        f"?id={series_id}&cosd={start.isoformat()}&coed={end.isoformat()}"
+    )
+    text = get_text(url).lstrip("\ufeff")
+    reader = csv.DictReader(io.StringIO(text))
+    if not reader.fieldnames:
+        raise RateUpdateError(f"{code} : en-tête CSV FRED absent.")
+
+    date_field = next(
+        (field for field in reader.fieldnames if field.strip().lower() in ("observation_date", "date")),
+        None,
+    )
+    value_field = next((field for field in reader.fieldnames if field != date_field), None)
+    if date_field is None or value_field is None:
+        raise RateUpdateError(f"{code} : colonnes CSV FRED non reconnues ({reader.fieldnames}).")
+
+    observations: list[Observation] = []
+    for row in reader:
+        raw_date = (row.get(date_field) or "").strip()
+        raw_value = (row.get(value_field) or "").strip()
+        if not raw_date or not raw_value or raw_value in (".", "NA", "N/A"):
+            continue
+        try:
+            day = parse_date(raw_date, ("%Y-%m-%d",))
+            value = parse_number(raw_value)
+        except (ValueError, RateUpdateError):
+            continue
+        if day >= start:
+            observations.append(Observation(day, value, format_rate(value)))
+
+    # Les séries mensuelles OCDE sont publiées avec un décalage. 240 jours
+    # tolèrent ce délai sans accepter une série totalement obsolète.
+    return validate_observations(code, observations, max_age_days=240)
+
+
+def macrosights_china_history() -> list[Observation]:
+    """Historique publié par Macrosights (données sous-jacentes Stooq).
+
+    La page indique actuellement une dernière observation au 26/08/2025.
+    Cette série reste utile comme archive, mais n'est pas artificiellement
+    prolongée jusqu'à la date courante.
+    """
+    url = "https://www.macrosights.com/data/china-10-year-bond-yield/download.csv"
+    text = get_text(url).lstrip("\ufeff")
+    try:
+        dialect = csv.Sniffer().sniff(text[:8192], delimiters=",;\t")
+        delimiter = dialect.delimiter
+    except csv.Error:
+        delimiter = ";" if text.count(";") > text.count(",") else ","
+    observations: list[Observation] = []
+
+    for row in csv.reader(io.StringIO(text), delimiter=delimiter):
+        if len(row) < 2:
+            continue
+        day = None
+        date_index = None
+        for index, cell in enumerate(row):
+            try:
+                day = parse_date(
+                    cell.strip().strip('"'),
+                    ("%Y-%m-%d", "%d/%m/%Y", "%m/%d/%Y"),
+                )
+                date_index = index
+                break
+            except RateUpdateError:
+                continue
+        if day is None or date_index is None:
+            continue
+
+        value = None
+        for cell in row[date_index + 1:]:
+            cleaned = cell.strip().strip('"')
+            if not cleaned:
+                continue
+            try:
+                value = parse_number(cleaned)
+                break
+            except (ValueError, RateUpdateError):
+                continue
+        if value is not None and day >= recent_start():
+            observations.append(Observation(day, value, format_rate(value)))
+
+    # Archive moins récent que les flux de marché : on vérifie sa cohérence
+    # mais pas sa fraîcheur comme s'il s'agissait du taux du jour.
+    return validate_observations(
+        "CNGB10Y",
+        observations,
+        max_age_days=900,
+    )
+
+
+BOND_HISTORY_FETCHERS: dict[str, Callable[[], list[Observation]]] = {
+    "OAT10Y": lambda: fred_bond_history("OAT10Y", "IRLTLT01FRM156N"),
+    "BUND10Y": lambda: fred_bond_history("BUND10Y", "IRLTLT01DEM156N"),
+    "UST10Y": lambda: fred_bond_history("UST10Y", "DGS10"),
+    "GILT10Y": lambda: fred_bond_history("GILT10Y", "IRLTLT01GBM156N"),
+    "JGB10Y": lambda: fred_bond_history("JGB10Y", "IRLTLT01JPM156N"),
+    "CNGB10Y": macrosights_china_history,
+}
+
+
 BOND_SOURCES: dict[str, list[BondSource]] = {
     "OAT10Y": [
         aft_source("OAT10Y"),
@@ -823,12 +935,24 @@ def fetch_bond(code: str) -> RateHistory:
     errors = []
     for source in BOND_SOURCES[code]:
         try:
+            # Valeur récente et variation : flux quotidien / source de marché.
             observations = validate_observations(
                 code,
                 source.fetch(),
                 max_age_days=BOND_MAX_AGE_DAYS,
             )
             check_plausible_yield(code, observations)
+
+            # Historique : flux indépendant, réellement historique. On refuse
+            # de publier une série mensuelle issue d'un simple snapshot.
+            history_observations = BOND_HISTORY_FETCHERS[code]()
+            check_plausible_yield(code, history_observations)
+            history_points = build_history_20y(history_observations, HISTORY_YEARS)
+            if len(history_points) < 2:
+                raise RateUpdateError(
+                    f"{code} : historique réel insuffisant "
+                    f"({len(history_points)} point(s) mensuel(s))."
+                )
         except Exception as exc:
             errors.append(f"{source.name} : {exc}")
             print(
@@ -837,8 +961,16 @@ def fetch_bond(code: str) -> RateHistory:
                 flush=True,
             )
             continue
-        print(f"  {code} : source utilisée : {source.name}", flush=True)
-        return RateHistory(code, observations, source.url)
+
+        print(f"  {code} : source actuelle utilisée : {source.name}", flush=True)
+        print(
+            f"  {code} : {len(history_points)} points mensuels historiques "
+            f"({history_observations[0].observation_date} → "
+            f"{history_observations[-1].observation_date})",
+            flush=True,
+        )
+        return RateHistory(code, observations, source.url, history_observations)
+
     raise RateUpdateError(" | ".join(errors))
 
 
@@ -979,7 +1111,11 @@ def build_bonds_json(histories: dict[str, RateHistory]) -> dict:
             "lastObservationDate": format_date_fr(latest.observation_date),
             "source": history.source,
             "historyUrl": BOND_HISTORY_URLS.get(code, history.source),
-            "history20y": build_history_20y(history.observations, HISTORY_YEARS),
+            # Ne jamais construire l'historique obligataire à partir du
+            # snapshot du taux du jour (ex. CNBC/AFT : 1 ou 2 jours seulement).
+            "history20y": build_history_20y(
+                history.history_observations or [], HISTORY_YEARS
+            ),
         })
     merged = merge_items(BONDS_OUTPUT_PATH, "bonds", REQUIRED_BOND_CODES, bonds)
     return {
