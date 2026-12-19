@@ -9,7 +9,7 @@
       "lastChangePctPoints": -0.0065,
       "lastObservationDate": "18/12/2026",
       "source": "https://www.cnbc.com/quotes/FR10Y-FR",
-      "historyUrl": "https://www.cnbc.com/quotes/FR10Y-FR",
+      "historyUrl": "https://fred.stlouisfed.org/series/IRLTLT01FRM156N",
       "history20y": [
         {
           "date": "2026-12",
@@ -2941,7 +2941,7 @@
       "lastChangePctPoints": 0.087,
       "lastObservationDate": "17/12/2026",
       "source": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
-      "historyUrl": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
+      "historyUrl": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N",
       "history20y": [
         {
           "date": "2026-12",
