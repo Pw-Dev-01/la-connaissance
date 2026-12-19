@@ -1,0 +1,59 @@
+{
+  "updatedAt": "2026-12-19",
+  "bonds": [
+    {
+      "code": "OAT10Y",
+      "name": "OAT 10 ans",
+      "zone": "France",
+      "rateLabel": "3.15%",
+      "lastChangePctPoints": 0.0,
+      "lastObservationDate": "19/12/2026",
+      "source": "https://www.aft.gouv.fr/"
+    },
+    {
+      "code": "BUND10Y",
+      "name": "Bund 10 ans",
+      "zone": "Allemagne",
+      "rateLabel": "2.35%",
+      "lastChangePctPoints": 0.0,
+      "lastObservationDate": "19/12/2026",
+      "source": "https://www.bundesbank.de/"
+    },
+    {
+      "code": "UST10Y",
+      "name": "US Treasury 10 ans",
+      "zone": "États-Unis",
+      "rateLabel": "4.45%",
+      "lastChangePctPoints": 0.0,
+      "lastObservationDate": "19/12/2026",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+    },
+    {
+      "code": "GILT10Y",
+      "name": "Gilt 10 ans",
+      "zone": "Royaume-Uni",
+      "rateLabel": "4.50%",
+      "lastChangePctPoints": 0.0,
+      "lastObservationDate": "19/12/2026",
+      "source": "https://www.bankofengland.co.uk/"
+    },
+    {
+      "code": "JGB10Y",
+      "name": "JGB 10 ans",
+      "zone": "Japon",
+      "rateLabel": "1.10%",
+      "lastChangePctPoints": 0.0,
+      "lastObservationDate": "19/12/2026",
+      "source": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/"
+    },
+    {
+      "code": "CNGB10Y",
+      "name": "Obligation d'État 10 ans",
+      "zone": "Chine",
+      "rateLabel": "1.75%",
+      "lastChangePctPoints": 0.0,
+      "lastObservationDate": "19/12/2026",
+      "source": "https://www.chinabond.com.cn/"
+    }
+  ]
+}

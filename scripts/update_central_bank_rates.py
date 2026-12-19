@@ -10,6 +10,7 @@ import sys
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from typing import Callable
 from urllib.parse import urljoin
 
 import requests
@@ -25,11 +26,9 @@ from urllib3.util.retry import Retry
 
 # Chemin indépendant du dossier d'où le script est lancé :
 # scripts/update_central_bank_rates.py -> racine du repo -> api/
-OUTPUT_PATH = (
-    Path(__file__).resolve().parent.parent
-    / "api"
-    / "central-bank-rates.json"
-)
+API_DIR = Path(__file__).resolve().parent.parent / "api"
+OUTPUT_PATH = API_DIR / "central-bank-rates.json"
+BONDS_OUTPUT_PATH = API_DIR / "bond-rates.json"
 
 TIMEOUT = (10, 45)
 
@@ -48,34 +47,63 @@ HEADERS = {
 }
 
 REQUIRED_CODES = ("FED", "BCE", "BOE", "BOJ", "BOC")
+REQUIRED_BOND_CODES = (
+    "OAT10Y",
+    "BUND10Y",
+    "UST10Y",
+    "GILT10Y",
+    "JGB10Y",
+    "CNGB10Y",
+)
 
 DEFAULTS = {
-    "FED": {
-        "bankName": "Réserve fédérale",
+    "FED": {"bankName": "Réserve fédérale", "zone": "États-Unis"},
+    "BCE": {"bankName": "Banque centrale européenne", "zone": "Zone euro"},
+    "BOE": {"bankName": "Banque d'Angleterre", "zone": "Royaume-Uni"},
+    "BOJ": {"bankName": "Banque du Japon", "zone": "Japon"},
+    "BOC": {"bankName": "Banque du Canada", "zone": "Canada"},
+}
+
+BOND_DEFAULTS = {
+    "OAT10Y": {
+        "name": "OAT 10 ans",
+        "zone": "France",
+        "source": "https://www.aft.gouv.fr/",
+    },
+    "BUND10Y": {
+        "name": "Bund 10 ans",
+        "zone": "Allemagne",
+        "source": "https://www.bundesbank.de/",
+    },
+    "UST10Y": {
+        "name": "US Treasury 10 ans",
         "zone": "États-Unis",
+        "source": (
+            "https://home.treasury.gov/resource-center/data-chart-center/"
+            "interest-rates/TextView?type=daily_treasury_yield_curve"
+        ),
     },
-    "BCE": {
-        "bankName": "Banque centrale européenne",
-        "zone": "Zone euro",
-    },
-    "BOE": {
-        "bankName": "Banque d'Angleterre",
+    "GILT10Y": {
+        "name": "Gilt 10 ans",
         "zone": "Royaume-Uni",
+        "source": "https://www.bankofengland.co.uk/",
     },
-    "BOJ": {
-        "bankName": "Banque du Japon",
+    "JGB10Y": {
+        "name": "JGB 10 ans",
         "zone": "Japon",
+        "source": (
+            "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/"
+        ),
     },
-    "BOC": {
-        "bankName": "Banque du Canada",
-        "zone": "Canada",
+    "CNGB10Y": {
+        "name": "Obligation d'État 10 ans",
+        "zone": "Chine",
+        "source": "https://www.chinabond.com.cn/",
     },
 }
 
 SOURCE_URLS = {
-    "FED": (
-        "https://www.newyorkfed.org/markets/reference-rates/effr"
-    ),
+    "FED": "https://www.newyorkfed.org/markets/reference-rates/effr",
     "BCE": (
         "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/"
         "key_ecb_interest_rates/html/index.en.html"
@@ -149,12 +177,9 @@ def parse_number(value: str) -> float:
         .replace(",", ".")
         .replace("\u00a0", "")
     )
-
     result = float(cleaned)
-
     if not math.isfinite(result):
         raise RateUpdateError(f"Valeur non valide : {value}")
-
     return result
 
 
@@ -164,7 +189,6 @@ def parse_date(value: str, formats: tuple[str, ...]) -> date:
             return datetime.strptime(value.strip(), fmt).date()
         except ValueError:
             continue
-
     raise RateUpdateError(f"Date non reconnue : {value}")
 
 
@@ -175,79 +199,46 @@ def validate_observations(
     max_future_days: int = MAX_FUTURE_DAYS,
 ) -> list[Observation]:
     if not observations:
-        raise RateUpdateError(
-            f"{code} : aucune observation récupérée."
-        )
+        raise RateUpdateError(f"{code} : aucune observation récupérée.")
 
     observations.sort(key=lambda item: item.observation_date)
-
-    unique = {}
+    unique: dict[date, Observation] = {}
 
     for item in observations:
-        if item.observation_date > date.today() + timedelta(
-            days=max_future_days
-        ):
+        if item.observation_date > date.today() + timedelta(days=max_future_days):
             print(
-                f"{code} : date future ignorée "
-                f"({item.observation_date}, {item.label}).",
+                f"{code} : date future ignorée ({item.observation_date}, {item.label}).",
                 file=sys.stderr,
             )
             continue
-
         if not math.isfinite(item.value):
-            raise RateUpdateError(
-                f"{code} : taux non numérique."
-            )
-
+            raise RateUpdateError(f"{code} : taux non numérique.")
         unique[item.observation_date] = item
 
     result = list(unique.values())
-
     if not result:
-        raise RateUpdateError(
-            f"{code} : aucune observation valide (toutes dans le futur ?)."
-        )
-
+        raise RateUpdateError(f"{code} : aucune observation valide.")
     if len(result) < 2:
-        raise RateUpdateError(
-            f"{code} : historique insuffisant."
-        )
-
+        raise RateUpdateError(f"{code} : historique insuffisant.")
     if (date.today() - result[-1].observation_date).days > max_age_days:
         raise RateUpdateError(
-            f"{code} : dernière observation trop ancienne "
-            f"({result[-1].observation_date})."
+            f"{code} : dernière observation trop ancienne ({result[-1].observation_date})."
         )
-
     return result
 
 
-def last_change(
-    observations: list[Observation],
-) -> tuple[float, date]:
-
+def last_change(observations: list[Observation]) -> tuple[float, date]:
     if len(observations) < 2:
         raise RateUpdateError("Historique insuffisant.")
-
     for index in range(len(observations) - 1, 0, -1):
         previous = observations[index - 1]
         current_item = observations[index]
-
-        if not math.isclose(
-            current_item.value,
-            previous.value,
-            abs_tol=0.0000001,
-        ):
-            difference = current_item.value - previous.value
-
+        if not math.isclose(current_item.value, previous.value, abs_tol=1e-7):
             return (
-                round(difference, 4),
+                round(current_item.value - previous.value, 4),
                 current_item.observation_date,
             )
-
-    raise RateUpdateError(
-        "Impossible de trouver une variation historique."
-    )
+    return (0.0, observations[-1].observation_date)
 
 
 def format_rate(value: float) -> str:
@@ -259,386 +250,172 @@ def format_date_fr(value: date) -> str:
 
 
 # ============================================================
-# FEDERAL RESERVE
+# BANQUES CENTRALES
 # ============================================================
 
 def fetch_fed() -> RateHistory:
-
     today = date.today()
     start = today - timedelta(days=3 * 365)
-
     url = (
         "https://markets.newyorkfed.org/api/rates/unsecured/effr/"
-        f"search.json?startDate={start.isoformat()}"
-        f"&endDate={today.isoformat()}"
+        f"search.json?startDate={start.isoformat()}&endDate={today.isoformat()}"
     )
-
     payload = json.loads(get_text(url))
-
     observations = []
-
     for item in payload.get("refRates", []):
-
         raw_date = item.get("effectiveDate")
         lower = item.get("targetRateFrom")
         upper = item.get("targetRateTo")
-
         if raw_date is None or lower is None or upper is None:
             continue
-
         day = parse_date(raw_date, ("%Y-%m-%d",))
-
         lower_value = parse_number(lower)
         upper_value = parse_number(upper)
-
         if lower_value > upper_value:
-            raise RateUpdateError(
-                "FED : limites de fourchette incohérentes."
-            )
+            raise RateUpdateError("FED : limites de fourchette incohérentes.")
+        observations.append(Observation(day, upper_value, format_rate(upper_value)))
+    return RateHistory("FED", validate_observations("FED", observations), SOURCE_URLS["FED"])
 
-        observations.append(
-            Observation(
-                day,
-                upper_value,
-                format_rate(upper_value),
-            )
-        )
-
-    return RateHistory(
-        code="FED",
-        observations=validate_observations("FED", observations),
-        source=SOURCE_URLS["FED"],
-    )
-
-
-# ============================================================
-# BCE
-# ============================================================
 
 def fetch_ecb() -> RateHistory:
-
     url = (
         "https://data-api.ecb.europa.eu/service/data/"
-        "FM/B.U2.EUR.4F.KR.DFR.LEV"
-        "?format=csvdata&startPeriod=2022-01-01"
+        "FM/B.U2.EUR.4F.KR.DFR.LEV?format=csvdata&startPeriod=2022-01-01"
     )
-
-    content = get_text(url)
-
-    reader = csv.DictReader(io.StringIO(content))
-
+    reader = csv.DictReader(io.StringIO(get_text(url)))
     observations = []
-
     for row in reader:
-
         raw_date = row.get("TIME_PERIOD")
         raw_rate = row.get("OBS_VALUE")
-
         if not raw_date or not raw_rate:
             continue
-
         try:
             day = parse_date(raw_date, ("%Y-%m-%d",))
             rate = parse_number(raw_rate)
         except (ValueError, RateUpdateError):
             continue
+        observations.append(Observation(day, rate, format_rate(rate)))
+    return RateHistory("BCE", validate_observations("BCE", observations), SOURCE_URLS["BCE"])
 
-        observations.append(
-            Observation(day, rate, format_rate(rate))
-        )
-
-    return RateHistory(
-        code="BCE",
-        observations=validate_observations("BCE", observations),
-        source=SOURCE_URLS["BCE"],
-    )
-
-
-# ============================================================
-# BANK OF ENGLAND
-# ============================================================
 
 def fetch_boe() -> RateHistory:
-
     url = (
         "https://www.bankofengland.co.uk/boeapps/database/"
-        "_iadb-fromshowcolumns.asp"
-        "?csv.x=1"
-        "&Datefrom=01/Jan/1975"
-        "&Dateto=now"
-        "&SeriesCodes=IUDBEDR"
-        "&UsingCodes=Y"
-        "&CSVF=TN"
+        "_iadb-fromshowcolumns.asp?csv.x=1&Datefrom=01/Jan/1975&Dateto=now"
+        "&SeriesCodes=IUDBEDR&UsingCodes=Y&CSVF=TN"
     )
-
-    content = get_text(url)
-
-    reader = csv.reader(io.StringIO(content))
-
+    reader = csv.reader(io.StringIO(get_text(url)))
     observations = []
-
     for row in reader:
         if len(row) < 2:
             continue
-
-        raw_date = row[0].strip()
-        raw_rate = row[1].strip()
-
         try:
-            day = parse_date(
-                raw_date,
-                (
-                    "%d %b %y",
-                    "%d %b %Y",
-                    "%d/%m/%Y",
-                ),
-            )
-
-            rate = parse_number(raw_rate)
-
+            day = parse_date(row[0].strip(), ("%d %b %y", "%d %b %Y", "%d/%m/%Y"))
+            rate = parse_number(row[1].strip())
         except (ValueError, RateUpdateError):
             continue
-
-        observations.append(
-            Observation(day, rate, format_rate(rate))
-        )
-
-    return RateHistory(
-        code="BOE",
-        observations=validate_observations("BOE", observations),
-        source=SOURCE_URLS["BOE"],
-    )
+        observations.append(Observation(day, rate, format_rate(rate)))
+    return RateHistory("BOE", validate_observations("BOE", observations), SOURCE_URLS["BOE"])
 
 
-# ============================================================
-# BANK OF JAPAN
-# ============================================================
-
-BOJ_INDEX_URL = (
-    "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm"
+BOJ_INDEX_URL = "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm"
+BOJ_STATEMENT_RE = re.compile(r"""href=["']([^"']*?k(\d{6})a\.(?:pdf|html?))["']""", re.I)
+BOJ_SUBPAGE_RE = re.compile(
+    r"""href=["']([^"']*?(?:state|mpr|mpmdeci)[^"']*?(20\d{2})[^"']*?\.html?)["']""",
+    re.I,
 )
 
 
 def extract_pdf_text(pdf_content: bytes) -> str:
-
     reader = PdfReader(io.BytesIO(pdf_content))
-
-    return "\n".join(
-        page.extract_text() or ""
-        for page in reader.pages
-    )
-
-
-BOJ_STATEMENT_RE = re.compile(
-    r"""href=["']([^"']*?k(\d{6})a\.(?:pdf|html?))["']""",
-    re.IGNORECASE,
-)
-
-BOJ_SUBPAGE_RE = re.compile(
-    r"""href=["']([^"']*?(?:state|mpr|mpmdeci)[^"']*?(20\d{2})[^"']*?\.html?)["']""",
-    re.IGNORECASE,
-)
+    return "\n".join(page.extract_text() or "" for page in reader.pages)
 
 
 def boj_statements_from_html(html: str, base_url: str) -> dict[date, str]:
     found: dict[date, str] = {}
-
     for match in BOJ_STATEMENT_RE.finditer(html):
         href, raw_date = match.groups()
-
         try:
             day = datetime.strptime(raw_date, "%y%m%d").date()
         except ValueError:
             continue
-
         url = urljoin(base_url, href)
-
         if day not in found or not url.lower().endswith(".pdf"):
             found[day] = url
-
     return found
 
 
 def boj_subpages(html: str, base_url: str) -> list[str]:
     pages: dict[str, int] = {}
-
     for match in BOJ_SUBPAGE_RE.finditer(html):
         href, year = match.groups()
-
-        if re.search(r"k\d{6}a\.", href, re.IGNORECASE):
+        if re.search(r"k\d{6}a\.", href, re.I):
             continue
-
         url = urljoin(base_url, href)
-
         if url != base_url:
             pages[url] = int(year)
-
-    ordered = sorted(pages, key=lambda item: pages[item], reverse=True)
-
-    return ordered[:6]
+    return sorted(pages, key=lambda item: pages[item], reverse=True)[:6]
 
 
 def boj_statement_text(url: str) -> str:
-
     if url.lower().endswith(".pdf"):
         return extract_pdf_text(get_bytes(url))
-
-    soup = BeautifulSoup(get_text(url), "html.parser")
-
-    return soup.get_text(" ")
-
-
-def describe_boj_page(html: str) -> str:
-    soup = BeautifulSoup(html, "html.parser")
-
-    title = soup.title.get_text(strip=True) if soup.title else "(sans titre)"
-
-    hrefs = [link["href"] for link in soup.find_all("a", href=True)]
-
-    sample = [
-        href
-        for href in hrefs
-        if "mpmdeci" in href.lower() or href.lower().endswith(".pdf")
-    ][:8]
-
-    return (
-        "BoJ : aucun communiqué reconnu. "
-        f"Titre de la page : {title!r} ; {len(html)} caractères ; "
-        f"{len(hrefs)} liens ; exemples : {sample}"
-    )
+    return BeautifulSoup(get_text(url), "html.parser").get_text(" ")
 
 
 def fetch_boj() -> RateHistory:
-
     html = get_text(BOJ_INDEX_URL)
-
     statements = boj_statements_from_html(html, BOJ_INDEX_URL)
-
     if len(statements) < 6:
         for page_url in boj_subpages(html, BOJ_INDEX_URL):
             try:
                 page_html = get_text(page_url)
             except Exception as exc:
-                print(
-                    f"BoJ : page ignorée ({page_url}) : {exc}",
-                    file=sys.stderr,
-                )
+                print(f"BoJ : page ignorée ({page_url}) : {exc}", file=sys.stderr)
                 continue
-
-            for day, url in boj_statements_from_html(
-                page_html, page_url
-            ).items():
+            for day, url in boj_statements_from_html(page_html, page_url).items():
                 statements.setdefault(day, url)
-
     if not statements:
-        raise RateUpdateError(describe_boj_page(html))
+        raise RateUpdateError("BoJ : aucun communiqué reconnu.")
 
     observations = []
-
     for decision_date in sorted(statements, reverse=True)[:24]:
-
         url = statements[decision_date]
-
         try:
-            text = boj_statement_text(url)
-
+            text = re.sub(r"\s+", " ", boj_statement_text(url))
         except Exception as exc:
-            print(
-                f"BoJ : communiqué ignoré ({url}) : {exc}",
-                file=sys.stderr,
-            )
+            print(f"BoJ : communiqué ignoré ({url}) : {exc}", file=sys.stderr)
             continue
-
-        normalized = re.sub(r"\s+", " ", text)
-
-        patterns = (
-            r"uncollateralized overnight call rate"
-            r".{0,180}?around\s+([0-9]+(?:\.[0-9]+)?)\s+percent",
-
-            r"uncollateralized overnight call rate"
-            r".{0,180}?([0-9]+(?:\.[0-9]+)?)\s+percent",
-        )
-
         rate = None
-
-        for pattern in patterns:
-            match = re.search(
-                pattern,
-                normalized,
-                flags=re.IGNORECASE,
-            )
-
+        for pattern in (
+            r"uncollateralized overnight call rate.{0,180}?around\s+([0-9]+(?:\.[0-9]+)?)\s+percent",
+            r"uncollateralized overnight call rate.{0,180}?([0-9]+(?:\.[0-9]+)?)\s+percent",
+        ):
+            match = re.search(pattern, text, flags=re.I)
             if match:
                 rate = parse_number(match.group(1))
                 break
+        if rate is not None:
+            observations.append(Observation(decision_date, rate, format_rate(rate)))
+    return RateHistory("BOJ", validate_observations("BOJ", observations, max_age_days=120), BOJ_INDEX_URL)
 
-        if rate is None:
-            continue
-
-        observations.append(
-            Observation(
-                decision_date,
-                rate,
-                format_rate(rate),
-            )
-        )
-
-    return RateHistory(
-        code="BOJ",
-        observations=validate_observations(
-            "BOJ", observations, max_age_days=120
-        ),
-        source=BOJ_INDEX_URL,
-    )
-
-
-# ============================================================
-# BANK OF CANADA
-# ============================================================
 
 def fetch_boc() -> RateHistory:
-
-    url = (
-        "https://www.bankofcanada.ca/valet/observations/"
-        "V39079/json?start_date=2000-01-01"
-    )
-
-    response = SESSION.get(url, timeout=TIMEOUT)
-    response.raise_for_status()
-
-    payload = response.json()
-
+    url = "https://www.bankofcanada.ca/valet/observations/V39079/json?start_date=2000-01-01"
+    payload = SESSION.get(url, timeout=TIMEOUT).json()
     observations = []
-
     for item in payload.get("observations", []):
-
         raw_date = item.get("d")
-        value_object = item.get("V39079", {})
-
-        raw_rate = value_object.get("v")
-
+        raw_rate = item.get("V39079", {}).get("v")
         if not raw_date or raw_rate is None:
             continue
-
         day = parse_date(raw_date, ("%Y-%m-%d",))
         rate = parse_number(raw_rate)
-
-        observations.append(
-            Observation(day, rate, format_rate(rate))
-        )
-
-    return RateHistory(
-        code="BOC",
-        observations=validate_observations("BOC", observations),
-        source=SOURCE_URLS["BOC"],
-    )
+        observations.append(Observation(day, rate, format_rate(rate)))
+    return RateHistory("BOC", validate_observations("BOC", observations), SOURCE_URLS["BOC"])
 
 
-# ============================================================
-# RÉCUPÉRATION GLOBALE
-# ============================================================
-
-FETCHERS = {
+FETCHERS: dict[str, Callable[[], RateHistory]] = {
     "FED": fetch_fed,
     "BCE": fetch_ecb,
     "BOE": fetch_boe,
@@ -647,145 +424,142 @@ FETCHERS = {
 }
 
 
-def selected_codes() -> tuple[str, ...]:
-    raw = os.environ.get("ONLY_CODES", "").strip()
+# ============================================================
+# OBLIGATIONS 10 ANS (ECB SDW / FRED)
+# ============================================================
 
-    if not raw:
-        return REQUIRED_CODES
-
-    codes = tuple(
-        item.strip().upper()
-        for item in raw.replace(";", ",").split(",")
-        if item.strip()
+def _fetch_ecb_bond_yield(code: str, series_key: str, source_url: str) -> RateHistory:
+    url = (
+        "https://data-api.ecb.europa.eu/service/data/"
+        f"IRS/{series_key}?format=csvdata&startPeriod=2024-01-01"
     )
+    reader = csv.DictReader(io.StringIO(get_text(url)))
+    observations = []
+    for row in reader:
+        raw_date = row.get("TIME_PERIOD")
+        raw_val = row.get("OBS_VALUE")
+        if not raw_date or not raw_val:
+            continue
+        try:
+            day = parse_date(raw_date, ("%Y-%m-%d",))
+            val = parse_number(raw_val)
+        except (ValueError, RateUpdateError):
+            continue
+        observations.append(Observation(day, val, format_rate(val)))
+    return RateHistory(code, validate_observations(code, observations, max_age_days=30), source_url)
 
-    unknown = [code for code in codes if code not in REQUIRED_CODES]
 
-    if unknown:
-        raise RateUpdateError(
-            f"ONLY_CODES contient des codes inconnus : {unknown}"
-        )
+def _fetch_fred_csv(code: str, series_id: str, source_url: str) -> RateHistory:
+    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}"
+    reader = csv.reader(io.StringIO(get_text(url)))
+    next(reader, None)
+    observations = []
+    for row in reader:
+        if len(row) < 2 or row[1] in ("", "."):
+            continue
+        try:
+            day = parse_date(row[0].strip(), ("%Y-%m-%d",))
+            val = parse_number(row[1].strip())
+        except (ValueError, RateUpdateError):
+            continue
+        observations.append(Observation(day, val, format_rate(val)))
+    return RateHistory(code, validate_observations(code, observations, max_age_days=30), source_url)
 
-    return tuple(code for code in REQUIRED_CODES if code in codes)
 
+BOND_FETCHERS: dict[str, Callable[[], RateHistory]] = {
+    "OAT10Y": lambda: _fetch_ecb_bond_yield(
+        "OAT10Y", "M.FR.L.L40.CI.0000.EUR.N.Z", BOND_DEFAULTS["OAT10Y"]["source"]
+    ),
+    "BUND10Y": lambda: _fetch_ecb_bond_yield(
+        "BUND10Y", "M.DE.L.L40.CI.0000.EUR.N.Z", BOND_DEFAULTS["BUND10Y"]["source"]
+    ),
+    "UST10Y": lambda: _fetch_fred_csv("UST10Y", "DGS10", BOND_DEFAULTS["UST10Y"]["source"]),
+    "GILT10Y": lambda: _fetch_fred_csv("GILT10Y", "IRLTLT01GBM156N", BOND_DEFAULTS["GILT10Y"]["source"]),
+    "JGB10Y": lambda: _fetch_fred_csv("JGB10Y", "IRLTLT01JPM156N", BOND_DEFAULTS["JGB10Y"]["source"]),
+    "CNGB10Y": lambda: _fetch_fred_csv("CNGB10Y", "IRLTLT01CNM156N", BOND_DEFAULTS["CNGB10Y"]["source"]),
+}
+
+
+# ============================================================
+# SÉLECTION & RÉCUPÉRATION
+# ============================================================
 
 STRICT = os.environ.get("STRICT", "").strip() == "1"
 
 
-def fetch_all_rates(
-    codes: tuple[str, ...] = REQUIRED_CODES,
+def selected_codes() -> tuple[str, ...]:
+    raw = os.environ.get("ONLY_CODES", "").strip()
+    if not raw:
+        return REQUIRED_CODES
+    codes = tuple(c.strip().upper() for c in raw.replace(";", ",").split(",") if c.strip())
+    unknown = [c for c in codes if c not in REQUIRED_CODES]
+    if unknown:
+        raise RateUpdateError(f"ONLY_CODES contient des codes inconnus : {unknown}")
+    return tuple(c for c in REQUIRED_CODES if c in codes)
+
+
+def fetch_histories(
+    codes: tuple[str, ...],
+    fetchers: dict[str, Callable[[], RateHistory]],
+    label: str,
 ) -> tuple[dict[str, RateHistory], dict[str, str]]:
-    histories = {}
-    failures = {}
-
+    histories: dict[str, RateHistory] = {}
+    failures: dict[str, str] = {}
     for code in codes:
-
-        print(f"Récupération du taux {code}...", flush=True)
-
+        print(f"Récupération {label} {code}...", flush=True)
         try:
-            history = FETCHERS[code]()
-
-            if history.code != code:
-                raise RateUpdateError(
-                    f"Code incorrect pour {code}."
-                )
-
+            history = fetchers[code]()
             last_change(history.observations)
-
             histories[code] = history
-
             latest = history.observations[-1]
-
-            print(
-                f"  {code} : {latest.label} "
-                f"(date source : {latest.observation_date})",
-                flush=True,
-            )
-
+            print(f"  {code} : {latest.label} ({latest.observation_date})", flush=True)
         except Exception as exc:
-            message = f"Échec de récupération pour {code} : {exc}"
-
+            msg = f"Échec de récupération pour {code} : {exc}"
             if STRICT:
-                raise RateUpdateError(message) from exc
-
-            failures[code] = message
-            print(message, file=sys.stderr, flush=True)
-
-    if not histories:
-        raise RateUpdateError(
-            "Aucune banque centrale n'a pu être récupérée."
-        )
-
+                raise RateUpdateError(msg) from exc
+            failures[code] = msg
+            print(msg, file=sys.stderr, flush=True)
     return histories, failures
 
 
-# ============================================================
-# CONSTRUCTION DU JSON
-# ============================================================
-
-def merge_with_existing(
-    new_rates: list[dict],
-    required_existing: tuple[str, ...] = (),
+def merge_items(
+    output_path: Path,
+    root_key: str,
+    required_codes: tuple[str, ...],
+    new_items: list[dict],
 ) -> list[dict]:
-    if not OUTPUT_PATH.exists():
-        raise RateUpdateError(
-            "JSON existant introuvable : impossible de conserver "
-            "les anciennes valeurs. Lance une mise à jour complète."
-        )
+    existing_by_code: dict[str, dict] = {}
+    if output_path.exists():
+        existing = json.loads(output_path.read_text(encoding="utf-8"))
+        for item in existing.get(root_key, []):
+            code = item.get("code")
+            if code:
+                cleaned = dict(item)
+                cleaned.pop("decisionUrl", None)
+                existing_by_code[code] = cleaned
 
-    existing = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
+    for item in new_items:
+        code = item["code"]
+        prev = existing_by_code.get(code, {})
+        cleaned = dict(item)
+        cleaned.pop("decisionUrl", None)
+        if not cleaned.get("source"):
+            fallback = prev.get("source") or prev.get("decisionUrl") or prev.get("url") or ""
+            if isinstance(fallback, str) and fallback.startswith(("https://", "http://")):
+                cleaned["source"] = fallback
+        existing_by_code[code] = cleaned
 
-    by_code = {
-        item.get("code"): item
-        for item in existing.get("rates", [])
-    }
-
-    missing = [code for code in required_existing if code not in by_code]
-
-    if missing:
-        raise RateUpdateError(
-            "Aucune ancienne valeur disponible pour : "
-            + ", ".join(missing)
-        )
-
-    for item in new_rates:
-        existing_item = by_code.get(item["code"], {})
-        if not item.get("decisionUrl"):
-            fallback_url = (
-                existing_item.get("decisionUrl")
-                or existing_item.get("url")
-                or existing_item.get("source")
-                or ""
-            )
-            if isinstance(fallback_url, str) and fallback_url.startswith(
-                ("https://", "http://")
-            ):
-                item["decisionUrl"] = fallback_url
-        by_code[item["code"]] = item
-
-    return [by_code[code] for code in REQUIRED_CODES if code in by_code]
+    merged = [existing_by_code[code] for code in required_codes if code in existing_by_code]
+    if not merged:
+        raise RateUpdateError(f"Aucune donnée disponible pour {root_key}.")
+    return merged
 
 
-def build_json(
-    histories: dict[str, RateHistory],
-    codes: tuple[str, ...] = REQUIRED_CODES,
-    failures: dict[str, str] | None = None,
-) -> dict:
-
+def build_central_bank_json(histories: dict[str, RateHistory]) -> dict:
     rates = []
-
-    for code in codes:
-
-        if code not in histories:
-            continue
-
-        history = histories[code]
-        observations = history.observations
-
-        latest = observations[-1]
-
-        change, change_date = last_change(observations)
-
+    for code, history in histories.items():
+        latest = history.observations[-1]
+        change, change_date = last_change(history.observations)
         rates.append({
             "code": code,
             "bankName": DEFAULTS[code]["bankName"],
@@ -794,88 +568,62 @@ def build_json(
             "lastChangePctPoints": change,
             "lastDecisionDate": format_date_fr(change_date),
             "source": history.source,
-            "decisionUrl": history.source,
         })
-
-    if {item["code"] for item in rates} != set(REQUIRED_CODES):
-        rates = merge_with_existing(rates, tuple(failures or ()))
-
-    return {
-        "updatedAt": datetime.now(timezone.utc).date().isoformat(),
-        "rates": rates,
-    }
+    merged = merge_items(OUTPUT_PATH, "rates", REQUIRED_CODES, rates)
+    return {"updatedAt": datetime.now(timezone.utc).date().isoformat(), "rates": merged}
 
 
-# ============================================================
-# ÉCRITURE SÉCURISÉE
-# ============================================================
+def build_bonds_json(histories: dict[str, RateHistory]) -> dict:
+    bonds = []
+    for code, history in histories.items():
+        latest = history.observations[-1]
+        change, obs_date = last_change(history.observations)
+        defaults = BOND_DEFAULTS[code]
+        bonds.append({
+            "code": code,
+            "name": defaults["name"],
+            "zone": defaults["zone"],
+            "rateLabel": latest.label,
+            "lastChangePctPoints": change,
+            "lastObservationDate": format_date_fr(obs_date),
+            "source": history.source,
+        })
+    merged = merge_items(BONDS_OUTPUT_PATH, "bonds", REQUIRED_BOND_CODES, bonds)
+    return {"updatedAt": datetime.now(timezone.utc).date().isoformat(), "bonds": merged}
 
-def write_json(payload: dict) -> None:
 
-    OUTPUT_PATH.parent.mkdir(
-        parents=True,
-        exist_ok=True,
-    )
-
-    temporary_path = OUTPUT_PATH.with_suffix(".json.tmp")
-
-    serialized = json.dumps(
-        payload,
-        ensure_ascii=False,
-        indent=2,
-        allow_nan=False,
-    )
-
+def write_json_atomic(path: Path, payload: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = path.with_suffix(".json.tmp")
+    serialized = json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False)
     json.loads(serialized)
+    tmp_path.write_text(serialized + "\n", encoding="utf-8")
+    tmp_path.replace(path)
 
-    temporary_path.write_text(
-        serialized + "\n",
-        encoding="utf-8",
-    )
-
-    temporary_path.replace(OUTPUT_PATH)
-
-
-# ============================================================
-# MAIN
-# ============================================================
 
 def main() -> int:
-
     try:
         codes = selected_codes()
+        cb_histories, cb_failures = fetch_histories(codes, FETCHERS, "banque centrale")
+        if not cb_histories and not OUTPUT_PATH.exists():
+            raise RateUpdateError("Aucune banque centrale récupérée et aucun JSON existant.")
+        cb_payload = build_central_bank_json(cb_histories)
+        write_json_atomic(OUTPUT_PATH, cb_payload)
 
-        if codes != REQUIRED_CODES:
-            print(f"MODE TEST : mise à jour de {', '.join(codes)} uniquement.")
+        bond_histories, bond_failures = fetch_histories(
+            REQUIRED_BOND_CODES, BOND_FETCHERS, "obligation"
+        )
+        if not bond_histories and not BONDS_OUTPUT_PATH.exists():
+            raise RateUpdateError("Aucune obligation récupérée et aucun JSON existant.")
+        bond_payload = build_bonds_json(bond_histories)
+        write_json_atomic(BONDS_OUTPUT_PATH, bond_payload)
 
-        histories, failures = fetch_all_rates(codes)
-
-        payload = build_json(histories, codes, failures)
-
-        write_json(payload)
-
-        print()
-        print("Mise à jour terminée.")
-        print(f"Fichier : {OUTPUT_PATH}")
-
-        if failures:
-            print()
-            print(
-                "ATTENTION : anciennes valeurs conservées pour : "
-                + ", ".join(failures)
-            )
-
-            for message in failures.values():
-                print(f"::warning::{message}")
-
+        print(f"Mise à jour terminée : {OUTPUT_PATH} et {BONDS_OUTPUT_PATH}")
+        for code, msg in {**cb_failures, **bond_failures}.items():
+            print(f"::warning::{code}: {msg}")
         return 0
-
     except Exception as exc:
-
-        print()
-        print("ERREUR : aucune mise à jour du JSON effectuée.")
-        print(str(exc), file=sys.stderr)
-
+        print(f"ERREUR : {exc}", file=sys.stderr)
         return 1
 
 
