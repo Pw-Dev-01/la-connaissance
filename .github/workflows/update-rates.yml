@@ -1,4 +1,4 @@
-name: Update central bank rates
+name: Update rates
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       only_codes:
-        description: "Test : banques à mettre à jour (ex. FED). Vide = toutes."
+        description: "Test : codes à mettre à jour (ex. FED ou UST10Y,OAT10Y). Vide = tout."
         required: false
         default: ""
 
@@ -15,7 +15,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: update-central-bank-rates
+  group: update-rates
   cancel-in-progress: false
 
 jobs:
@@ -37,12 +37,12 @@ jobs:
       - name: Refresh rates JSON
         env:
           ONLY_CODES: ${{ github.event.inputs.only_codes }}
-        run: python scripts/update_central_bank_rates.py
+        run: python scripts/rates.py
 
       - name: Commit if changed
         id: commit
         run: |
-          git add api/central-bank-rates.json
+          git add api/central-bank-rates.json api/bond-rates.json
           if git diff --cached --quiet; then
             echo "Aucun changement de taux."
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -50,7 +50,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore(api): update central bank rates"
+          git commit -m "chore(api): update rates"
           git pull --rebase origin main
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
