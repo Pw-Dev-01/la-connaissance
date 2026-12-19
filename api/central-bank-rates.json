@@ -8,7 +8,8 @@
       "rateLabel": "4.25%",
       "lastChangePctPoints": 0.25,
       "lastDecisionDate": "10/12/2026",
-      "source": "https://www.newyorkfed.org/markets/reference-rates/effr"
+      "source": "https://www.newyorkfed.org/markets/reference-rates/effr",
+      "decisionUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
     {
       "code": "BCE",
@@ -17,7 +18,8 @@
       "rateLabel": "2.75%",
       "lastChangePctPoints": 0.25,
       "lastDecisionDate": "23/12/2026",
-      "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+      "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "decisionUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
     },
     {
       "code": "BOE",
@@ -26,7 +28,8 @@
       "rateLabel": "4.00%",
       "lastChangePctPoints": 0.25,
       "lastDecisionDate": "05/11/2026",
-      "source": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDBEDR"
+      "source": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDBEDR",
+      "decisionUrl": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDBEDR"
     },
     {
       "code": "BOJ",
@@ -35,7 +38,8 @@
       "rateLabel": "1.50%",
       "lastChangePctPoints": 0.25,
       "lastDecisionDate": "18/12/2026",
-      "source": "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm"
+      "source": "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm",
+      "decisionUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm"
     },
     {
       "code": "BOC",
@@ -44,8 +48,8 @@
       "rateLabel": "2.75%",
       "lastChangePctPoints": 0.25,
       "lastDecisionDate": "10/12/2026",
-      "source": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      "source": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+      "decisionUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
     }
-
   ]
 }
