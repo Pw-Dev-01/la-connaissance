@@ -3575,4 +3575,252 @@
     }
   ]
 },
+
+ 
+{
+  id: 'biologie-forets-primaires',
+  title: 'Forêts Primaires : La monumentale biodiversité',
+  note: 'Six chapitres pour reconnaître une forêt primaire, inventorier sa faune du sol à la canopée, suivre le devenir d’une graine et d’un tronc mort, puis comprendre la fragmentation et la restauration. Les exemples de calcul sont fictifs lorsqu’ils ne reprennent pas explicitement les données d’une publication.',
+  chapters: [
+    {
+      id: 'biologie-reconnaitre-une-foret-primaire',
+      title: 'Reconnaître une forêt primaire : une histoire, pas un âge',
+      field: 'Écologie forestière · Régénération naturelle et critères de la FAO',
+      summary: 'Distinguer l’âge d’un arbre, l’origine d’un peuplement et la continuité des processus écologiques avant de qualifier une forêt de primaire.',
+      lesson: {
+        sections: [
+          'Pour l’Évaluation des ressources forestières mondiales, la FAO appelle primaire une forêt d’essences indigènes qui se régénère naturellement, où les signes d’activité humaine ne sont pas clairement visibles et où les processus écologiques ne sont pas perturbés de façon significative. Ces critères se lisent ensemble. Un vieux chêne renseigne sur la longévité de cet arbre ; il ne dit pas, à lui seul, comment le peuplement qui l’entoure s’est établi.',
+          'Une forêt primaire peut changer d’aspect sans perdre son caractère primaire. Lorsqu’un arbre tombe sous l’effet du vent, il ouvre une trouée dans la canopée. De jeunes arbres peuvent alors occuper un espace voisin de très vieux individus. La coexistence de générations différentes est compatible avec une dynamique naturelle : ce qui importe pour le diagnostic n’est pas que chaque arbre soit ancien, mais que le renouvellement du peuplement puisse s’expliquer par les processus propres à la forêt.',
+          'Le mot « primaire » ne signifie pas « jamais fréquentée ». La FAO précise que certaines pratiques traditionnelles de peuples autochtones ou de communautés locales sont compatibles avec le classement si les critères écologiques restent remplis. Inversement, l’absence de bâtiments ou de chemins visibles aujourd’hui ne suffit pas à établir le caractère primaire. Il faut examiner l’origine des arbres, les indices de perturbation et, lorsqu’elle est connue, l’histoire des usages.'
+        ],
+        example: {
+          statement: 'Deux parcelles portent la même essence indigène. Dans la première, une archive documente la plantation des arbres encore en place. Dans la seconde, de jeunes arbres poussent dans une trouée ouverte par le vent. Que peut-on conclure ?',
+          calculation: 'Appliquer séparément les critères : la plantation renseigne directement sur l’origine du premier peuplement ; la trouée renseigne seulement sur le mécanisme local de renouvellement du second.',
+          answer: 'Le premier peuplement ne répond pas au critère de régénération naturelle. La trouée est compatible avec une forêt primaire dans le second, mais elle ne suffit pas à établir ce classement.'
+        },
+        exercise: {
+          question: 'Une photographie montre une canopée fermée sans route apparente. Quelles informations manque-t-il pour conclure ?',
+          answer: 'Il manque notamment l’identité et l’origine des essences, le mode de régénération ainsi que des indices permettant d’évaluer les activités humaines et leurs effets sur les processus écologiques.'
+        },
+        exercises: [
+          {
+            question: 'Une essence indigène peut-elle être plantée ?',
+            answer: 'Oui. « Indigène » décrit son origine géographique ; « plantée » décrit la manière dont les arbres se sont établis.'
+          },
+          {
+            question: 'La présence de jeunes arbres exclut-elle le caractère primaire ?',
+            answer: 'Non. Une jeune génération peut résulter du renouvellement naturel au sein d’une forêt primaire.'
+          },
+          {
+            question: 'La présence historique d’une communauté humaine suffit-elle à exclure le classement ?',
+            answer: 'Non. Il faut examiner les pratiques et leurs effets au regard des critères, plutôt que déduire l’état écologique de la seule présence humaine.'
+          }
+        ],
+        sources: [
+          { title: 'FAO — Global Forest Resources Assessment 2025: Terms and Definitions, rubrique Primary forest', url: 'https://openknowledge.fao.org/handle/20.500.14283/cc4691en' }
+        ]
+      }
+    },
+    {
+      id: 'biologie-du-sol-a-la-canopee',
+      title: 'Du sol à la canopée : comment compter une diversité en grande partie invisible ?',
+      field: 'Écologie des communautés · Arthropodes et échantillonnage au Panama',
+      summary: 'Comprendre ce que mesure un inventaire, pourquoi plusieurs méthodes sont nécessaires et comment distinguer les espèces observées de la richesse estimée.',
+      lesson: {
+        sections: [
+          'Observer une forêt depuis un sentier donne accès à une fraction seulement de sa faune. Une collecte dans la litière, la couche de feuilles et de débris au sol, n’échantillonne pas directement les arthropodes qui vivent dans les couronnes des arbres. À San Lorenzo, au Panama, Yves Basset et ses collègues ont combiné des protocoles allant du sol à la canopée. Le choix des lieux de collecte faisait donc partie de la mesure : mieux couvrir la hauteur de la forêt permettait de rechercher des espèces qu’un inventaire limité au sol aurait pu manquer.',
+          'Les chercheurs ont recueilli 6 144 espèces d’arthropodes sur une surface échantillonnée cumulée de 0,48 hectare. Ce chiffre désigne des espèces distinctes, pas des individus. Pour la réserve de 6 000 hectares, ils ont ensuite comparé plusieurs modèles et proposé une estimation d’environ 25 000 espèces. Le premier nombre vient des collectes ; le second tient compte des espèces non observées. Il ne s’agit donc pas de 25 000 identifications effectuées une à une.',
+          'Pourquoi ne pas multiplier simplement le nombre observé par le rapport des surfaces ? Parce qu’une nouvelle parcelle réunit à la fois des espèces déjà rencontrées et des espèces nouvelles pour l’inventaire. Une multiplication directe compterait les premières plusieurs fois. La distinction vaut aussi pour le suivi : si une seconde campagne ajoute des collectes en canopée, une liste plus longue peut traduire une meilleure détection plutôt qu’un enrichissement réel de la forêt.'
+        ],
+        example: {
+          statement: 'Dans un inventaire fictif, 48 espèces sont trouvées dans la litière et 35 dans la canopée. Parmi elles, 12 figurent dans les deux listes. Quelle est la richesse observée totale ?',
+          calculation: '48 + 35 − 12 = 71. Les 12 espèces communes doivent être comptées une seule fois.',
+          answer: 'L’inventaire a détecté 71 espèces distinctes. Ce total ne comprend pas les espèces éventuellement présentes mais non détectées.'
+        },
+        exercise: {
+          question: 'À San Lorenzo, pourquoi serait-il inexact d’écrire que les chercheurs ont collecté environ 25 000 espèces ?',
+          answer: 'Les collectes ont livré 6 144 espèces. Environ 25 000 est l’estimation obtenue pour la réserve entière, à une autre échelle spatiale.'
+        },
+        exercises: [
+          {
+            question: 'Cent individus appartenant à quatre espèces donnent quelle richesse observée ?',
+            answer: 'Quatre espèces. Le nombre d’individus observés est de cent.'
+          },
+          {
+            question: 'Une espèce absente d’un relevé de litière est-elle nécessairement absente de la forêt ?',
+            answer: 'Non. Elle a pu échapper à la collecte ou être présente dans une autre partie de la forêt.'
+          },
+          {
+            question: 'Que faudrait-il conserver d’une campagne à l’autre pour comparer les relevés ?',
+            answer: 'Des méthodes, des strates et un effort de collecte comparables. Les différences qui subsistent doivent être documentées avant d’interpréter une variation du nombre d’espèces.'
+          }
+        ],
+        sources: [
+          { title: 'Basset et al. — Arthropod Diversity in a Tropical Forest, Science, 2012', url: 'https://pubmed.ncbi.nlm.nih.gov/23239740/' },
+          { title: 'Smithsonian Institution — Publication de Basset et al., texte intégral', url: 'https://repository.si.edu/bitstreams/a96d6093-4aee-4b55-a6fc-667fb8d31038/download' }
+        ]
+      }
+    },
+    {
+      id: 'biologie-dispersion-des-graines',
+      title: 'Du fruit au jeune arbre : les animaux qui dispersent les graines',
+      field: 'Écologie des interactions · Frugivores et régénération en forêt atlantique brésilienne',
+      summary: 'Suivre une graine au-delà de l’arbre parent et comprendre pourquoi deux animaux qui mangent des fruits ne rendent pas nécessairement le même service.',
+      lesson: {
+        sections: [
+          'Manger un fruit, disperser sa graine et permettre l’établissement d’un jeune arbre sont trois événements distincts. Un animal peut consommer la pulpe sans déplacer la graine. Il peut aussi avaler la graine, la transporter et la déposer intacte. Même dans ce dernier cas, il reste à savoir si elle germe et si la plantule survit. Pour décrire la régénération, il faut donc préciser à quel stade commencent et s’arrêtent les observations.',
+          'Dans des fragments de la forêt atlantique brésilienne, Óscar Chaves et ses collègues ont étudié la dispersion par des singes hurleurs bruns. Les graines retrouvées dans leurs déjections appartenaient à 98 espèces végétales. Ce résultat documente la variété des plantes transportées par ces animaux. Il ne signifie pas que 98 espèces se sont établies dans chacun des fragments : retrouver les graines atteste le transport, pas le succès ultérieur de chaque espèce.',
+          'La taille des graines peut aussi déterminer quels animaux sont capables de les avaler. Mauro Galetti et ses collègues ont comparé 22 populations d’un palmier de la forêt atlantique. Dans les forêts privées depuis plusieurs décennies de grands oiseaux frugivores capables d’avaler de grosses graines, les graines du palmier étaient plus petites que dans les forêts de comparaison. L’intérêt de cette étude est précis : la perte de certains disperseurs est associée à une modification mesurable chez leur partenaire végétal, même là où le palmier est toujours présent.'
+        ],
+        example: {
+          statement: 'Dans un suivi fictif, 100 graines sont déposées intactes. Parmi elles, 60 germent et 15 plantules sont encore vivantes à la fin du suivi. Quelle proportion a franchi chacune des étapes ?',
+          calculation: 'Germination : 60 / 100 = 60 %. Survie parmi les graines germées : 15 / 60 = 25 %. Survie rapportée aux graines déposées : 15 / 100 = 15 %.',
+          answer: 'Une graine déposée sur six environ a donné une plantule encore vivante à la fin du suivi. Les taux de 25 % et de 15 % sont tous deux exacts, mais leurs dénominateurs répondent à deux questions différentes.'
+        },
+        exercise: {
+          question: 'Une équipe photographie un oiseau qui mange un fruit. Quelle observation supplémentaire démontrerait une dispersion plutôt qu’une simple consommation ?',
+          answer: 'Il faudrait établir que l’oiseau transporte la graine et la dépose ailleurs sans la détruire. La germination serait une étape supplémentaire à vérifier séparément.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi le retour de petits oiseaux frugivores ne prouve-t-il pas que toutes les grosses graines sont de nouveau dispersées ?',
+            answer: 'Les oiseaux présents ne sont pas nécessairement capables d’avaler ou de transporter les graines de même taille que les disperseurs disparus.'
+          },
+          {
+            question: 'Que mesurent les 98 espèces rapportées chez les singes hurleurs ?',
+            answer: 'La diversité des espèces végétales dont les graines ont été retrouvées dans les déjections au cours de l’étude.'
+          },
+          {
+            question: 'Pourquoi suivre les graines déposées plutôt que compter seulement les arbres adultes ?',
+            answer: 'Les arbres adultes renseignent sur les générations déjà établies. Suivre les graines permet d’examiner une étape du renouvellement en cours.'
+          }
+        ],
+        sources: [
+          { title: 'Chaves, Bicca-Marques et Chapman — Quantity and quality of seed dispersal by a large arboreal frugivore in small and large Atlantic forest fragments, PLOS ONE, 2018', url: 'https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0193660' },
+          { title: 'Galetti et al. — Functional extinction of birds drives rapid evolutionary changes in seed size, Science, 2013', url: 'https://pubmed.ncbi.nlm.nih.gov/23723235/' }
+        ]
+      }
+    },
+    {
+      id: 'biologie-bois-mort-et-decomposition',
+      title: 'Après la chute d’un arbre : le bois mort, les décomposeurs et le carbone',
+      field: 'Écologie fonctionnelle · Décomposition du bois dans plusieurs biomes forestiers',
+      summary: 'Comprendre ce que devient la matière d’un tronc et comment une expérience de terrain peut isoler une partie du rôle des insectes.',
+      lesson: {
+        sections: [
+          'La mort d’un arbre n’entraîne pas la disparition immédiate du carbone de son tronc. Tant que le bois subsiste, il en conserve une partie. Au cours de la décomposition, des champignons et d’autres organismes transforment la matière ; des insectes contribuent également à sa dégradation. Une partie du carbone rejoint l’atmosphère, une autre passe notamment dans le sol. Mesurer la masse perdue par un morceau de bois ne revient donc pas à mesurer directement une émission de dioxyde de carbone.',
+          'Pour étudier la contribution des insectes, Sebastian Seibold et ses collègues ont installé du bois sur 55 sites forestiers répartis sur six continents. Une partie du bois était protégée par un grillage limitant l’accès des insectes. Le bois protégé pouvait néanmoins continuer à se décomposer, notamment sous l’action des champignons. Comparer les traitements permettait ainsi d’estimer l’effet de l’accès des insectes, plutôt que d’attribuer à ceux-ci toute disparition de matière.',
+          'Les résultats montrent pourquoi la vitesse de décomposition ne se résume pas à une durée universelle. Dans cette expérience, des précipitations plus abondantes étaient associées à une décomposition plus rapide en conditions chaudes, mais la relation s’inversait en conditions froides. La température et les précipitations doivent donc être interprétées ensemble. Cette expérience porte sur plusieurs types de forêts : elle éclaire un mécanisme pertinent pour les forêts primaires, sans constituer à elle seule un critère pour les identifier.'
+        ],
+        example: {
+          statement: 'Dans une expérience fictive, deux lots comparables commencent chacun à 1 000 g de masse sèche. À la même date, le lot accessible aux insectes pèse 700 g et le lot protégé 820 g.',
+          calculation: 'Perte du lot accessible : 300 g, soit 30 % de sa masse initiale. Perte du lot protégé : 180 g, soit 18 %. Écart entre les pertes : 120 g, soit 12 points de pourcentage de la masse initiale.',
+          answer: 'Le lot accessible a perdu davantage de masse. L’écart entre traitements n’est ni une mesure directe de la masse mangée par les insectes ni une mesure de CO₂ émis.'
+        },
+        exercise: {
+          question: 'Pourquoi comparer les masses sèches plutôt que les masses de bois juste après une averse ?',
+          answer: 'La masse humide inclut une quantité variable d’eau. Comparer les masses sèches évite de confondre une variation d’humidité avec une perte de matière du bois.'
+        },
+        exercises: [
+          {
+            question: 'Le bois protégé des insectes doit-il conserver toute sa masse ?',
+            answer: 'Non. La protection n’empêche pas tous les autres agents de décomposition d’agir.'
+          },
+          {
+            question: 'Quelle différence y a-t-il entre un stock et un flux de carbone ?',
+            answer: 'Le stock est la quantité présente à un instant donné ; le flux est une quantité transférée par unité de temps.'
+          },
+          {
+            question: 'Peut-on déduire de cette expérience qu’une hausse des précipitations accélère toujours la décomposition ?',
+            answer: 'Non. Dans les sites étudiés, le sens de la relation dépendait des conditions de température.'
+          }
+        ],
+        sources: [
+          { title: 'Seibold et al. — The contribution of insects to global forest deadwood decomposition, Nature, 2021', url: 'https://www.nature.com/articles/s41586-021-03740-8' },
+          { title: 'Technical University of Munich — Présentation du dispositif expérimental et du devenir du carbone du bois mort', url: 'https://www.ls.tum.de/en/ls/public-relations/news/news-detail/article/the-importance-of-insects-in-the-decomposition-of-wood-deadwood-in-the-global-carbon-cycle/' }
+        ]
+      }
+    },
+    {
+      id: 'biologie-fragmentation-et-lisieres',
+      title: 'Quand la forêt se fragmente : ce qui change derrière la lisière',
+      field: 'Écologie du paysage · Fragments forestiers en Amazonie centrale',
+      summary: 'Distinguer la surface perdue, l’isolement et l’exposition aux lisières pour interpréter le devenir d’un massif découpé.',
+      lesson: {
+        sections: [
+          'Une carte peut indiquer combien d’hectares de forêt subsistent sans montrer quelle surface reste éloignée d’une lisière. Si un massif compact est remplacé par plusieurs petits blocs séparés, les arbres restants peuvent se trouver plus près d’un milieu ouvert, même à surface boisée totale identique. Il faut donc distinguer trois questions : quelle quantité de forêt reste-t-il, comment est-elle découpée et quel milieu sépare désormais les fragments ?',
+          'En Amazonie centrale, William Laurance et ses collègues ont synthétisé 32 années de recherches sur des fragments de 1 à 100 hectares. Les effets de lisière y ont modifié, entre autres, le microclimat et la mortalité des arbres. Leur intensité variait avec l’âge de la lisière, la proximité d’autres bords et la végétation voisine. Tracer autour de chaque fragment une bande d’épaisseur fixe peut être utile pour un exercice cartographique, mais ne définit pas une frontière biologique valable pour toutes les espèces.',
+          'Le milieu qui entoure un fragment est appelé la matrice paysagère. Dans le dispositif amazonien, certains pâturages ont été remplacés au fil du temps par une mosaïque de pâturages abandonnés et de repousses forestières. Cette repousse a atténué certains effets d’isolement ou de lisière, sans effacer tous les changements observés dans le renouvellement des arbres. Pour interpréter deux relevés espacés de plusieurs années, il faut donc regarder aussi ce qui s’est passé en dehors du périmètre étudié.'
+        ],
+        example: {
+          statement: 'Comparer un carré forestier de 1 000 m de côté à quatre carrés séparés de 500 m de côté. Tous les bords donnent sur un milieu ouvert.',
+          calculation: 'Grand carré : 1 000 × 1 000 = 1 000 000 m² et 4 × 1 000 = 4 000 m de bord. Quatre petits carrés : 4 × 500 × 500 = 1 000 000 m² et 4 × 4 × 500 = 8 000 m de bord.',
+          answer: 'Les deux configurations couvrent 100 hectares, mais la seconde présente 8 km de lisière au lieu de 4 km. La longueur de bord double ; cela ne signifie pas que la mortalité des arbres double.'
+        },
+        exercise: {
+          question: 'Deux fragments de même forme et de même surface sont entourés respectivement de pâturages ouverts et de repousses forestières. Pourquoi ne faut-il pas les considérer comme des répétitions identiques ?',
+          answer: 'Leur matrice diffère. Elle peut modifier les conditions au bord du fragment et les déplacements de la faune ; ces différences doivent être prises en compte dans la comparaison.'
+        },
+        exercises: [
+          {
+            question: 'Quelle mesure manque si une carte indique seulement le nombre total d’hectares boisés ?',
+            answer: 'Il manque notamment la disposition des surfaces : forme et nombre des fragments, distances entre eux et longueur des lisières.'
+          },
+          {
+            question: 'Pourquoi noter l’année de création d’une lisière ?',
+            answer: 'Parce que ses effets peuvent évoluer avec le temps, notamment lorsque la végétation en bordure ou dans la matrice change.'
+          },
+          {
+            question: 'Comment rechercher un effet de lisière sur la mortalité des arbres ?',
+            answer: 'Suivre sur la même période des arbres situés à différentes distances du bord, répéter les mesures dans plusieurs fragments et inclure des parcelles de référence en forêt continue.'
+          }
+        ],
+        sources: [
+          { title: 'Laurance et al. — The fate of Amazonian forest fragments: A 32-year investigation, Biological Conservation, 2011', url: 'https://repository.lsu.edu/agrnr_pubs/773/' }
+        ]
+      }
+    },
+    {
+      id: 'biologie-conservation-et-regeneration',
+      title: 'Protéger et restaurer : pourquoi le retour des arbres ne suffit pas',
+      field: 'Biologie de la conservation · Forêts primaires et succession secondaire sous les tropiques',
+      summary: 'Évaluer la récupération d’une forêt en distinguant le nombre d’espèces, leur identité et la référence choisie.',
+      lesson: {
+        sections: [
+          'Après l’abandon d’une parcelle agricole, une forêt secondaire peut se développer. Pour savoir ce qui se reconstitue, « les arbres sont revenus » est un constat trop vague. La richesse spécifique répond à la question « combien d’espèces ? » ; la composition répond à la question « lesquelles ? ». Une parcelle peut retrouver autant d’espèces d’arbres qu’une forêt de référence tout en restant dominée par d’autres espèces. Le choix de l’indicateur détermine donc ce que l’on peut appeler une récupération.',
+          'Danaë Rozendaal et ses collègues ont étudié le rétablissement des communautés d’arbres dans les forêts secondaires des tropiques américains. Après vingt ans, leurs analyses estimaient à environ 80 % la récupération de la richesse en espèces, contre environ 34 % pour la composition, par rapport aux forêts anciennes de référence. Ces deux pourcentages décrivent des indicateurs différents. Le second ne signifie pas que les chercheurs ont retrouvé exactement 34 espèces sur une liste de 100, et aucun des deux ne mesure directement la récupération des oiseaux ou des champignons.',
+          'À une échelle tropicale plus large, Luke Gibson et ses collègues ont analysé 138 études comparant des forêts primaires à des milieux forestiers perturbés. Ils ont constaté des valeurs de biodiversité généralement inférieures dans les forêts dégradées, avec des écarts variables selon les groupes biologiques, les régions et le type de perturbation. Les deux travaux éclairent ainsi des décisions complémentaires : protéger une forêt primaire maintient des communautés déjà présentes ; favoriser la régénération d’une parcelle dégradée permet de regagner de la biodiversité sans garantir la reconstitution de ces mêmes communautés.'
+        ],
+        example: {
+          statement: 'Deux inventaires fictifs, réalisés avec le même effort, comptent chacun 40 espèces d’arbres. Seules 10 espèces sont communes aux deux listes. Les peuplements sont-ils équivalents ?',
+          calculation: 'Les richesses observées sont égales. Les deux listes réunies contiennent 40 + 40 − 10 = 70 espèces distinctes. Leur similarité de Jaccard, ici définie comme le nombre d’espèces communes divisé par le nombre total d’espèces distinctes, vaut 10 / 70, soit environ 14,3 %.',
+          answer: 'Non. Le nombre d’espèces est identique, mais les listes diffèrent fortement. Ce calcul pédagogique compare des présences ; il ne tient pas compte de l’abondance de chaque espèce et ne reproduit pas l’indicateur de l’étude de Rozendaal.'
+        },
+        exercise: {
+          question: 'Un projet annonce une « restauration de la biodiversité à 80 % » sans autre précision. Quelles informations demander avant d’interpréter ce chiffre ?',
+          answer: 'Demander quel groupe biologique a été étudié, quel indicateur a été calculé, quelle forêt sert de référence, quelle durée s’est écoulée et comment les relevés ont été rendus comparables.'
+        },
+        exercises: [
+          {
+            question: 'Pourquoi identifier les jeunes arbres au lieu de compter seulement leurs tiges ?',
+            answer: 'Le comptage renseigne sur l’abondance des tiges. Leur identification permet de savoir quelles espèces participent au renouvellement.'
+          },
+          {
+            question: 'Les valeurs de 80 % et de 34 % sont-elles des seuils à atteindre partout après vingt ans ?',
+            answer: 'Non. Ce sont des estimations issues d’une étude sur les arbres de forêts néotropicales, et non une échéance universelle applicable à chaque parcelle.'
+          },
+          {
+            question: 'Comment vérifier qu’une parcelle en régénération se rapproche d’une forêt de référence ?',
+            answer: 'Répéter des inventaires comparables dans la parcelle et dans les sites de référence, puis suivre séparément la richesse, l’identité et l’abondance des espèces, plutôt que le seul retour du couvert arboré.'
+          }
+        ],
+        sources: [
+          { title: 'Rozendaal et al. — Biodiversity recovery of Neotropical secondary forests, Science Advances, 2019', url: 'https://repositorio.catie.ac.cr/handle/11554/9298' },
+          { title: 'Gibson et al. — Primary forests are irreplaceable for sustaining tropical biodiversity, Nature, 2011', url: 'https://eprints.jcu.edu.au/19639/' }
+        ]
+      }
+    }
+  ]
+},
+
 ]
