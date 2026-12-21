@@ -3823,4 +3823,257 @@
   ]
 },
 
+{
+  id: 'biologie-champignons',
+  title: 'Champignons : leur histoire et leur développement',
+  note: 'Six chapitres pour suivre les champignons à trois échelles : l’évolution de leurs lignées, le développement d’un organisme et les transformations de son milieu. Les âges fossiles indiquent quand une structure est attestée, non la date exacte de son apparition.',
+  chapters: [
+    {
+      id: 'biologie-origines-fossiles',
+      title: 'Reconnaître un champignon dans une roche ancienne',
+      field: 'Paléomycologie · Du Protérozoïque au Dévonien inférieur',
+      summary: 'Comparer deux découvertes fossiles et distinguer trois questions : quel est l’âge de la roche, quel organisme a laissé la trace et que révèle celle-ci de son mode de vie ?',
+      lesson: {
+        sections: [
+          'À quoi reconnaîtrait-on un champignon vieux de près d’un milliard d’années ? Chercher un chapeau serait un mauvais point de départ : même aujourd’hui, beaucoup de champignons n’en produisent pas. Dans des roches sédimentaires de l’Arctique canadien, Loron et ses collègues ont décrit des microfossiles nommés Ourasphaira giraldae. Ils y ont observé des filaments ramifiés, divisés par des cloisons et associés à des structures arrondies. Leur attribution aux champignons repose sur la combinaison de ces formes, de l’organisation microscopique des parois et de leur analyse chimique. Un filament ramifié, pris isolément, ne suffirait pas.',
+          'Les roches qui ont livré Ourasphaira sont datées d’un intervalle compris entre environ 1 010 et 890 millions d’années. Cet intervalle encadre l’âge du gisement ; il ne mesure ni la durée de vie de l’espèce ni celle du règne fongique. Si l’attribution proposée est correcte, une lignée fongique existait déjà au moment du dépôt. Elle pouvait être plus ancienne : le premier fossile retrouvé n’est pas nécessairement le premier représentant à avoir vécu.',
+          'Au Dévonien inférieur, une autre découverte renseigne sur une relation écologique. Dans des tissus fossilisés de la plante Aglaophyton major, Remy et ses collègues ont décrit des filaments se terminant, à l’intérieur de cellules végétales, par de fines ramifications en forme de petits arbres. Ces structures ressemblent aux arbuscules des associations actuelles entre plantes et champignons. Le fossile conserve donc davantage qu’un voisinage : il montre comment les deux organismes étaient disposés l’un par rapport à l’autre. En revanche, il ne conserve pas une mesure des nutriments qu’ils échangeaient.'
+        ],
+        example: {
+          statement: 'Un musée propose cette légende : « Les champignons sont apparus il y a exactement 1 010 millions d’années. » Comment la corriger à partir du cas d’Ourasphaira ?',
+          calculation: 'Séparer la datation du gisement, l’identification du fossile et l’origine de la lignée. Seule la première possède ici un intervalle chiffré ; la deuxième est une interprétation étayée et la troisième n’est pas datée directement.',
+          answer: '« Des microfossiles interprétés comme des champignons ont été découverts dans des roches de l’Arctique canadien âgées d’environ 1 010 à 890 millions d’années. »'
+        },
+        exercise: {
+          question: 'Pourquoi un arbuscule conservé dans une cellule végétale renseigne-t-il davantage sur le mode de vie du champignon qu’un filament isolé dans la même roche ?',
+          answer: 'Sa forme et sa position révèlent une organisation comparable à celle d’une association actuelle. Un filament isolé indique une présence, mais ne permet pas d’identifier aussi précisément la relation avec la plante.'
+        },
+        exercises: [
+          {
+            question: 'Quelle est la borne la plus ancienne de l’intervalle proposé pour le gisement canadien ?',
+            answer: '1 010 millions d’années avant le présent. Plus le nombre d’années écoulées est grand, plus le repère est ancien.'
+          },
+          {
+            question: 'Que pourrait changer la découverte d’un fossile fongique plus ancien dans une autre roche ?',
+            answer: 'Elle repousserait le plus ancien témoignage connu sans modifier pour autant l’âge du gisement d’Ourasphaira.'
+          },
+          {
+            question: 'Dans le fossile d’Aglaophyton, qu’est-ce qui est observé et qu’est-ce qui est déduit par comparaison ?',
+            answer: 'Les ramifications et leur position dans les cellules sont observées. Leur rôle probable dans des échanges nutritifs est déduit de la comparaison avec des associations vivantes.'
+          }
+        ],
+        sources: [
+          { title: 'Loron et al. — Early fungi from the Proterozoic era in Arctic Canada, Nature, 2019', url: 'https://doi.org/10.1038/s41586-019-1217-0' },
+          { title: 'Remy et al. — Four hundred-million-year-old vesicular arbuscular mycorrhizae, PNAS, 1994', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC45331/' }
+        ]
+      }
+    },
+    {
+      id: 'biologie-croissance-mycelienne',
+      title: 'Comment grandit un champignon : de la cellule au mycélium',
+      field: 'Biologie cellulaire · Organisation, croissance et nutrition',
+      summary: 'Relier la croissance d’un filament à son mode de nutrition, puis distinguer le mycélium, la fructification et la forme levure.',
+      lesson: {
+        sections: [
+          'Un champignon n’est pas une plante privée de chlorophylle. Les champignons constituent un règne distinct, et leur parenté évolutive est plus étroite avec les animaux qu’avec les plantes. Leurs cellules possèdent un noyau ; leur paroi contient généralement de la chitine. Pour construire leur matière, ils utilisent du carbone déjà présent dans des molécules organiques. La présence d’une paroi ne permet donc pas, à elle seule, de reconnaître une cellule végétale.',
+          'Chez un champignon filamenteux, l’unité de croissance est l’hyphe, un filament qui s’allonge principalement par son extrémité. Quand les hyphes se ramifient, elles forment un réseau appelé mycélium. Dans un morceau de bois, l’allongement met les extrémités en contact avec de nouvelles zones du matériau ; la ramification multiplie les surfaces de contact. Le champignon peut libérer des enzymes qui découpent de grosses molécules à l’extérieur de ses cellules. Il absorbe ensuite des produits solubles : il ne fait pas entrer un fragment de bois entier pour le digérer.',
+          'Le mycélium et le chapeau ne sont pas deux organismes successifs. Chez les espèces qui en produisent, le pied et le chapeau appartiennent à une fructification, structure reproductrice que forme le mycélium. Sa disparition ne prouve donc pas la mort du réseau installé dans le sol ou le bois. À l’inverse, le modèle du grand réseau filamenteux ne décrit pas tous les champignons : une levure telle que Saccharomyces cerevisiae peut croître sous forme de cellules individuelles et se multiplier par bourgeonnement.'
+        ],
+        example: {
+          statement: 'Deux photographies montrent la même souche d’arbre à un mois d’intervalle. Une fructification est visible sur la première, mais pas sur la seconde. Peut-on dater la mort du champignon entre les deux prises de vue ?',
+          calculation: 'Identifier ce que les photographies permettent de suivre : elles montrent la surface de la souche, pas l’état du mycélium à l’intérieur du bois.',
+          answer: 'Non. On peut seulement dire que la fructification n’est plus visible sur la seconde photographie. Le mycélium peut être encore vivant.'
+        },
+        exercise: {
+          question: 'Un dessin représente une hyphe qui engloutit un copeau de bois. Comment le modifier pour illustrer la nutrition par absorption ?',
+          answer: 'Représenter une enzyme agissant sur une grosse molécule à l’extérieur de l’hyphe, puis de petites molécules solubles traversant la membrane. Le copeau reste à l’extérieur.'
+        },
+        exercises: [
+          {
+            question: 'Quelle différence y a-t-il entre une hyphe et un mycélium ?',
+            answer: 'Une hyphe est un filament ; le mycélium est l’ensemble des filaments constituant le réseau végétatif.'
+          },
+          {
+            question: 'Qu’apporte une ramification que ne produit pas le seul allongement d’une hyphe rectiligne ?',
+            answer: 'Elle crée une autre direction de croissance : plusieurs extrémités peuvent explorer simultanément des zones différentes du substrat.'
+          },
+          {
+            question: 'Une cellule fongique doit-elle former un chapeau pour donner naissance à une nouvelle cellule ?',
+            answer: 'Non. Chez la levure de boulanger, par exemple, une cellule fille peut se former par bourgeonnement de la cellule mère.'
+          }
+        ],
+        sources: [
+          { title: 'Australian National Botanic Gardens — The mycelium', url: 'https://www.anbg.gov.au/fungi/mycelium.html' },
+          { title: 'OpenStax, Biology 2e — Characteristics of Fungi', url: 'https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi' },
+          { title: 'OpenStax, Concepts of Biology — Fungi', url: 'https://openstax.org/books/concepts-biology/pages/13-4-fungi' }
+        ]
+      }
+    },
+    {
+      id: 'biologie-reproduction-spores',
+      title: 'Du mycélium aux spores : lire un cycle de reproduction',
+      field: 'Biologie du développement · Fructifications et cycles reproducteurs',
+      summary: 'Suivre les événements d’un cycle sexué et reconnaître la différence entre un asque et une baside à partir de la position des spores.',
+      lesson: {
+        sections: [
+          'Une spore fongique n’est pas une graine miniature : elle ne contient pas l’embryon d’une plante. Chez un champignon filamenteux, une spore viable qui rencontre des conditions favorables peut germer et donner une première hyphe. Le mot « spore » ne précise pas à lui seul le mode de reproduction. Certaines spores proviennent d’une multiplication asexuée ; d’autres résultent d’un cycle sexué comportant une méiose, division qui réduit le nombre de jeux de chromosomes.',
+          'Chez de nombreux basidiomycètes à chapeau, le cycle sexué sépare deux événements qu’il est facile de confondre. Des hyphes compatibles mettent d’abord leurs cytoplasmes en continuité : c’est la plasmogamie. Dans le mycélium qui en résulte, deux noyaux haploïdes distincts peuvent coexister dans un même compartiment. Plus tard, dans une cellule spécialisée appelée baside, les noyaux fusionnent : c’est la caryogamie. Une méiose suit cette fusion. Il y a donc une différence entre deux noyaux séparés, portant chacun un jeu de chromosomes, et un noyau unique réunissant deux jeux.',
+          'La position des spores sexuées fournit un caractère de classification plus instructif que la silhouette du champignon. Chez les ascomycètes, les ascospores se forment à l’intérieur d’un asque, une cellule en forme de sac. Chez les basidiomycètes, les basidiospores se forment à l’extérieur de la baside. Chez un champignon à lamelles typique, ce sont les faces des lamelles qui portent les basides ; la lamelle entière n’est pas une baside. Certaines fructifications souterraines d’ascomycètes et de basidiomycètes se ressemblent pourtant à l’œil nu.'
+        ],
+        example: {
+          statement: 'Sur deux dessins microscopiques, A montre des spores encore enfermées dans une cellule en sac ; B montre des spores attachées à l’extérieur d’une cellule par de courts prolongements. On sait qu’il s’agit de structures sexuées.',
+          calculation: 'Suivre la limite de chaque cellule productrice. Le caractère discriminant est la position des spores au cours de leur formation, non leur couleur ni leur nombre sur le dessin.',
+          answer: 'A représente un asque contenant des ascospores. B représente une baside portant des basidiospores.'
+        },
+        exercise: {
+          question: 'Pourquoi la présence de deux noyaux dans un compartiment d’hyphe ne démontre-t-elle pas que la caryogamie a eu lieu ?',
+          answer: 'La caryogamie réunit les deux noyaux en un seul. Deux noyaux encore distincts sont compatibles avec le stade qui suit la plasmogamie et précède leur fusion.'
+        },
+        exercises: [
+          {
+            question: 'Dans le cycle décrit, quel événement survient en premier : la fusion des cytoplasmes ou celle des noyaux ?',
+            answer: 'La fusion des cytoplasmes, appelée plasmogamie, précède celle des noyaux.'
+          },
+          {
+            question: 'Des spores détachées sont visibles sur une lame, mais pas les cellules qui les ont formées. Peut-on appliquer directement le critère « à l’intérieur ou à l’extérieur » ?',
+            answer: 'Non. Ce critère porte sur la position des spores pendant leur formation. Une fois détachées, leur position sur la lame ne fournit plus cette information.'
+          },
+          {
+            question: 'Trouver une fructification souterraine en forme de truffe suffit-il à la classer parmi les ascomycètes ?',
+            answer: 'Non. Des basidiomycètes produisent aussi des fructifications de cet aspect. Il faut examiner d’autres caractères, notamment les cellules productrices de spores.'
+          }
+        ],
+        sources: [
+          { title: 'Australian National Botanic Gardens — Ascomycetes and basidiomycetes', url: 'https://www.anbg.gov.au/fungi/ascomycetes-basidiomycetes.html' },
+          { title: 'Australian National Botanic Gardens — Two major groups', url: 'https://www.anbg.gov.au/fungi/two-groups.html' },
+          { title: 'OpenStax, Biology 2e — Characteristics of Fungi', url: 'https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi' }
+        ]
+      }
+    },
+    {
+      id: 'biologie-decomposition-bois',
+      title: 'Que devient un tronc mort ? Les champignons et le devenir du carbone',
+      field: 'Écologie fonctionnelle · Décomposition du bois et évolution des enzymes',
+      summary: 'Suivre le carbone du bois, comparer pourriture blanche et pourriture brune, puis distinguer capacité génétique et décomposition mesurée.',
+      lesson: {
+        sections: [
+          'Dans le bois, les fibres de cellulose sont associées à d’autres constituants, notamment à la lignine, qui contribue à la rigidité des parois et à leur résistance à la décomposition. Un champignon saprotrophe tire sa nourriture de matière organique morte. Son action sur un tronc ne fait pas disparaître le carbone : une partie est incorporée à la biomasse fongique, une partie est rejetée sous forme de dioxyde de carbone lors de la respiration, et une partie demeure dans le bois ou ses produits de décomposition. Perte de masse du tronc et rejet de carbone dans l’atmosphère ne sont donc pas des mesures interchangeables.',
+          'Les expressions « pourriture blanche » et « pourriture brune » désignent des modes de dégradation du bois, pas simplement deux couleurs de champignons. Les agents de pourriture blanche peuvent dégrader fortement la lignine. Ceux de pourriture brune attaquent surtout les polysaccharides, dont la cellulose, et laissent un résidu brun relativement enrichi en lignine modifiée. « Enrichi » décrit ici une proportion : si les autres constituants diminuent plus vite, la proportion de lignine peut augmenter sans que le champignon en ait fabriqué.',
+          'Comment reconstituer l’histoire d’une capacité chimique qui ne se fossilise pas comme un chapeau ? Floudas et ses collègues ont comparé 31 génomes fongiques et replacé des familles de gènes dans un arbre de parenté. Leur analyse suggère que certaines familles d’enzymes associées à la dégradation de la lignine se sont diversifiées dans une lignée ancestrale, puis réduites dans plusieurs lignées descendantes. Cette reconstruction porte sur l’évolution de capacités biologiques. Pour savoir à quelle vitesse un champignon décompose un tronc donné, il faut encore mesurer son activité sur ce bois.'
+        ],
+        example: {
+          statement: 'Dans un exemple simplifié, un échantillon de bois sec de 100 g contient 20 g de lignine. Après décomposition, les 50 g de résidu sec contiennent 15 g de lignine. Le résidu est-il enrichi en lignine ?',
+          calculation: 'Au départ : 20 ÷ 100 × 100 = 20 %. À la fin : 15 ÷ 50 × 100 = 30 %. La masse de lignine a diminué de 5 g, tandis que sa proportion a augmenté de 10 points de pourcentage.',
+          answer: 'Oui, en proportion seulement. La lignine représente une plus grande part d’un résidu devenu plus léger, alors même que sa masse a diminué.'
+        },
+        exercise: {
+          question: 'Une bûche perd 30 g de masse sèche. Pourquoi ne peut-on pas conclure que le champignon a rejeté 30 g de carbone dans l’air ?',
+          answer: 'La masse sèche perdue n’est pas constituée uniquement de carbone. De plus, le carbone retiré du bois peut avoir plusieurs destinations, dont la biomasse fongique et des composés qui quittent la bûche.'
+        },
+        exercises: [
+          {
+            question: 'Quel constituant du bois les champignons de pourriture blanche peuvent-ils dégrader fortement ?',
+            answer: 'La lignine, un constituant des parois végétales qui contribue à la résistance du bois.'
+          },
+          {
+            question: 'Dans l’exemple chiffré, combien de matière autre que la lignine reste-t-il après décomposition ?',
+            answer: '50 − 15 = 35 g. Au départ, cette fraction représentait 100 − 20 = 80 g.'
+          },
+          {
+            question: 'Que manque-t-il entre la découverte d’un gène d’enzyme et l’affirmation que cette enzyme dégrade le bois observé ?',
+            answer: 'Il faut des indices de son expression et une mesure de son activité dans les conditions étudiées. La présence du gène indique une capacité possible, pas son intensité sur le terrain.'
+          }
+        ],
+        sources: [
+          { title: 'Floudas et al. — The Paleozoic origin of enzymatic lignin decomposition reconstructed from 31 fungal genomes, Science, 2012', url: 'https://pubmed.ncbi.nlm.nih.gov/22745431/' },
+          { title: 'OpenStax, Biology 2e — Ecology of Fungi', url: 'https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi' }
+        ]
+      }
+    },
+    {
+      id: 'biologie-mycorhizes-lichens',
+      title: 'Mycorhizes et lichens : où se rencontrent les partenaires ?',
+      field: 'Écologie des symbioses · Interfaces entre organismes',
+      summary: 'Comparer deux associations durables en identifiant leurs partenaires, la structure qui les met en contact et l’origine du carbone échangé.',
+      lesson: {
+        sections: [
+          'Une mycorhize est une association entre un champignon et les racines d’une plante. Les hyphes qui s’étendent au-delà de la racine peuvent atteindre des ressources minérales dans des volumes de sol que celle-ci n’explore pas directement. Dans de nombreuses mycorhizes, le champignon contribue ainsi à l’approvisionnement de la plante en phosphore et reçoit en retour des composés carbonés issus de la photosynthèse. Il faut distinguer la ressource et son origine : le champignon ne fabrique pas le phosphore, il contribue à le prélever et à le transférer.',
+          'La géométrie du contact varie. Dans une ectomycorhize typique, des hyphes forment un manteau autour de l’extrémité racinaire et s’insinuent entre certaines cellules de la racine. Dans une mycorhize arbusculaire, de fines branches fongiques se développent à l’intérieur de la paroi de certaines cellules. La membrane de la cellule végétale les enveloppe : les partenaires disposent d’une grande surface d’échange sans que leurs cytoplasmes se mélangent. Cette distinction éclaire aussi les fossiles : la forme d’un arbuscule peut se conserver, même lorsque les molécules qui circulaient à son contact ne sont plus accessibles.',
+          'Dans un lichen, le partenaire photosynthétique principal n’est pas une racine : c’est une algue ou une cyanobactérie associée au champignon. Leur organisation forme un corps appelé thalle. Dans beaucoup de lichens, les hyphes structurent ce corps et les cellules photosynthétiques y occupent une zone reconnaissable. Il faut distinguer le thalle et les structures reproductrices du champignon : à la surface d’un même lichen, un petit disque peut être une fructification fongique, et non un deuxième lichen posé sur le premier.'
+        ],
+        example: {
+          statement: 'Une coupe A montre un manteau d’hyphes autour d’une extrémité de racine et des filaments entre ses cellules. Une coupe B montre une couche de cellules algales intégrée dans un corps organisé d’hyphes, sans racine.',
+          calculation: 'Identifier le partenaire du champignon, puis la disposition du contact. La seule présence d’hyphes est commune aux deux coupes et ne suffit pas pour les distinguer.',
+          answer: 'A correspond à une ectomycorhize typique. B correspond à un thalle lichénique comportant une algue comme partenaire photosynthétique.'
+        },
+        exercise: {
+          question: 'Pourquoi est-il inexact de dire que le champignon d’une mycorhize transforme le phosphore du sol en sucre pour nourrir la plante ?',
+          answer: 'Le phosphore est un élément minéral, pas une source de carbone. Dans l’échange décrit, le champignon fournit à la plante une partie du phosphore prélevé ; les composés carbonés proviennent de la photosynthèse de la plante.'
+        },
+        exercises: [
+          {
+            question: 'Une hyphe entre deux cellules racinaires est-elle nécessairement un arbuscule ?',
+            answer: 'Non. Un arbuscule est une structure finement ramifiée qui se développe à l’intérieur de la paroi d’une cellule végétale, tout en restant séparée de son cytoplasme par une membrane.'
+          },
+          {
+            question: 'Dans un lichen à cyanobactérie, quel partenaire assure la photosynthèse ?',
+            answer: 'La cyanobactérie. L’association permet au champignon d’accéder à du carbone fixé sans qu’il réalise lui-même la photosynthèse.'
+          },
+          {
+            question: 'Trouver une algue à côté d’une hyphe sur une écorce suffit-il à reconnaître un lichen ?',
+            answer: 'Non. La proximité peut être fortuite. Il faut mettre en évidence une association organisée, par exemple l’intégration des cellules photosynthétiques au thalle.'
+          }
+        ],
+        sources: [
+          { title: 'OpenStax, Biology 2e — Ecology of Fungi', url: 'https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi' },
+          { title: 'Australian National Botanic Gardens — Lichens: form and structure', url: 'https://www.anbg.gov.au/lichen/form-structure.html' },
+          { title: 'Australian National Botanic Gardens — Basidiolichens', url: 'https://www.anbg.gov.au/lichen/basidiolichens.html' },
+          { title: 'Remy et al. — Four hundred-million-year-old vesicular arbuscular mycorrhizae, PNAS, 1994', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC45331/' }
+        ]
+      }
+    },
+    {
+      id: 'biologie-domestication-levures',
+      title: 'Du pain à la bière : ce que les levures gardent de leur histoire',
+      field: 'Mycologie alimentaire · Fermentation, diversité des souches et domestication',
+      summary: 'Relier la levée d’une pâte au métabolisme d’une cellule, puis comprendre comment des usages répétés peuvent laisser une trace héréditaire dans une population de levures.',
+      lesson: {
+        sections: [
+          'Dans une pâte à pain, Saccharomyces cerevisiae rend visible un phénomène microscopique. Au cours de la fermentation alcoolique, la levure transforme une partie des sucres en éthanol et en dioxyde de carbone. Le gaz alimente des bulles que la pâte retient : son volume augmente. Le boulanger et le brasseur tirent ainsi parti de produits différents d’une même transformation. Dans la pâte, on remarque surtout l’effet du gaz ; dans la bière, l’éthanol contribue à la teneur en alcool.',
+          'Une espèce n’est pas une collection de cellules interchangeables. Au sein de Saccharomyces cerevisiae, des souches diffèrent par des caractères héréditaires, notamment leur aptitude à utiliser certains sucres. Lorsqu’une partie des levures d’une fermentation sert à la suivante, les descendantes des cellules retenues sont davantage représentées dans le lot suivant. Répété au fil des générations, ce processus peut favoriser des caractères adaptés à un usage humain, sans que les utilisateurs aient besoin de connaître les gènes concernés. C’est ce phénomène à l’échelle des lignées, et non le simple fait de préparer du pain ou de la bière, qui relève de la domestication.',
+          'Gallone et ses collègues ont comparé les génomes et les caractères mesurables de 157 souches industrielles de Saccharomyces cerevisiae. Chez des lignées brassicoles, ils ont mis en évidence des signatures de domestication, notamment des différences liées à l’utilisation des sucres et à la production d’arômes. Les deux types de données répondent à des questions complémentaires : une mesure de fermentation décrit ce que fait une souche dans les conditions étudiées ; la comparaison des génomes aide à reconstruire ses parentés. Deux souches qui donnent un résultat semblable ne sont pas nécessairement les plus proches parentes.'
+        ],
+        example: {
+          statement: 'Deux pâtes préparées avec la même souche atteignent des volumes différents. Un élève en conclut que la levure de la pâte la plus gonflée s’est multipliée davantage. Cette conclusion est-elle justifiée ?',
+          calculation: 'Distinguer trois grandeurs : le nombre de cellules, la quantité de gaz produite et la quantité de gaz retenue. Le volume de la pâte renseigne sur l’effet des bulles, pas directement sur le nombre de cellules.',
+          answer: 'Non. Une différence de production ou de rétention du gaz peut modifier le volume. Il faudrait mesurer la population de levures pour comparer sa multiplication.'
+        },
+        exercise: {
+          question: 'Quelle différence y a-t-il entre une levure qui fermente du sucre cet après-midi et une lignée domestiquée pour le brassage ?',
+          answer: 'La fermentation est une activité métabolique des cellules présentes. La domestication est une évolution héréditaire de populations sur plusieurs générations en relation avec un usage humain.'
+        },
+        exercises: [
+          {
+            question: 'Quel produit de la fermentation contribue directement au gonflement des bulles de la pâte ?',
+            answer: 'Le dioxyde de carbone, un gaz. L’éthanol est un autre produit de la fermentation, mais ce n’est pas lui qui explique principalement la levée de la pâte.'
+          },
+          {
+            question: 'Les 157 unités comparées dans l’étude de Gallone correspondent-elles à 157 espèces ?',
+            answer: 'Non. Ce sont 157 souches industrielles appartenant à une même espèce, Saccharomyces cerevisiae.'
+          },
+          {
+            question: 'Pourquoi comparer les génomes en plus des arômes produits ?',
+            answer: 'Les arômes décrivent un résultat de la fermentation. Les génomes apportent des caractères héréditaires permettant d’étudier les parentés et de tester des hypothèses sur l’histoire des souches.'
+          }
+        ],
+        sources: [
+          { title: 'Gallone et al. — Domestication and Divergence of Saccharomyces cerevisiae Beer Yeasts, Cell, 2016', url: 'https://pubmed.ncbi.nlm.nih.gov/27610566/' },
+          { title: 'Food Microbiology — Harvesting yeast at different physiological phases significantly affects its functionality in bread dough fermentation, 2014', url: 'https://doi.org/10.1016/j.fm.2013.11.013' },
+          { title: 'Purdue University, College of Agriculture — The science behind sourdough', url: 'https://ag.purdue.edu/news/2026/04/the-science-behind-sourdough.html' }
+        ]
+      }
+    }
+  ]
+},
+
 ]
