@@ -2120,7 +2120,350 @@ note: 'Parcours chronologique consacré aux cinéastes américains majeurs. Chaq
   ]
 },
 
-
+{
+  id: '-acteurs-francais',
+  sortYear: 'false',
+  title: 'Grands Acteurs français : Leur histoire avec le cinéma',
+  note: 'Dix acteurs, classés par année de naissance, de Raimu (1883) à Jean-Pierre Léaud (1944). Chaque chapitre part d’une scène pour étudier un aspect du métier : adresser une réplique, écouter un partenaire, porter un masque, traverser un décor ou retrouver un personnage à plusieurs années de distance.',
+  chapters: [
+    {
+      id: 'raimu',
+      title: 'Raimu : parler à l’un pour être entendu de l’autre',
+      field: 'France · Né en 1883 · Du théâtre au cinéma parlant',
+      summary: 'De la partie de cartes de Marius au retour de la chatte dans La Femme du boulanger, Raimu donne deux usages opposés à la parole indirecte : tricher devant ses amis et accueillir une épouse sans lui demander de se justifier.',
+      lesson: {
+        sections: [
+          'Jules Muraire, dit Raimu (1883-1946), crée le rôle de César au théâtre dans Marius de Marcel Pagnol en 1929. Il le reprend en 1931 dans le film réalisé par Alexander Korda. Pour comprendre ce passage de la scène à l’écran, il faut écouter autre chose que son accent. César, patron de bar marseillais et père de Marius, ne parle pas de la même façon lorsqu’il entraîne ses habitués dans une dispute et lorsqu’il risque de perdre un fils que la mer attire.',
+          'La partie de cartes permet de saisir le mécanisme de son jeu. César veut faire comprendre à son partenaire qu’il doit jouer du cœur, sans reconnaître devant ses adversaires qu’il lui transmet une indication. Raimu donne à sa plainte une ampleur disproportionnée. Sa réussite comique tient à ce que le signe est beaucoup trop clair : le public comprend la tricherie et peut désormais savourer les efforts de César pour défendre son innocence.',
+          'Dans La Femme du boulanger, réalisé par Pagnol en 1938, Raimu joue Aimable, dont la femme, Aurélie, part avec un berger. Quand il cesse de faire du pain, le village perd son boulanger en même temps que l’homme croit avoir perdu son épouse. Ses voisins ont donc deux raisons de lui venir en aide : ils peuvent compatir à sa peine, mais ils ont aussi besoin que le four se rallume. Raimu doit rendre cette peine sensible au milieu de gens qui ont faim.',
+          'Au retour d’Aurélie, Aimable adresse ses reproches à la chatte Pomponette. À la table de cartes, César voulait réserver le sens de ses mots à un complice ; ici, Aimable compte précisément sur le fait que sa femme entend tout. Parler à l’animal lui permet d’exprimer sa blessure sans contraindre Aurélie à répondre à une accusation. Le même savoir-faire d’acteur, choisir à qui semblent destinés les mots, fait passer du rire à une réconciliation difficile.'
+        ],
+        example: {
+          statement: 'Dans la scène de Pomponette, qui reçoit les paroles du boulanger ?',
+          calculation: 'Distinguer l’être auquel Aimable s’adresse à voix haute, la personne présente qui peut se reconnaître dans ses reproches et ce que changerait une accusation directe.',
+          answer: 'Aimable parle à la chatte, mais Aurélie peut entendre ce qu’il éprouve. Le détour lui laisse une place auprès de lui sans effacer la peine causée par son départ.'
+        },
+        exercise: {
+          question: 'Compare la fonction du sous-entendu dans la partie de cartes de Marius et dans la scène de Pomponette.',
+          answer: 'César cherche à obtenir un avantage tout en niant qu’il triche. Aimable cherche à dire une vérité pénible sans exiger d’explication. Dans les deux scènes, il faut suivre le destinataire implicite pour comprendre le jeu de Raimu.'
+        },
+        exercises: [
+          { question: 'Dans quel ordre Raimu joue-t-il César sur scène et à l’écran ?', answer: 'Au théâtre en 1929, puis au cinéma en 1931.' },
+          { question: 'Qui réalise le film Marius de 1931 ?', answer: 'Alexander Korda, à partir de la pièce de Marcel Pagnol.' },
+          { question: 'Pourquoi le départ d’Aurélie concerne-t-il tout le village ?', answer: 'Parce qu’Aimable cesse de fabriquer le pain dont les habitants ont besoin.' }
+        ],
+        sources: [
+          { title: 'Larousse — Raimu, parcours au théâtre et au cinéma', url: 'https://www.larousse.fr/encyclopedie/personnage/Jules_Auguste_C%C3%A9sar_Muraire_dit_Raimu/140216' },
+          { title: 'The Criterion Collection — Marius, réalisation et adaptation', url: 'https://www.criterion.com/films/28857-marius' },
+          { title: 'Marcel Pagnol — La Femme du boulanger (1938)', url: 'https://www.marcel-pagnol.com/film/la-femme-du-boulanger-1938/' },
+          { title: 'The Criterion Collection — Ginette Vincendeau, étude de La Femme du boulanger', url: 'https://www.criterion.com/current/posts/6497-the-baker-s-wife-bread-love-and-a-trophy-wife' }
+        ]
+      }
+    },
+    {
+      id: 'fernandel',
+      title: 'Fernandel : faire rire sans renoncer au sérieux du personnage',
+      field: 'France · Né en 1903 · Café-concert et comédie parlante',
+      summary: 'Dans Le Schpountz, Fernandel interprète un aspirant acteur qui voudrait précisément ne pas être comique. Don Camillo lui donne ensuite un autre partenaire de jeu : une voix à laquelle son visage doit répondre.',
+      lesson: {
+        sections: [
+          'Fernand Contandin, dit Fernandel (1903-1971), vient du café-concert. Devant une salle, le chanteur comique peut régler son débit sur les réactions immédiates du public. Le cinéma lui offre une autre relation au spectateur : un changement d’expression reste perceptible alors même que le personnage se tait. Chez Marcel Pagnol, notamment dans Angèle puis dans Le Schpountz, Fernandel n’est pas seulement celui qui obtient le rire ; il peut aussi être celui qui en souffre.',
+          'Dans Le Schpountz (1938), Irénée travaille dans une épicerie et se croit destiné aux grands rôles. Une équipe de cinéma lui fait miroiter un engagement. La scène où il décline sur plusieurs tons une phrase relative à la peine de mort met à nu le paradoxe du rôle. Irénée croit démontrer qu’il sait tout jouer. Fernandel, lui, fait rire par le sérieux avec lequel son personnage prépare chaque nouvelle version et en attend l’effet.',
+          'Cette distinction devient décisive lorsque la plaisanterie des professionnels atteint Irénée. Le spectateur a pu rire de la démonstration sans souhaiter l’humiliation de celui qui la donne. Dès lors, le métier comique change de valeur dans le récit : faire rire peut être un talent, alors qu’être désigné comme la cible d’une farce est une épreuve. Fernandel tient les deux positions sans modifier artificiellement le caractère d’Irénée.',
+          'Dans Le Petit Monde de Don Camillo (1952), réalisé par Julien Duvivier, il incarne un curé italien aux prises avec Peppone, le maire communiste. À leurs affrontements publics répondent les échanges du prêtre avec le Christ. Face au maire, Don Camillo peut riposter ; devant le crucifix, il doit aussi écouter des objections à sa propre conduite. Le temps que met son visage à passer de l’assurance à l’embarras devient une partie du dialogue.'
+        ],
+        example: {
+          statement: 'Pourquoi l’exercice de diction d’Irénée est-il drôle alors que la phrase prononcée ne l’est pas ?',
+          calculation: 'Séparer le sens littéral, qui reste stable, des changements de ton, puis observer le sérieux avec lequel Irénée juge sa propre démonstration.',
+          answer: 'Le contraste se creuse entre la gravité des mots et le plaisir avec lequel Irénée expose ses talents. Fernandel fait rire sans avoir besoin de signaler que son personnage est ridicule.'
+        },
+        exercise: {
+          question: 'Quelle différence y a-t-il, dans Le Schpountz, entre rire d’un acteur comique et humilier Irénée ?',
+          answer: 'Un acteur peut construire l’effet dont rit le public. Irénée, lui, ignore d’abord que les professionnels lui jouent un tour : ils disposent d’une information qui le rend vulnérable.'
+        },
+        exercises: [
+          { question: 'Quel est le nom de famille de Fernandel ?', answer: 'Contandin.' },
+          { question: 'Quel métier exerce Irénée avant de se présenter aux studios ?', answer: 'Il est commis dans une épicerie.' },
+          { question: 'Quelles fonctions opposent Don Camillo et Peppone ?', answer: 'Le premier est curé ; le second est le maire communiste du village.' }
+        ],
+        sources: [
+          { title: 'Larousse — Fernandel, biographie et filmographie', url: 'https://www.larousse.fr/encyclopedie/personnage/Fernand_Joseph_D%C3%A9sir%C3%A9_Contandin_dit_Fernandel/119325' },
+          { title: 'Marcel Pagnol — Le Schpountz (1938)', url: 'https://www.marcel-pagnol.com/film/le-schpountz-1938/' },
+          { title: 'Larousse — Don Camillo, du personnage littéraire au film de Duvivier', url: 'https://www.larousse.fr/encyclopedie/divers/Don_Camillo/103592' }
+        ]
+      }
+    },
+    {
+      id: 'jean-gabin',
+      title: 'Jean Gabin : du lieutenant Maréchal au gangster qui prend soin d’un ami',
+      field: 'France · Né en 1904 · Cinéma des années 1930 et polar d’après-guerre',
+      summary: 'Jean Renoir donne à Gabin un uniforme qui n’efface pas les différences de classe. Jacques Becker lui confie un gangster vieillissant dont on apprend davantage en le regardant préparer un repas qu’en reconstituant son dernier vol.',
+      lesson: {
+        sections: [
+          'Jean Gabin (1904-1976) vient du music-hall. Dans les années 1930, sa voix et son allure deviennent familières au public, mais les films ne leur donnent pas tous le même sens. Dans La Grande Illusion (1937), Jean Renoir le distribue dans le rôle de Maréchal, mécanicien dans le civil et lieutenant pendant la Première Guerre mondiale. Son grade le rapproche en apparence de ses compagnons de captivité ; sa façon de parler rappelle que ces officiers ne viennent pas du même monde.',
+          'Face à lui, le capitaine de Boëldieu, joué par Pierre Fresnay, partage certains usages aristocratiques avec l’officier allemand von Rauffenstein. L’intérêt du contraste ne tient pas à une opposition mécanique entre le franc-parler et les bonnes manières. Maréchal et Boëldieu peuvent se méconnaître socialement tout en étant solidaires dans l’action. Le spectateur entend donc une distance entre les deux hommes sans devoir conclure à leur hostilité.',
+          'Dans Touchez pas au grisbi, sorti en 1954, Jacques Becker confie à Gabin le rôle de Max, un truand qui voudrait profiter de son dernier butin. Le vol a déjà eu lieu : l’enjeu est désormais ce que Max acceptera de perdre pour son ami Riton. L’âge de l’acteur compte dans cette histoire. Max ne cherche plus à se faire un nom ; son désir de retrouver son appartement et ses habitudes fait sentir le prix d’un retour à la violence.',
+          'Dans l’appartement, Max sert du vin et du pâté, puis fournit à Riton de quoi se coucher. Gabin exécute ces gestes sans en faire une déclaration d’amitié. Becker leur laisse assez de temps pour que le spectateur remarque leur facilité : Max sait recevoir cet homme, même lorsqu’il lui en veut. La décision de lui venir en aide devient compréhensible avant que le récit n’en expose toutes les conséquences.'
+        ],
+        example: {
+          statement: 'Que perdrait Touchez pas au grisbi si le film coupait directement de l’arrivée des deux amis à leur départ de l’appartement ?',
+          calculation: 'Identifier les actions qui disparaîtraient, puis distinguer les informations concernant le butin de celles qui concernent la relation entre Max et Riton.',
+          answer: 'L’intrigue criminelle resterait lisible, mais l’amitié serait surtout affirmée par le scénario. Le repas et les préparatifs du coucher la font éprouver comme une longue habitude de veiller l’un sur l’autre.'
+        },
+        exercise: {
+          question: 'Pourquoi l’uniforme de Maréchal ne suffit-il pas à définir sa place dans La Grande Illusion ?',
+          answer: 'Son grade le rapproche de Boëldieu, mais son métier civil, sa parole et ses manières les distinguent. Le film fait intervenir plusieurs appartenances à la fois.'
+        },
+        exercises: [
+          { question: 'Qui dirige Gabin dans La Grande Illusion ?', answer: 'Jean Renoir.' },
+          { question: 'Quel personnage Gabin incarne-t-il dans Touchez pas au grisbi ?', answer: 'Max, ami et associé de Riton.' },
+          { question: 'Le hold-up est-il le principal spectacle du film de Becker ?', answer: 'Non. Le film s’intéresse surtout à ce qui arrive aux deux hommes une fois le butin acquis.' }
+        ],
+        sources: [
+          { title: 'Larousse — Jean Gabin, biographie et évolution des rôles', url: 'https://www.larousse.fr/encyclopedie/personnage/Jean_Alexis_Moncorg%C3%A9_dit_Jean_Gabin/120603' },
+          { title: 'Cinémathèque française — La Grande Illusion', url: 'https://www.cinematheque.fr/film/la-grande-illusion-50835' },
+          { title: 'The Criterion Collection — Touchez pas au grisbi (1954)', url: 'https://www.criterion.com/films/941-touchez-pas-au-grisbi' },
+          { title: 'The Criterion Collection — Étude des gestes de Max et de Riton', url: 'https://www.criterion.com/current/posts/353-touchez-pas-au-grisbi-strange-reflections' }
+        ]
+      }
+    },
+    {
+      id: 'jacques-tati',
+      title: 'Jacques Tati : reconnaître un personnage avant de voir son visage',
+      field: 'France · Né en 1907 · Mime, burlesque et cinéma sonore',
+      summary: 'Avec Monsieur Hulot, Tati compose un personnage identifiable de dos ou de loin. Son jeu invite à regarder autant le trajet d’un corps que le visage d’un acteur.',
+      lesson: {
+        sections: [
+          'Jacques Tati (1907-1982) pratique le mime avant de devenir acteur et réalisateur. Dans Jour de fête, il joue François, le facteur dont la tournée se transforme en course au rendement. L’idée est concrète : plus François s’efforce d’être efficace, plus on remarque l’effort physique que lui coûte la vitesse. Le vélo, le courrier et la route donnent à l’interprète des partenaires qui n’ont pas besoin de parler.',
+          'Les Vacances de monsieur Hulot (1953) font apparaître un autre personnage. Le pantalon trop court, la pipe, le chapeau et le buste incliné composent une silhouette que l’on peut suivre parmi les pensionnaires d’un hôtel de bord de mer. Cet avantage visuel libère la mise en scène : Tati réalisateur peut éloigner la caméra sans perdre Tati acteur. Le spectateur dispose alors de la place nécessaire pour apercevoir aussi ceux que le passage de Hulot vient déranger.',
+          'Dans Mon oncle (1958), son neveu Gérard se plaît autant en sa compagnie qu’il s’ennuie dans la villa moderne de ses parents. Le jardin des Arpel impose aux visiteurs des trajets précis. Regarder Hulot y circuler revient à poser une question ordinaire : pourquoi marcher ainsi pour aller d’un point à un autre ? Sa démarche ne change pas seulement le décor en parcours comique ; elle révèle les efforts que les autres consentent, sans les remarquer, pour se conformer à ce décor.',
+          'Il serait pourtant trompeur de décrire Tati comme un acteur du muet égaré dans le parlant. Un bruit de porte peut attirer l’attention avant qu’un mouvement soit repéré ; un bruit mécanique peut donner à un objet autant de présence qu’à son utilisateur. Pour étudier Hulot, il est utile de revoir une scène en suivant d’abord ses pas, puis en écoutant ce qui se fait entendre lorsqu’il s’immobilise. Le comique continue parfois très bien sans lui.'
+        ],
+        example: {
+          statement: 'Pourquoi un plan large peut-il mieux servir le jeu de Hulot qu’un gros plan sur son embarras ?',
+          calculation: 'Comparer ce que montrent les deux cadrages : une expression seule, ou bien une silhouette, la forme du trajet et la position des témoins.',
+          answer: 'Le plan large permet de découvrir la cause de l’embarras et ses effets sur les autres. Le spectateur peut rire de la règle étrange que révèle Hulot plutôt que simplement de sa maladresse.'
+        },
+        exercise: {
+          question: 'Dans Mon oncle, explique pourquoi Gérard et ses parents peuvent porter des jugements différents sur Hulot.',
+          answer: 'Pour les parents, il s’adapte mal à un mode de vie qu’ils valorisent. Pour Gérard, cette même liberté rend possibles des jeux et des promenades que la villa ne lui offre pas.'
+        },
+        exercises: [
+          { question: 'Quel personnage Tati joue-t-il dans Jour de fête ?', answer: 'François, le facteur.' },
+          { question: 'Dans quel film Monsieur Hulot apparaît-il pour la première fois ?', answer: 'Les Vacances de monsieur Hulot, en 1953.' },
+          { question: 'Cite deux indices qui permettent de reconnaître Hulot à distance.', answer: 'Par exemple, son pantalon trop court et sa démarche penchée en avant.' }
+        ],
+        sources: [
+          { title: 'Larousse — Jacques Tati, du music-hall au cinéma', url: 'https://www.larousse.fr/encyclopedie/personnage/Jacques_Tatischeff_dit_Jacques_Tati/146062' },
+          { title: 'Cinémathèque française — Les Vacances de monsieur Hulot', url: 'https://www.cinematheque.fr/film/les-vacances-de-monsieur-hulot-51386' },
+          { title: 'Cinémathèque française — Mon oncle', url: 'https://www.cinematheque.fr/film/mon-oncle-51367' },
+          { title: 'The Criterion Collection — Matt Zoller Seitz, étude de la silhouette de Hulot', url: 'https://www.criterion.com/current/posts/114-mon-oncle' }
+        ]
+      }
+    },
+    {
+      id: 'jean-marais',
+      title: 'Jean Marais : ce que le masque révèle dans La Belle et la Bête',
+      field: 'France · Né en 1913 · Théâtre, conte et fantastique',
+      summary: 'Jean Cocteau confie à Marais trois rôles dans un même conte, puis celui d’Orphée dans une transposition moderne du mythe. Ces films posent la même question au spectateur : que peut-on croire de ce que l’on voit ?',
+      lesson: {
+        sections: [
+          'Jean Marais (1913-1998) travaille avec Jean Cocteau au théâtre avant de devenir l’un des visages de son cinéma. Il joue notamment dans Les Chevaliers de la Table ronde en 1937 et Les Parents terribles en 1938. Cette collaboration ne se réduit pas au passage d’un acteur de la scène à l’écran : le cinéma offre à Cocteau la possibilité de lui donner plusieurs apparences à l’intérieur d’un même récit.',
+          'Dans La Belle et la Bête, sorti en 1946, Marais interprète la Bête, Avenant et le Prince. Face à la Belle de Josette Day, Avenant peut compter sur un visage séduisant tandis que la Bête doit d’abord surmonter l’effroi que provoque le sien. La distribution empêche d’attribuer naïvement la douceur ou la cruauté aux traits naturels de l’acteur : le même homme prête son corps à trois figures sur lesquelles le spectateur porte des jugements différents.',
+          'Le maquillage de la Bête impose une difficulté précise. Les traits de Marais ne sont plus lisibles comme dans les scènes d’Avenant. Une tête abaissée, une main griffue retenue avant le contact ou une inflexion de voix prennent alors plus de poids. Le contraste se joue entre ce que cette main paraît capable de faire et la précaution avec laquelle elle s’approche. La tendresse devient visible sans qu’il soit nécessaire d’effacer l’apparence animale.',
+          'Dans Orphée (1950), Marais incarne cette fois un poète contemporain. Les miroirs y servent de passages entre le monde des vivants et celui des morts. L’acteur doit traiter comme une matière franchissable ce que chacun connaît comme une surface dure. C’est un autre usage de son corps : dans La Belle et la Bête, il rend sensible une personne sous un masque ; dans Orphée, son attention et ses gestes donnent une réalité physique à une frontière imaginaire.'
+        ],
+        example: {
+          statement: 'Pourquoi confier Avenant et la Bête au même interprète plutôt qu’à deux acteurs physiquement opposés ?',
+          calculation: 'Comparer ce qui reste commun, le corps et la voix de Marais, avec ce qui varie : maquillage, attitude, façon de s’adresser à la Belle.',
+          answer: 'Le contraste porte davantage sur les conduites que sur une différence naturelle entre deux hommes. Le spectateur peut trouver la Bête touchante sans que son apparence cesse d’être inquiétante.'
+        },
+        exercise: {
+          question: 'Comment analyser le travail de Marais sous le maquillage sans attribuer tout l’effet au costume ?',
+          answer: 'Choisir un geste, décrire sa vitesse, sa direction et la distance maintenue avec la Belle. Le maquillage donne à la main son aspect ; l’interprète règle la manière dont cette main approche ou se retire.'
+        },
+        exercises: [
+          { question: 'Quels sont les trois rôles de Marais dans La Belle et la Bête ?', answer: 'Avenant, la Bête et le Prince.' },
+          { question: 'Qui interprète la Belle ?', answer: 'Josette Day.' },
+          { question: 'Quel objet sert de passage entre deux mondes dans Orphée ?', answer: 'Le miroir.' }
+        ],
+        sources: [
+          { title: 'Larousse — Jean Marais, théâtre et cinéma', url: 'https://www.larousse.fr/encyclopedie/personnage/Jean_Villain-Marais_dit_Jean_Marais/131630' },
+          { title: 'Cinémathèque française — La féérie coctalienne : La Belle et la Bête', url: 'https://www.cinematheque.fr/article/2088.html' },
+          { title: 'Cinémathèque française — Orphée, le double poétique', url: 'https://www.cinematheque.fr/article/2086.html' }
+        ]
+      }
+    },
+    {
+      id: 'louis-de-funes',
+      title: 'Louis de Funès : le chef d’orchestre qui ne dirige plus personne',
+      field: 'France · Né en 1914 · Rythme, mime et comédie populaire',
+      summary: 'La Grande Vadrouille offre un point de départ pour comprendre le jeu de Louis de Funès : il suffit de donner à un personnage le goût du commandement, puis de lui retirer les moyens de se faire obéir.',
+      lesson: {
+        sections: [
+          'Louis de Funès (1914-1983) travaille comme pianiste avant de s’imposer au cinéma, après de nombreux petits rôles. La musique fournit un bon vocabulaire pour décrire son jeu, à condition de ne pas confondre rythme et vitesse. Une explosion de colère produit un effet parce qu’elle a été précédée d’une attente ; un sourire obséquieux devient drôle lorsqu’il succède, presque sans transition, à un regard furieux. La précision se mesure dans le passage d’un état à l’autre.',
+          'Dans La Grande Vadrouille (1966), Gérard Oury lui confie Stanislas Lefort, chef d’orchestre à l’Opéra de Paris sous l’Occupation. Lorsqu’il dirige, son corps possède une autorité concrète : un geste des bras règle l’entrée et l’intensité du son collectif. La scène de répétition permet donc d’établir sa personnalité en le montrant au travail. Avant que l’aventure commence, le spectateur sait déjà combien il tient à décider du tempo.',
+          'Hors de l’Opéra, Stanislas se trouve lié à Augustin Bouvet, peintre en bâtiment joué par Bourvil, et au sort d’aviateurs britanniques. Le contraste entre les deux Français ne tient pas seulement à leurs tempéraments. Augustin n’est pas employé par Stanislas et n’a aucune raison professionnelle de lui obéir. Chaque fois que ce dernier retrouve son ton de chef, le décalage devient perceptible : il continue de donner des ordres dans une situation qui exigerait de négocier.',
+          'La fuite oblige aussi Stanislas à contenir ce que son visage annonce. Un homme qui voudrait protester mais doit rester discret offre deux actions à regarder : la colère qui monte et l’effort pour la retenir. C’est ce second mouvement qui évite de réduire de Funès à ses éclats de voix. Pour mesurer son travail, on peut regarder le partenaire au moment où de Funès se tait : l’attente d’Augustin donne souvent sa durée au gag.'
+        ],
+        example: {
+          statement: 'Pourquoi faire de Stanislas un chef d’orchestre plutôt qu’un simple personnage autoritaire ?',
+          calculation: 'Comparer le résultat du même comportement dans deux lieux : à l’Opéra, les musiciens suivent sa direction ; dans la fuite, son compagnon peut discuter.',
+          answer: 'Le métier donne une raison précise à ses gestes. Le rire naît lorsqu’il conserve ses habitudes de chef alors que personne autour de lui n’est tenu de suivre sa mesure.'
+        },
+        exercise: {
+          question: 'Comment distinguer le volume de la voix du rythme comique dans une scène de colère ?',
+          answer: 'Le volume indique avec quelle force le personnage parle. Le rythme dépend aussi du délai avant la réplique, de ses interruptions, de la réaction du partenaire et du moment où la colère retombe.'
+        },
+        exercises: [
+          { question: 'Qui réalise La Grande Vadrouille ?', answer: 'Gérard Oury.' },
+          { question: 'Quel rôle Louis de Funès y interprète-t-il ?', answer: 'Stanislas Lefort, chef d’orchestre.' },
+          { question: 'Pourquoi le silence peut-il renforcer son jeu ?', answer: 'Il laisse voir le conflit entre l’envie du personnage de réagir et la nécessité de se maîtriser.' }
+        ],
+        sources: [
+          { title: 'Cinémathèque française — Exposition Louis de Funès', url: 'https://www.cinematheque.fr/exposition/louis-de-funes' },
+          { title: 'Cinémathèque française — Dossier de l’exposition : mime, rythme et musique', url: 'https://www.cinematheque.fr/media/2019-09-26-dossier-de-presse-de-funes-002.pdf' },
+          { title: 'Larousse, Dictionnaire mondial des films — La Grande Vadrouille', url: 'https://www.larousse.fr/encyclopedie/film/la_Grande_Vadrouille/4856' }
+        ]
+      }
+    },
+    {
+      id: 'bourvil',
+      title: 'Bourvil : de l’inquiétude de Martin au silence du commissaire',
+      field: 'France · Né en 1917 · Comédie, drame de l’Occupation et polar',
+      summary: 'La Traversée de Paris et Le Cercle rouge éclairent deux qualités de Bourvil que ses rôles comiques risquent de masquer : faire sentir ce qu’un personnage a à perdre et laisser le spectateur observer un homme qui réfléchit.',
+      lesson: {
+        sections: [
+          'André Raimbourg, dit Bourvil (1917-1970), est chanteur aussi bien qu’acteur. Son image de brave homme peut faire croire que sa fonction consiste toujours à subir les initiatives d’un partenaire plus assuré. Or subir en apparence ne signifie pas être passif à l’écran. Une réponse tardive, une hésitation avant de suivre quelqu’un ou un regard vers les témoins peuvent faire de lui le seul personnage qui mesure exactement le danger.',
+          'Dans La Traversée de Paris (1956), de Claude Autant-Lara, Bourvil joue Martin. Sous l’Occupation, il doit transporter clandestinement de la viande à travers Paris. Son compagnon de circonstance, Grandgil, interprété par Jean Gabin, prend des libertés que Martin ne peut guère se permettre. Tous deux portent les valises, mais ce poids partagé ne les met pas à égalité. Ce qui peut passer pour de l’audace chez Grandgil représente pour Martin une menace sur son gagne-pain et sa sécurité.',
+          'Le Corniaud, sorti en 1965, exploite autrement la confiance que le visage de Bourvil peut inspirer. Son personnage, Antoine Maréchal, accepte de conduire une voiture sans savoir ce qu’elle transporte. Dans La Traversée de Paris, Martin connaît le contenu des valises et a raison d’avoir peur ; ici, le public en sait davantage que le conducteur. La différence est capitale : le même air tranquille peut évoquer une confiance trompée ou l’effort d’un homme qui tente de ne pas attirer l’attention.',
+          'Dans Le Cercle rouge (1970), Jean-Pierre Melville place Bourvil de l’autre côté de l’enquête : il incarne le commissaire Mattei. Au lieu de communiquer au public son inquiétude ou son ignorance, l’acteur laisse peu paraître ce que le policier a compris. Ce contre-emploi ne suppose pas qu’il abandonne toute sa manière de jouer. La même aptitude à écouter sans occuper toute la scène peut servir la vulnérabilité de Martin ou l’autorité discrète de Mattei.'
+        ],
+        example: {
+          statement: 'Pourquoi serait-il réducteur de décrire Martin comme le peureux du duo dans La Traversée de Paris ?',
+          calculation: 'Avant de comparer les caractères, préciser qui dépend de cette livraison, qui prend des risques supplémentaires et qui devra en assumer les conséquences.',
+          answer: 'La prudence de Martin a une raison matérielle. Le jeu de Bourvil permet de comprendre qu’un même incident ne coûte pas la même chose à deux hommes de conditions différentes.'
+        },
+        exercise: {
+          question: 'Compare ce que savent Martin, dans La Traversée de Paris, et Antoine Maréchal, dans Le Corniaud, à propos de leur chargement.',
+          answer: 'Martin sait qu’il transporte clandestinement de la viande ; Maréchal ignore que la voiture sert à un trafic. Cette différence explique pourquoi le premier redoute les contrôles alors que l’insouciance du second nourrit la comédie.'
+        },
+        exercises: [
+          { question: 'Quel est le nom de naissance de Bourvil ?', answer: 'André Raimbourg.' },
+          { question: 'Qui joue Grandgil face à Bourvil ?', answer: 'Jean Gabin.' },
+          { question: 'Quel changement de position apporte Le Cercle rouge ?', answer: 'Bourvil y interprète un commissaire qui mène l’enquête, et non un civil exposé aux conséquences d’un trafic.' }
+        ],
+        sources: [
+          { title: 'Larousse — Bourvil, biographie et rôles', url: 'https://www.larousse.fr/encyclopedie/personnage/Andr%C3%A9_Raimbourg_dit_Bourvil/109860' },
+          { title: 'Larousse, Dictionnaire mondial des films — La Traversée de Paris', url: 'https://www.larousse.fr/encyclopedie/film/la_Travers%C3%A9e_de_Paris/9731' },
+          { title: 'Larousse, Dictionnaire mondial des films — Le Corniaud', url: 'https://www.larousse.fr/encyclopedie/film/le_Corniaud/2485' },
+          { title: 'Cinémathèque française — Le Cercle rouge', url: 'https://www.cinematheque.fr/film/le-cercle-rouge-50137' }
+        ]
+      }
+    },
+    {
+      id: 'jean-paul-belmondo',
+      title: 'Jean-Paul Belmondo : jouer un voyou qui a déjà vu des films de voyous',
+      field: 'France · Né en 1933 · Nouvelle Vague et cinéma d’aventures',
+      summary: 'Dans À bout de souffle, Michel Poiccard emprunte une attitude à Humphrey Bogart. Quelques années plus tard, L’Homme de Rio donne un autre emploi à la désinvolture de Belmondo : traverser une aventure dont les péripéties le dépassent.',
+      lesson: {
+        sections: [
+          'Jean-Paul Belmondo (1933-2021) accède à une large notoriété avec À bout de souffle, premier long métrage de Jean-Luc Godard, sorti en 1960. Il y joue Michel Poiccard, un délinquant en fuite qui retrouve à Paris Patricia, interprétée par Jean Seberg. Michel ne manifeste pas en permanence l’urgence de sa situation. Il peut s’attarder, plaisanter ou chercher à séduire. L’écart entre le danger connu du spectateur et l’emploi que Michel fait de son temps donne au rôle son insolence.',
+          'Devant un cinéma des Champs-Élysées, Michel s’arrête sur une image de Humphrey Bogart. Le geste du pouce près des lèvres, associé à cette admiration, se lit à deux niveaux. Belmondo joue un homme qui, lui-même, essaie une manière de se tenir apprise au cinéma. Ce n’est pas tout à fait une imitation destinée à faire reconnaître une célébrité : on surprend un personnage occupé à choisir l’image qu’il aimerait donner de lui.',
+          'Les échanges dans la chambre de Patricia mettent cette assurance à l’épreuve. Michel voudrait que la jeune femme partage ses projets, mais il ne commande ni son attention ni ses réponses. Loin d’une poursuite, la scène laisse voir ses tentatives successives : changer de sujet, plaisanter, insister, attendre. La désinvolture n’est plus seulement une allure ; elle peut aussi se lire comme un moyen de ne pas reconnaître sa dépendance à l’égard de Patricia.',
+          'Dans L’Homme de Rio (1964), réalisé par Philippe de Broca, Belmondo met son énergie physique au service d’une aventure lancée par l’enlèvement de la jeune femme qu’aime son personnage. Le changement de genre déplace l’intérêt du spectateur : chez Godard, il observe quelqu’un qui compose sa silhouette ; chez de Broca, il suit surtout un corps qui doit franchir un obstacle et réagir au suivant. Son passage de la Nouvelle Vague au spectacle d’aventures se comprend ainsi à partir du jeu, et non comme une simple opposition entre deux publics.'
+        ],
+        example: {
+          statement: 'Que nous apprend l’arrêt de Michel devant l’image de Bogart que ne dirait pas une simple description de ses vêtements ?',
+          calculation: 'Distinguer l’acteur réel admiré, le personnage qui l’observe et l’interprète qui fait voir cette admiration.',
+          answer: 'On découvre que Michel a lui aussi des modèles. Belmondo ne présente pas son allure comme une nature : il laisse voir le moment où un spectateur de cinéma emprunte une attitude pour en faire la sienne.'
+        },
+        exercise: {
+          question: 'Pourquoi une longue conversation dans une chambre peut-elle être utile dans un film sur un fugitif ?',
+          answer: 'Elle déplace l’incertitude : au lieu de se demander seulement si Michel échappera à la police, on observe s’il parviendra à convaincre Patricia, chose que son aplomb ne suffit pas à garantir.'
+        },
+        exercises: [
+          { question: 'Quel personnage Belmondo joue-t-il dans À bout de souffle ?', answer: 'Michel Poiccard.' },
+          { question: 'Qui lui donne la réplique dans le rôle de Patricia ?', answer: 'Jean Seberg.' },
+          { question: 'Quel réalisateur dirige Belmondo dans L’Homme de Rio ?', answer: 'Philippe de Broca.' }
+        ],
+        sources: [
+          { title: 'British Film Institute — Jean-Paul Belmondo, de la Nouvelle Vague au cinéma populaire', url: 'https://www.bfi.org.uk/news/jean-paul-belmondo-1933-2021' },
+          { title: 'British Film Institute — Jean-Paul Belmondo : une carrière en images', url: 'https://www.bfi.org.uk/features/jean-paul-belmondo-career-pictures' },
+          { title: 'BFI Player — À bout de souffle (1960)', url: 'https://player.bfi.org.uk/rentals/film/watch-breathless-a-bout-de-souffle-1960-online' }
+        ]
+      }
+    },
+    {
+      id: 'alain-delon',
+      title: 'Alain Delon : l’homme qui emprunte une identité et celui qui n’en livre aucune',
+      field: 'France · Né en 1935 · Thriller et film policier',
+      summary: 'Plein Soleil et Le Samouraï donnent deux fonctions différentes à la réserve d’Alain Delon. Tom Ripley observe autrui pour lui ressembler ; Jef Costello répète des gestes qui rendent sa silhouette reconnaissable tout en protégeant son intimité.',
+      lesson: {
+        sections: [
+          'Alain Delon (1935-2024) s’impose en 1960 avec Plein Soleil de René Clément, adapté du roman de Patricia Highsmith consacré à Tom Ripley. Tom fréquente en Italie le riche Philippe Greenleaf, joué par Maurice Ronet. Il ne possède ni ses moyens ni sa liberté. Pour l’interprète, cette inégalité fournit un point de départ plus précis que l’étiquette de personnage mystérieux : Tom a de bonnes raisons d’observer comment Philippe s’habille, parle et se comporte.',
+          'Dans la scène du miroir, Tom essaie les vêtements de Philippe et joue avec son reflet. On le voit goûter à une apparence qui ne lui appartient pas encore. Delon doit tenir ensemble le plaisir de l’imitation et le risque d’être surpris. Le miroir ne sert donc pas seulement à montrer un beau visage : il rend visible une répétition privée, comme si Tom préparait un rôle dont le véritable titulaire pouvait entrer à tout moment.',
+          'Dans Le Samouraï (1967), Jean-Pierre Melville lui confie Jef Costello, un tueur à gages. Le chapeau et l’imperméable dessinent une silhouette immédiatement identifiable. Pourtant, connaître son allure n’est pas connaître cet homme. Lorsqu’il ajuste sa tenue avant de sortir, le geste est assez précis pour évoquer une discipline, mais il n’explique ni d’où elle vient ni ce que Jef éprouve. L’acteur donne au spectateur un indice observable sans fournir son interprétation.',
+          'La comparaison des deux préparatifs vestimentaires permet d’éviter un contresens sur le jeu de Delon. Ripley cherche dans le miroir une autre identité possible ; Costello semble vérifier que rien n’a bougé dans celle qu’il présente au monde. Chez Clément, la durée du geste fait sentir un désir ; chez Melville, sa régularité fait attendre le moment où quelque chose échappera au contrôle du personnage. La sobriété de l’acteur ne produit donc pas deux fois le même effet.'
+        ],
+        example: {
+          statement: 'Essayer le vêtement d’un autre et ajuster son propre chapeau sont deux actions simples. Pourquoi racontent-elles ici des choses opposées ?',
+          calculation: 'Identifier le propriétaire de l’objet, puis se demander si le personnage essaie une apparence nouvelle ou rétablit une apparence habituelle.',
+          answer: 'Tom se projette dans la vie de Philippe. Jef reconduit un rituel personnel. L’un cherche la transformation ; l’autre donne à voir la maîtrise de soi.'
+        },
+        exercise: {
+          question: 'Remplace la formule « Delon est impassible » par une observation vérifiable dans Le Samouraï.',
+          answer: 'On peut décrire comment Jef ajuste son chapeau avant de sortir, puis distinguer l’observation, un geste bref et réglé, de l’interprétation possible : il tient à contrôler l’image qu’il présente.'
+        },
+        exercises: [
+          { question: 'Qui a écrit le roman adapté dans Plein Soleil ?', answer: 'Patricia Highsmith.' },
+          { question: 'Qui interprète Philippe Greenleaf face à Delon ?', answer: 'Maurice Ronet.' },
+          { question: 'Quel personnage Delon incarne-t-il chez Melville en 1967 ?', answer: 'Jef Costello dans Le Samouraï.' }
+        ],
+        sources: [
+          { title: 'Festival de Cannes — Plein Soleil et la collaboration entre René Clément et Alain Delon', url: 'https://www.festival-cannes.com/2013/cannes-classics-projection-exceptionnelle-de-plein-soleil-avec-alain-delon/' },
+          { title: 'The Criterion Collection — Plein Soleil, adaptation et distribution', url: 'https://www.criterion.com/films/27810-purple-noon' },
+          { title: 'The Criterion Collection — Le Samouraï (1967)', url: 'https://www.criterion.com/films/184-le-samourai' },
+          { title: 'The Criterion Collection — David Thomson, étude du jeu de Delon chez Melville', url: 'https://www.criterion.com/current/posts/391-le-samourai-death-in-white-gloves' }
+        ]
+      }
+    },
+    {
+      id: 'jean-pierre-leaud',
+      title: 'Jean-Pierre Léaud : grandir à l’écran sans se confondre avec Antoine Doinel',
+      field: 'France · Né en 1944 · Nouvelle Vague et personnage récurrent',
+      summary: 'Entre 1959 et 1979, François Truffaut filme cinq fois Jean-Pierre Léaud en Antoine Doinel. Le cycle permet de suivre deux histoires distinctes : le vieillissement réel d’un interprète et la vie inventée d’un personnage.',
+      lesson: {
+        sections: [
+          'Jean-Pierre Léaud, né à Paris en 1944, est adolescent lorsqu’il interprète Antoine Doinel dans Les Quatre Cents Coups, présenté à Cannes en 1959. François Truffaut puise dans des souvenirs de sa propre jeunesse, mais il ne demande pas à Léaud d’en être la copie. Dans l’entretien d’Antoine avec la psychologue, la caméra reste sur le garçon. Sa façon de chercher une formulation, puis de répondre avec une franchise inattendue, donne au personnage une voix que le résumé des faits de son enfance ne suffirait pas à restituer.',
+          'La fin du film met en évidence la part de l’acteur et celle du montage. Antoine s’enfuit, court jusqu’à la mer, puis se retourne. Léaud accomplit la course et le retournement ; c’est l’arrêt sur image qui soustrait ensuite son visage au mouvement. Cette distinction compte pour l’interprétation : ce n’est pas l’adolescent qui choisit de garder une expression définitive. C’est le film qui nous laisse devant lui sans nous dire ce qu’il fera ensuite.',
+          'Truffaut retrouve Doinel dans Antoine et Colette (1962), Baisers volés (1968), Domicile conjugal (1970) et L’Amour en fuite (1979). Le cycle compte donc cinq films, dont un épisode court. À travers les amours, les emplois et les déboires conjugaux d’Antoine, le spectateur retrouve un visage qu’il a réellement vu plus jeune. L’effet est différent de celui que produirait un maquillage : les années écoulées entre les tournages sont bien celles de Léaud, même si les événements racontés appartiennent à Doinel.',
+          'Réduire Léaud à ce double de fiction ferait perdre une autre partie de son histoire. Dans La Maman et la Putain de Jean Eustache (1973), il joue Alexandre, dont les longs discours occupent une place que n’avaient pas les réponses du garçon des Quatre Cents Coups. Là où Antoine devait répondre aux questions d’une adulte, Alexandre paraît pouvoir parler aussi longtemps qu’il le souhaite. La question se renverse : disposer de la parole signifie-t-il pour autant que l’on comprend mieux les personnes auxquelles on s’adresse ?'
+        ],
+        example: {
+          statement: 'Que peut-on attribuer précisément à Léaud dans le dernier plan des Quatre Cents Coups, et que faut-il attribuer au montage ?',
+          calculation: 'Repérer le dernier mouvement du corps, puis le moment où les images cessent d’enregistrer la suite de ce mouvement.',
+          answer: 'Le retournement et le regard appartiennent à l’interprétation de Léaud. L’immobilisation de l’image relève du montage : elle prolonge pour le spectateur un instant que l’acteur n’a pas eu à tenir comme une pose.'
+        },
+        exercise: {
+          question: 'Pourquoi le retour du même acteur pendant vingt ans ne transforme-t-il pas le cycle Doinel en documentaire sur Jean-Pierre Léaud ?',
+          answer: 'La caméra conserve une trace réelle de son âge et de sa présence à chaque tournage. En revanche, les métiers, les relations et les choix d’Antoine sont ceux d’un personnage écrit et mis en scène.'
+        },
+        exercises: [
+          { question: 'Quel épisode court suit Les Quatre Cents Coups dans le cycle Doinel ?', answer: 'Antoine et Colette, en 1962.' },
+          { question: 'Quel film clôt le cycle et en quelle année ?', answer: 'L’Amour en fuite, en 1979.' },
+          { question: 'Qui dirige Léaud dans La Maman et la Putain ?', answer: 'Jean Eustache.' }
+        ],
+        sources: [
+          { title: 'Larousse — Jean-Pierre Léaud, repères biographiques et filmographiques', url: 'https://www.larousse.fr/encyclopedie/personnage/Jean-Pierre_L%C3%A9aud/103007' },
+          { title: 'Festival de Cannes — La Palme d’or d’honneur à Jean-Pierre Léaud', url: 'https://www.festival-cannes.com/evenements/la-palme-dor-dhonneur-a-jean-pierre-leaud/' },
+          { title: 'The Criterion Collection — The Adventures of Antoine Doinel, les cinq films du cycle', url: 'https://www.criterion.com/boxsets/346-the-adventures-of-antoine-doinel' },
+          { title: 'Festival de Cannes — Jean-Pierre Léaud, films présentés en sélection', url: 'https://www.festival-cannes.com/en/p/jean-pierre-leaud/' }
+        ]
+      }
+    }
+  ]
+},
 
 ]
 
