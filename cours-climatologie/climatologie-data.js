@@ -5132,7 +5132,201 @@ url: 'https://www.usgs.gov/programs/climate-research-and-development-program/sci
   ]
 },
 
-
+{
+  id: 'evolution-climat',
+  title: 'Évolution du climat et de l’océan : les variations paléoclimatiques',
+  note: 'Six chapitres pour passer d’un échantillon de glace ou de sédiment à une reconstruction du climat. Les âges sont arrondis ; ka signifie mille ans. Dans les âges notés ka BP, le présent de référence est 1950.',
+  chapters: [
+    {
+      id: 'evolution-archives-glaciaires',
+      title: 'Lire deux histoires dans une carotte de glace',
+      field: 'Glaciologie · Neige, glace et air ancien en Antarctique',
+      summary: 'Distinguer ce que révèle la neige au moment de sa formation de ce que conserve l’air emprisonné plus tard.',
+      lesson: {
+        sections: [
+          'Au dôme C, en Antarctique, le forage EPICA a livré environ 800 000 ans d’archives. La glace provient de précipitations successives. Les proportions des isotopes lourds et légers de l’eau changent notamment quand la vapeur se refroidit et se condense pendant son trajet. Mesurer ces proportions dans la glace aide à reconstruire les variations de température au site ; ce n’est pas une mesure directe de la température moyenne du globe.',
+          'Une deuxième archive se forme sous la surface. La neige tassée, appelée névé, reste d’abord poreuse : l’air y circule encore après le dépôt. Lorsque les pores se ferment, ils isolent des bulles. On peut en extraire l’air et mesurer sa teneur en CO₂. À une même profondeur, l’air est donc en moyenne plus jeune que la glace qui l’entoure.',
+          'Cette différence d’âge compte lorsqu’on cherche à savoir si une variation de température a précédé une variation du CO₂. Il faut dater séparément la glace et le gaz, puis comparer les événements avec leurs incertitudes. La fermeture progressive des pores mélange aussi des âges d’air voisins : un prélèvement ne représente pas nécessairement l’atmosphère d’une année précise.'
+        ],
+        example: {
+          statement: 'Dans un exemple fictif, la glace a 24 000 ans et l’air qu’elle contient a en moyenne 23 400 ans. Quel âge utiliser pour placer une mesure de CO₂ sur un graphique ?',
+          calculation: '24 000 − 23 400 = 600 ans. Le CO₂ est mesuré dans l’air, non dans les molécules d’eau.',
+          answer: 'Placer la mesure à 23 400 ans avant le présent. Utiliser l’âge de la glace ferait paraître cette mesure trop ancienne de 600 ans.'
+        },
+        exercise: {
+          question: 'Deux changements apparaissent à la même profondeur, l’un dans les isotopes de l’eau et l’autre dans le CO₂. Sont-ils nécessairement contemporains ?',
+          answer: 'Non. La neige a enregistré le premier signal avant que les pores ne se ferment sur l’air qui porte le second.'
+        },
+        exercises: [
+          { question: 'Quel matériau analyse-t-on pour connaître directement la teneur en CO₂ de l’air ancien ?', answer: 'L’air extrait de la glace, notamment celui des bulles.' },
+          { question: 'Que signifie un indicateur indirect de température ?', answer: 'On mesure une propriété liée à la température, ici la composition isotopique de l’eau, puis on interprète cette mesure.' },
+          { question: 'Si un décalage estimé est plus petit que son incertitude de datation, que peut-on conclure ?', answer: 'Les données ne permettent pas d’établir de façon fiable lequel des deux changements a commencé le premier.' }
+        ],
+        sources: [
+          { title: 'British Antarctic Survey — Earth’s Oldest Ice : EPICA et Beyond EPICA', url: 'https://www.bas.ac.uk/project/beyond-epica/' },
+          { title: 'Bauska — Ice core records of atmospheric carbon dioxide', url: 'https://www.bas.ac.uk/wp-content/uploads/2024/08/Bauska_2024_EQS_CO2_Review_preprint.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'evolution-sediments-marins',
+      title: 'Ce que les coquilles fossiles racontent de l’océan profond',
+      field: 'Paléocéanographie · Du Pliocène au présent',
+      summary: 'Interpréter le signal isotopique des fonds marins et comprendre comment plusieurs carottes deviennent une chronologie commune.',
+      lesson: {
+        sections: [
+          'Les foraminifères benthiques sont des organismes unicellulaires qui vivent sur ou dans le fond marin. Chez les espèces étudiées ici, la coquille calcaire incorpore de l’oxygène lors de sa formation. Le δ¹⁸O exprime l’écart du rapport entre oxygène 18 et oxygène 16 par rapport à une référence. Dans les coquilles fossiles, cette mesure dépend de la température de formation et de la composition isotopique de l’eau de mer.',
+          'En période de croissance des calottes, les continents stockent de l’eau relativement pauvre en oxygène 18. L’océan restant s’en trouve relativement enrichi. Un refroidissement des eaux profondes peut lui aussi augmenter le δ¹⁸O des coquilles. Une hausse est donc compatible avec deux changements qui peuvent se renforcer ; elle ne donne pas, à elle seule, un nombre de degrés de refroidissement ou de mètres de baisse du niveau marin.',
+          'Lisiecki et Raymo ont aligné 57 séries marines pour construire la courbe LR04, qui couvre 5,3 millions d’années. L’alignement fait ressortir les variations communes, mais il ne transforme pas chaque site en copie de la moyenne. La chronologie a été ajustée en partie à partir d’un modèle de glace sensible à l’ensoleillement : il faut en tenir compte si l’on utilise LR04 pour tester une relation avec les cycles orbitaux.'
+        ],
+        example: {
+          statement: 'Deux équipes observent la même hausse du δ¹⁸O benthique. L’une propose un refroidissement de l’eau profonde ; l’autre, une croissance des calottes. Les hypothèses sont-elles incompatibles ?',
+          calculation: 'À composition de l’eau constante, le refroidissement peut augmenter le δ¹⁸O de la coquille. À température constante, le stockage continental d’eau pauvre en oxygène 18 peut aussi l’augmenter.',
+          answer: 'Non. Pour départager les contributions, il faut une contrainte indépendante, par exemple une reconstruction du niveau marin.'
+        },
+        exercise: {
+          question: 'Pourquoi conserver les séries de chaque site si l’on dispose déjà de leur moyenne ?',
+          answer: 'La moyenne met en évidence un signal commun ; les séries individuelles permettent de vérifier s’il apparaît partout et de repérer les écarts régionaux.'
+        },
+        exercises: [
+          { question: 'Que précise le mot benthique ?', answer: 'Il situe l’organisme au fond de l’eau, et non dans les eaux de surface.' },
+          { question: 'LR04 provient-elle d’un seul forage couvrant tous les océans ?', answer: 'Non. Elle combine 57 séries placées sur une échelle d’âge commune.' },
+          { question: 'Pourquoi une corrélation avec l’ensoleillement n’est-elle pas un test entièrement indépendant de la chronologie LR04 ?', answer: 'Parce que l’ensoleillement intervient déjà, par l’intermédiaire d’un modèle de glace, dans la construction de cette chronologie.' }
+        ],
+        sources: [
+          { title: 'Lisiecki et Raymo (2005) — A Pliocene-Pleistocene stack of 57 globally distributed benthic δ¹⁸O records', url: 'https://www.lorraine-lisiecki.com/LisieckiRaymo2005.pdf' },
+          { title: 'Lorraine Lisiecki — Données et modèle d’âge de LR04', url: 'https://lorraine-lisiecki.com/stack.html' }
+        ]
+      }
+    },
+    {
+      id: 'evolution-cycles-orbitaux',
+      title: 'Pourquoi l’été compte dans la croissance des calottes',
+      field: 'Climatologie orbitale · Cycles de plusieurs dizaines de milliers d’années',
+      summary: 'Relier la géométrie de l’orbite à l’énergie reçue en été, puis au bilan annuel de la neige.',
+      lesson: {
+        sections: [
+          'Trois changements de géométrie modulent l’énergie solaire reçue par la Terre. L’excentricité décrit l’écart de l’orbite à un cercle. L’obliquité est l’inclinaison de l’axe terrestre par rapport à la perpendiculaire au plan de l’orbite. Enfin, la précession climatique déplace les saisons par rapport au point de l’orbite le plus proche du Soleil. Il faut donc préciser la saison et la latitude avant de parler d’une augmentation de l’ensoleillement.',
+          'Aux hautes latitudes nord, un été moins ensoleillé peut permettre à davantage de neige de survivre jusqu’à l’hiver suivant. Ce qui compte pour la croissance d’une calotte n’est pas seulement le froid hivernal, mais le bilan entre ce qui s’accumule et ce qui se perd. Si la surface enneigée s’étend, elle réfléchit une plus grande part du rayonnement solaire. Cette rétroaction peut amplifier le refroidissement initial.',
+          'L’obliquité varie avec une période proche de 41 000 ans. Les cycles glaciaires du Pléistocène récent ont souvent une durée de l’ordre de 100 000 ans, sans se répéter à intervalles fixes. Retrouver un rythme dans les sédiments aide à identifier ce qui cadence les variations ; cela ne suffit pas à expliquer leur amplitude, qui dépend aussi de la réponse des glaces et des gaz à effet de serre.'
+        ],
+        example: {
+          statement: 'Sur une surface fictive qui ne perd de neige que par fonte, deux années reçoivent chacune 0,80 m d’équivalent en eau sous forme de neige. La fonte atteint 0,75 m la première année et 0,60 m la seconde. Quel été laisse le plus de neige ?',
+          calculation: 'Première année : 0,80 − 0,75 = 0,05 m. Seconde année : 0,80 − 0,60 = 0,20 m.',
+          answer: 'Le second été laisse 0,15 m d’équivalent en eau de plus, sans augmentation des chutes de neige.'
+        },
+        exercise: {
+          question: 'Pourquoi la moyenne annuelle mondiale de l’énergie solaire reçue ne suffit-elle pas à évaluer la fonte estivale au nord du Canada ?',
+          answer: 'Elle masque la répartition de l’énergie entre les saisons et les latitudes, alors que la fonte dépend notamment de l’énergie disponible sur place en été.'
+        },
+        exercises: [
+          { question: 'Quel paramètre distingue une orbite presque circulaire d’une orbite plus allongée ?', answer: 'L’excentricité.' },
+          { question: 'Quelle est la rétroaction dans l’exemple de la neige persistante ?', answer: 'La neige réfléchit davantage de lumière que le sol découvert, ce qui réduit l’énergie absorbée et favorise sa persistance.' },
+          { question: 'Le rythme orbital des glaciations explique-t-il le réchauffement rapide contemporain ?', answer: 'Non. Le rythme et la répartition du forçage orbital ne rendent pas compte du réchauffement contemporain, principalement dû aux émissions humaines de gaz à effet de serre.' }
+        ],
+        sources: [
+          { title: 'NASA — Milankovitch (Orbital) Cycles and Their Role in Earth’s Climate', url: 'https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/' },
+          { title: 'NASA — Why Milankovitch (Orbital) Cycles Can’t Explain Earth’s Current Warming', url: 'https://science.nasa.gov/science-research/earth-science/why-milankovitch-orbital-cycles-cant-explain-earths-current-warming/' },
+          { title: 'British Antarctic Survey — Le changement de rythme des cycles glaciaires', url: 'https://www.bas.ac.uk/project/beyond-epica/' }
+        ]
+      }
+    },
+    {
+      id: 'evolution-carbone-oceanique',
+      title: 'Le CO₂ entre océan et atmosphère : suivre le carbone',
+      field: 'Cycle du carbone · Alternances glaciaires et interglaciaires',
+      summary: 'Distinguer la concentration de CO₂ mesurée, les transferts de carbone proposés pour l’expliquer et son effet sur le climat.',
+      lesson: {
+        sections: [
+          'Dans les archives antarctiques des 800 000 dernières années, les périodes glaciaires présentent généralement moins de CO₂ atmosphérique que les interglaciaires. Les chercheurs combinent plusieurs forages pour couvrir cette durée. La série révisée de Bereiter et de ses collègues corrige notamment un biais analytique dans la partie ancienne du forage EPICA du dôme C. Pour reproduire une comparaison, il faut donc identifier la version des données utilisée.',
+          'L’océan échange du CO₂ avec l’air en surface et stocke du carbone jusque dans les eaux profondes. À conditions chimiques comparables, une eau froide peut dissoudre davantage de CO₂ qu’une eau chaude. Mais la température n’est pas le seul mécanisme : la circulation détermine aussi quand une eau profonde riche en carbone revient au contact de l’atmosphère. Une concentration atmosphérique ne permet pas, à elle seule, de séparer ces contributions.',
+          'Le CO₂ joue à la fois le rôle de réponse et de cause. Un changement de circulation peut modifier les échanges de carbone ; si le CO₂ atmosphérique augmente, il modifie à son tour le bilan radiatif de la Terre en absorbant du rayonnement infrarouge. Pour rechercher l’origine du carbone, les scientifiques confrontent donc les concentrations à d’autres indices, notamment la composition isotopique du CO₂.'
+        ],
+        example: {
+          statement: 'Dans un exemple pédagogique, la concentration passe de 200 à 250 ppm. Quelle est la hausse absolue, et quelle est la hausse relative ?',
+          calculation: '250 − 200 = 50 ppm. Par rapport au niveau initial : 50 ÷ 200 × 100 = 25 %.',
+          answer: 'La hausse est de 50 ppm, soit 25 % de la valeur initiale. Aucun des deux nombres ne précise de quel réservoir provient le carbone.'
+        },
+        exercise: {
+          question: 'Une hausse du CO₂ commence après un réchauffement régional. Cela exclut-il que le CO₂ amplifie ensuite le réchauffement ?',
+          answer: 'Non. Le mécanisme qui déclenche un changement peut être distinct de celui qui l’amplifie. Une fois sa concentration accrue, le CO₂ agit sur le bilan radiatif.'
+        },
+        exercises: [
+          { question: 'Que signifie 200 ppm de CO₂ dans l’air sec ?', answer: 'Environ 200 molécules de CO₂ pour un million de molécules d’air sec.' },
+          { question: 'Remonter une eau profonde à la surface crée-t-il du carbone ?', answer: 'Non. La circulation déplace du carbone déjà présent et peut modifier ses échanges avec l’air.' },
+          { question: 'Pour étudier une variation brève, pourquoi revenir aux forages individuels ?', answer: 'Pour vérifier la résolution des mesures et voir si la variation se retrouve dans plusieurs séries, plutôt que de se fier au seul assemblage.' }
+        ],
+        sources: [
+          { title: 'Bereiter et al. (2015), NOAA/NCEI — Série antarctique révisée de CO₂ sur 800 000 ans', url: 'https://www.ncei.noaa.gov/access/paleo-search/study/17975' },
+          { title: 'NOAA/NCEI — Données composites et provenance des mesures par intervalle', url: 'https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/antarctica2015co2composite.txt' },
+          { title: 'Bauska — Ice core records of atmospheric carbon dioxide', url: 'https://www.bas.ac.uk/wp-content/uploads/2024/08/Bauska_2024_EQS_CO2_Review_preprint.pdf' }
+        ]
+      }
+    },
+    {
+      id: 'evolution-circulation-atlantique',
+      title: 'Repérer un ralentissement de la circulation atlantique',
+      field: 'Paléocéanographie · Changements abrupts de la dernière déglaciation',
+      summary: 'Comprendre comment deux éléments présents dans un sédiment renseignent sur le transport des eaux profondes.',
+      lesson: {
+        sections: [
+          'Dans l’Atlantique, la circulation de retournement associe un transport d’eaux relativement chaudes vers le nord dans les couches supérieures à un retour d’eaux froides vers le sud en profondeur. Elle redistribue ainsi de la chaleur. Un changement de son intensité peut modifier le climat de l’Atlantique Nord sans exiger que toute la planète se réchauffe ou se refroidisse au même moment.',
+          'Pour étudier la dernière déglaciation, McManus et ses collègues ont analysé du sédiment prélevé sur le bombement des Bermudes. Le thorium 230 et le protactinium 231 se forment dans l’eau de mer. Le thorium est en général capté plus vite par les particules qui coulent ; le protactinium reste disponible plus longtemps pour être exporté par les courants. Leur rapport dans les dépôts renseigne donc indirectement sur cet export.',
+          'Dans cette carotte, les chercheurs interprètent le signal associé à l’événement de Heinrich 1 comme un très fort affaiblissement du retournement. Ils identifient aussi un ralentissement plus bref au début du Dryas récent. La reprise du retournement coïncide avec des réchauffements régionaux rapides. Ce résultat concerne une circulation et une région précises : ce n’est ni une mesure directe de vitesse, ni la preuve d’un arrêt de tous les courants atlantiques.'
+        ],
+        example: {
+          statement: 'Dans un modèle simplifié, les particules ne changent pas et le courant profond exporte moins de protactinium hors du bassin. Que prévoit-on pour le rapport protactinium 231 sur thorium 230 dans le dépôt ?',
+          calculation: 'Si l’export diminue, une plus grande part du protactinium produit dans le bassin peut s’y déposer. Le thorium, déjà capté rapidement, constitue le terme de comparaison.',
+          answer: 'Le rapport devrait augmenter. Cette déduction suppose notamment que les changements de particules ne dominent pas le signal.'
+        },
+        exercise: {
+          question: 'Pourquoi mesurer aussi des indicateurs de température pour étudier les conséquences d’un changement de circulation ?',
+          answer: 'Le rapport isotopique renseigne sur le transport océanique. Une archive de température indépendante permet de tester si la région s’est refroidie ou réchauffée pendant le même intervalle.'
+        },
+        exercises: [
+          { question: 'Pourquoi le protactinium peut-il être exporté plus loin que le thorium ?', answer: 'Il reste en moyenne plus longtemps dans l’eau avant d’être capté par des particules.' },
+          { question: 'Un ralentissement du retournement implique-t-il que la mer soit devenue immobile ?', answer: 'Non. Le retournement n’est qu’une composante de la circulation océanique.' },
+          { question: 'Une coïncidence entre reprise de circulation et réchauffement donne-t-elle leur ordre exact ?', answer: 'Non. Pour établir un ordre, il faut que les chronologies soient assez précises pour résoudre le décalage recherché.' }
+        ],
+        sources: [
+          { title: 'McManus et al. (2004) — Collapse and rapid resumption of Atlantic meridional circulation linked to deglacial climate changes', url: 'https://courses.seas.harvard.edu/climate/seminars/pdfs/mcmanus.francois.ea.04.pdf' },
+          { title: 'Woods Hole Oceanographic Institution — Circulation et changements abrupts dans l’Atlantique Nord', url: 'https://www.whoi.edu/press-room/news-release/rate-of-ocean-circulation-directly-linked-to-abrupt-climate-change-in-north-atlantic-region/' }
+        ]
+      }
+    },
+    {
+      id: 'evolution-niveau-marin',
+      title: 'Des calottes aux rivages : reconstruire la montée des eaux',
+      field: 'Variations du niveau marin · Du dernier maximum glaciaire à l’Holocène',
+      summary: 'Passer d’indices côtiers locaux à une estimation mondiale, puis distinguer vitesse moyenne et épisodes de hausse rapide.',
+      lesson: {
+        sections: [
+          'Lors du dernier maximum glaciaire, une partie de l’eau aujourd’hui présente dans l’océan était stockée sur les continents sous forme de glace. Lambeck et ses collègues estiment que le niveau marin mondial se situait environ 134 m sous le niveau actuel vers 21 ka BP. Il s’agit du résultat d’une reconstruction à partir de nombreux sites, pas de la profondeur à laquelle on devrait retrouver tous les rivages de cet âge.',
+          'Un ancien récif corallien fournit un indice parce qu’on peut le dater et estimer la profondeur à laquelle les coraux vivaient. Mais son altitude actuelle dépend aussi du mouvement du sol. Sous une calotte, la charge de glace déforme la Terre solide ; lorsque cette charge disparaît, le sol se réajuste. Le niveau marin relatif, mesuré par rapport au terrain local, peut donc baisser sur une côte qui se soulève alors même que le niveau moyen mondial monte.',
+          'La reconstruction de Lambeck et de ses collègues donne une hausse moyenne d’environ 12 m par millénaire entre 16,5 et 8,2 ka BP. Cette moyenne masque des phases plus rapides, notamment vers 14,5 à 14,0 ka BP, et d’autres plus lentes. Pour comparer deux vitesses, il faut préciser le lieu, l’intervalle de temps et la grandeur mesurée : une moyenne mondiale sur plusieurs millénaires n’est pas une mesure annuelle sur un littoral.'
+        ],
+        example: {
+          statement: 'À quelle hausse totale correspond une vitesse moyenne de 12 m par millénaire entre 16,5 et 8,2 ka BP ?',
+          calculation: '16,5 − 8,2 = 8,3 millénaires. Puis 8,3 × 12 = 99,6 m.',
+          answer: 'Environ 100 m sur cet intervalle. Les données de départ étant arrondies, le calcul ne justifie pas une précision au décimètre et ne suppose pas une montée régulière.'
+        },
+        exercise: {
+          question: 'Dans un cas fictif, la surface de la mer monte localement de 3 mm en un an tandis que le terrain côtier se soulève de 5 mm, par rapport au même repère fixe. Que mesure-t-on par rapport au terrain ?',
+          answer: '3 − 5 = −2 mm. Le niveau marin relatif baisse de 2 mm : le terrain est monté davantage que la surface de la mer.'
+        },
+        exercises: [
+          { question: 'Pourquoi connaître la profondeur de vie d’un corail ancien ?', answer: 'Parce que son altitude de croissance ne correspond pas nécessairement à la surface de la mer ; il faut estimer l’écart entre les deux.' },
+          { question: 'Combien représentent 12 m par millénaire en millimètres par an ?', answer: '12 000 mm ÷ 1 000 ans = 12 mm par an en moyenne.' },
+          { question: 'Pourquoi les 100 m calculés ne représentent-ils pas toute la hausse depuis le dernier maximum glaciaire ?', answer: 'Le calcul commence à 16,5 ka BP, après le maximum glaciaire, et s’arrête à 8,2 ka BP, bien avant le présent.' }
+        ],
+        sources: [
+          { title: 'Lambeck et al. (2014) — Sea level and global ice volumes from the Last Glacial Maximum to the Holocene', url: 'https://www.pnas.org/doi/pdf/10.1073/pnas.1411762111' },
+          { title: 'Australian National University — Résultats et chronologie de la reconstruction de Lambeck et al.', url: 'https://researchportalplus.anu.edu.au/en/publications/sea-level-and-global-ice-volumes-from-the-last-glacial-maximum-to/' }
+        ]
+      }
+    }
+  ]
+},
 
 ]
 
