@@ -25,6 +25,7 @@ import math
 import os
 import re
 import sys
+import time
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -48,6 +49,8 @@ BONDS_OUTPUT_PATH = API_DIR / "bond-rates.json"
 
 TIMEOUT = (5, 15)
 FRED_TIMEOUT = (5, 12)
+ECB_TIMEOUT = (10, 90)  # API BCE souvent lente
+ECB_ATTEMPTS = 3
 
 MAX_FUTURE_DAYS = 14
 HISTORY_YEARS = 20
@@ -176,6 +179,20 @@ def get_bytes(url: str) -> bytes:
     response = SESSION.get(url, timeout=TIMEOUT)
     response.raise_for_status()
     return response.content
+
+
+def get_ecb_text(url: str) -> str:
+    """API BCE : délai long et plusieurs essais."""
+    for attempt in range(1, ECB_ATTEMPTS + 1):
+        try:
+            response = requests.get(url, headers=HEADERS, timeout=ECB_TIMEOUT)
+            response.raise_for_status()
+            return response.text
+        except requests.RequestException as exc:
+            if attempt == ECB_ATTEMPTS:
+                raise
+            print(f"  BCE : essai {attempt} en échec ({exc}).", flush=True)
+            time.sleep(5 * attempt)
 
 
 def get_fred_text(url: str) -> str:
@@ -398,7 +415,7 @@ def fetch_ecb() -> RateHistory:
             flush=True,
         )
 
-        reader = csv.DictReader(io.StringIO(get_text(url)))
+        reader = csv.DictReader(io.StringIO(get_ecb_text(url)))
 
         for row in reader:
             raw_date = row.get("TIME_PERIOD")
@@ -1205,7 +1222,7 @@ def ecb_oat_history() -> list[Observation]:
     )
     observations = []
 
-    for row in csv.DictReader(io.StringIO(get_text(url).lstrip("\ufeff"))):
+    for row in csv.DictReader(io.StringIO(get_ecb_text(url).lstrip("\ufeff"))):
         try:
             day = parse_date(row.get("TIME_PERIOD") or "", ("%Y-%m",))
             value = parse_number(row.get("OBS_VALUE") or "")
