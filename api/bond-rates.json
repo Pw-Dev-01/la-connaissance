@@ -13,7 +13,7 @@
       "previousDate": null,
       "lastObservationDate": "23/12/2026",
       "source": "https://www.cnbc.com/quotes/FR10Y-FR",
-      "historyUrl": "https://fred.stlouisfed.org/series/IRLTLT01FRM156N",
+      "historyUrl": "https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.FR.L.L40.CI.0000.EUR.N.Z",
       "history20y": [
         {
           "date": "2026-12",
@@ -2974,10 +2974,10 @@
       "name": "Obligation d'État 10 ans",
       "zone": "Chine",
       "rateLabel": "1.53%",
-      "lastChangePctPoints": -0.009,
+      "lastChangePctPoints": -0.012,
       "previousRate": 1.539,
-      "changeBp": -0.9,
-      "changePct": -0.58,
+      "changeBp": -1.2,
+      "changePct": -0.78,
       "previousDate": null,
       "lastObservationDate": "24/12/2026",
       "source": "https://www.cnbc.com/quotes/CN10Y-CN",
