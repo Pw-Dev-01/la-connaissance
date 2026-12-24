@@ -108,7 +108,10 @@ HISTORY_URLS = {
 }
 
 BOND_HISTORY_URLS = {
-    "OAT10Y": "https://fred.stlouisfed.org/series/IRLTLT01FRM156N",
+    "OAT10Y": (
+        "https://data.ecb.europa.eu/data/datasets/IRS/"
+        "IRS.M.FR.L.L40.CI.0000.EUR.N.Z"
+    ),
     "BUND10Y": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
     "UST10Y": "https://fred.stlouisfed.org/series/DGS10",
     "GILT10Y": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
@@ -1192,6 +1195,28 @@ def fred_bond_history(
     )
 
 
+def ecb_oat_history() -> list[Observation]:
+    """Taux long 10 ans français, moyennes mensuelles (BCE)."""
+    start = recent_start()
+    url = (
+        "https://data-api.ecb.europa.eu/service/data/"
+        "IRS/M.FR.L.L40.CI.0000.EUR.N.Z"
+        f"?format=csvdata&startPeriod={start.strftime('%Y-%m')}"
+    )
+    observations = []
+
+    for row in csv.DictReader(io.StringIO(get_text(url).lstrip("\ufeff"))):
+        try:
+            day = parse_date(row.get("TIME_PERIOD") or "", ("%Y-%m",))
+            value = parse_number(row.get("OBS_VALUE") or "")
+        except (ValueError, RateUpdateError):
+            continue
+
+        observations.append(Observation(day, value, format_rate(value)))
+
+    return validate_observations("OAT10Y", observations, max_age_days=240)
+
+
 def macrosights_china_history() -> list[Observation]:
     url = (
         "https://www.macrosights.com/data/"
@@ -1263,9 +1288,7 @@ def macrosights_china_history() -> list[Observation]:
 BOND_HISTORY_FETCHERS: dict[
     str, Callable[[], list[Observation]]
 ] = {
-    "OAT10Y": lambda: fred_bond_history(
-        "OAT10Y", "IRLTLT01FRM156N"
-    ),
+    "OAT10Y": ecb_oat_history,
     "BUND10Y": lambda: fred_bond_history(
         "BUND10Y", "IRLTLT01DEM156N"
     ),
