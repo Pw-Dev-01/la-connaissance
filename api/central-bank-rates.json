@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "rates": [
     {
       "code": "FED",
@@ -1084,10 +1084,6 @@
       "source": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDBEDR",
       "historyUrl": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp",
       "history20y": [
-        {
-          "date": "2006-12",
-          "value": 5.0
-        },
         {
           "date": "2007-01",
           "value": 5.25
