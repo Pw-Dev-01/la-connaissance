@@ -1860,6 +1860,216 @@
   ]
 },
 
+{
+  id: 'physiologie-developpement-plantes',
+  title: 'Physiologie et développement des plantes : croissance, nutrition et reproduction',
+  note: 'Six chapitres approfondis sur l’organisation végétale, les transports dans le xylème et le phloème, la croissance, les signaux hormonaux et la reproduction des plantes à fleurs. Les mécanismes sont présentés comme des modèles généraux : leur importance et leurs modalités varient selon les espèces, les organes et les conditions du milieu.',
+  chapters: [
+    {
+      id: 'organisation-tissus-organes-vegetaux',
+      title: 'Organisation des tissus et des organes végétaux',
+      field: 'Biologie végétale · Anatomie et organisation fonctionnelle des plantes',
+      summary: 'Relier les cellules, tissus et organes végétaux à leurs fonctions, en distinguant les zones de croissance des tissus différenciés.',
+      lesson: {
+        sections: [
+          'Une plante vasculaire est organisée en organes qui coopèrent : les racines ancrent la plante et participent à l’absorption de l’eau et des ions minéraux ; les tiges soutiennent les organes aériens et portent des tissus conducteurs ; les feuilles assurent notamment les échanges gazeux et la capture de lumière. Ces fonctions ne sont pas exclusives : les racines peuvent stocker des réserves, certaines tiges sont souterraines et des feuilles peuvent être transformées. Il faut donc décrire une fonction sans supposer qu’elle est identique chez toutes les plantes.',
+          'Les tissus végétaux comprennent des cellules aux formes et aux rôles variés. Le parenchyme, tissu vivant abondant, participe entre autres à la photosynthèse, au stockage ou à la cicatrisation selon sa localisation. Le collenchyme et le sclérenchyme contribuent au soutien mécanique, mais diffèrent notamment par l’état des cellules à maturité et la nature de leurs parois. L’épiderme recouvre les organes jeunes ; dans les parties ligneuses plus âgées, des tissus protecteurs secondaires peuvent le remplacer.',
+          'Le xylème et le phloème constituent les principaux tissus conducteurs des plantes vasculaires. Le xylème conduit principalement l’eau et les ions minéraux depuis les racines vers les parties aériennes ; ses éléments conducteurs fonctionnels sont généralement morts à maturité. Le phloème transporte des molécules organiques, notamment des sucres, entre des régions productrices et utilisatrices ou stockeuses ; ses éléments criblés restent vivants, mais dépendent de cellules compagnes chez les angiospermes. Leur organisation en faisceaux et leur répartition dépendent de l’organe et du groupe végétal.',
+          'Les cellules végétales possèdent une paroi en grande partie composée de cellulose, une membrane plasmique et généralement une grande vacuole centrale. Les cellules d’une plante ne sont pas toutes chlorophylliennes : les cellules des racines souterraines, par exemple, ne reçoivent habituellement pas assez de lumière pour effectuer une photosynthèse importante. Les plastes peuvent prendre différentes formes et fonctions ; les chloroplastes sont des plastes spécialisés dans la photosynthèse. La paroi et la vacuole contribuent à la forme et aux propriétés mécaniques des cellules, mais ne remplacent pas les fonctions de la membrane.',
+          'La croissance d’une plante est localisée en grande partie dans des méristèmes, régions où des cellules se divisent puis peuvent se différencier. Les méristèmes apicaux se trouvent aux extrémités des tiges et des racines ; ils contribuent à la croissance en longueur et à la formation de tissus primaires. Dans de nombreuses plantes ligneuses, des méristèmes latéraux participent à l’augmentation du diamètre. Cette croissance localisée permet à une plante de former de nouveaux organes au cours de sa vie, sans que chaque cellule se divise continuellement.'
+        ],
+        example: {
+          statement: 'Dans une coupe de tige, on identifie des cellules conductrices, des cellules de soutien et des cellules de stockage. Comment relier ces observations aux tissus sans attribuer une seule fonction à toute la tige ?',
+          calculation: 'Classer les structures selon leur rôle principal : xylème pour le transport de la sève brute, phloème pour le transport de sucres et tissus de soutien ou de stockage selon les cellules observées.',
+          answer: 'La tige réunit plusieurs tissus complémentaires. Les rôles précis dépendent de leur position et de leur type cellulaire ; la tige entière ne se réduit donc ni au transport ni au soutien.'
+        },
+        exercise: {
+          question: 'Pourquoi ne peut-on pas déduire qu’une cellule végétale réalise la photosynthèse simplement parce qu’elle possède une paroi ?',
+          answer: 'La paroi est présente dans de nombreux types de cellules végétales, y compris des cellules non photosynthétiques. La photosynthèse nécessite notamment des chloroplastes fonctionnels et des conditions adaptées.'
+        },
+        exercises: [
+          { question: 'Quels sont les deux principaux tissus conducteurs des plantes vasculaires ?', answer: 'Le xylème et le phloème.' },
+          { question: 'Quel est le rôle général d’un méristème ?', answer: 'C’est une région de croissance où des cellules se divisent et peuvent donner naissance à des cellules qui se différencient.' },
+          { question: 'Une racine souterraine est-elle nécessairement dépourvue de tissus vivants ?', answer: 'Non. Elle contient de nombreux tissus vivants ; l’absence habituelle de lumière limite surtout la photosynthèse dans les racines souterraines.' }
+        ],
+        sources: [
+          { title: 'OpenStax — Biology 2e, 30.1 The Plant Body', url: 'https://openstax.org/books/biology-2e/pages/30-1-the-plant-body' },
+          { title: 'OpenStax — Biology 2e, 30.2 Stems', url: 'https://openstax.org/books/biology-2e/pages/30-2-stems' },
+          { title: 'OpenStax — Biology 2e, 30.3 Roots', url: 'https://openstax.org/books/biology-2e/pages/30-3-roots' },
+          { title: 'OpenStax — Biology 2e, 30.4 Leaves', url: 'https://openstax.org/books/biology-2e/pages/30-4-leaves' }
+        ]
+      }
+    },
+    {
+      id: 'absorption-eau-mineraux-xyleme',
+      title: 'Absorption de l’eau et des éléments minéraux, transport dans le xylème',
+      field: 'Physiologie végétale · Nutrition minérale et relations hydriques',
+      summary: 'Suivre le déplacement de l’eau et des ions du sol aux tissus conducteurs, puis expliquer la montée de l’eau dans le xylème sans la confondre avec un pompage actif.',
+      lesson: {
+        sections: [
+          'Les racines explorent le sol et offrent, grâce à leurs ramifications et à leurs zones jeunes, une surface d’échange importante. Les poils absorbants sont des prolongements de cellules épidermiques présents dans certaines zones de racines ; ils augmentent le contact avec le sol, mais ne sont ni les seules cellules impliquées dans l’absorption ni des structures permanentes sur toute la racine. L’eau du sol et les ions dissous peuvent atteindre les tissus internes par des voies extracellulaires ou en traversant des membranes et le cytoplasme.',
+          'Dans de nombreuses racines, l’endoderme forme une limite entre le cortex et le cylindre central où se trouvent les tissus conducteurs. La bande de Caspary, imprégnée notamment de subérine dans les parois radiales et transversales de cellules endodermiques, réduit le passage apoplastique continu à cet endroit. L’eau et les solutés doivent alors traverser une membrane avant d’entrer dans le cylindre central. Ce contrôle contribue à réguler les substances qui gagnent les tissus conducteurs ; il ne signifie pas que toutes les racines absorbent chaque ion de la même façon.',
+          'Les éléments du xylème conduisent l’eau et les solutés minéraux vers les parties aériennes. Chez les plantes vasculaires, les trachéides et, chez les plantes à fleurs ainsi que certains autres groupes, les éléments de vaisseaux forment des conduits adaptés à cette circulation. Dans les organes aériens, l’évaporation d’eau depuis les surfaces internes des feuilles vers les espaces aériens puis l’atmosphère contribue à tirer une colonne d’eau dans le xylème. La cohésion entre molécules d’eau et leur adhésion aux parois aident à maintenir cette colonne, bien que des ruptures locales puissent se produire.',
+          'La théorie de la cohésion-tension explique une grande partie du transport de l’eau dans les plantes : la transpiration crée une tension dans le xylème, qui se transmet vers le bas à travers l’eau cohésive. Ce processus dépend de gradients de potentiel hydrique et ne doit pas être décrit comme une pompe qui pousserait activement chaque molécule d’eau depuis la racine. La pression racinaire peut contribuer dans certaines conditions, mais elle ne suffit pas à expliquer l’ascension de l’eau dans les grands arbres.',
+          'L’absorption et le transport de l’eau sont liés à l’ouverture des stomates, aux propriétés des feuilles, à la disponibilité de l’eau du sol et aux conditions de l’air. Une perte d’eau importante peut entraîner une baisse de la turgescence et, si elle dépasse la capacité d’approvisionnement, un stress hydrique. Les réponses varient selon les espèces et leur environnement ; il n’existe pas une valeur de transpiration ou une profondeur racinaire universelle. Pour interpréter une mesure, il faut préciser l’organe, l’espèce, le stade de développement et les conditions expérimentales.'
+        ],
+        example: {
+          statement: 'On suit une molécule d’eau absorbée par une racine jusqu’à sa sortie sous forme de vapeur par une feuille. Quels tissus et processus principaux doit-on représenter ?',
+          calculation: 'Schématiser le trajet : sol, tissus de la racine, endoderme, xylème, xylème de la tige et de la feuille, parois humides des tissus foliaires, espaces aériens, puis stomate ouvert.',
+          answer: 'La molécule peut entrer dans la racine, franchir le contrôle de l’endoderme et rejoindre le xylème. La transpiration foliaire contribue ensuite au flux d’eau vers le haut ; la vapeur diffuse hors de la feuille, principalement par les stomates.'
+        },
+        exercise: {
+          question: 'Pourquoi la transpiration foliaire peut-elle contribuer au déplacement de l’eau dans le xylème alors que la plante ne possède pas de cœur ?',
+          answer: 'L’évaporation depuis les feuilles crée une tension qui se transmet à la colonne d’eau cohésive dans le xylème et contribue à attirer l’eau vers le haut.'
+        },
+        exercises: [
+          { question: 'Quelle structure de la racine réduit la continuité du passage apoplastique vers le cylindre central ?', answer: 'La bande de Caspary de l’endoderme.' },
+          { question: 'Quel tissu conduit principalement l’eau et les ions minéraux dans une plante vasculaire ?', answer: 'Le xylème.' },
+          { question: 'La pression racinaire explique-t-elle à elle seule la montée de l’eau dans les arbres de grande taille ?', answer: 'Non. La transpiration, la cohésion de l’eau et la tension dans le xylème sont essentielles pour expliquer cette montée.' }
+        ],
+        sources: [
+          { title: 'OpenStax — Biology 2e, 30.3 Roots', url: 'https://openstax.org/books/biology-2e/pages/30-3-roots' },
+          { title: 'OpenStax — Biology 2e, 30.5 Transport of Water and Solutes in Plants', url: 'https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants' },
+          { title: 'OpenStax — Biology 2e, 31.1 Nutritional Requirements of Plants', url: 'https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants' }
+        ]
+      }
+    },
+    {
+      id: 'transport-sucres-phloeme-sources-puits',
+      title: 'Transport des sucres dans le phloème : sources et puits',
+      field: 'Physiologie végétale · Transport à longue distance et relations trophiques entre organes',
+      summary: 'Expliquer comment le phloème relie les organes qui exportent des assimilats aux organes qui les utilisent ou les stockent, et distinguer ce transport de celui du xylème.',
+      lesson: {
+        sections: [
+          'Le phloème transporte des substances organiques dans la plante. Le saccharose est un sucre de transport important chez de nombreuses plantes, mais la composition de la sève élaborée varie selon les espèces et les tissus. Dans les plantes à fleurs, les tubes criblés sont constitués d’éléments criblés vivants et associés à des cellules compagnes qui participent à leur fonctionnement. Le phloème transporte aussi d’autres molécules, dont des acides aminés et des signaux, en proportions variables.',
+          'Une source est un organe ou un tissu qui exporte davantage de carbone organique qu’il n’en importe pendant la période considérée. Une feuille mature constitue souvent une source lorsqu’elle produit et exporte des sucres ; un organe en croissance, une racine en développement, une graine ou un organe de réserve en remplissage peuvent agir comme des puits. Ces catégories décrivent des relations fonctionnelles et peuvent changer avec le développement. Une feuille jeune peut d’abord importer des sucres avant de devenir exportatrice.',
+          'Le modèle de flux par pression explique le transport à longue distance dans le phloème. Le chargement en sucres à une source augmente la concentration de solutés dans les éléments criblés et favorise l’entrée d’eau depuis les tissus voisins, souvent depuis le xylème. L’augmentation de la pression hydrostatique contribue à déplacer la sève vers une région où les sucres sont déchargés et utilisés ou stockés. L’eau peut alors retourner vers des tissus voisins, mais les échanges exacts dépendent de l’organe et du contexte.',
+          'Le transport dans le phloème n’est pas simplement un mouvement descendant depuis les feuilles. La direction locale dépend de la relation entre les sources et les puits connectés par les tissus conducteurs. Des flux opposés peuvent avoir lieu dans des tubes criblés différents, tandis qu’un flux donné dans un conduit suit son gradient de pression. Une plante peut ainsi distribuer des sucres vers des racines, des fruits, des bourgeons ou des organes de réserve, selon ses besoins et son stade de développement.',
+          'Le xylème et le phloème sont interdépendants mais ne transportent pas la même sève selon le même mécanisme principal. Le xylème conduit surtout l’eau et les éléments minéraux, avec un flux généralement dirigé des racines vers les parties aériennes ; le phloème redistribue des produits organiques entre sources et puits. Les deux tissus sont souvent proches dans les faisceaux vasculaires, ce qui facilite les échanges d’eau et de solutés. Cette proximité ne signifie pas qu’ils soient un conduit unique.'
+        ],
+        example: {
+          statement: 'Au printemps, une feuille en croissance reçoit des sucres depuis une racine de réserve. Plus tard, devenue mature et éclairée, elle exporte des sucres vers un fruit en développement. Comment interpréter ce changement ?',
+          calculation: 'Pour chaque période, identifier le tissu qui exporte le carbone et celui qui le reçoit. Au premier stade, la feuille est un puits et la racine de réserve une source ; au second, la feuille mature est une source et le fruit un puits.',
+          answer: 'La relation source-puits dépend du stade et de l’activité des organes. Un même organe peut passer d’un rôle d’importateur à un rôle d’exportateur.'
+        },
+        exercise: {
+          question: 'Pourquoi l’énoncé « les sucres descendent toujours des feuilles vers les racines » est-il incorrect ?',
+          answer: 'Le phloème relie les sources aux puits. Les sucres peuvent être transportés vers les racines, mais aussi vers des bourgeons, des fruits, des graines ou d’autres organes selon leurs besoins.'
+        },
+        exercises: [
+          { question: 'Qu’appelle-t-on une source dans le modèle source-puits ?', answer: 'Un organe ou un tissu qui exporte des assimilats organiques vers d’autres parties de la plante.' },
+          { question: 'Quel sucre est un important composé de transport dans le phloème de nombreuses plantes ?', answer: 'Le saccharose.' },
+          { question: 'Une feuille jeune est-elle toujours une source de sucres ?', answer: 'Non. Une feuille en croissance peut importer des sucres et agir comme un puits avant de devenir mature et exportatrice.' }
+        ],
+        sources: [
+          { title: 'OpenStax — Biology 2e, 30.5 Transport of Water and Solutes in Plants', url: 'https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants' },
+          { title: 'OpenStax — Biology 2e, 30.4 Leaves', url: 'https://openstax.org/books/biology-2e/pages/30-4-leaves' },
+          { title: 'OpenStax — Biology 2e, 31.1 Nutritional Requirements of Plants', url: 'https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants' }
+        ]
+      }
+    },
+    {
+      id: 'meristemes-croissance-architecture-plante',
+      title: 'Méristèmes, croissance et architecture de la plante',
+      field: 'Biologie végétale · Développement, différenciation et croissance secondaire',
+      summary: 'Distinguer la croissance primaire de la croissance secondaire et suivre comment l’activité des méristèmes construit les axes et les organes végétaux.',
+      lesson: {
+        sections: [
+          'Les méristèmes contiennent des cellules qui se divisent et fournissent des cellules aux tissus en développement. Les méristèmes apicaux de la tige et de la racine assurent une part importante de la croissance primaire, c’est-à-dire l’allongement et la formation des tissus primaires. Les divisions méristématiques ne suffisent pas à expliquer l’augmentation de taille : les cellules filles s’allongent et se différencient ensuite. Le rythme et la durée de ces processus dépendent de l’espèce et de l’environnement.',
+          'Au sommet de la tige, l’activité du méristème apical contribue à former de nouvelles feuilles et des segments de tige. Les bourgeons axillaires, associés aux aisselles des feuilles, peuvent poursuivre leur développement et produire des ramifications. L’architecture qui en résulte dépend de la croissance relative de l’axe principal et des branches, de la formation des organes et des conditions de croissance. Une architecture observée à un moment donné est donc le résultat d’un développement, et non un plan figé qui se répète nécessairement à l’identique.',
+          'Dans de nombreuses plantes ligneuses, des méristèmes latéraux contribuent à la croissance secondaire, qui augmente le diamètre des tiges et des racines. Le cambium vasculaire produit du xylème secondaire vers l’intérieur et du phloème secondaire vers l’extérieur. Le cambium subéro-phellodermique participe à la formation du périderme, qui remplace progressivement l’épiderme comme tissu protecteur dans les organes épaissis. La croissance secondaire est importante chez beaucoup de dicotylédones ligneuses et de gymnospermes, mais elle n’est pas identique ni aussi marquée dans tous les groupes végétaux.',
+          'La différenciation transforme progressivement les cellules issues des méristèmes en types cellulaires aux structures et fonctions particulières. Les cellules peuvent acquérir des parois épaissies, des formes spécialisées ou des connexions avec d’autres tissus ; certaines cellules conductrices du xylème perdent leur contenu vivant à maturité fonctionnelle. La position et les signaux reçus pendant le développement contribuent à ces destins cellulaires. Les plantes conservent toutefois une capacité de croissance et de régénération à partir de régions méristématiques ou de cellules compétentes, dont l’étendue dépend du tissu et de l’espèce.',
+          'La croissance d’un organe résulte de la combinaison de divisions cellulaires, d’expansion et de différenciation. Ces processus répondent à des facteurs internes, comme les réseaux de signalisation hormonale, et externes, comme la lumière, l’eau, la température et les nutriments. Un changement de longueur ne permet donc pas, à lui seul, de savoir si le nombre de cellules, leur taille ou les deux ont changé. Pour interpréter une expérience, il faut mesurer des caractéristiques adaptées à la question posée.'
+        ],
+        example: {
+          statement: 'Une tige ligneuse s’allonge au sommet et augmente de diamètre au fil des années. Quels méristèmes sont principalement associés à ces deux changements ?',
+          calculation: 'Associer l’allongement aux méristèmes apicaux et l’augmentation de diamètre à l’activité des méristèmes latéraux, notamment du cambium vasculaire et du cambium subéro-phellodermique.',
+          answer: 'La croissance en longueur est principalement liée au méristème apical de la tige ; l’épaississement secondaire dépend de méristèmes latéraux. Ces processus peuvent se dérouler simultanément.'
+        },
+        exercise: {
+          question: 'Pourquoi une augmentation du diamètre d’une tige ligneuse ne s’explique-t-elle pas uniquement par l’allongement de ses cellules au sommet ?',
+          answer: 'L’épaississement est une croissance secondaire liée à la production de tissus par des méristèmes latéraux, notamment le cambium vasculaire et le cambium subéro-phellodermique.'
+        },
+        exercises: [
+          { question: 'Quel type de croissance les méristèmes apicaux contribuent-ils à produire ?', answer: 'La croissance primaire, notamment l’allongement des tiges et des racines.' },
+          { question: 'Que produit le cambium vasculaire dans une tige qui connaît une croissance secondaire ?', answer: 'Du xylème secondaire vers l’intérieur et du phloème secondaire vers l’extérieur.' },
+          { question: 'Quelles sont les trois grandes composantes de la croissance d’un organe végétal ?', answer: 'Les divisions cellulaires, l’expansion des cellules et leur différenciation.' }
+        ],
+        sources: [
+          { title: 'OpenStax — Biology 2e, 30.1 The Plant Body', url: 'https://openstax.org/books/biology-2e/pages/30-1-the-plant-body' },
+          { title: 'OpenStax — Biology 2e, 30.2 Stems', url: 'https://openstax.org/books/biology-2e/pages/30-2-stems' },
+          { title: 'OpenStax — Biology 2e, 30.3 Roots', url: 'https://openstax.org/books/biology-2e/pages/30-3-roots' }
+        ]
+      }
+    },
+    {
+      id: 'phytohormones-reponses-environnement',
+      title: 'Phytohormones et réponses à l’environnement',
+      field: 'Physiologie végétale · Signalisation, développement et réponses aux stimuli',
+      summary: 'Décrire comment des signaux hormonaux et environnementaux modulent la croissance, les mouvements de croissance et les réponses au stress, sans attribuer une action unique à chaque hormone.',
+      lesson: {
+        sections: [
+          'Les phytohormones sont des molécules de signalisation qui agissent à de faibles concentrations et modifient des processus physiologiques ou développementaux. Leur effet dépend du tissu, du stade de développement, de la concentration, de la perception du signal et de l’interaction avec d’autres voies. Elles peuvent être produites dans plusieurs organes et agir localement ou à distance ; il ne faut donc pas leur attribuer systématiquement un organe producteur unique ou une fonction isolée. Les réponses résultent souvent de réseaux hormonaux et de la sensibilité des cellules cibles.',
+          'L’auxine intervient notamment dans l’expansion de cellules de la tige, l’organisation des organes et certaines réponses directionnelles à la lumière ou à la gravité. Les cytokinines participent entre autres à la division cellulaire et à la régulation du développement des bourgeons. Les gibbérellines peuvent favoriser l’allongement de certaines tiges et contribuer à la germination de graines chez des espèces adaptées à ce mécanisme. Ces rôles sont des tendances biologiques, pas des règles sans exception ; les effets dépendent du tissu, de la dose et des signaux associés.',
+          'L’acide abscissique intervient dans plusieurs réponses au déficit hydrique et dans certains aspects de la dormance des graines. Chez de nombreuses plantes, une augmentation de signalisation par cette hormone favorise la fermeture des stomates lorsque l’état hydrique se dégrade, ce qui limite la perte d’eau mais réduit aussi les échanges gazeux. L’éthylène, hormone gazeuse, participe à la maturation de nombreux fruits climactériques, à la sénescence et à certaines réponses au stress. Les fruits ne mûrissent pas tous de la même manière et ne répondent pas tous à l’éthylène avec la même intensité.',
+          'Un tropisme est une réponse de croissance orientée par la direction d’un stimulus. Dans un phototropisme positif d’une jeune tige, une croissance différentielle entre les deux côtés de l’organe peut courber la tige vers la lumière ; l’auxine intervient dans ce mécanisme chez de nombreuses plantes. La gravité oriente aussi la croissance des organes : les racines présentent souvent une croissance vers le bas et les tiges une croissance vers le haut, mais les réponses varient selon les espèces et les organes. Un tropisme se distingue d’un mouvement rapide dû à un changement de turgescence, car il implique une croissance différentielle.',
+          'Les plantes détectent aussi des changements de température, de disponibilité en eau, de contact, de composition du sol et de durée du jour. La perception d’un signal entraîne des réponses cellulaires qui peuvent modifier l’expression des gènes, le métabolisme, la croissance ou l’ouverture des stomates. Une réponse mesurée après un stimulus n’identifie pas à elle seule le mécanisme responsable : plusieurs voies peuvent être activées et interagir. Des expériences contrôlées comparent des plantes exposées à des conditions différentes tout en maintenant constants les autres facteurs importants.'
+        ],
+        example: {
+          statement: 'Deux groupes de jeunes tiges reçoivent la même lumière, mais l’un est éclairé latéralement et l’autre uniformément. Quelle observation permettrait de tester un phototropisme ?',
+          calculation: 'Comparer l’orientation et la courbure des tiges entre les groupes, avec des répétitions et des conditions identiques hors direction de la lumière. Mesurer l’angle par rapport à la verticale au début et à la fin de l’expérience.',
+          answer: 'Une courbure orientée vers la source dans le groupe éclairé latéralement, absente ou réduite sous éclairage uniforme, appuierait l’hypothèse d’un phototropisme. Elle ne suffirait pas, à elle seule, à identifier toutes les étapes hormonales du mécanisme.'
+        },
+        exercise: {
+          question: 'Pourquoi est-il imprécis d’affirmer que chaque phytohormone possède une seule fonction, identique dans toutes les cellules ?',
+          answer: 'Les effets d’une hormone dépendent du tissu, du stade de développement, de la concentration et des interactions avec d’autres signaux ; une même hormone peut ainsi contribuer à plusieurs réponses.'
+        },
+        exercises: [
+          { question: 'Qu’est-ce qui caractérise un tropisme ?', answer: 'Une réponse de croissance orientée par la direction d’un stimulus.' },
+          { question: 'Quel est un effet fréquent de la signalisation par l’acide abscissique lors d’un déficit hydrique ?', answer: 'Elle favorise la fermeture des stomates chez de nombreuses plantes, ce qui limite les pertes d’eau.' },
+          { question: 'Pourquoi comparer des plantes sous éclairage latéral et sous éclairage uniforme ?', answer: 'Cette comparaison aide à isoler l’effet de la direction de la lumière sur la croissance, si les autres conditions sont maintenues identiques.' }
+        ],
+        sources: [
+          { title: 'OpenStax — Biology 2e, 30.6 Plant Sensory Systems and Responses', url: 'https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses' },
+          { title: 'OpenStax — Biology 2e, 30.5 Transport of Water and Solutes in Plants', url: 'https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants' }
+        ]
+      }
+    },
+    {
+      id: 'reproduction-cycle-vie-plantes-fleurs',
+      title: 'Reproduction et cycle de vie des plantes à fleurs',
+      field: 'Biologie végétale · Reproduction sexuée, pollinisation et développement des graines',
+      summary: 'Suivre le cycle de vie d’une angiosperme, de la formation des gamétophytes à la pollinisation, la double fécondation, la graine et la germination.',
+      lesson: {
+        sections: [
+          'Les plantes à fleurs, ou angiospermes, ont un cycle de vie avec alternance de générations. La plante feuillée familière est le sporophyte diploïde. Dans les structures reproductrices de la fleur, la méiose produit des spores haploïdes ; celles-ci donnent, après divisions, des gamétophytes très réduits. Le gamétophyte mâle est associé au grain de pollen et le gamétophyte femelle se développe dans l’ovule. Les gamètes sont produits par mitose dans ces gamétophytes, et non directement par méiose.',
+          'Une fleur comprend des organes reproducteurs et souvent des pièces stériles comme les sépales et les pétales. Les étamines portent les anthères où se forment les grains de pollen ; le pistil comprend généralement un stigmate, un style et un ovaire contenant un ou plusieurs ovules. La structure florale varie entre espèces et peut être incomplète ou adaptée à différents modes de pollinisation. Une fleur n’est donc pas toujours organisée selon un modèle unique comportant toutes les pièces en nombre fixe.',
+          'La pollinisation est le transfert du pollen jusqu’au stigmate d’une fleur de la même espèce, directement ou par l’intermédiaire d’un vecteur tel que le vent ou un animal. Elle précède la fécondation et ne garantit pas qu’elle aura lieu : le pollen doit être compatible, germer et conduire les gamètes mâles vers l’ovule. Chez les angiospermes, deux gamètes mâles sont impliqués dans la double fécondation : l’un fusionne avec l’oosphère pour former le zygote diploïde. L’autre gamète mâle fusionne avec la cellule centrale du gamétophyte femelle, qui contient généralement deux noyaux polaires ou leur noyau secondaire fusionné. Cette fusion conduit à la formation de l’endosperme, généralement triploïde chez les angiospermes, tissu impliqué dans la nutrition de l’embryon.',
+          'Après la fécondation, l’ovule se développe en graine, qui contient l’embryon et des réserves nutritives ou les structures permettant leur mobilisation ; l’endosperme persiste ou est consommé selon les espèces. L’ovaire se transforme généralement en fruit, mais certains fruits impliquent aussi d’autres parties florales. Le fruit contribue à protéger les graines et peut favoriser leur dispersion ; il ne doit pas être confondu avec la graine elle-même. La maturation de la graine et du fruit suit des mécanismes qui varient selon la plante.',
+          'La germination commence lorsque l’embryon reprend sa croissance dans des conditions favorables. L’eau permet notamment la réhydratation des tissus ; la température et l’oxygène sont également importants pour de nombreuses graines, mais les exigences précises dépendent de l’espèce. Certaines graines ont une dormance qui empêche leur germination immédiate même si les conditions paraissent favorables. La jeune plantule utilise d’abord les réserves de la graine jusqu’à ce qu’elle puisse établir ses fonctions d’absorption et, si elle est exposée à la lumière, sa propre production de matière organique.'
+        ],
+        example: {
+          statement: 'Une fleur reçoit du pollen compatible sur son stigmate, puis forme un fruit contenant des graines. Remettre dans l’ordre pollinisation, fécondation et formation de la graine.',
+          calculation: 'Distinguer le dépôt du pollen, la rencontre des gamètes dans l’ovule et le développement postérieur des structures reproductrices.',
+          answer: 'Le pollen est d’abord déposé sur le stigmate : c’est la pollinisation. Si le pollen est compatible et que les étapes suivantes aboutissent, la fécondation a lieu dans l’ovule ; l’ovule fécondé se développe ensuite en graine et l’ovaire contribue généralement à former le fruit.'
+        },
+        exercise: {
+          question: 'En quoi la pollinisation diffère-t-elle de la fécondation chez une plante à fleurs ?',
+          answer: 'La pollinisation est le transfert du pollen au stigmate. La fécondation est la fusion des gamètes ; elle survient ensuite si le pollen est compatible et si le gamète mâle atteint l’ovule.'
+        },
+        exercises: [
+          { question: 'Quelle génération constitue la majeure partie d’une plante à fleurs visible ?', answer: 'Le sporophyte diploïde.' },
+          { question: 'Que deviennent généralement l’ovule et l’ovaire après la fécondation chez une angiosperme ?', answer: 'L’ovule se développe en graine et l’ovaire contribue généralement à former le fruit.' },
+          { question: 'La pollinisation garantit-elle à elle seule la formation de graines ?', answer: 'Non. La pollinisation doit être suivie d’étapes réussies, dont la germination du pollen, la croissance du tube pollinique et la fécondation.' }
+        ],
+        sources: [
+          { title: 'OpenStax — Biology 2e, 32.1 Reproductive Development and Structure', url: 'https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure' },
+          { title: 'OpenStax — Biology 2e, 32.2 Pollination and Fertilization', url: 'https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization' }
+        ]
+      }
+    }
+  ]
+},
 
 {
   id: 'theorie-evolution',
