@@ -2,7 +2,7 @@ name: Update rates
 
 on:
   schedule:
-    - cron: "0 * * * *"   # chaque heure pile
+    - cron: "0 * * * 1-5"   # chaque heure pile du lundi au vendredi 
   workflow_dispatch:
     inputs:
       only_codes:
