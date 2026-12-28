@@ -1328,7 +1328,6 @@ BOND_SOURCES: dict[str, list[BondSource]] = {
         cnbc_source("OAT10Y", "FR10Y-FR"),
     ],
     "BUND10Y": [
-        bundesbank_source("BBK01/WT1010"),
         bundesbank_source(
             "BBSIS/D.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A"
         ),
@@ -1909,3 +1908,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
