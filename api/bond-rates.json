@@ -1,24 +1,20 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "bonds": [
     {
       "code": "OAT10Y",
       "name": "OAT 10 ans",
       "zone": "France",
       "rateLabel": "4.71%",
-      "lastChangePctPoints": 0.0182,
+      "lastChangePctPoints": 0.0175,
       "previousRate": 4.6899,
       "changeBp": 1.8,
-      "changePct": 0.39,
+      "changePct": 0.37,
       "previousDate": null,
-      "lastObservationDate": "25/12/2026",
+      "lastObservationDate": "28/12/2026",
       "source": "https://www.cnbc.com/quotes/FR10Y-FR",
       "historyUrl": "https://data.ecb.europa.eu/data/datasets/IRS/IRS.M.FR.L.L40.CI.0000.EUR.N.Z",
       "history20y": [
-        {
-          "date": "2007-01",
-          "value": 4.07
-        },
         {
           "date": "2007-02",
           "value": 4.1
@@ -987,10 +983,6 @@
       "source": "https://www.bundesbank.de/en/statistics/time-series-databases",
       "historyUrl": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
       "history20y": [
-        {
-          "date": "2007-01",
-          "value": 4.13
-        },
         {
           "date": "2007-02",
           "value": 4.0
@@ -1964,10 +1956,6 @@
       "historyUrl": "https://fred.stlouisfed.org/series/DGS10",
       "history20y": [
         {
-          "date": "2007-01",
-          "value": 4.83
-        },
-        {
           "date": "2007-02",
           "value": 4.56
         },
@@ -2929,20 +2917,16 @@
       "code": "GILT10Y",
       "name": "Gilt 10 ans",
       "zone": "Royaume-Uni",
-      "rateLabel": "5.00%",
-      "lastChangePctPoints": 0.0713,
-      "previousRate": 4.9287,
-      "changeBp": 7.1,
-      "changePct": 1.45,
-      "previousDate": "16/12/2026",
-      "lastObservationDate": "17/12/2026",
-      "source": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDMNPY",
+      "rateLabel": "5.03%",
+      "lastChangePctPoints": -0.0035,
+      "previousRate": 5.036,
+      "changeBp": -0.3,
+      "changePct": -0.07,
+      "previousDate": null,
+      "lastObservationDate": "28/12/2026",
+      "source": "https://www.cnbc.com/quotes/GB10Y-GB",
       "historyUrl": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
       "history20y": [
-        {
-          "date": "2007-01",
-          "value": 4.9633
-        },
         {
           "date": "2007-02",
           "value": 4.7825
@@ -3906,12 +3890,12 @@
       "name": "JGB 10 ans",
       "zone": "Japon",
       "rateLabel": "2.77%",
-      "lastChangePctPoints": 0.02,
+      "lastChangePctPoints": -0.009,
       "previousRate": 2.774,
-      "changeBp": 0.0,
-      "changePct": 0.0,
-      "previousDate": "23/12/2026",
-      "lastObservationDate": "24/12/2026",
+      "changeBp": -0.9,
+      "changePct": -0.32,
+      "previousDate": "24/12/2026",
+      "lastObservationDate": "25/12/2026",
       "source": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/",
       "historyUrl": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N",
       "history20y": [
@@ -3925,13 +3909,13 @@
       "code": "CNGB10Y",
       "name": "Obligation d'État 10 ans",
       "zone": "Chine",
-      "rateLabel": "1.54%",
-      "lastChangePctPoints": 0.001,
-      "previousRate": 1.542,
-      "changeBp": 0.1,
-      "changePct": 0.06,
+      "rateLabel": "1.55%",
+      "lastChangePctPoints": 0.004,
+      "previousRate": 1.543,
+      "changeBp": 0.4,
+      "changePct": 0.26,
       "previousDate": null,
-      "lastObservationDate": "25/12/2026",
+      "lastObservationDate": "28/12/2026",
       "source": "https://www.cnbc.com/quotes/CN10Y-CN",
       "historyUrl": "https://www.macrosights.com/data/china-10-year-bond-yield",
       "history20y": [
