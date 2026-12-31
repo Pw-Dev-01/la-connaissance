@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "bonds": [
     {
       "code": "OAT10Y",
@@ -3909,13 +3909,13 @@
       "code": "CNGB10Y",
       "name": "Obligation d'État 10 ans",
       "zone": "Chine",
-      "rateLabel": "1.55%",
-      "lastChangePctPoints": 0.006,
-      "previousRate": 1.543,
-      "changeBp": 0.6,
-      "changePct": 0.39,
+      "rateLabel": "1.56%",
+      "lastChangePctPoints": 0.009,
+      "previousRate": 1.549,
+      "changeBp": 0.9,
+      "changePct": 0.58,
       "previousDate": null,
-      "lastObservationDate": "30/12/2026",
+      "lastObservationDate": "31/12/2026",
       "source": "https://www.cnbc.com/quotes/CN10Y-CN",
       "historyUrl": "https://www.macrosights.com/data/china-10-year-bond-yield",
       "history20y": [
