@@ -16058,4 +16058,228 @@ sortYear: -3200,
     }
   ]
 },
+{
+  id: 'histoire-uk',
+  sortYear: -800,
+  title: 'Royaume-Uni : Histoire et chronologie',
+  note: 'Six chapitres suivent les transformations politiques, sociales, économiques et territoriales des îles Britanniques, des sociétés de l’âge du fer à l’État contemporain. Attention : le Royaume-Uni n’existe sous ce nom qu’à partir de 1801 ; le royaume de Grande-Bretagne est créé en 1707. Avant ces dates, les termes « Bretagne », « Angleterre », « Écosse », « pays de Galles » et « Irlande » désignent des réalités historiques distinctes. Les dates anciennes sont parfois approximatives et les évolutions n’ont pas été simultanées dans toutes les régions.',
+  chapters: [
+    {
+      id: 'histoire-uk-bretagne-antique-romaine',
+      title: 'La Bretagne ancienne et la domination romaine',
+      field: 'Histoire des îles Britanniques · Âge du fer au début du Ve siècle',
+      summary: 'Étudier les sociétés de l’âge du fer, les premières expéditions romaines, la conquête de 43 et la diversité de la Bretagne romaine jusqu’au retrait de l’administration impériale.',
+      lesson: {
+        sections: [
+          'Avant la conquête romaine, la Grande-Bretagne n’est pas un État unifié. Elle est habitée par des communautés diverses, souvent désignées dans les sources antiques comme des peuples bretons. Leurs formes de pouvoir, leurs langues et leurs pratiques varient selon les régions. Les échanges avec le continent sont anciens : objets métalliques, céramiques, monnaies et pratiques artistiques témoignent de contacts commerciaux et culturels. Le terme « celte » est utile pour décrire certaines parentés linguistiques et culturelles, mais il ne faut pas en faire le nom d’un peuple unique doté d’une identité politique commune.',
+          'Jules César mène deux expéditions en Bretagne en 55 et 54 avant notre ère. Elles ne conduisent pas à une occupation romaine durable. En 43 de notre ère, l’empereur Claude lance une invasion de grande ampleur. La conquête s’étend progressivement, notamment dans les territoires correspondant aujourd’hui à l’Angleterre et au pays de Galles, tandis que le contrôle romain au nord demeure disputé et changeant. La province de Britannia est intégrée à l’Empire romain ; sa frontière militaire ne correspond pas aux frontières actuelles du Royaume-Uni.',
+          'La domination romaine transforme profondément certaines régions. Des villes sont développées ou fondées, un réseau routier relie les centres administratifs et militaires, et des villas ainsi que des infrastructures publiques apparaissent. L’armée joue un rôle central dans l’occupation et dans les échanges. Le mur d’Hadrien, dont la construction commence vers 122, matérialise une frontière défensive dans le nord de la province. La romanisation n’est cependant ni uniforme ni totale : les pratiques locales persistent et les changements sont plus marqués dans certains espaces que dans d’autres.',
+          'Au début du Ve siècle, l’autorité impériale occidentale cesse d’assurer durablement l’administration et la défense de la Bretagne. La date conventionnelle d’environ 410 marque la fin de la période romaine dans l’île, mais il ne s’agit pas d’un départ instantané de toute la population romaine ni de la disparition immédiate des structures locales. Les communautés post-romaines continuent d’évoluer. Cette transition ouvre une période de recompositions politiques, de migrations et de conflits dont les sources écrites sont moins nombreuses.'
+        ],
+        example: {
+          statement: 'Quelle date marque conventionnellement le début de la conquête romaine de la Bretagne ?',
+          calculation: 'La date de référence est 43 de notre ère, lorsque l’empereur Claude lance une invasion à grande échelle. Les expéditions de César de 55 et 54 avant notre ère sont antérieures mais ne constituent pas une conquête durable.',
+          answer: 'La conquête romaine commence conventionnellement en 43 de notre ère.'
+        },
+        exercise: {
+          question: 'Pourquoi ne faut-il pas présenter la Bretagne préromaine comme un royaume unifié ?',
+          answer: 'Parce que l’île était composée de nombreux peuples et pouvoirs locaux distincts, sans autorité politique unique couvrant l’ensemble du territoire.'
+        },
+        exercises: [
+          { question: 'En quelles années Jules César mène-t-il ses expéditions en Bretagne ?', answer: 'En 55 et 54 avant notre ère.' },
+          { question: 'Quel empereur lance l’invasion romaine de grande ampleur en 43 ?', answer: 'L’empereur Claude.' },
+          { question: 'À partir de quelle année commence la construction du mur d’Hadrien ?', answer: 'Vers 122 de notre ère.' },
+          { question: 'Pourquoi la date de 410 doit-elle être comprise comme un repère conventionnel ?', answer: 'Parce que le retrait de l’autorité impériale est un processus et que les populations et structures locales ne disparaissent pas soudainement.' }
+        ],
+        sources: [
+          { title: 'English Heritage — The Roman invasion of Britain', url: 'https://www.english-heritage.org.uk/learn/story-of-england/romans/invasion' },
+          { title: 'English Heritage — Story of England', url: 'https://www.english-heritage.org.uk/learn/story-of-england/?period=Romans' },
+          { title: 'World History Encyclopedia — Roman Britain', url: 'https://www.worldhistory.org/Roman_Britain/' },
+          { title: 'The British Museum — Collection online', url: 'https://www.britishmuseum.org/collection' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-uk-royaumes-anglo-saxons-vikings',
+      title: 'Les royaumes anglo-saxons, les Vikings et la formation de l’Angleterre',
+      field: 'Histoire des îles Britanniques · Vers 410–1066',
+      summary: 'Comprendre les migrations et royaumes du haut Moyen Âge, la christianisation, les invasions vikings et l’émergence progressive d’un royaume anglais.',
+      lesson: {
+        sections: [
+          'Après la fin de l’administration romaine, les populations de Bretagne connaissent des évolutions régionales très différentes. À partir du Ve siècle, des groupes venus de la mer du Nord, notamment des Angles, des Saxons et des Jutes selon les sources et les traditions historiographiques, s’installent surtout dans l’est et le sud de l’île. Ces mouvements ne sont pas réductibles à une invasion unique : migrations, alliances, conflits et intégrations se succèdent. Des royaumes se développent, parmi lesquels le Wessex, la Mercie, la Northumbrie, le Kent et l’Est-Anglie.',
+          'La christianisation transforme progressivement les institutions, la culture écrite et les relations avec l’Europe continentale. La mission menée par Augustin de Cantorbéry arrive dans le Kent en 597, mais le christianisme était déjà présent dans certaines communautés de Bretagne romaine et dans les régions de tradition chrétienne celtique. Les monastères deviennent des centres religieux, intellectuels et économiques. La production de manuscrits, de sculptures et d’objets liturgiques témoigne d’une culture médiévale riche, loin de l’image simplificatrice d’un âge uniformément « obscur ».',
+          'À partir de la fin du VIIIe siècle, les raids vikings touchent plusieurs régions des îles Britanniques. Le raid de Lindisfarne en 793 est devenu un repère symbolique, mais les attaques se transforment ensuite en campagnes militaires et en implantations durables. Dans les années 860, une grande armée danoise intervient en Angleterre ; une partie du nord et de l’est est soumise à une forte influence scandinave, dans les territoires souvent associés au Danelaw. Le roi Alfred de Wessex, qui règne de 871 à 899, organise la résistance et renforce les défenses de son royaume.',
+          'Les successeurs d’Alfred étendent progressivement leur autorité. Æthelstan, roi de 924 à 939, est généralement considéré comme le premier souverain à exercer une domination sur une Angleterre unifiée. Cette unité reste toutefois soumise aux rivalités dynastiques et aux interventions scandinaves. Le roi danois Cnut règne sur l’Angleterre à partir de 1016 et dirige ensuite un ensemble comprenant également le Danemark et la Norvège. Après le retour de la dynastie de Wessex en 1042, la succession d’Édouard le Confesseur demeure incertaine. Sa mort en 1066 déclenche une crise qui oppose plusieurs prétendants et conduit à la conquête normande.'
+        ],
+        example: {
+          statement: 'Quel événement est associé à l’année 1066 et marque une rupture majeure dans l’histoire du royaume d’Angleterre ?',
+          calculation: 'En 1066, plusieurs prétendants revendiquent la couronne après la mort d’Édouard le Confesseur. Guillaume, duc de Normandie, vainc Harold Godwinson à Hastings et prend le pouvoir.',
+          answer: 'La conquête normande de l’Angleterre, à la suite de la victoire de Guillaume à Hastings en 1066.'
+        },
+        exercise: {
+          question: 'Comment les invasions vikings ont-elles contribué à transformer l’Angleterre ?',
+          answer: 'Elles ont provoqué des conflits et des changements de pouvoir, mais aussi des installations durables et des échanges qui ont marqué les territoires du nord et de l’est.'
+        },
+        exercises: [
+          { question: 'En quelle année la mission d’Augustin de Cantorbéry arrive-t-elle dans le Kent ?', answer: 'En 597.' },
+          { question: 'Quel roi de Wessex organise la résistance contre les armées vikings à la fin du IXe siècle ?', answer: 'Alfred le Grand.' },
+          { question: 'Quel souverain est généralement considéré comme le premier roi d’une Angleterre unifiée ?', answer: 'Æthelstan, au Xe siècle.' },
+          { question: 'En quelle année Guillaume de Normandie conquiert-il l’Angleterre ?', answer: 'En 1066.' }
+        ],
+        sources: [
+          { title: 'English Heritage — Early Medieval England', url: 'https://www.english-heritage.org.uk/learn/story-of-england/early-medieval/' },
+          { title: 'English Heritage — Introduction to Early Medieval England', url: 'https://www.english-heritage.org.uk/learn/story-of-england/early-medieval/introduction' },
+          { title: 'English Heritage — Teaching Anglo-Saxons and Normans', url: 'https://www.english-heritage.org.uk/learn/teaching-resources/teaching-history/teaching-saxons-normans/' },
+          { title: 'World History Encyclopedia — Anglo-Saxon England', url: 'https://www.worldhistory.org/Anglo-Saxon_England/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-uk-angleterre-medievale-normande',
+      title: 'L’Angleterre médiévale : conquête normande, monarchie et crises',
+      field: 'Histoire des îles Britanniques · 1066–1485',
+      summary: 'Analyser les effets de la conquête normande, la construction de l’État royal, les conflits avec la noblesse, la peste et les guerres dynastiques de la fin du Moyen Âge.',
+      lesson: {
+        sections: [
+          'La victoire de Guillaume à Hastings en 1066 ouvre une nouvelle phase de l’histoire anglaise. Le pouvoir normand s’impose par la redistribution des terres, la construction de châteaux et le contrôle des grands seigneurs. Le Domesday Book, achevé en 1086, recense les ressources et les tenures foncières du royaume afin de mieux connaître et administrer le territoire. Le français normand devient la langue dominante de la cour et d’une partie des élites, tandis que le latin reste essentiel à l’Église et à l’administration écrite. L’anglais continue d’être parlé par la majorité de la population et évolue au contact de ces langues.',
+          'Au XIIe et au XIIIe siècle, la monarchie développe ses institutions, mais son autorité est contestée. En 1215, le roi Jean est contraint d’accepter la Magna Carta dans le contexte d’un conflit avec des barons. Ce texte ne fonde pas immédiatement une démocratie ni des droits universels : il répond d’abord à une crise politique et protège notamment certains intérêts des hommes libres et des élites. Sa postérité constitutionnelle est néanmoins considérable, car il devient un symbole de la limitation du pouvoir royal par le droit.',
+          'Les relations entre les royaumes des îles Britanniques sont marquées par des guerres, des alliances et des dominations inégales. Les souverains anglais interviennent au pays de Galles et en Irlande, tandis que l’Écosse conserve un royaume indépendant et résiste à plusieurs tentatives de conquête. Les guerres d’indépendance écossaises de la fin du XIIIe et du début du XIVe siècle illustrent cette opposition. Le pays de Galles est progressivement soumis à la couronne anglaise, puis intégré juridiquement au royaume d’Angleterre par les lois du XVIe siècle : cette évolution ne doit pas être confondue avec une union entre l’Angleterre et l’Écosse.',
+          'La peste noire atteint l’Angleterre en 1348 et provoque une catastrophe démographique majeure. La raréfaction de la main-d’œuvre modifie les rapports sociaux et économiques, même si les conséquences varient selon les régions. Les tensions autour des obligations paysannes, des impôts et de l’autorité se manifestent notamment lors de la révolte de 1381. La guerre de Cent Ans contre la France, les crises dynastiques et les conflits entre maisons nobles fragilisent ensuite la monarchie. Les guerres des Deux-Roses opposent les maisons de Lancastre et d’York ; la victoire d’Henri Tudor à Bosworth en 1485 marque le début de la dynastie Tudor.'
+        ],
+        example: {
+          statement: 'Pourquoi la Magna Carta de 1215 est-elle importante sans être une constitution démocratique moderne ?',
+          calculation: 'Le texte est conclu dans une crise entre le roi Jean et une partie de ses barons. Il impose des limites et des garanties dans des domaines précis, mais ne donne pas le pouvoir politique à l’ensemble de la population.',
+          answer: 'Elle constitue un jalon de l’histoire du contrôle juridique du pouvoir royal, mais son contenu initial est limité par le contexte féodal de 1215.'
+        },
+        exercise: {
+          question: 'Cite deux conséquences durables de la conquête normande de 1066 sur l’Angleterre.',
+          answer: 'La réorganisation de la propriété foncière et du pouvoir aristocratique, ainsi que des transformations linguistiques, administratives et architecturales.'
+        },
+        exercises: [
+          { question: 'En quelle année le Domesday Book est-il achevé ?', answer: 'En 1086.' },
+          { question: 'En quelle année le roi Jean accepte-t-il la Magna Carta ?', answer: 'En 1215.' },
+          { question: 'En quelle année la peste noire atteint-elle l’Angleterre ?', answer: 'En 1348.' },
+          { question: 'Quelle bataille de 1485 marque la fin des guerres des Deux-Roses et l’avènement des Tudors ?', answer: 'La bataille de Bosworth.' }
+        ],
+        sources: [
+          { title: 'English Heritage — Introduction to Medieval England', url: 'https://www.english-heritage.org.uk/learn/story-of-england/medieval/introduction/' },
+          { title: 'English Heritage — Medieval England', url: 'https://www.english-heritage.org.uk/learn/story-of-england/medieval/' },
+          { title: 'The British Library — Magna Carta', url: 'https://www.bl.uk/magna-carta' },
+          { title: 'World History Encyclopedia — Magna Carta', url: 'https://www.worldhistory.org/Magna_Carta/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-uk-tudors-stuarts-unions',
+      title: 'Les Tudors, les Stuarts et la naissance de la Grande-Bretagne',
+      field: 'Histoire des îles Britanniques · 1485–1714',
+      summary: 'Étudier la Réforme anglaise, les conflits religieux, l’union des couronnes, les guerres civiles, la révolution de 1688–1689 et l’union politique de 1707.',
+      lesson: {
+        sections: [
+          'L’arrivée des Tudors en 1485 renforce progressivement la monarchie anglaise après les guerres des Deux-Roses. Sous Henri VIII, la rupture avec Rome transforme les institutions religieuses et politiques. Dans les années 1530, le roi devient chef suprême de l’Église d’Angleterre et les monastères sont dissous. Cette Réforme est liée à des enjeux dynastiques, financiers et politiques autant que théologiques. Sous Édouard VI, Marie Ire et Élisabeth Ire, les orientations religieuses changent à plusieurs reprises, avant l’affirmation durable d’une Église d’Angleterre protestante, sans disparition des tensions confessionnelles.',
+          'En 1603, à la mort d’Élisabeth Ire, Jacques VI d’Écosse devient également Jacques Ier d’Angleterre. Cette union des couronnes place l’Angleterre et l’Écosse sous un même souverain, mais les deux royaumes conservent leurs parlements, leurs lois et leurs institutions. L’Irlande demeure elle aussi un royaume distinct, sous la domination de la monarchie anglaise. Les tentatives de centralisation et les conflits autour de la religion, de la fiscalité et des prérogatives royales aggravent les tensions entre Charles Ier et le Parlement.',
+          'Les guerres des Trois Royaumes, qui touchent notamment l’Angleterre, l’Écosse et l’Irlande dans les années 1630 et 1640, conduisent à la guerre civile anglaise. Charles Ier est exécuté en 1649 ; la monarchie est abolie et une république, puis un Protectorat dirigé par Oliver Cromwell, sont instaurés. La monarchie est restaurée en 1660 avec Charles II. Cette période révèle la profondeur des divisions politiques et religieuses, ainsi que la difficulté de stabiliser les relations entre le souverain et les institutions représentatives.',
+          'La révolution de 1688–1689 entraîne le départ de Jacques II et l’avènement conjoint de Guillaume III et Marie II. Le Bill of Rights de 1689 encadre les prérogatives de la Couronne et affirme des principes importants pour le fonctionnement du Parlement. Il ne crée pas à lui seul la démocratie parlementaire moderne, mais constitue une étape majeure de l’évolution constitutionnelle anglaise. En 1707, les actes d’Union votés par les parlements anglais et écossais unissent les deux royaumes en un seul royaume appelé Grande-Bretagne, doté d’un Parlement commun. L’Irlande n’est pas incluse dans cette union de 1707.'
+        ],
+        example: {
+          statement: 'Quelle différence faut-il faire entre l’union des couronnes de 1603 et l’union politique de 1707 ?',
+          calculation: 'En 1603, Jacques VI d’Écosse devient aussi roi d’Angleterre : les royaumes partagent un monarque mais gardent des institutions distinctes. En 1707, les actes d’Union créent un seul royaume de Grande-Bretagne et un Parlement commun.',
+          answer: '1603 correspond à une union personnelle des couronnes ; 1707 établit une union politique et parlementaire entre l’Angleterre et l’Écosse.'
+        },
+        exercise: {
+          question: 'Pourquoi 1707 ne marque-t-il pas encore la création du Royaume-Uni de Grande-Bretagne et d’Irlande ?',
+          answer: 'Parce que l’union de 1707 concerne l’Angleterre et l’Écosse. L’union avec l’Irlande entre en vigueur le 1er janvier 1801.'
+        },
+        exercises: [
+          { question: 'Quel souverain rompt avec l’autorité du pape et devient chef suprême de l’Église d’Angleterre ?', answer: 'Henri VIII.' },
+          { question: 'Que se passe-t-il en 1603 entre les couronnes d’Angleterre et d’Écosse ?', answer: 'Jacques VI d’Écosse devient Jacques Ier d’Angleterre ; les deux royaumes partagent un monarque.' },
+          { question: 'En quelle année Charles Ier est-il exécuté ?', answer: 'En 1649.' },
+          { question: 'Quel texte constitutionnel anglais est adopté en 1689 ?', answer: 'Le Bill of Rights.' },
+          { question: 'Quelle entité politique est créée par les actes d’Union de 1707 ?', answer: 'Le royaume de Grande-Bretagne, réunissant l’Angleterre et l’Écosse.' }
+        ],
+        sources: [
+          { title: 'English Heritage — Story of England: Tudors and Stuarts', url: 'https://www.english-heritage.org.uk/learn/story-of-england/' },
+          { title: 'UK Parliament — Union of the Crowns', url: 'https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/overview/union-of-the-crowns/' },
+          { title: 'UK Parliament — Act of Union 1707', url: 'https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/' },
+          { title: 'UK Parliament — The Convention and Bill of Rights', url: 'https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/' },
+          { title: 'UK Parliament — Act of Union 1707: Key dates', url: 'https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/key-dates/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-uk-grande-bretagne-empire-industrialisation',
+      title: 'La Grande-Bretagne : industrialisation, empire et réformes politiques',
+      field: 'Histoire du Royaume de Grande-Bretagne puis du Royaume-Uni · 1714–1901',
+      summary: 'Analyser la croissance de la puissance britannique, la révolution industrielle, l’expansion impériale, l’union avec l’Irlande et les transformations sociales et électorales du XIXe siècle.',
+      lesson: {
+        sections: [
+          'À partir de 1714, la dynastie hanovrienne règne sur la Grande-Bretagne. Le XVIIIe siècle voit le développement d’un État fiscal et naval puissant, l’expansion du commerce maritime et la croissance de l’empire colonial. Cette puissance s’appuie aussi sur la guerre, la traite transatlantique des personnes réduites en esclavage et l’exploitation de territoires colonisés. Il faut donc étudier l’essor britannique sans le présenter comme une réussite uniquement commerciale ou technique : il repose également sur des systèmes de domination et de violence dont les conséquences sont durables.',
+          'La révolution industrielle commence en Grande-Bretagne au XVIIIe siècle et s’accélère à partir des années 1760–1770. Elle repose sur une combinaison de facteurs : disponibilité du charbon, investissements, innovations techniques, marchés, réseaux commerciaux et transformations agricoles. Le textile mécanisé, la machine à vapeur perfectionnée par James Watt et le développement des chemins de fer modifient la production et les transports. L’industrialisation est progressive et inégale selon les régions. Elle favorise l’urbanisation et la croissance de nouvelles classes sociales, mais s’accompagne aussi de conditions de travail difficiles, de pollution et de fortes inégalités.',
+          'L’union avec l’Irlande est votée par les parlements de Grande-Bretagne et d’Irlande dans le contexte des suites de la rébellion de 1798 et des inquiétudes liées à la France révolutionnaire. Elle entre en vigueur le 1er janvier 1801 et crée le Royaume-Uni de Grande-Bretagne et d’Irlande. Le Parlement irlandais est supprimé et l’Irlande est représentée à Westminster. Cette union ne met pas fin aux tensions politiques, religieuses, foncières et nationales en Irlande. La question irlandaise reste un enjeu majeur de la politique britannique tout au long du XIXe et du début du XXe siècle.',
+          'Le XIXe siècle est marqué par l’extension progressive de la participation politique, sans instauration immédiate du suffrage universel. Le Reform Act de 1832 redistribue les sièges parlementaires et élargit le droit de vote à une partie des hommes répondant à des critères de propriété ou de résidence ; il exclut explicitement les femmes du vote parlementaire. D’autres réformes suivent en 1867 et 1884, tandis que les Chartistes réclament notamment un suffrage masculin beaucoup plus large. Les mouvements ouvriers, syndicaux, abolitionnistes et féministes contribuent à transformer le débat public. À la fin du règne de Victoria, en 1901, le pays est une puissance industrielle et impériale majeure, mais traversée par des conflits sociaux et des contestations de l’ordre colonial.'
+        ],
+        example: {
+          statement: 'À quelle date le Royaume-Uni de Grande-Bretagne et d’Irlande est-il créé ?',
+          calculation: 'Les actes d’Union avec l’Irlande sont adoptés en 1800 et prennent effet le 1er janvier 1801. Il faut distinguer la date de leur adoption de celle de leur entrée en vigueur.',
+          answer: 'Le Royaume-Uni de Grande-Bretagne et d’Irlande est créé le 1er janvier 1801.'
+        },
+        exercise: {
+          question: 'Pourquoi la révolution industrielle a-t-elle transformé à la fois l’économie et la société britanniques ?',
+          answer: 'La mécanisation a accru et réorganisé la production, tandis que l’urbanisation, le développement des transports et la formation de nouvelles classes sociales ont profondément modifié les modes de vie et les rapports sociaux.'
+        },
+        exercises: [
+          { question: 'En quelle année l’union avec l’Irlande entre-t-elle en vigueur ?', answer: 'Le 1er janvier 1801.' },
+          { question: 'Quel combustible joue un rôle essentiel dans la première industrialisation britannique ?', answer: 'Le charbon.' },
+          { question: 'Quel est l’un des principaux effets institutionnels du Reform Act de 1832 ?', answer: 'Il redistribue les sièges parlementaires et élargit, de façon limitée, le droit de vote masculin.' },
+          { question: 'Le Reform Act de 1832 accorde-t-il le droit de vote parlementaire aux femmes ?', answer: 'Non. Il définit le droit de vote parlementaire autour d’un électeur masculin et exclut explicitement les femmes.' }
+        ],
+        sources: [
+          { title: 'UK Parliament — An Act for the Union of Great Britain and Ireland', url: 'https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliamentandireland/collections/ireland/act-of-union-1800/' },
+          { title: 'UK Parliament — The Reform Act 1832', url: 'https://www.parliament.uk/about/living-heritage/evolutionofparliament/houseofcommons/reformacts/overview/reformact1832/' },
+          { title: 'English Heritage — Story of England: Georgians', url: 'https://www.english-heritage.org.uk/learn/story-of-england/' },
+          { title: 'Science Museum — The Industrial Revolution', url: 'https://www.sciencemuseum.org.uk/objects-and-stories/industry/industrial-revolution' },
+          { title: 'UK Parliament — Chartism: Key dates', url: 'https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/keydates/' }
+        ]
+      }
+    },
+    {
+      id: 'histoire-uk-guerres-mondiales-decolonisation-contemporain',
+      title: 'Le Royaume-Uni contemporain : guerres mondiales, décolonisation et dévolution',
+      field: 'Histoire du Royaume-Uni · 1901–2027',
+      summary: 'Suivre les deux guerres mondiales, l’évolution du suffrage, la transformation de l’empire, la question irlandaise, la dévolution et les relations avec l’Europe.',
+      lesson: {
+        sections: [
+          'Au début du XXe siècle, le Royaume-Uni est encore au centre d’un vaste empire, mais sa puissance est concurrencée par de nouveaux acteurs industriels et militaires. La Première Guerre mondiale, de 1914 à 1918, mobilise profondément la société et l’économie. Les pertes humaines, les bouleversements du travail et les changements politiques accélèrent les réformes électorales. La loi de 1918 accorde le droit de vote à presque tous les hommes adultes et à certaines femmes âgées d’au moins 30 ans répondant à des conditions déterminées. L’égalité électorale entre les femmes et les hommes n’est établie qu’en 1928, avec l’abaissement de l’âge électoral des femmes à 21 ans.',
+          'La partition de l’Irlande découle d’un long conflit politique et national. Le Government of Ireland Act de 1920 prévoit deux entités autonomes en Irlande ; la création de l’État libre d’Irlande en 1922 conduit à la séparation de la majeure partie de l’île du Royaume-Uni. L’Irlande du Nord reste au sein du Royaume-Uni. En 1927, le nom officiel de l’État devient Royaume-Uni de Grande-Bretagne et d’Irlande du Nord. Cette évolution institutionnelle ne règle pas les tensions politiques et communautaires en Irlande du Nord, qui connaissent une période de conflit connue sous le nom de Troubles à partir de la fin des années 1960.',
+          'La Seconde Guerre mondiale éclate en 1939 et se termine en Europe en mai 1945. Le Royaume-Uni joue un rôle majeur dans la coalition alliée, mais la guerre entraîne un endettement considérable, des destructions et une profonde transformation de sa position internationale. Après 1945, la construction de l’État-providence s’accélère : le National Health Service est fondé en 1948 et l’État développe des dispositifs de protection sociale. Dans le même temps, les mouvements indépendantistes et les changements de rapports de force internationaux accélèrent la décolonisation. L’indépendance de l’Inde et du Pakistan en 1947 constitue un tournant majeur, sans signifier la disparition immédiate de l’ensemble de l’empire.',
+          'Le Royaume-Uni rejoint les Communautés européennes en 1973, puis participe à leur évolution vers l’Union européenne. Les tensions sur l’intégration européenne conduisent au référendum de 2016, lors duquel une majorité des suffrages exprimés se prononce pour la sortie. Le Royaume-Uni quitte officiellement l’Union européenne le 31 janvier 2020, puis sort du marché unique et de l’union douanière à la fin de la période de transition, le 31 décembre 2020. Sur le plan intérieur, les lois de dévolution de 1998 créent des institutions autonomes en Écosse et au pays de Galles, tandis que l’accord du Vendredi saint de 1998 établit un cadre politique pour l’Irlande du Nord. Le Royaume-Uni contemporain est ainsi un État composé de nations aux identités et institutions distinctes, confronté à des débats persistants sur sa constitution, son territoire et sa place dans le monde.'
+        ],
+        example: {
+          statement: 'Quelle différence existe-t-il entre les réformes électorales de 1918 et de 1928 ?',
+          calculation: 'En 1918, presque tous les hommes de 21 ans et plus obtiennent le droit de vote, tandis que certaines femmes l’obtiennent à partir de 30 ans sous conditions. En 1928, le droit de vote est étendu aux femmes de 21 ans et plus dans les mêmes conditions d’âge que les hommes.',
+          answer: 'La loi de 1918 élargit fortement le suffrage mais maintient une inégalité entre les sexes ; celle de 1928 établit l’égalité d’âge électoral.'
+        },
+        exercise: {
+          question: 'Pourquoi la décolonisation après 1945 transforme-t-elle la place du Royaume-Uni dans le monde ?',
+          answer: 'Parce que de nombreuses colonies deviennent indépendantes, ce qui réduit progressivement l’étendue de l’empire et modifie les relations diplomatiques, économiques et stratégiques du Royaume-Uni.'
+        },
+        exercises: [
+          { question: 'Quelle loi accorde en 1918 le droit de vote à certaines femmes et à presque tous les hommes adultes ?', answer: 'Le Representation of the People Act de 1918.' },
+          { question: 'En quelle année l’égalité d’âge électoral entre les femmes et les hommes est-elle établie ?', answer: 'En 1928.' },
+          { question: 'En quelle année le Royaume-Uni rejoint-il les Communautés européennes ?', answer: 'En 1973.' },
+          { question: 'En quelle année le Royaume-Uni quitte-t-il officiellement l’Union européenne ?', answer: 'Le 31 janvier 2020.' },
+          { question: 'Quel accord de 1998 établit un cadre politique pour l’Irlande du Nord ?', answer: 'L’accord du Vendredi saint, également appelé accord de Belfast.' }
+        ],
+        sources: [
+          { title: 'UK Parliament — Representation of the People Act 1918', url: 'https://www.parliament.uk/about/living-heritage/transformingsociety/parliament-and-the-first-world-war/legislation-and-acts-of-war/acts-of-war---representation-of-the-people-act-1918--/' },
+          { title: 'House of Commons Library — 1918 Centenary: Votes for some women and all men', url: 'https://commonslibrary.parliament.uk/research-briefings/cbp-11777/' },
+          { title: 'UK Parliament — Act of Union 1800', url: 'https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliamentandireland/collections/ireland/act-of-union-1800/' },
+          { title: 'UK Parliament — The United Kingdom and independence', url: 'https://commonslibrary.parliament.uk/research-briefings/cbp-10649/' },
+          { title: 'UK Government — The Belfast Agreement', url: 'https://www.gov.uk/government/publications/the-belfast-agreement' },
+          { title: 'UK Parliament — Brexit', url: 'https://commonslibrary.parliament.uk/research-briefings/cbp-7960/' }
+        ]
+      }
+    }
+  ]
+},
 ]
