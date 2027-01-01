@@ -16282,4 +16282,260 @@ sortYear: -3200,
     }
   ]
 },
+{
+  id: 'guerre-independance-etats-unis',
+  sortYear: 1763,
+  title: 'Guerre d’indépendance des États-Unis : des tensions coloniales à la reconnaissance de l’indépendance (1763–1783)',
+  note: 'Sept chapitres suivent les origines politiques et fiscales de la rupture entre la Grande-Bretagne et ses treize colonies d’Amérique du Nord, la guerre de 1775 à 1783, l’intervention des puissances européennes et la reconnaissance internationale des États-Unis. La Boston Tea Party a lieu en 1773, mais la guerre commence en 1775 et l’indépendance est déclarée le 4 juillet 1776. Le conflit est également une guerre internationale impliquant notamment la France, l’Espagne et les Provinces-Unies. Les dates et les interprétations sont distinguées lorsque les événements s’étendent sur plusieurs années.',
+  chapters: [
+    {
+      id: 'guerre-independance-etats-unis-origines-tensions-coloniales',
+      title: 'Les origines de la rupture : les treize colonies et la politique britannique',
+      field: 'Histoire de l’Amérique du Nord britannique · 1763–1773',
+      summary: 'Comprendre les conséquences de la guerre de Sept Ans, les nouvelles politiques fiscales britanniques et la montée d’une opposition coloniale autour de la représentation politique.',
+      lesson: {
+        sections: [
+          'En 1763, le traité de Paris met fin à la guerre de Sept Ans et modifie profondément l’équilibre territorial en Amérique du Nord. La Grande-Bretagne acquiert notamment le Canada français et des territoires à l’est du Mississippi. Cette victoire accroît toutefois les dépenses de l’État britannique, qui doit financer la dette de guerre et la défense de ses possessions. Le gouvernement estime que les colonies doivent contribuer davantage aux coûts de l’empire. Les colons, de leur côté, sont habitués à une certaine autonomie locale et contestent la manière dont le Parlement de Londres entend les taxer.',
+          'À partir de 1764, le Parlement adopte plusieurs mesures fiscales et commerciales. Le Sugar Act renforce la perception de droits sur certains produits importés, tandis que le Currency Act limite l’émission de papier-monnaie par les colonies. En 1765, le Stamp Act impose un timbre fiscal sur de nombreux documents imprimés et juridiques. La contestation prend une ampleur importante : des assemblées coloniales protestent, des organisations mobilisent l’opinion et des boycotts touchent les marchandises britanniques. Le Parlement abroge le Stamp Act en 1766, mais adopte simultanément le Declaratory Act, qui affirme son autorité législative sur les colonies.',
+          'En 1767, les Townshend Acts instaurent de nouveaux droits sur plusieurs produits importés, dont le thé, le verre et le papier. Leur application provoque des boycotts et accentue les tensions. Des soldats britanniques sont envoyés à Boston en 1768 dans un contexte de contestation. Le 5 mars 1770, un affrontement entre soldats et habitants fait cinq morts parmi les civils ; l’événement devient connu sous le nom de Boston Massacre. La plupart des droits Townshend sont ensuite supprimés, mais le droit sur le thé est maintenu. La crise ne porte donc pas uniquement sur le montant des taxes : elle concerne aussi le principe de l’autorité du Parlement britannique sur des populations qui n’y élisent aucun représentant.',
+          'Les opposants coloniaux résument leur revendication par la formule « no taxation without representation », c’est-à-dire pas d’impôt sans représentation. Cette formule exprime une contestation du pouvoir fiscal du Parlement, mais les colonies ne sont pas toutes identiques et leurs habitants ne partagent pas nécessairement les mêmes objectifs. Certains souhaitent défendre leurs droits au sein de l’Empire britannique ; d’autres commencent à envisager une séparation. Les comités de correspondance et les réseaux de protestation favorisent néanmoins la circulation des informations et la coordination entre colonies. À la veille de 1773, une crise impériale durable est installée, sans que l’indépendance soit encore une revendication unanimement adoptée.'
+        ],
+        example: {
+          statement: 'Pourquoi la victoire britannique de 1763 contribue-t-elle indirectement aux tensions qui conduisent à la Révolution américaine ?',
+          calculation: 'La guerre de Sept Ans accroît les dépenses et la dette britanniques. Le gouvernement cherche ensuite à augmenter les recettes et à mieux contrôler le commerce colonial. Les mesures fiscales adoptées à partir de 1764 provoquent des protestations contre la taxation décidée sans représentation coloniale au Parlement.',
+          answer: 'La victoire de 1763 renforce l’empire britannique mais augmente ses charges financières. Les politiques destinées à faire contribuer les colonies à ces dépenses aggravent les tensions politiques et fiscales.'
+        },
+        exercise: {
+          question: 'Pourquoi la contestation coloniale ne se réduit-elle pas à un simple refus de payer des impôts ?',
+          answer: 'Parce qu’elle porte aussi sur la légitimité du Parlement britannique à légiférer et à imposer des taxes à des colonies qui n’y sont pas représentées.'
+        },
+        exercises: [
+          { question: 'Quel traité met fin à la guerre de Sept Ans en 1763 ?', answer: 'Le traité de Paris du 10 février 1763.' },
+          { question: 'Quel texte fiscal de 1765 impose un timbre sur de nombreux documents imprimés ?', answer: 'Le Stamp Act.' },
+          { question: 'Que proclame le Declaratory Act de 1766 ?', answer: 'Il affirme le droit du Parlement britannique de légiférer pour les colonies « dans tous les cas ».' },
+          { question: 'Combien de civils meurent lors du Boston Massacre du 5 mars 1770 ?', answer: 'Cinq personnes.' },
+          { question: 'Que signifie la revendication « no taxation without representation » ?', answer: 'Les colons contestent le fait d’être taxés par un Parlement dans lequel ils ne sont pas représentés.' }
+        ],
+        sources: [
+          { title: 'U.S. Department of State — Parliamentary taxation of colonies, 1763–1775', url: 'https://history.state.gov/milestones/1750-1775/parliamentary-taxation' },
+          { title: 'National Park Service — Timeline of the War for Independence', url: 'https://www.nps.gov/waro/learn/historyculture/timeline-of-the-war-for-independence.htm' },
+          { title: 'Library of Congress — The American Revolution, 1763–1783', url: 'https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/american-revolution-1763-1783/' }
+        ]
+      }
+    },
+    {
+      id: 'guerre-independance-etats-unis-boston-tea-party-congres',
+      title: 'La Boston Tea Party et l’union des colonies contre Londres',
+      field: 'Histoire de l’Amérique du Nord britannique · 1773–1774',
+      summary: 'Étudier le Tea Act, la Boston Tea Party, les mesures punitives britanniques et la naissance d’une coordination politique intercoloniale.',
+      lesson: {
+        sections: [
+          'En 1773, le Tea Act vise à réorganiser la vente du thé de la Compagnie britannique des Indes orientales et à soutenir une compagnie confrontée à de graves difficultés commerciales. La loi permet notamment à la compagnie de vendre son thé directement dans les colonies, tout en maintenant le droit de douane sur le thé. Pour les opposants, cette mesure confirme le principe selon lequel le Parlement peut imposer une taxe aux colonies sans leur consentement politique. Des marchands redoutent également les conséquences commerciales du dispositif, tandis que des militants organisent le boycott du thé.',
+          'Le 16 décembre 1773, à Boston, des opposants montent à bord de trois navires de la Compagnie des Indes orientales et jettent leur cargaison de thé dans le port. L’événement est connu sous le nom de Boston Tea Party. Il s’agit d’une action de protestation spectaculaire contre la politique britannique, et non encore d’une déclaration d’indépendance. Des mouvements de solidarité apparaissent dans d’autres colonies. La destruction de la cargaison représente un défi direct à l’autorité impériale et conduit le gouvernement britannique à choisir une politique de fermeté.',
+          'En 1774, le Parlement adopte plusieurs lois coercitives, appelées Coercive Acts en Grande-Bretagne et Intolerable Acts par leurs adversaires américains. Elles comprennent notamment la fermeture du port de Boston jusqu’à réparation du préjudice, une réduction de l’autonomie politique du Massachusetts et des dispositions concernant l’administration de la justice et le cantonnement des troupes. Le Quebec Act de 1774, qui réorganise le gouvernement de la province de Québec et reconnaît certaines pratiques religieuses et juridiques, est également perçu par de nombreux colons comme une menace à leurs ambitions territoriales et politiques. Ces mesures renforcent la solidarité avec le Massachusetts au lieu de l’isoler.',
+          'Du 5 septembre au 26 octobre 1774, le premier Congrès continental se réunit à Philadelphie. Des délégués de douze colonies sur treize coordonnent une réponse commune, organisent un boycott des produits britanniques et présentent leurs revendications. Ils ne proclament pas encore l’indépendance : une partie des représentants espère toujours obtenir un compromis avec la Couronne. Le Congrès constitue néanmoins une étape essentielle, car les colonies commencent à agir collectivement face au gouvernement britannique. La crise passe ainsi d’une série de protestations locales à une opposition politique organisée à l’échelle intercoloniale.'
+        ],
+        example: {
+          statement: 'Pourquoi la Boston Tea Party de 1773 est-elle un tournant sans être le début officiel de la guerre ?',
+          calculation: 'L’action du 16 décembre 1773 détruit une cargaison de thé et provoque une réaction punitive du Parlement en 1774. Les colonies renforcent ensuite leur coordination politique, mais les premiers affrontements militaires majeurs n’ont lieu qu’en avril 1775.',
+          answer: 'La Boston Tea Party accélère la crise politique et la solidarité coloniale. Elle précède la guerre, qui commence par les affrontements de Lexington et Concord en 1775.'
+        },
+        exercise: {
+          question: 'Quel effet politique les lois coercitives de 1774 produisent-elles dans les colonies ?',
+          answer: 'Elles renforcent la solidarité entre les colonies et contribuent à la réunion du premier Congrès continental.'
+        },
+        exercises: [
+          { question: 'En quelle date se déroule la Boston Tea Party ?', answer: 'Le 16 décembre 1773.' },
+          { question: 'Combien de navires de la Compagnie des Indes orientales sont concernés à Boston ?', answer: 'Trois navires.' },
+          { question: 'Comment les opposants américains désignent-ils les lois coercitives de 1774 ?', answer: 'Les Intolerable Acts, ou « lois intolérables ».' },
+          { question: 'Combien de colonies envoient des délégués au premier Congrès continental ?', answer: 'Douze des treize colonies.' },
+          { question: 'Le premier Congrès continental proclame-t-il l’indépendance ?', answer: 'Non. Il organise une réponse commune et cherche encore à faire reconnaître les revendications coloniales.' }
+        ],
+        sources: [
+          { title: 'Library of Congress — The Colonies Move Toward Open Rebellion, 1773 to 1774', url: 'https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/american-revolution-1763-1783/colonies-rebellion-1773-1774/' },
+          { title: 'National Park Service — Timeline of the War for Independence', url: 'https://www.nps.gov/waro/learn/historyculture/timeline-of-the-war-for-independence.htm' },
+          { title: 'U.S. Department of State — Parliamentary taxation of colonies, 1763–1775', url: 'https://history.state.gov/milestones/1750-1775/parliamentary-taxation' }
+        ]
+      }
+    },
+    {
+      id: 'guerre-independance-etats-unis-debut-guerre-armee-continentale',
+      title: '1775 : le début de la guerre et la création de l’armée continentale',
+      field: 'Guerre d’indépendance américaine · 1775',
+      summary: 'Comprendre le passage de la contestation politique à la guerre, la réunion du second Congrès continental et l’organisation d’une armée commune.',
+      lesson: {
+        sections: [
+          'Au début de 1775, la crise entre la Couronne britannique et les colonies du continent nord-américain s’aggrave. Les autorités britanniques cherchent à contrôler les oppositions du Massachusetts et à empêcher que des stocks militaires coloniaux ne renforcent les milices. Le 19 avril 1775, des affrontements ont lieu à Lexington puis à Concord, dans le Massachusetts. Ces combats sont généralement retenus comme le début de la guerre d’indépendance. La nouvelle se diffuse rapidement et entraîne une mobilisation de milices dans plusieurs régions. Le conflit armé commence alors que l’objectif politique de l’indépendance n’est pas encore unanimement accepté.',
+          'Le second Congrès continental se réunit à Philadelphie à partir du 10 mai 1775. Il devient progressivement le centre de coordination politique de la résistance. Le Congrès décide de créer l’armée continentale le 14 juin et nomme George Washington commandant en chef le 15 juin. Washington, planteur de Virginie et ancien officier de la guerre de Sept Ans, doit coordonner des forces issues de colonies qui ont chacune leurs traditions, leurs institutions et leurs milices. La construction d’une armée commune constitue un défi politique autant qu’organisationnel.',
+          'La bataille de Bunker Hill, le 17 juin 1775, montre que les combats autour de Boston sont devenus une guerre ouverte. Même si les forces britanniques obtiennent le contrôle du terrain, les pertes subies et la résistance coloniale renforcent la détermination des insurgés. George III déclare en août 1775 que les colonies sont en état de rébellion ouverte. Cette position rend un compromis plus difficile. Les deux camps commencent à considérer la crise comme un conflit durable plutôt que comme une simple agitation locale.',
+          'La guerre de 1775 reste marquée par une grande incertitude politique. Le Congrès cherche encore à présenter les revendications des colonies comme une défense de leurs droits, tandis que les autorités britanniques considèrent le mouvement comme une rébellion contre la souveraineté du roi et du Parlement. Les habitants des colonies ne se répartissent pas tous dans le même camp : les patriotes soutiennent la résistance, les loyalistes restent attachés à la Couronne et d’autres tentent de rester à l’écart. Cette division traverse les communautés, les familles et les régions. La guerre est donc aussi une guerre civile au sein de la société coloniale.'
+        ],
+        example: {
+          statement: 'Quelle différence existe-t-il entre les événements de 1773 et ceux du 19 avril 1775 ?',
+          calculation: 'La Boston Tea Party de 1773 est une action de protestation politique et commerciale. Les affrontements de Lexington et Concord, le 19 avril 1775, sont des combats armés entre les forces britanniques et les milices coloniales.',
+          answer: '1773 marque une escalade de la contestation ; le 19 avril 1775 marque le début conventionnel de la guerre d’indépendance.'
+        },
+        exercise: {
+          question: 'Pourquoi la création de l’armée continentale est-elle une étape politique importante ?',
+          answer: 'Elle place les forces des colonies sous une organisation commune et donne au Congrès continental un instrument militaire à l’échelle intercoloniale.'
+        },
+        exercises: [
+          { question: 'Quels affrontements marquent le début de la guerre le 19 avril 1775 ?', answer: 'Les batailles de Lexington et Concord, dans le Massachusetts.' },
+          { question: 'Quand le second Congrès continental commence-t-il à se réunir ?', answer: 'Le 10 mai 1775.' },
+          { question: 'Quand le Congrès établit-il l’armée continentale ?', answer: 'Le 14 juin 1775.' },
+          { question: 'Qui est nommé commandant en chef de l’armée continentale ?', answer: 'George Washington, le 15 juin 1775.' },
+          { question: 'Les habitants des colonies soutiennent-ils tous l’indépendance ?', answer: 'Non. Les patriotes, les loyalistes et les personnes cherchant à rester neutres coexistent dans les colonies.' }
+        ],
+        sources: [
+          { title: 'National Park Service — Timeline of the War for Independence', url: 'https://www.nps.gov/waro/learn/historyculture/timeline-of-the-war-for-independence.htm' },
+          { title: 'Library of Congress — American Revolution: Introduction', url: 'https://guides.loc.gov/chronicling-america-american-revolution/introduction' },
+          { title: 'U.S. Department of State — Continental Congress, 1774–1781', url: 'https://history.state.gov/milestones/1776-1783/continental-congress' }
+        ]
+      }
+    },
+    {
+      id: 'guerre-independance-etats-unis-declaration-independance-1776',
+      title: '1776 : la Déclaration d’indépendance et la naissance politique des États-Unis',
+      field: 'Guerre d’indépendance américaine · 1776',
+      summary: 'Étudier la rupture juridique avec la Grande-Bretagne, les principes de la Déclaration et les difficultés militaires des premières années de guerre.',
+      lesson: {
+        sections: [
+          'Au début de 1776, l’idée d’une séparation complète avec la Grande-Bretagne gagne du terrain. La publication du pamphlet Common Sense de Thomas Paine en janvier contribue à populariser l’indépendance et à contester le principe de la monarchie héréditaire. Le Congrès continental doit cependant décider si les colonies peuvent et doivent devenir des États indépendants. Les débats portent à la fois sur les principes politiques, les risques militaires et la nécessité d’obtenir un soutien diplomatique étranger. Le 7 juin 1776, Richard Henry Lee présente une résolution en faveur de l’indépendance.',
+          'Un comité composé de Thomas Jefferson, John Adams, Benjamin Franklin, Roger Sherman et Robert R. Livingston prépare le texte de la Déclaration. Le Congrès adopte la résolution d’indépendance le 2 juillet, puis approuve le texte de la Déclaration le 4 juillet 1776. Le document affirme que les colonies deviennent des États libres et indépendants et expose des principes relatifs aux droits, au consentement des gouvernés et à la légitimité du pouvoir. Il présente également une longue liste de griefs contre George III. Son langage universaliste coexiste toutefois avec une société où l’esclavage demeure légal dans plusieurs États et où les droits politiques sont fortement limités selon le sexe, la condition sociale et la situation juridique.',
+          'La Déclaration transforme la nature du conflit : les insurgés ne prétendent plus seulement défendre les droits de sujets britanniques, mais affirment la souveraineté de nouveaux États. Cette décision accroît les enjeux diplomatiques. Les représentants américains cherchent à convaincre les puissances européennes, notamment la France, que leur cause peut réussir. Mais l’indépendance proclamée ne signifie pas que les États-Unis contrôlent déjà leur territoire ni que leur victoire militaire est acquise. Les forces britanniques conservent des moyens importants et la campagne de 1776 est difficile pour l’armée continentale.',
+          'Les opérations de 1776 conduisent notamment à la perte de New York par les forces américaines. À la fin de l’année, George Washington obtient toutefois un succès à Trenton, le 26 décembre, qui contribue à maintenir la cohésion et le moral de son armée. Ces événements illustrent l’écart entre l’affirmation juridique de l’indépendance et sa réalisation effective. Les États-Unis existent désormais comme projet politique et comme revendication de souveraineté, mais doivent encore établir leur capacité à résister militairement et à obtenir une reconnaissance internationale.'
+        ],
+        example: {
+          statement: 'Pourquoi distingue-t-on le 2 juillet et le 4 juillet 1776 dans la chronologie de l’indépendance ?',
+          calculation: 'Le Congrès adopte le 2 juillet la résolution déclarant que les colonies sont des États libres et indépendants. Le 4 juillet, il approuve le texte de la Déclaration d’indépendance qui expose les principes et les griefs justifiant cette décision.',
+          answer: 'Le 2 juillet correspond à l’adoption de la résolution d’indépendance ; le 4 juillet correspond à l’adoption de la Déclaration d’indépendance.'
+        },
+        exercise: {
+          question: 'Pourquoi la Déclaration d’indépendance est-elle un acte politique et diplomatique autant qu’un texte philosophique ?',
+          answer: 'Elle proclame la souveraineté des nouveaux États, justifie la rupture avec la Couronne et cherche à rendre leur cause légitime auprès des habitants et des puissances étrangères.'
+        },
+        exercises: [
+          { question: 'Qui présente au Congrès la résolution en faveur de l’indépendance le 7 juin 1776 ?', answer: 'Richard Henry Lee.' },
+          { question: 'Qui rédige principalement le projet de la Déclaration d’indépendance ?', answer: 'Thomas Jefferson, au sein d’un comité de cinq membres.' },
+          { question: 'À quelle date le Congrès adopte-t-il la Déclaration d’indépendance ?', answer: 'Le 4 juillet 1776.' },
+          { question: 'La déclaration de 1776 signifie-t-elle que la guerre est déjà gagnée ?', answer: 'Non. La souveraineté est proclamée, mais la guerre continue et le contrôle du territoire reste disputé.' },
+          { question: 'Quel succès américain de décembre 1776 contribue à relancer le moral des forces de Washington ?', answer: 'La victoire de Trenton, le 26 décembre 1776.' }
+        ],
+        sources: [
+          { title: 'U.S. National Archives — The Declaration of Independence', url: 'https://www.archives.gov/founding-docs/declaration-transcript' },
+          { title: 'U.S. Department of State — The Declaration of Independence, 1776', url: 'https://history.state.gov/milestones/1776-1783/declaration' },
+          { title: 'National Park Service — Timeline of the War for Independence', url: 'https://www.nps.gov/waro/learn/historyculture/timeline-of-the-war-for-independence.htm' },
+          { title: 'Library of Congress — American Revolution: Introduction', url: 'https://guides.loc.gov/chronicling-america-american-revolution/introduction' }
+        ]
+      }
+    },
+    {
+      id: 'guerre-independance-etats-unis-saratoga-alliance-francaise',
+      title: '1777–1778 : Saratoga, l’alliance française et l’internationalisation du conflit',
+      field: 'Guerre d’indépendance américaine · 1777–1778',
+      summary: 'Comprendre le rôle de la campagne de Saratoga, les difficultés de l’armée continentale et l’entrée officielle de la France dans la guerre aux côtés des États-Unis.',
+      lesson: {
+        sections: [
+          'En 1777, la guerre reste incertaine. Les forces britanniques cherchent à reprendre l’initiative et à isoler la Nouvelle-Angleterre des autres colonies. La campagne de Saratoga, dans l’État actuel de New York, se termine par la reddition de l’armée britannique commandée par John Burgoyne en octobre 1777. Cette victoire américaine a une portée militaire et diplomatique : elle montre aux observateurs européens que les insurgés peuvent résister à une armée britannique et rend plus crédible la possibilité d’une indépendance durable. Elle ne met cependant pas fin à la guerre.',
+          'La France suit attentivement le conflit, notamment parce qu’elle cherche à affaiblir la puissance britannique après sa défaite lors de la guerre de Sept Ans. Avant l’alliance officielle, elle fournit déjà une aide discrète aux insurgés par des réseaux commerciaux et diplomatiques. Benjamin Franklin, envoyé en Europe, joue un rôle important dans les négociations. La nouvelle de la victoire de Saratoga contribue à convaincre le gouvernement de Louis XVI qu’un engagement plus direct présente des chances de succès. Le 6 février 1778, les représentants américains et français signent un traité d’amitié et de commerce ainsi qu’un traité d’alliance.',
+          'L’intervention française change l’échelle du conflit. La France apporte des ressources financières, des fournitures, des forces terrestres et un soutien naval. Elle ne remplace pas l’effort américain : l’armée continentale continue de jouer un rôle central, tandis que la coopération entre les alliés exige des négociations et une coordination difficiles. L’alliance oblige également les signataires à ne pas conclure séparément une paix avec la Grande-Bretagne. En juin 1778, les forces britanniques évacuent Philadelphie et la guerre se poursuit dans plusieurs régions, avec une dimension maritime et internationale de plus en plus marquée.',
+          'La période est également difficile pour l’armée continentale, qui passe l’hiver 1777–1778 à Valley Forge, en Pennsylvanie. Les conditions de vie y sont éprouvantes en raison du froid, des problèmes d’approvisionnement, des maladies et du manque de vêtements. La réorganisation et l’entraînement de l’armée contribuent ensuite à renforcer sa cohésion. En 1778, l’alliance française donne donc aux insurgés un partenaire diplomatique et militaire majeur, mais la victoire reste à construire et la guerre va se déplacer vers d’autres théâtres.'
+        ],
+        example: {
+          statement: 'Pourquoi la victoire de Saratoga en 1777 favorise-t-elle l’alliance entre la France et les États-Unis ?',
+          calculation: 'La victoire et la reddition de l’armée de Burgoyne montrent que les insurgés peuvent obtenir des résultats militaires importants. Le gouvernement français estime alors qu’un engagement officiel peut affaiblir la Grande-Bretagne et soutenir une indépendance devenue plus plausible.',
+          answer: 'Saratoga renforce la crédibilité de la cause américaine et contribue à la décision française de signer les traités du 6 février 1778.'
+        },
+        exercise: {
+          question: 'En quoi l’alliance française transforme-t-elle la guerre d’indépendance ?',
+          answer: 'Elle donne aux États-Unis un soutien diplomatique reconnu, des ressources, des forces terrestres et un appui naval, ce qui transforme le conflit colonial en guerre internationale.'
+        },
+        exercises: [
+          { question: 'Quelle armée britannique capitule à Saratoga en octobre 1777 ?', answer: 'L’armée commandée par le général John Burgoyne.' },
+          { question: 'Quel diplomate américain joue un rôle central dans les négociations en France ?', answer: 'Benjamin Franklin.' },
+          { question: 'À quelle date les traités franco-américains sont-ils signés ?', answer: 'Le 6 février 1778.' },
+          { question: 'Pourquoi la France souhaite-t-elle affaiblir la Grande-Bretagne ?', answer: 'Elle cherche notamment à rééquilibrer les rapports de puissance après sa défaite lors de la guerre de Sept Ans.' },
+          { question: 'Où l’armée continentale passe-t-elle l’hiver 1777–1778 ?', answer: 'À Valley Forge, en Pennsylvanie.' }
+        ],
+        sources: [
+          { title: 'U.S. Department of State — French Alliance, French Assistance, and European Diplomacy, 1778–1782', url: 'https://history.state.gov/milestones/1776-1783/french-alliance' },
+          { title: 'National Park Service — Timeline of the War for Independence', url: 'https://www.nps.gov/waro/learn/historyculture/timeline-of-the-war-for-independence.htm' },
+          { title: 'Library of Congress — Overview of the American Revolution, 1763–1783', url: 'https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/american-revolution-1763-1783/overview/' }
+        ]
+      }
+    },
+    {
+      id: 'guerre-independance-etats-unis-guerre-internationale-yorktown',
+      title: '1778–1781 : la guerre internationale et la victoire décisive de Yorktown',
+      field: 'Guerre d’indépendance américaine · 1778–1781',
+      summary: 'Étudier l’extension internationale de la guerre, les campagnes du Sud, la coopération franco-américaine et la capitulation britannique de Yorktown.',
+      lesson: {
+        sections: [
+          'À partir de 1778, la guerre ne se limite plus à l’affrontement entre la Grande-Bretagne et ses anciennes colonies. La France est officiellement alliée aux États-Unis depuis février 1778. L’Espagne entre en guerre contre la Grande-Bretagne en 1779, mais elle ne conclut pas pour autant une alliance identique avec les États-Unis. Les Provinces-Unies rejoignent également le conflit contre la Grande-Bretagne en 1780. Les puissances européennes poursuivent leurs propres objectifs stratégiques, notamment la récupération de territoires et l’affaiblissement de la puissance maritime britannique. Le conflit américain s’inscrit ainsi dans une guerre plus vaste.',
+          'Les opérations britanniques se déplacent progressivement vers le Sud à partir de 1778–1779. Les responsables britanniques espèrent y trouver un soutien loyaliste important et rétablir leur autorité. Les combats et les changements de contrôle du territoire sont cependant complexes. Les patriotes et les loyalistes s’opposent au sein même des communautés locales, et la guerre touche les populations civiles. Les forces américaines adaptent leurs méthodes et poursuivent la résistance malgré plusieurs revers. Il serait donc inexact de présenter la campagne du Sud comme une succession simple de victoires britanniques ou américaines : son issue dépend de facteurs militaires, politiques, logistiques et régionaux.',
+          'En 1780, un corps expéditionnaire français commandé par le comte de Rochambeau arrive à Newport, dans le Rhode Island. La présence de forces françaises en Amérique permet d’envisager une coopération plus étroite avec l’armée de Washington. Les décisions des commandements alliés prennent en compte la situation terrestre, les possibilités de soutien naval et les objectifs diplomatiques. La coordination entre les forces américaines et françaises devient déterminante dans la campagne qui conduit à Yorktown. Le rôle de la marine française est particulièrement important pour empêcher l’arrivée d’un soutien britannique efficace dans la baie de Chesapeake.',
+          'En 1781, les forces américaines et françaises concentrent leurs efforts en Virginie. L’armée britannique commandée par Charles Cornwallis se retrouve isolée à Yorktown. Avec le concours décisif de la flotte française, les forces alliées obtiennent sa capitulation le 19 octobre 1781. Cette victoire ne met pas juridiquement fin à la guerre : des forces britanniques restent présentes ailleurs et les négociations doivent encore aboutir. Elle constitue néanmoins un tournant majeur, car elle rend politiquement difficile la poursuite d’une guerre coûteuse en Amérique du Nord et ouvre la voie aux discussions de paix.'
+        ],
+        example: {
+          statement: 'Pourquoi la victoire de Yorktown en octobre 1781 est-elle décisive sans constituer encore la fin juridique de la guerre ?',
+          calculation: 'La capitulation de l’armée de Cornwallis constitue une défaite britannique majeure et modifie le rapport politique au conflit. Toutefois, des positions britanniques subsistent et aucun traité définitif n’a encore été signé.',
+          answer: 'Yorktown rend la poursuite de la guerre beaucoup plus difficile pour le gouvernement britannique, mais la paix officielle n’est conclue qu’avec le traité de Paris du 3 septembre 1783.'
+        },
+        exercise: {
+          question: 'Pourquoi le soutien naval français est-il important dans l’issue de la campagne de Yorktown ?',
+          answer: 'Il contribue à empêcher le soutien et l’évacuation britanniques par la mer, ce qui renforce l’isolement de l’armée de Cornwallis et facilite la capitulation.'
+        },
+        exercises: [
+          { question: 'En quelle année l’Espagne entre-t-elle en guerre contre la Grande-Bretagne ?', answer: 'En 1779.' },
+          { question: 'En quelle année les Provinces-Unies entrent-elles en guerre contre la Grande-Bretagne ?', answer: 'En 1780.' },
+          { question: 'Quel commandant français dirige le corps expéditionnaire arrivé à Newport en 1780 ?', answer: 'Le comte de Rochambeau.' },
+          { question: 'Quel général britannique capitule à Yorktown ?', answer: 'Charles Cornwallis.' },
+          { question: 'À quelle date la capitulation de Yorktown est-elle conclue ?', answer: 'Le 19 octobre 1781.' }
+        ],
+        sources: [
+          { title: 'National Park Service — Timeline of the War for Independence', url: 'https://www.nps.gov/waro/learn/historyculture/timeline-of-the-war-for-independence.htm' },
+          { title: 'U.S. Department of State — French Alliance, French Assistance, and European Diplomacy, 1778–1782', url: 'https://history.state.gov/milestones/1776-1783/french-alliance' },
+          { title: 'Library of Congress — Overview of the American Revolution, 1763–1783', url: 'https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/american-revolution-1763-1783/overview/' }
+        ]
+      }
+    },
+    {
+      id: 'guerre-independance-etats-unis-traite-paris-consequences',
+      title: '1782–1783 : le traité de Paris et les conséquences de l’indépendance',
+      field: 'Histoire des États-Unis et des relations internationales · 1782–1783',
+      summary: 'Comprendre les négociations de paix, la reconnaissance britannique, les nouvelles frontières et les limites politiques et sociales de l’indépendance américaine.',
+      lesson: {
+        sections: [
+          'Après Yorktown, les négociations s’engagent dans un contexte diplomatique complexe. Les représentants américains cherchent à obtenir la reconnaissance de l’indépendance et des frontières aussi favorables que possible. John Adams, Benjamin Franklin et John Jay jouent un rôle central dans les discussions avec la Grande-Bretagne. Les États-Unis doivent aussi tenir compte de leurs engagements envers la France, leur alliée depuis 1778. Des articles préliminaires sont signés le 30 novembre 1782, avant la conclusion du traité définitif. La paix ne découle donc pas automatiquement de la victoire militaire : elle est le résultat de négociations entre plusieurs puissances.',
+          'Le traité de Paris est signé le 3 septembre 1783 par les représentants des États-Unis et de la Grande-Bretagne. Le roi George III reconnaît les treize anciens territoires coloniaux comme des États libres, souverains et indépendants. Le traité fixe également des frontières qui ouvrent aux États-Unis un vaste espace d’expansion vers l’ouest jusqu’au Mississippi. La reconnaissance internationale constitue l’aboutissement juridique de la guerre. Elle ne signifie cependant pas que tous les problèmes territoriaux, économiques et diplomatiques sont résolus : les relations entre les nouveaux États, la Grande-Bretagne, les peuples autochtones et les puissances voisines restent difficiles.',
+          'L’indépendance transforme profondément l’équilibre politique de l’Amérique du Nord, mais elle ne crée pas immédiatement un État fédéral centralisé tel qu’il existera plus tard. Les Articles de la Confédération, adoptés par le Congrès en 1777 et entrés en vigueur en 1781 après ratification, organisent une union dans laquelle les États conservent une large autonomie. Le gouvernement confédéral dispose de moyens limités, notamment pour lever directement des ressources. Les difficultés financières et les désaccords entre États contribuent à relancer le débat sur la réforme des institutions, qui aboutira à la Convention constitutionnelle de 1787 et à la Constitution fédérale de 1787, mise en application en 1789.',
+          'Les conséquences sociales de la guerre sont profondes et inégales. Des loyalistes quittent les nouveaux États-Unis, certains s’installant au Canada, dans les Antilles britanniques ou en Grande-Bretagne. Les peuples autochtones, qui n’ont pas participé aux négociations de Paris comme parties reconnues, voient leurs territoires exposés à une expansion américaine accrue. L’indépendance ne met pas fin à l’esclavage : celui-ci demeure légal dans plusieurs États et les principes d’égalité proclamés en 1776 ne s’appliquent pas à toute la population. La guerre fonde donc une nouvelle souveraineté politique, mais laisse ouvertes des contradictions majeures concernant la citoyenneté, les droits, l’esclavage et l’expansion territoriale.'
+        ],
+        example: {
+          statement: 'Quelle est la différence entre la capitulation de Yorktown en 1781 et le traité de Paris de 1783 ?',
+          calculation: 'La capitulation de Yorktown est un événement militaire majeur qui affaiblit fortement la position britannique. Le traité de Paris est un accord diplomatique international qui reconnaît juridiquement l’indépendance des États-Unis et fixe des dispositions territoriales.',
+          answer: 'Yorktown constitue un tournant militaire en 1781 ; le traité de Paris met officiellement fin à la guerre et reconnaît l’indépendance le 3 septembre 1783.'
+        },
+        exercise: {
+          question: 'Pourquoi peut-on dire que l’indépendance américaine est à la fois une rupture politique et un processus inachevé ?',
+          answer: 'Elle met fin à la souveraineté britannique sur les treize États, mais laisse subsister des difficultés institutionnelles, des conflits territoriaux et de profondes inégalités, notamment autour de l’esclavage et des droits politiques.'
+        },
+        exercises: [
+          { question: 'À quelle date les articles préliminaires de paix sont-ils signés ?', answer: 'Le 30 novembre 1782.' },
+          { question: 'À quelle date le traité de Paris définitif est-il signé ?', answer: 'Le 3 septembre 1783.' },
+          { question: 'Quels sont les trois principaux négociateurs américains du traité de Paris ?', answer: 'John Adams, Benjamin Franklin et John Jay.' },
+          { question: 'Quel territoire constitue la limite occidentale majeure reconnue aux États-Unis par le traité ?', answer: 'Le fleuve Mississippi.' },
+          { question: 'L’indépendance de 1783 abolit-elle l’esclavage dans tous les États ?', answer: 'Non. L’esclavage demeure légal dans plusieurs États et n’est pas aboli par le traité de Paris.' },
+          { question: 'Quel texte organise les États-Unis avant l’entrée en vigueur de la Constitution fédérale ?', answer: 'Les Articles de la Confédération, entrés en vigueur en 1781.' }
+        ],
+        sources: [
+          { title: 'U.S. National Archives — Treaty of Paris, 1783', url: 'https://www.archives.gov/milestone-documents/treaty-of-paris' },
+          { title: 'U.S. Department of State — French Alliance, French Assistance, and European Diplomacy, 1778–1782', url: 'https://history.state.gov/milestones/1776-1783/french-alliance' },
+          { title: 'U.S. Department of State — Articles of Confederation, 1777–1781', url: 'https://history.state.gov/milestones/1776-1783/articles' },
+          { title: 'Library of Congress — American Revolution: Introduction', url: 'https://guides.loc.gov/chronicling-america-american-revolution/introduction' }
+        ]
+      }
+    }
+  ]
+},
 ]
